@@ -97,9 +97,9 @@ const OCR_TEXTBOOK_CONFIGS = {
     ],
     kts: [
       { num: 1, code: 'KT 1', title: 'Upbringing, Character, Beliefs and Philip’s Legacy (356–334 BC)', lessonIndices: [0, 1, 2] },
-      { num: 2, code: 'KT 2', title: 'Asia Minor, Issus, Tyre and Egypt (334–331 BC)', lessonIndices: [3, 4, 5] },
-      { num: 3, code: 'KT 3', title: 'Gaugamela, Persepolis and the Eastern Satrapies (331–327 BC)', lessonIndices: [6, 7, 8] },
-      { num: 4, code: 'KT 4', title: 'India, Gedrosia, Opis and Death in Babylon (327–323 BC)', lessonIndices: [9, 10, 11] },
+      { num: 2, code: 'KT 2', title: 'Asia Minor, Issus, Tyre, Egypt & Gaugamela (334–330 BC)', lessonIndices: [3, 4, 5] },
+      { num: 3, code: 'KT 3', title: 'Eastern Satrapies, Proskynesis and India (330–325 BC)', lessonIndices: [6, 7, 8] },
+      { num: 4, code: 'KT 4', title: 'Gedrosia, Susa, Opis and Death in Babylon (325–323 BC)', lessonIndices: [9, 10, 11] },
     ],
   },
 
@@ -151,11 +151,11 @@ const OCR_TEXTBOOK_CONFIGS = {
       'Plate I: Architectural relief record from the Temple of Hathor at Dendera (c. 44–30 BC; Lepsius plate), showing Queen Cleopatra VII and her son Ptolemy XV Caesarion as traditional Egyptian pharaohs.',
     overviewParas: [
       'Cleopatra VII ruled the wealthiest surviving Hellenistic kingdom in the Mediterranean under the growing shadow of Republican Rome. Inheriting heavy Roman debts from her father Ptolemy XII Auletes in 51 BC and driven out by her brother Ptolemy XIII’s court faction, she forged a daring political and personal alliance with Julius Caesar during the Alexandrian War, bore Ptolemy XV Caesarion, and resided in Rome until Caesar’s assassination on the Ides of March in 44 BC.',
-      'Returning to Alexandria to secure Egypt’s grain, coinage, and religious cults as the New Isis, Cleopatra summoned Roman triumvir Mark Antony into partnership at Tarsus in 41 BC. Their eastern settlements and the 34 BC Donations of Alexandria enabled Octavian to frame a Roman civil war as a foreign crusade against an eastern queen, culminating at the naval Battle of Actium in 31 BC and the fall of Alexandria in August 30 BC.',
+      'Returning to Alexandria to secure Egypt’s grain, coinage, and religious cults as the New Isis, Cleopatra answered Roman triumvir Mark Antony’s summons to Tarsus in 41 BC. Their eastern settlements and the 34 BC Donations of Alexandria enabled Octavian to frame a Roman civil war as a foreign crusade against an eastern queen, culminating at the naval Battle of Actium in 31 BC and the fall of Alexandria in August 30 BC.',
     ],
     kts: [
-      { num: 1, code: 'KT 1', title: 'Egypt, Ptolemy XII and Cleopatra’s Accession (69–48 BC)', lessonIndices: [0, 1, 2] },
-      { num: 2, code: 'KT 2', title: 'Cleopatra and Julius Caesar in Egypt and Rome (48–44 BC)', lessonIndices: [3, 4, 5] },
+      { num: 1, code: 'KT 1', title: 'Egypt, Ptolemy XII and Cleopatra’s Accession (69–47 BC)', lessonIndices: [0, 1, 2] },
+      { num: 2, code: 'KT 2', title: 'Graeco-Egyptian Persona, Domestic Rule & Rome (51–30 BC)', lessonIndices: [3, 4, 5] },
       { num: 3, code: 'KT 3', title: 'Cleopatra and Mark Antony in the East (42–34 BC)', lessonIndices: [6, 7, 8] },
       { num: 4, code: 'KT 4', title: 'Propaganda, Actium and the Fall of Egypt (34–30 BC)', lessonIndices: [9, 10, 11] },
     ],
@@ -670,16 +670,20 @@ function buildTextbookHtml(cfg) {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
       border-bottom: 1.5px solid var(--tb-navy);
       padding-bottom: 1.6mm;
       margin-bottom: 2.2mm;
       font-family: var(--font-sans);
-      font-size: 6.6pt;
+      font-size: 6.1pt;
       font-weight: 800;
       color: var(--tb-navy);
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.03em;
       flex-shrink: 0;
+    }
+    .page-running-header span {
+      white-space: nowrap;
     }
 
     .page-running-footer {

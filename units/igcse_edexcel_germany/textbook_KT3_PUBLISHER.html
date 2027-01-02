@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Youth, Women, Workers, White Rose, July Plot &amp; Final Solution</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1933–1945</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Investigate Nazi youth, women, and workers, wartime opposition, forced labour, and the Final Solution.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1002,7 +1009,7 @@
               <div class="dir-title" style="font-size: 12.5pt;">Youth, Hitler Youth &amp; Nazi Education</div>
               <div class="dir-eq" style="font-size: 10.9pt;">How did the Nazis use schools and youth groups to shape a loyal next generation?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1933–1944</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1933–1945</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 4–5</td>
           </tr>
 
@@ -1328,7 +1335,7 @@
           <div class="hdr-kt">GERMANY, 1918–45 · KT3 (1933–1945)</div>
           <h2 class="hdr-h2">Youth, Hitler Youth &amp; Nazi Education</h2>
         </div>
-        <div class="hdr-dt">1933–1944</div>
+        <div class="hdr-dt">1933–1945</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1377,29 +1384,29 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.37pt;">Hitler Youth (HJ) &amp; League of German Girls (BDM)</span>
+              <span class="block-title" style="font-size: 10.11pt;">Hitler Youth (HJ) &amp; League of German Girls (BDM)</span>
               <span class="block-date">1933–1939</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.83; margin-bottom: 16px;">Under Reich Youth Leader Baldur von Schirach, most Catholic and Protestant youth groups were closed down or forced into the HJ. Boys aged 14–18 joined the <strong>Hitler Youth (HJ)</strong>, enjoying camping, sports, and hiking—mixed with marching drills, map reading, and rifle practice preparing them as future soldiers.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.83; margin-bottom: 0px;">Girls joined the <strong>League of German Girls (BDM)</strong>. Alongside athletics and gymnastics to stay fit, girls trained in cooking, sewing, childcare, and nursing to raise large “Aryan” families. Uniforms blurred class differences, creating exciting teamwork alongside steady political <strong>indoctrination</strong>.</p>
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.74; margin-bottom: 13.2px;">Under Reich Youth Leader Baldur von Schirach, most Catholic and Protestant youth groups were closed down or forced into the HJ. Boys aged 14–18 joined the <strong>Hitler Youth (HJ)</strong>, enjoying camping, sports, and hiking—mixed with marching drills, map reading, and rifle practice preparing them as future soldiers.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.74; margin-bottom: 0px;">Girls joined the <strong>League of German Girls (BDM)</strong>. Alongside athletics and gymnastics to stay fit, girls trained in cooking, sewing, childcare, and nursing to raise large “Aryan” families. Uniforms blurred class differences, creating exciting teamwork alongside steady political <strong>indoctrination</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.6pt;"><strong>1.</strong> How did the HJ and BDM train boys and girls differently?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.95pt;"><strong>1.</strong> How did the HJ and BDM train boys and girls differently?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.37pt;">1939 Compulsion &amp; Growing Tensions</span>
+              <span class="block-title" style="font-size: 10.11pt;">1939 Compulsion &amp; Growing Tensions</span>
               <span class="block-date">1936–1939</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.83; margin-bottom: 16px;">Early excitement drew millions voluntarily, yet enthusiasm was declining as constant drills bored older teens. Many parents dragged their feet over missed weekends and strict rules. In March 1939, strict <strong>1939 compulsion</strong> ordered every eligible child into HJ or BDM under threat of fines or arrest for parents.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.83; margin-bottom: 0px;">By 1939, membership reached roughly eight million. Still, forcing unwilling teenagers into uniforms deepened <strong>tensions between enthusiasm and resentment</strong>—feeding underground rebellions like the Edelweiss Pirates and Swing Youth.</p>
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.74; margin-bottom: 13.2px;">Early excitement drew millions voluntarily, yet enthusiasm dropped as constant marches and drills bored older teens. Many parents disliked missed weekends and harsh discipline. Under Reich Youth Leader Baldur von Schirach, the 1936 Hitler Youth Law expanded state control. In March 1939, strict <strong>1939 compulsion</strong> ordered every eligible child into HJ or BDM, threatening defiant parents with fines or arrest.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.74; margin-bottom: 0px;">By 1939, total membership approached eight million young Germans. Yet forcing unwilling teenagers into uniforms deepened <strong>tensions between enthusiasm and resentment</strong>, pushing rebellious youths towards underground groups like the Edelweiss Pirates and Swing Youth.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.6pt;"><strong>2.</strong> Why did the regime enforce 1939 compulsion for youth groups?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.95pt;"><strong>2.</strong> Why did the regime enforce 1939 compulsion for youth groups?</div>
           </div>
       </div>
     </div>
@@ -1421,55 +1428,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">GERMANY, 1918–45 · KT3 (1933–1945)</div>
-          <h2 class="hdr-h2">Youth, Hitler Youth &amp; Nazi Education — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Youth, Hitler Youth &amp; Nazi Education — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1933–1944</div>
+        <div class="hdr-dt" style="background: var(--navy);">1933–1945</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
+          <div class="block-section spread-block" style="margin-bottom: 14px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.4pt;">Curriculum Control: Eugenics, History &amp; Maths</span>
+              <span class="block-title" style="font-size: 10.15pt;">Curriculum Control: Eugenics, History &amp; Maths</span>
               <span class="block-date">1933–1945</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 9.2px;">Nazis swiftly took tight <strong>school curriculum control</strong>. Biology taught pseudo-scientific <strong>eugenics</strong> and racial ranking, portraying Jewish and disabled citizens falsely as threats to German health. <strong>Nazi history</strong> glorified German kings and Hitler while teaching pupils to despise the Treaty of Versailles and the Weimar Republic.</p>
-<p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 0px;"><strong>Mathematics</strong> used word problems calculating bomber speeds or welfare costs. <strong>Physical fitness</strong> rose to 15 per cent of school timetables because Hitler prized tough bodies over books.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">Nazis swiftly enforced total <strong>school curriculum control</strong>. Education Minister Bernhard Rust forced 97 per cent of teachers into the Nazi Teachers’ League, dismissing unreliable staff. Biology taught pseudo-scientific <strong>eugenics</strong> and racial ranking, portraying Jewish and disabled citizens falsely as threats. <strong>Nazi history</strong> glorified German kings and Hitler while attacking the Treaty of Versailles and Weimar democracy.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;"><strong>Mathematics</strong> turned into word problems calculating bomber speeds or the costs of caring for disabled citizens. <strong>Physical fitness</strong> climbed to 15 per cent of weekly timetables because Hitler prized tough, obedient soldiers over independent thinkers.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>3.</strong> How did Nazi school curriculum control rewrite everyday lessons?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>3.</strong> How did Nazi school curriculum control rewrite everyday lessons?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
+          <div class="block-section spread-block" style="margin-bottom: 14px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.4pt;">The Teachers’ League &amp; Adolf Hitler Schools</span>
+              <span class="block-title" style="font-size: 10.15pt;">The Teachers’ League &amp; Adolf Hitler Schools</span>
               <span class="block-date">1933–1945</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 9.2px;">Jewish and politically critical teachers were sacked immediately in 1933. Remaining staff faced intense pressure to join the Nazi <strong>Teachers’ League</strong>. By 1937, 97 per cent belonged and attended racial training camps. University exam standards fell as loyalty and sport outranked scholarship. Pupils were even encouraged to report teachers who forgot the “Heil Hitler” salute.</p>
-<p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 0px;">For promising future leaders, the regime opened elite boarding academies called <strong>Adolf Hitler Schools</strong> and Napolas. Entry prioritised racial purity, loyalty, and sport over exam results, producing fanatical officers for the SS and party.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">Jewish and politically critical teachers were sacked immediately in 1933. Remaining staff faced intense pressure to join the Nazi <strong>Teachers’ League</strong>. By 1937, 97 per cent belonged and attended racial training camps. University exam standards fell as loyalty and sport outranked scholarship. Pupils were even encouraged to report teachers who forgot the “Heil Hitler” salute.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;">For promising future leaders, the regime opened elite boarding academies called <strong>Adolf Hitler Schools</strong> and Napolas. Entry prioritised racial purity, loyalty, and sport over exam results, producing fanatical officers for the SS and party.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>4.</strong> How did the Teachers’ League and elite schools reshape German teaching?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>4.</strong> How did the Teachers’ League and elite schools reshape German teaching?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.4pt;">Enthusiasm vs. Resentment Among Youth</span>
+              <span class="block-title" style="font-size: 10.15pt;">Enthusiasm vs. Resentment Among Youth</span>
               <span class="block-date">1936–1944</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 9.2px;">Many young Germans genuinely loved free HJ camps, sports trips, and classless uniforms. Wartime teen volunteers fought fanatically in Berlin’s final battles, showing how deeply indoctrination could grip children raised solely inside Nazi classrooms.</p>
-<p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 0px;">Yet historians caution against assuming every child believed eagerly. Overworked parents grumbled that camps disrupted family time, homework, and church attendance. Quiet truancy, Edelweiss Pirates, and Swing Youth prove young minds never marched in perfect lockstep.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">Many young Germans genuinely loved free HJ camps, hiking trips, sports contests, and classless uniforms that offered real adventure. Wartime teenagers volunteered eagerly and even fought fanatically in Berlin’s final battles during 1945. Such devotion proved how powerfully indoctrination could shape children raised entirely inside Nazi classrooms and youth groups.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;">Yet historians warn against assuming every teenager believed willingly. Tired parents grumbled that weekly parades disrupted homework, family meals, and Sunday church. Quiet truancy, working-class Edelweiss Pirates, and jazz-loving Swing Youth reveal that German youth never marched in complete lockstep.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>5.</strong> How deeply did Nazi education and youth groups win over German teenagers?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>5.</strong> How deeply did Nazi education and youth groups win over German teenagers?</div>
           </div>
       </div>
     </div>
@@ -1560,7 +1567,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 14.35pt; line-height: 1.73; margin-bottom: 13.5px;">Across the <strong>Nazi economy</strong>, official unemployment fell from six million in 1932 to under half a million by 1939. Men aged 18–25 served six months inside the <strong>RAD</strong> digging ditches, while public schemes built 3,500 km of autobahns, hospitals, and schools nationwide.</p>
-<p class="prose-p" style="font-size: 14.35pt; line-height: 1.73; margin-bottom: 0px;">Finance minister <strong>Hjalmar Schacht</strong> directed early recovery using his 1934 <strong>New Plan</strong> controlling imports and secret <strong>Mefo bills</strong> funding covert rearmament. From 1935, conscription absorbed over one million young men, while massive arms orders drove steelworks and aircraft lines relentlessly towards war.</p>
+<p class="prose-p" style="font-size: 14.35pt; line-height: 1.73; margin-bottom: 0px;">Economics Minister <strong>Hjalmar Schacht</strong> directed early recovery using his 1934 <strong>New Plan</strong> controlling imports and secret <strong>Mefo bills</strong> funding covert rearmament. From 1935, conscription absorbed over one million young men, while massive arms orders drove steelworks and aircraft lines relentlessly towards war.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.35pt;"><strong>2.</strong> How did public works and rearmament slash official unemployment by 1939?</div>
           </div>
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">GERMANY, 1918–45 · KT3 (1933–1945)</div>
-          <h2 class="hdr-h2">Women, Workers &amp; Living Standards — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Women, Workers &amp; Living Standards — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1933–1939</div>
       </div>
@@ -1593,46 +1600,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 15.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.35pt;">Invisible Unemployment Behind the Figures</span>
+              <span class="block-title" style="font-size: 10.25pt;">Invisible Unemployment Behind the Figures</span>
               <span class="block-date">1933–1939</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 9px;">Nazi statistics hid true joblessness through clever <strong>invisible unemployment</strong>. Jewish citizens sacked from shops, law, and universities were simply deleted from official registers. Women pushed out of jobs by marriage loans also disappeared from unemployed counts.</p>
-<p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 0px;">Likewise, part-time workers counting as fully employed, unpaid conscripts inside RAD labour camps, and political prisoners jailed in Dachau vanished from the figures. Real jobs did rise sharply—yet the miracle was far less dazzling than Goebbels boasted.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Nazi statistics disguised real joblessness through clever <strong>invisible unemployment</strong>. Jewish citizens sacked from shops, law firms, and universities after 1933 were simply erased from official jobless registers. Married women accepting 1,000-mark marriage loans to quit paid work also disappeared completely from unemployment counts.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Similarly, part-time workers counted as fully employed, unpaid conscripts inside RAD labour camps, and political prisoners locked inside Dachau vanished from national figures. Armed rearmament and building works did create genuine jobs, yet Hitler’s economic miracle was far narrower than Goebbels boasted.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.7pt;"><strong>3.</strong> Why did parts of the job miracle count as "invisible unemployment"?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>3.</strong> Why did parts of the job miracle count as “invisible unemployment”?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 15.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.35pt;">DAF, Strength Through Joy (KdF) &amp; Beauty of Labour</span>
+              <span class="block-title" style="font-size: 10.25pt;">DAF, Strength Through Joy (KdF) &amp; Beauty of Labour</span>
               <span class="block-date">1933–1939</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 9px;">After banning unions in 1933, Robert Ley’s <strong>German Labour Front (DAF)</strong> controlled every worker. Strikes stayed illegal, wages stayed capped, permission was needed to change jobs, and weekly hours rose from 43 to 47. <strong>Strength Through Joy (KdF)</strong> offered cheap concerts and cruises—yet zero buyers received the promised Volkswagen before war.</p>
-<p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 0px;">Meanwhile, <strong>Beauty of Labour</strong> upgraded factory canteens and washrooms using unpaid after-hours shifts. In 1936, Hermann Göring replaced Schacht to drive aggressive <strong>autarky</strong> (self-sufficiency) and rapid war preparation under his sweeping <strong>Four-Year Plan</strong>.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">After banning unions in 1933, Robert Ley’s <strong>German Labour Front (DAF)</strong> controlled every worker. Strikes stayed illegal, wages stayed capped, permission was needed to change jobs, and weekly hours rose from 43 to 47. <strong>Strength Through Joy (KdF)</strong> offered cheap concerts and cruises—yet zero buyers received the promised Volkswagen before war.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Meanwhile, <strong>Beauty of Labour</strong> upgraded factory canteens and washrooms using unpaid after-hours shifts. In 1936, Hermann Göring replaced Schacht to drive aggressive <strong>autarky</strong> (self-sufficiency) and rapid war preparation under his sweeping <strong>Four-Year Plan</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.7pt;"><strong>4.</strong> How did the DAF, KdF, and Beauty of Labour mix control with perks for workers?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>4.</strong> How did the DAF, KdF, and Beauty of Labour mix control with perks for workers?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.35pt;">Wages vs. Prices &amp; Everyday Living Standards</span>
+              <span class="block-title" style="font-size: 10.25pt;">Wages vs. Prices &amp; Everyday Living Standards</span>
               <span class="block-date">1933–1939</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 9px;">Comparing <strong>wages versus prices</strong> reveals a mixed verdict on living standards. Steady paychecks obviously felt far better than 1932 unemployment soup queues. Big steel and armaments workers earned overtime bonuses and prized stable family incomes.</p>
-<p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 0px;">Yet food prices rose roughly 20 per cent between 1933 and 1939 as imports were restricted for rearmament (“guns before butter”). Basic butter, coffee, and pork grew scarcer while real weekly earnings barely passed 1928 levels. Most workers stayed quieter out of relief at having work, not genuine prosperity.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Comparing <strong>wages versus prices</strong> reveals a mixed verdict on living standards. Steady paychecks obviously felt far better than 1932 unemployment soup queues. Big steel and armaments workers earned overtime bonuses and prized stable family incomes.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Yet food prices rose roughly 20 per cent between 1933 and 1939 as imports were restricted for rearmament (“guns before butter”). Basic butter, coffee, and pork grew scarcer while real weekly earnings barely passed 1928 levels. Most workers stayed quieter out of relief at having work, not genuine prosperity.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.7pt;"><strong>5.</strong> Did average wages keep pace with rising food prices before 1939?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>5.</strong> Did average wages keep pace with rising food prices before 1939?</div>
           </div>
       </div>
     </div>
@@ -1722,8 +1729,8 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 11px;">In August 1941, Catholic <strong>Bishop Galen</strong> of Münster led fearless <strong>moral</strong> resistance with sermons condemning the secret T4 murder of disabled Germans. Because Galen was hugely popular among Catholics, Hitler hesitated to execute him during wartime and ordered the killings halted officially—though some continued secretly.</p>
-<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Protestant pastor <strong>Dietrich Bonhoeffer</strong> went further, running an underground seminary before joining military intelligence plotters against Hitler. Arrested in 1943, Bonhoeffer was hanged at Flossenbürg camp weeks before liberation in April 1945.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 11px;">In August 1941, Catholic <strong>Bishop Galen</strong> of Münster led fearless <strong>moral</strong> resistance through bold sermons condemning the secret T4 murder of over 70,000 disabled Germans. Because Galen enjoyed huge loyalty among Catholics, Hitler hesitated to arrest him during wartime. Public anger forced the regime to halt T4 killings officially, though quieter murders continued.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Protestant pastor <strong>Dietrich Bonhoeffer</strong> went further still, running an underground Confessing Church seminary before joining military intelligence plotters against Hitler. Arrested by the Gestapo in 1943, Bonhoeffer was hanged at Flossenbürg camp barely weeks before Allied liberation in April 1945.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>2.</strong> Why did Bishop Galen and Dietrich Bonhoeffer challenge the regime’s crimes?</div>
           </div>
@@ -1747,9 +1754,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">GERMANY, 1918–45 · KT3 (1933–1945)</div>
-          <h2 class="hdr-h2">Opposition, Non-Conformity &amp; Resistance — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Opposition, Non-Conformity &amp; Resistance — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1942–1944</div>
+        <div class="hdr-dt" style="background: var(--navy);">1940–1944</div>
       </div>
     </div>
 
@@ -1834,7 +1841,7 @@
 
         <div class="flow-st">
           <div class="flow-kicker">1939–1945</div>
-          <div class="flow-lbl">Women in War Factories &amp; Forced Foreign Labour</div>
+          <div class="flow-lbl">Occupied Europe, Forced Labour &amp; the Final Solution</div>
         </div>
 
         <div class="flow-st">
@@ -1866,34 +1873,34 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.4pt;">Rationing, Black Market, Evacuations &amp; Morale</span>
+              <span class="block-title" style="font-size: 10.17pt;">Rationing, Black Market, Evacuations &amp; Morale</span>
               <span class="block-date">1939–1942</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.7pt; line-height: 1.78; margin-bottom: 15px;">Days before war began in September 1939, the regime launched strict <strong>rationing</strong> covering bread, meat, soap, and clothing. Early victories briefly raised <strong>shifting home front morale</strong>. Yet biting winters and worsening <strong>shortages</strong> emptied shelves, fuelling an illegal <strong>black market</strong> in coffee, butter, and coats.</p>
-<p class="prose-p" style="font-size: 14.7pt; line-height: 1.78; margin-bottom: 0px;">To protect children from growing air raids, authorities organised mass <strong>evacuations</strong> from industrial cities into rural villages. Separated families struggled with resentment between city evacuees and stretched country hosts as the war dragged on.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 12.8px;">Days before war opened in September 1939, the regime imposed strict <strong>rationing</strong> cards for bread, meat, soap, coal, and clothing. Early victories across Poland and France briefly lifted <strong>shifting home front morale</strong>. Yet freezing winters and growing <strong>shortages</strong> emptied ordinary shops, fuelling an illegal <strong>black market</strong> trading coffee, butter, and warm coats at steep prices.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 0px;">As Allied air raids intensified, authorities arranged mass <strong>evacuations</strong> moving city children into rural villages. Separated families suffered acute distress, while cultural friction grew between urban evacuees and stretched country hosts throughout the long conflict.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.7pt;"><strong>1.</strong> How did rationing, shortages, and evacuations shift civilian morale from 1939?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>1.</strong> How did rationing, shortages, and evacuations shift civilian morale from 1939?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.4pt;">Albert Speer &amp; Total War Mobilisation</span>
+              <span class="block-title" style="font-size: 10.17pt;">Albert Speer &amp; Total War Mobilisation</span>
               <span class="block-date">1942–1944</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.7pt; line-height: 1.78; margin-bottom: 15px;">After Germany’s catastrophic defeat at Stalingrad (January 1943), Goebbels screamed “Do you want Total War?” at Berlin’s Sportpalast. Armaments Minister <strong>Albert Speer</strong> streamlined factories for ruthless <strong>Total War mobilisation</strong>—most cafés, theatres, and luxury shops were closed to save fuel and labour for tanks and aircraft.</p>
-<p class="prose-p" style="font-size: 14.7pt; line-height: 1.78; margin-bottom: 0px;">Speer tripled German weapons output between 1942 and mid-1944 despite constant air raids. Yet extending working weeks to 60 hours exhausted civilians, leaving little food or energy across bombed industrial cities.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 12.8px;">After Germany’s catastrophic defeat at Stalingrad in January 1943, Goebbels demanded “Do you want Total War?” at Berlin’s Sportpalast. Armaments Minister <strong>Albert Speer</strong> centralised factories under ruthless <strong>Total War mobilisation</strong>. Most cafés, theatres, and luxury shops were closed to save fuel and labour for tanks, shells, and aircraft.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 0px;">Speer tripled German weapons output between 1942 and mid-1944 despite relentless Allied bombing raids. Yet working weeks stretched up to 60 hours per week. Dwindling rations and long shifts exhausted ordinary civilians across shattered industrial cities.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.7pt;"><strong>2.</strong> How did Albert Speer and Goebbels push Germany into Total War after 1942?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>2.</strong> How did Albert Speer and Goebbels push Germany into Total War after 1942?</div>
           </div>
       </div>
     </div>
 
-    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Women in War Factories &amp; Forced Foreign Labour · Stage 4: Allied Area Bombing: Hamburg &amp; Dresden · Stage 5: Final Defeat &amp; Collapse in May 1945</span></div>
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Occupied Europe, Forced Labour &amp; the Final Solution · Stage 4: Allied Area Bombing: Hamburg &amp; Dresden · Stage 5: Final Defeat &amp; Collapse in May 1945</span></div>
 
     <footer class="ftr">
       <span>HistoryStep · Enquiry 04: Impact of the Second World War</span>
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">GERMANY, 1918–45 · KT3 (1933–1945)</div>
-          <h2 class="hdr-h2">Impact of the Second World War — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Impact of the Second World War — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1939–1945</div>
       </div>
@@ -1922,7 +1929,7 @@
           <div class="block-section spread-block" style="margin-bottom: 13.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.1pt;">Women in War Factories &amp; Forced Foreign Labour</span>
+              <span class="block-title" style="font-size: 10.1pt;">Occupied Europe, Forced Labour &amp; the Final Solution</span>
               <span class="block-date">1939–1945</span>
             </div>
             
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">GERMANY, 1918–45 · KT3 (1933–1945) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">When did Nazi Germany introduce strict wartime food and clothing rationing?</li><li style="margin-bottom: 5.9px;">What illegal trade grew rapidly as wartime shortages worsened?</li><li style="margin-bottom: 5.9px;">Why were millions of German children evacuated from major cities?</li><li style="margin-bottom: 5.9px;">Which catastrophic January 1943 defeat triggered Goebbels’s Total War speech?</li><li style="margin-bottom: 0px;">Who became Minister of Armaments in 1942 directing Total War factories?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

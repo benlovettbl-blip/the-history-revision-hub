@@ -42,6 +42,167 @@ const GCSE_EXAM_GUIDES = {
       },
     ],
   },
+  cie_0470_depth_a: {
+    label: 'Cambridge IGCSE (0470/0977) &bull; Depth Study A (First World War, 1914&ndash;18)',
+    items: [
+      {
+        q: 'P1 (a)/(b)',
+        tariff: '4m + 6m &bull; 15 mins',
+        title: 'Describe &amp; Explain Why',
+        tip: 'Give four clear points for (a), then explain two linked causes in separate paragraphs for (b).',
+      },
+      {
+        q: 'P1 (c)',
+        tariff: '10 marks &bull; 14 mins',
+        title: 'How Far Do You Agree?',
+        tip: 'Weigh both sides with precise evidence and finish with a direct supported judgement.',
+      },
+      {
+        q: 'Paper 4',
+        tariff: '15m + 25m &bull; 60 mins',
+        title: 'Account &amp; Discuss Extent',
+        tip: 'P4(a) sequenced AO1 account; P4(b) multi-faceted discussion with verdict (Zero SPaG).',
+      },
+    ],
+  },
+  cie_0470_depth_b: {
+    label: 'Cambridge IGCSE (0470/0977) &bull; Depth Study B (Germany, 1918&ndash;45)',
+    items: [
+      {
+        q: 'P1 (a)/(b)',
+        tariff: '4m + 6m &bull; 15 mins',
+        title: 'Describe &amp; Explain Why',
+        tip: 'Give four clear points for (a), then explain two linked causes in separate paragraphs for (b).',
+      },
+      {
+        q: 'P1 (c)',
+        tariff: '10 marks &bull; 14 mins',
+        title: 'How Far Do You Agree?',
+        tip: 'Weigh both sides with precise evidence and finish with a direct supported judgement.',
+      },
+      {
+        q: 'Paper 4',
+        tariff: '15m + 25m &bull; 60 mins',
+        title: 'Account &amp; Discuss Extent',
+        tip: 'P4(a) sequenced AO1 account; P4(b) multi-faceted discussion with verdict (Zero SPaG).',
+      },
+    ],
+  },
+  cie_0470_depth_c: {
+    label: 'Cambridge IGCSE (0470/0977) &bull; Depth Study C (Russia, 1905&ndash;41)',
+    items: [
+      {
+        q: 'P1 (a)/(b)',
+        tariff: '4m + 6m &bull; 15 mins',
+        title: 'Describe &amp; Explain Why',
+        tip: 'Give four clear points for (a), then explain two linked causes in separate paragraphs for (b).',
+      },
+      {
+        q: 'P1 (c)',
+        tariff: '10 marks &bull; 14 mins',
+        title: 'How Far Do You Agree?',
+        tip: 'Weigh both sides with precise evidence and finish with a direct supported judgement.',
+      },
+      {
+        q: 'Paper 4',
+        tariff: '15m + 25m &bull; 60 mins',
+        title: 'Account &amp; Discuss Extent',
+        tip: 'P4(a) sequenced AO1 account; P4(b) multi-faceted discussion with verdict (Zero SPaG).',
+      },
+    ],
+  },
+  cie_0470_depth_d: {
+    label: 'Cambridge IGCSE (0470/0977) &bull; Depth Study D (The USA, 1919&ndash;41)',
+    items: [
+      {
+        q: 'P1 (a)/(b)',
+        tariff: '4m + 6m &bull; 15 mins',
+        title: 'Describe &amp; Explain Why',
+        tip: 'Give four clear points for (a), then explain two linked causes in separate paragraphs for (b).',
+      },
+      {
+        q: 'P1 (c)',
+        tariff: '10 marks &bull; 14 mins',
+        title: 'How Far Do You Agree?',
+        tip: 'Weigh both sides with precise evidence and finish with a direct supported judgement.',
+      },
+      {
+        q: 'Paper 4',
+        tariff: '15m + 25m &bull; 60 mins',
+        title: 'Account &amp; Discuss Extent',
+        tip: 'P4(a) sequenced AO1 account; P4(b) multi-faceted discussion with verdict (Zero SPaG).',
+      },
+    ],
+  },
+  edexcel_4hi1_p1: {
+    label: 'Pearson Edexcel 4HI1/01 &bull; Paper 1 Depth Study (Zero SPaG)',
+    items: [
+      {
+        q: 'Q(a)',
+        tariff: '6 marks &bull; 8 mins',
+        title: 'Extract Impression',
+        tip: 'State the overall impression, then analyse language, tone, and content selection.',
+      },
+      {
+        q: 'Q(b)',
+        tariff: '8 marks &bull; 11 mins',
+        title: 'Explain Two Effects',
+        tip: 'Write two developed paragraphs explaining distinct historical effects with detail.',
+      },
+      {
+        q: 'Q(c)',
+        tariff: '16 marks &bull; 24 mins',
+        title: 'How Far Do You Agree?',
+        tip: 'Cover 3 aspects (2 stimulus + 1 own) and finish with a criteria-led verdict.',
+      },
+    ],
+  },
+  edexcel_4hi1_p2a: {
+    label: 'Pearson Edexcel 4HI1/02A &bull; Historical Investigation (Zero SPaG)',
+    items: [
+      {
+        q: 'Q(a)',
+        tariff: '6 marks &bull; 8 mins',
+        title: 'Describe Two Features',
+        tip: 'Describe two distinct historical features with precise supporting detail (AO1).',
+      },
+      {
+        q: 'Q(b)',
+        tariff: '8 marks &bull; 12 mins',
+        title: 'Cross-Reference Sources',
+        tip: 'Compare Sources A and B for agreement, difference, and overall extent of support.',
+      },
+      {
+        q: 'Q(c)',
+        tariff: '16 marks &bull; 25 mins',
+        title: 'Evaluate Interpretation',
+        tip: 'Weigh Extract C using Sources A &amp; B plus own knowledge to reach a clear verdict.',
+      },
+    ],
+  },
+  edexcel_4hi1_p2b: {
+    label: 'Pearson Edexcel 4HI1/02B &bull; Breadth Study in Change (Zero SPaG)',
+    items: [
+      {
+        q: 'Q(a)',
+        tariff: '6 marks &bull; 8 mins',
+        title: 'Compare Two Periods',
+        tip: 'Explain two explicit similarities or differences using facts from both periods.',
+      },
+      {
+        q: 'Q(b)',
+        tariff: '8 marks &bull; 11 mins',
+        title: 'Explain Two Causes',
+        tip: 'Write two developed paragraphs explaining distinct causes of change over time.',
+      },
+      {
+        q: 'Q(c)',
+        tariff: '16 marks &bull; 24 mins',
+        title: 'How Far / Main Factor',
+        tip: 'Weigh 3 aspects (2 stimulus + 1 own) across the period and give a clear judgement.',
+      },
+    ],
+  },
   edexcel_p1_secB: {
     label: 'Edexcel Paper 1 &bull; Section B: Thematic Study',
     items: [
@@ -994,8 +1155,8 @@ function renderGcseEditorialBackCover(opts) {
           const code = cfg.code || (cfg.lessonNum ? `L${cfg.lessonNum}` : `E${idx + 1}`);
           const subTitle = String(cfg.subTitle || cfg.cleanTitle || cfg.title || '')
             .replace(/^(?:KT\d+\.\d+|E\d+|Lesson\s*\d+|L\d+)[:\s]+/i, '');
-          const pStart = cfg.startPage || 4 + idx * 2;
-          const pEnd = cfg.endPage || pStart + 1;
+          const pStart = cfg.startPage || cfg.leftPage || 4 + idx * 2;
+          const pEnd = cfg.endPage || cfg.rightPage || pStart + 1;
           const pageLabel = cfg.pages || `pp. ${pStart}&ndash;${pEnd}`;
           return `
         <tr>

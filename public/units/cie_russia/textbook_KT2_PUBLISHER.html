@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">November 1917, Brest-Litovsk, NEP, Succession &amp; Great Purges</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1917–1939</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.25pt;">Trace the Bolshevik seizure, Civil War victory, Kronstadt and NEP retreat, Stalin’s rise, Show Trials, NKVD terror, and Gulags.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1399,7 +1406,7 @@
               <p class="prose-p" style="font-size: 13.9pt; line-height: 1.74; margin-bottom: 13.1px;">Lenin formed a new Bolshevik cabinet called <strong>Sovnarkom</strong>, ruling by decree without waiting for elections. Early decrees fulfilled his slogans. The <strong>Decree on Land</strong> legalised peasant seizures of noble estates. The <strong>Decree on Peace</strong> sought an immediate ceasefire ending Russia’s role in the war, alongside workers’ factory control and an eight-hour day.</p>
 <p class="prose-p" style="font-size: 13.9pt; line-height: 1.74; margin-bottom: 0px;">At the same time, Lenin crushed opposition newspapers and banned rival political leaders. In December 1917, he created the <strong>Cheka</strong> secret police under <strong>Felix Dzerzhinsky</strong> to hunt “enemies of the people”. Hope and terror worked side by side from the very beginning of Bolshevik rule.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>2.</strong> How did early Bolshevik decrees and the Cheka strengthen Lenin’s grip in late?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>2.</strong> How did early Bolshevik decrees and the Cheka strengthen Lenin’s grip in 1917?</div>
           </div>
       </div>
     </div>
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">RUSSIA, 1905–41 · KT2 (1917–1939)</div>
-          <h2 class="hdr-h2">November 1917 Revolution, Sovnarkom &amp; Treaty of Brest-Litovsk — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">November 1917 Revolution, Sovnarkom &amp; Treaty of Brest-Litovsk — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">Jan 1918</div>
       </div>
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">RUSSIA, 1905–41 · KT2 (1917–1939)</div>
-          <h2 class="hdr-h2">Russian Civil War, War Communism, Kronstadt &amp; NEP — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Russian Civil War, War Communism, Kronstadt &amp; NEP — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1918–1924</div>
       </div>
@@ -1711,7 +1718,7 @@
               <p class="prose-p" style="font-size: 14pt; line-height: 1.77; margin-bottom: 13.8px;">Before dying in January 1924, Lenin dictated a private letter called <strong>Lenin’s Testament</strong>. It warned that Stalin had gathered dangerous power and urged comrades to dismiss him as General Secretary. Yet the letter also criticised Trotsky, Zinoviev, Kamenev, and Bukharin. In May 1924, rival leaders suppressed it to protect themselves.</p>
 <p class="prose-p" style="font-size: 14pt; line-height: 1.77; margin-bottom: 0px;">Stalin swiftly posed as Lenin’s truest heir. Acting as chief mourner at <strong>Lenin’s funeral</strong> in Moscow, he swore a solemn oath to guard Lenin’s teachings. Meanwhile, Trotsky missed the ceremony while recovering in the Caucasus after Stalin reportedly gave him the wrong date. The Red Army hero looked arrogant.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>1.</strong> How did suppressing Lenin’s Testament and staging the funeral give Stalin an?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>1.</strong> How did hiding Lenin’s Testament and staging the funeral help Stalin?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1725,7 +1732,7 @@
               <p class="prose-p" style="font-size: 14pt; line-height: 1.77; margin-bottom: 13.8px;">Ambitious rivals mocked Stalin as a dull clerk. They fatally overlooked his 1922 appointment as <strong>General Secretary</strong> of the Communist Party. That desk controlled party files, hiring, promotion, transfer, and expulsion of officials across every city and Soviet republic. Regional secretaries owed their jobs directly to Stalin’s favour.</p>
 <p class="prose-p" style="font-size: 14pt; line-height: 1.77; margin-bottom: 0px;">Through the 1924–25 Lenin Enrolment, Stalin flooded the party with hundreds of thousands of young, less-educated workers. Those recruits relied on him for careers, housing, and rations. Whenever Politburo rivals argued at party congresses, packed halls of Stalin’s loyal delegates cheered his speeches and voted down Trotsky.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>2.</strong> Why did the job of General Secretary hand Stalin decisive control over party?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>2.</strong> Why did General Secretary powers hand Stalin control over party posts?</div>
           </div>
       </div>
     </div>
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">RUSSIA, 1905–41 · KT2 (1917–1939)</div>
-          <h2 class="hdr-h2">Lenin’s Death &amp; Stalin’s Triumph Over Trotsky and Rivals — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Lenin’s Death &amp; Stalin’s Triumph Over Trotsky and Rivals — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1924–1929</div>
       </div>
@@ -1767,7 +1774,7 @@
               <p class="prose-p" style="font-size: 13.1pt; line-height: 1.64; margin-bottom: 7.7px;">Trotsky championed <strong>Permanent Revolution</strong>. He argued the USSR could survive only if Communism spread swiftly across industrial nations like Germany or Britain. Years of world war, civil war, and famine left Soviet citizens exhausted. Many feared Trotsky’s vision promised endless foreign fighting, wasted resources, and fresh hardship.</p>
 <p class="prose-p" style="font-size: 13.1pt; line-height: 1.64; margin-bottom: 0px;">In late 1924, Stalin countered with a blunt rival slogan, <strong>Socialism in One Country</strong>, directly opposing Permanent Revolution. He promised Russia could build a strong, self-sufficient socialist nation inside its own borders without waiting for foreign workers. Pride and longing for stability made Stalin’s message far more popular.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.1pt;"><strong>3.</strong> Why did Stalin’s “Socialism in One Country” defeat Trotsky’s “Permanent?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.1pt;"><strong>3.</strong> Why did Socialism in One Country defeat Trotsky’s Permanent Revolution?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 13.2px;">
@@ -1910,9 +1917,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">RUSSIA, 1905–41 · KT2 (1917–1939)</div>
-          <h2 class="hdr-h2">The Great Purges, Show Trials, NKVD &amp; Gulag Terror — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Great Purges, Show Trials, NKVD &amp; Gulag Terror — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1937–1941</div>
+        <div class="hdr-dt" style="background: var(--navy);">1930–1941</div>
       </div>
     </div>
 
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">RUSSIA, 1905–41 · KT2 (1917–1939) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1995,7 +2002,7 @@
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
           <ol class="quiz-ol" start="1" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Who planned the practical overnight seizure of Petrograd in November 1917?</li><li style="margin-bottom: 5.9px;">On what dates (New Style) did the Bolsheviks seize Petrograd?</li><li style="margin-bottom: 5.9px;">Which warship fired a blank signal shot toward the Winter Palace?</li><li style="margin-bottom: 5.9px;">What happened to Alexander Kerensky as Red Guards moved in?</li><li style="margin-bottom: 0px;">What was the name of Lenin’s new Bolshevik cabinet?</li>
+            <li style="margin-bottom: 5.9px;">Who planned the practical overnight seizure of Petrograd in November 1917?</li><li style="margin-bottom: 5.9px;">On what dates (New Style) did the Bolsheviks seize Petrograd?</li><li style="margin-bottom: 5.9px;">Which warship fired a blank signal shot towards the Winter Palace?</li><li style="margin-bottom: 5.9px;">What happened to Alexander Kerensky as Red Guards moved in?</li><li style="margin-bottom: 0px;">What was the name of Lenin’s new Bolshevik cabinet?</li>
           </ol>
         </div>
 
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">Whose murder in December 1934 triggered the Great Purges?</li><li style="margin-bottom: 5.9px;">When were the three major Moscow Show Trials staged?</li><li style="margin-bottom: 5.9px;">Which former Lenin-era rivals stood trial and died in the Show Trials?</li><li style="margin-bottom: 5.9px;">How did interrogators break veteran Bolsheviks before Show Trials?</li><li style="margin-bottom: 0px;">Who was the brilliant Red Army Marshal executed in 1937?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

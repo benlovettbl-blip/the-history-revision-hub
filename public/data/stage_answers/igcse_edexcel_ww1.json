@@ -793,8 +793,8 @@
         "stage": 2,
         "passage": [
           {
-            "hint": "Delay for German backing",
-            "bullet": "Vienna waited nearly a month after Sarajevo before acting → refused to strike until Berlin guaranteed support"
+            "hint": "Seeking German backing",
+            "bullet": "Vienna sought German backing after Sarajevo → refused to strike until Berlin guaranteed support"
           },
           {
             "hint": "5 July Blank Cheque",
@@ -834,8 +834,8 @@
           }
         ],
         "watch_out": "Germany's Blank Cheque was not a real cash cheque—it was a verbal promise of unconditional support given on 5 July 1914.",
-        "prose_hash": "4aaa5e43f4",
-        "prose_fp": "8673612e",
+        "prose_hash": "01390e9d6f",
+        "prose_fp": "5c5a25ae",
         "question_hash": "c30bc61dc4"
       },
       {

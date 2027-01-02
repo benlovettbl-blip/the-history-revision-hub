@@ -48,7 +48,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Joseph Lister & Carbolic Acid Antiseptics",
+            "title": "The Black Period of Surgery",
             "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
@@ -59,14 +59,14 @@
           "date": "1865–1867",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Joseph Lister & Carbolic Acid Antiseptics",
+            "title": "The Black Period of Surgery",
             "sub": "How did Joseph Lister apply Germ Theory to create antiseptic surgery in 1865?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Opposition to Joseph Lister’s Methods",
+            "title": "Early Victorian Barriers to Medical Progress",
             "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
@@ -77,14 +77,14 @@
           "date": "1867–1875",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Opposition to Joseph Lister’s Methods",
+            "title": "Early Victorian Barriers to Medical Progress",
             "sub": "Why did many British surgeons initially oppose Lister’s antiseptic methods?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Aseptic Operating Theatres & Women Doctors",
+            "title": "Elizabeth Garrett Anderson & Women Doctors",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -95,7 +95,7 @@
           "date": "1880s–1890s",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Aseptic Operating Theatres & Women Doctors",
+            "title": "Elizabeth Garrett Anderson & Women Doctors",
             "sub": "How did surgery evolve from Lister’s antiseptics to aseptic theatres by 1900?",
             "tone": "blue"
           },
@@ -120,13 +120,13 @@
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Joseph Lister & Carbolic Acid Antiseptics",
+              "title": "The Black Period of Surgery",
               "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Aseptic Operating Theatres & Women Doctors",
+              "title": "Elizabeth Garrett Anderson & Women Doctors",
               "sub": "In 1848, miasma beliefs, pain, and sepsis blocked progress until Simpson introduced chloroform.",
               "tone": "gold"
             }
@@ -216,7 +216,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Joseph Lister & Carbolic Acid Antiseptics",
+          "label": "5. The Black Period of Surgery",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l09_b4_carbolic_apparatus.jpg",
@@ -256,7 +256,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Opposition to Joseph Lister’s Methods",
+          "label": "7. Early Victorian Barriers to Medical Progress",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l09_s1_queen_victoria.jpg",
@@ -296,7 +296,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Aseptic Operating Theatres & Women Doctors",
+          "label": "9. Elizabeth Garrett Anderson & Women Doctors",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -380,7 +380,7 @@
       "shortTitle": "Florence Nightingale, Nursing & Chadwick’s Early Reforms",
       "takeaway": "Florence Nightingale’s clean wards, trained nurses, and Chadwick’s reports sparked early reform.",
       "cover": {
-        "title": "Florence Nightingale, Nursing & Chadwick’s Early Reforms (1848–1860s)",
+        "title": "Florence Nightingale, Nursing & Hospital Reform (1848–1890s)",
         "hookLabel": "Enquiry Hook",
         "hookQuestion": "How did Florence Nightingale and Edwin Chadwick begin transforming hospitals and public health?",
         "hookSub": "Press Play to trace KT 1.2 step by step with Studio narration.",
@@ -1883,7 +1883,7 @@
           "date": "1861–1875",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Louis Pasteur’s Germ Theory (1861)",
+            "title": "Pasteur’s Vaccines & Almroth Wright’s Typhoid Shield",
             "sub": "How did Louis Pasteur prove Germ Theory (1861) over spontaneous generation?",
             "tone": "red"
           },
@@ -1974,7 +1974,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Louis Pasteur’s Germ Theory (1861)",
+              "title": "Pasteur’s Vaccines & Almroth Wright’s Typhoid Shield",
               "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
@@ -2016,7 +2016,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Louis Pasteur’s Germ Theory (1861)",
+          "label": "2. Pasteur’s Vaccines & Almroth Wright’s Typhoid Shield",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l10_b1_pasteur_swan_neck_flask.jpg",
@@ -2056,7 +2056,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)",
+          "label": "4. Röntgen’s X-Rays & Landsteiner’s ABO Blood Groups",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l10_b5_john_tyndall.jpg",
@@ -4115,7 +4115,7 @@
           "date": "1906–1909",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
+            "title": "WWII Surgery, Archibald McIndoe & Freeze-Dried Plasma",
             "sub": "Why was Salvarsan 606 termed the first \"magic bullet\"?",
             "tone": "red"
           },
@@ -4206,7 +4206,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
+              "title": "WWII Surgery, Archibald McIndoe & Freeze-Dried Plasma",
               "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
@@ -4248,7 +4248,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Paul Ehrlich & Salvarsan 606 (1906–1909)",
+          "label": "2. WWII Surgery, Archibald McIndoe & Freeze-Dried Plasma",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt4/med_kt4_3_b0_ehrlich_hata_salvarsan_wellcome.jpg",

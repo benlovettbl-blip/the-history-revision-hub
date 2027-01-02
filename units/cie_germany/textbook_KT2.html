@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Depression, Enabling Act, Police State, Churches &amp; the Holocaust</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1929–1945</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Trace Hitler’s path from the 1929 Crash to total dictatorship, SS/Gestapo terror, church friction, Kristallnacht, and the Final Solution.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1022,7 +1029,7 @@
               <div class="dir-title" style="font-size: 12.5pt;">The Police State, Courts &amp; Churches</div>
               <div class="dir-eq" style="font-size: 10.9pt;">How did terror, biased courts, and church deals crush opposition inside Nazi Germany?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1933–1941</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1933–1945</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 8–9</td>
           </tr>
 
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">GERMANY, 1918–45 · KT2 (1929–1945)</div>
-          <h2 class="hdr-h2">Great Depression, Propaganda &amp; Rise to Chancellor — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Great Depression, Propaganda &amp; Rise to Chancellor — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1930–1933</div>
       </div>
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">GERMANY, 1918–45 · KT2 (1929–1945)</div>
-          <h2 class="hdr-h2">Consolidation of Dictatorship — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Consolidation of Dictatorship — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1933–1934</div>
       </div>
@@ -1654,7 +1661,7 @@
           <div class="hdr-kt">GERMANY, 1918–45 · KT2 (1929–1945)</div>
           <h2 class="hdr-h2">The Police State, Courts &amp; Churches</h2>
         </div>
-        <div class="hdr-dt">1933–1941</div>
+        <div class="hdr-dt">1933–1945</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1747,9 +1754,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">GERMANY, 1918–45 · KT2 (1929–1945)</div>
-          <h2 class="hdr-h2">The Police State, Courts &amp; Churches — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Police State, Courts &amp; Churches — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1933–1941</div>
+        <div class="hdr-dt" style="background: var(--navy);">1933–1945</div>
       </div>
     </div>
 
@@ -1910,9 +1917,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">GERMANY, 1918–45 · KT2 (1929–1945)</div>
-          <h2 class="hdr-h2">Propaganda, Censorship &amp; Persecution of Jews and Minorities — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Propaganda, Censorship &amp; Persecution of Jews and Minorities — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1938–1945</div>
+        <div class="hdr-dt" style="background: var(--navy);">1933–1945</div>
       </div>
     </div>
 
@@ -1930,7 +1937,7 @@
               <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 7.4px;">After Polish-Jewish teenager Herschel Grynszpan shot German diplomat Ernst vom Rath in Paris, Goebbels urged swift retaliation. On 9–10 November 1938, Nazi leaders unleashed <strong>Kristallnacht (November 1938)</strong>, the Night of Broken Glass. Stormtroopers burned over 1,000 synagogues, wrecked roughly 7,500 Jewish shops and homes, and murdered nearly 100 people while police stood aside.</p>
 <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 0px;">Around 30,000 Jewish men were hurled into Dachau, Buchenwald, and Sachsenhausen. Cruelly, the regime fined the Jewish community one billion marks for the damage caused. Open terror drove desperate parents to send nearly 10,000 children to safety in Britain via the 1938–1939 Kindertransport.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>3.</strong> What happened during Kristallnacht in November 1938 and why was it a turning?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>3.</strong> Why was Kristallnacht in November 1938 a major turning point?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 12.6px;">
@@ -1944,7 +1951,7 @@
               <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 7.4px;">Nazi ideology targeted anyone deemed outside its cruel myth of a “pure” community. The regime enforced brutal <strong>persecution of Roma</strong> (Sinti and Roma people), stripping rights, imprisoning families in camps, and later murdering hundreds of thousands across occupied Europe. Homosexual men were arrested under harsher laws, with around 50,000 convicted and thousands dying in camps.</p>
 <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 0px;">From 1933, <strong>disabled people</strong> faced forced sterilisation to stop them having children. After 1939, the secret T4 programme systematically murdered over 70,000 disabled children and adults inside clinics before public protests by clergy such as Bishop Galen slowed the programme.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>4.</strong> Which other minority groups suffered systematic persecution under Nazi racial?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>4.</strong> Which other minorities suffered systematic Nazi racial persecution?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">GERMANY, 1918–45 · KT2 (1929–1945) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">Who directed Nazi Germany’s Ministry of Enlightenment and Propaganda?</li><li style="margin-bottom: 5.9px;">On what date did Nazi students stage dramatic book burnings?</li><li style="margin-bottom: 5.9px;">Which Nazi body created by Goebbels controlled German art, music, and books?</li><li style="margin-bottom: 5.9px;">Roughly what share of German homes owned a radio by 1939?</li><li style="margin-bottom: 0px;">What took place on 1 April 1933?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

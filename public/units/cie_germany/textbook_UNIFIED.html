@@ -1076,9 +1076,13 @@
     .inside-spec-row { padding: 3px 7px !important; }
     .inside-kt-group { margin-bottom: 3px !important; flex: 1 !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; }
     .isr-blurb { font-size: 7.7pt !important; line-height: 1.25 !important; }
-    .spine-timeline-list { flex: 1 !important; display: flex !important; flex-direction: column !important; gap: 5px !important; justify-content: flex-start !important; }
-    .spine-item { flex: 1 !important; display: flex !important; align-items: stretch !important; }
-    .spine-card { flex: 1 !important; display: flex !important; flex-direction: column !important; justify-content: center !important; padding: 4px 10px !important; }
+    .spine-timeline-list { position: relative !important; flex: 1 !important; display: flex !important; flex-direction: column !important; gap: 4.5px !important; justify-content: space-between !important; padding-left: 14px !important; }
+    .spine-timeline-list::before { content: ''; position: absolute; left: 4.5px; top: 8px; bottom: 8px; width: 2px; background: #991b1b; border-radius: 2px; }
+    .spine-item { position: relative !important; flex: 1 !important; display: flex !important; align-items: stretch !important; }
+    .spine-dot { position: absolute !important; left: -13.5px !important; top: 50% !important; transform: translateY(-50%) !important; width: 8px !important; height: 8px !important; border-radius: 50% !important; border: 2px solid #991b1b !important; background: #b45309 !important; z-index: 2 !important; }
+    .spine-card { flex: 1 !important; display: flex !important; flex-direction: column !important; justify-content: center !important; padding: 3.5px 10px !important; }
+    .spine-card-head { display: flex !important; align-items: baseline !important; gap: 7px !important; flex-wrap: nowrap !important; }
+    .spine-date { margin-right: 0 !important; flex-shrink: 0 !important; padding: 1px 6px !important; border-radius: 3px !important; }
     .spine-title { font-size: 8.6pt !important; }
     .spine-desc { font-size: 7.8pt !important; line-height: 1.28 !important; }
     .spread-stage-q { break-inside: avoid; break-before: avoid; background: #f8fafc; border-left: 2.5px solid #991b1b; padding: 3px 6.5px; margin: 4px 0 0 0; border-radius: 0 3px 3px 0; display: flex; align-items: baseline; gap: 5px; line-height: 1.24; }
@@ -1901,14 +1905,14 @@
         <div class="block-header" style="margin-bottom: 4.1px;"><span class="block-ref">Stage 3</span><span class="block-date">9–10 Nov 1938</span><h2 class="block-title">Kristallnacht (Night of Broken Glass)</h2></div>
         <p class="prose-p" style="font-size: 12.55pt; line-height: 1.66; margin-bottom: 10px;">After Polish-Jewish teenager Herschel Grynszpan shot German diplomat Ernst vom Rath in Paris, Goebbels urged swift retaliation. On 9–10 November 1938, Nazi leaders unleashed <strong>Kristallnacht (November 1938)</strong>, the Night of Broken Glass. Stormtroopers burned over 1,000 synagogues, wrecked roughly 7,500 Jewish shops and homes, and murdered nearly 100 people while police stood aside.</p>
 <p class="prose-p" style="font-size: 12.55pt; line-height: 1.66; margin-bottom: 10px;">Around 30,000 Jewish men were hurled into Dachau, Buchenwald, and Sachsenhausen. Cruelly, the regime fined the Jewish community one billion marks for the damage caused. Open terror drove desperate parents to send nearly 10,000 children to safety in Britain via the 1938–1939 Kindertransport.</p>
-        <div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">What happened during Kristallnacht in November 1938 and why was it a turning?</span></div>
+        <div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">Why was Kristallnacht in November 1938 a major turning point?</span></div>
       </section>
 
       <section class="narrative-block" style="margin-bottom: 14.5px;">
         <div class="block-header" style="margin-bottom: 4.1px;"><span class="block-ref">Stage 4</span><span class="block-date">1933–1945</span><h2 class="block-title">Persecution of Roma, Disabled People &amp; Homosexuals</h2></div>
         <p class="prose-p" style="font-size: 12.55pt; line-height: 1.66; margin-bottom: 10px;">Nazi ideology targeted anyone deemed outside its cruel myth of a “pure” community. The regime enforced brutal <strong>persecution of Roma</strong> (Sinti and Roma people), stripping rights, imprisoning families in camps, and later murdering hundreds of thousands across occupied Europe. Homosexual men were arrested under harsher laws, with around 50,000 convicted and thousands dying in camps.</p>
 <p class="prose-p" style="font-size: 12.55pt; line-height: 1.66; margin-bottom: 10px;">From 1933, <strong>disabled people</strong> faced forced sterilisation to stop them having children. After 1939, the secret T4 programme systematically murdered over 70,000 disabled children and adults inside clinics before public protests by clergy such as Bishop Galen slowed the programme.</p>
-        <div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">Which other minority groups suffered systematic persecution under Nazi racial?</span></div>
+        <div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">Which other minorities suffered systematic Nazi racial persecution?</span></div>
       </section>
 
       <section class="narrative-block" style="margin-bottom: 0px;">

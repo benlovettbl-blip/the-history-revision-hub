@@ -517,10 +517,10 @@
         {
           "id": "igcse_edexcel_medicine_l1_b3",
           "stage_num": 3,
-          "date": "1865–1867",
-          "title": "Joseph Lister & Carbolic Acid Antiseptics",
-          "heading": "1847–1865: The Black Period of Surgery & Ward Infection",
-          "question": "How did Joseph Lister apply Germ Theory to create antiseptic surgery in 1865?",
+          "date": "1847–1865",
+          "title": "The Black Period of Surgery",
+          "heading": "The Black Period of Surgery",
+          "question": "Why did death rates rise during the Black Period of Surgery between 1847 and 1865?",
           "para_ref": "[3.1–3.2]",
           "text": "<p>[3.1] Strangely, solving pain triggered the deadly <strong>Black Period of Surgery</strong> between 1847 and 1865. With unconscious patients lying still, surgeons attempted longer operations inside the abdomen and chest. They used bare, unwashed hands and dirty steel tools carried from earlier patients.</p><p>[3.2] Refusing to accept invisible microbes, proud Victorian surgeons wore stiff, blood-caked frock coats as badges of experience. Deep cuts introduced fatal <strong>infection</strong>, gangrene, and blood poisoning directly inside bodies, pushing hospital amputation death rates up near fifty per cent until antiseptic breakthroughs finally transformed operating safety.</p>",
           "image": "/images/aqa_health_people/l09_b3_lister_carbolic_spray.jpg",
@@ -529,20 +529,20 @@
           "actor": "British Doctors & Reformers",
           "tag": "MEDICINE",
           "trigger": "The breakthrough against infection came from Glasgow surgeon Joseph Lister .",
-          "desc": "The breakthrough against infection came from Glasgow surgeon Joseph Lister .",
+          "desc": "Because anaesthetics let surgeons cut deeper without antiseptic hygiene, post-operative sepsis deaths surged during the Black Period of Surgery.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "540f51139a",
           "content": "<p>[3.1] Strangely, solving pain triggered the deadly <strong>Black Period of Surgery</strong> between 1847 and 1865. With unconscious patients lying still, surgeons attempted longer operations inside the abdomen and chest. They used bare, unwashed hands and dirty steel tools carried from earlier patients.</p><p>[3.2] Refusing to accept invisible microbes, proud Victorian surgeons wore stiff, blood-caked frock coats as badges of experience. Deep cuts introduced fatal <strong>infection</strong>, gangrene, and blood poisoning directly inside bodies, pushing hospital amputation death rates up near fifty per cent until antiseptic breakthroughs finally transformed operating safety.</p>",
-          "theme_heading": "Joseph Lister & Carbolic Acid Antiseptics",
-          "act_title": "Joseph Lister & Carbolic Acid Antiseptics"
+          "theme_heading": "The Black Period of Surgery",
+          "act_title": "The Black Period of Surgery"
         },
         {
           "id": "igcse_edexcel_medicine_l1_b4",
           "stage_num": 4,
-          "date": "1867–1875",
-          "title": "Opposition to Joseph Lister’s Methods",
-          "heading": "1850s–1860s: Barriers to Progress & Resistance to Change",
-          "question": "Why did many British surgeons initially oppose Lister’s antiseptic methods?",
+          "date": "1848–1860",
+          "title": "Early Victorian Barriers to Medical Progress",
+          "heading": "Early Victorian Barriers to Medical Progress",
+          "question": "What stubborn barriers slowed early Victorian medical progress?",
           "para_ref": "[4.1–4.2]",
           "text": "<p>[4.1] Early Victorian medicine struggled against stubborn <strong>barriers to progress</strong>. Most physicians still blamed sickness on <strong>miasma</strong> (foul smells rising from rotting waste) rather than unseen germs, while weak microscopes obscured tiny bacteria. Without reliable science, medical training favoured old textbooks over careful testing.</p><p>[4.2] Social attitudes slowed change further. Many taxpayers backed strict laissez-faire government rules refusing funds for sewers or hospitals, while conservative senior surgeons dismissed bold newcomers who questioned traditional authority. Overcoming these barriers required fearless individuals such as James Simpson, Florence Nightingale, and John Snow backed by statistical evidence.</p>",
           "image": "/images/aqa_health_people/l09_b4_carbolic_apparatus.jpg",
@@ -551,7 +551,7 @@
           "actor": "British Doctors & Reformers",
           "tag": "MEDICINE",
           "trigger": "Despite publishing dramatic survival numbers in The Lancet , Lister met fierce opposition to Lister across Britain.",
-          "desc": "Despite publishing dramatic survival numbers in The Lancet , Lister met fierce opposition to Lister across Britain.",
+          "desc": "Belief in miasma, spontaneous generation, laissez-faire attitudes, and lack of germ knowledge blocked mid-Victorian medical progress.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "4057c7e676",
           "content": "<p>[4.1] Early Victorian medicine struggled against stubborn <strong>barriers to progress</strong>. Most physicians still blamed sickness on <strong>miasma</strong> (foul smells rising from rotting waste) rather than unseen germs, while weak microscopes obscured tiny bacteria. Without reliable science, medical training favoured old textbooks over careful testing.</p><p>[4.2] Social attitudes slowed change further. Many taxpayers backed strict laissez-faire government rules refusing funds for sewers or hospitals, while conservative senior surgeons dismissed bold newcomers who questioned traditional authority. Overcoming these barriers required fearless individuals such as James Simpson, Florence Nightingale, and John Snow backed by statistical evidence.</p>",
@@ -585,16 +585,16 @@
             "discussion_prompt": "Which barrier held Victorian medicine back most: belief in miasma or laissez-faire attitudes?",
             "prose_hash": "3f414d9d985a"
           },
-          "theme_heading": "Opposition to Joseph Lister’s Methods",
-          "act_title": "Opposition to Joseph Lister’s Methods"
+          "theme_heading": "Early Victorian Barriers to Medical Progress",
+          "act_title": "Early Victorian Barriers to Medical Progress"
         },
         {
           "id": "igcse_edexcel_medicine_l1_b5",
           "stage_num": 5,
-          "date": "1880s–1890s",
-          "title": "Aseptic Operating Theatres & Women Doctors",
-          "heading": "1865–1877: Women Doctors: Elizabeth Garrett Anderson & Sophia Jex-Blake",
-          "question": "How did surgery evolve from Lister’s antiseptics to aseptic theatres by 1900?",
+          "date": "1865–1876",
+          "title": "Elizabeth Garrett Anderson & Women Doctors",
+          "heading": "Elizabeth Garrett Anderson & Women Doctors",
+          "question": "How did Elizabeth Garrett Anderson qualify as Britain’s first female doctor?",
           "para_ref": "[5.1–5.2]",
           "text": "<p>[5.1] Despite expanding hospitals, Victorian society largely shut women out of formal medical degrees. Pioneer <strong>Elizabeth Garrett Anderson</strong> bypassed reluctant universities by earning the Society of Apothecaries licence in 1865. Becoming Britain’s first qualified female doctor, she opened a London dispensary for women.</p><p>[5.2] Fellow campaigner <strong>Sophia Jex-Blake</strong> led the “Edinburgh Seven” fighting hostile male students and professors to study medicine in Scotland. Persistent lobbying finally won Parliament’s 1876 Medical Act permitting universities to license women. Together with trained nurses, female doctors steadily widened access and compassion inside Victorian healthcare.</p>",
           "image": "/images/aqa_health_people/l09_b5_aseptic_theatre_1890s.jpg",
@@ -603,12 +603,12 @@
           "actor": "British Doctors & Reformers",
           "tag": "MEDICINE",
           "trigger": "By the 1880s, Lister’s chemical sprays evolved into aseptic surgery , keeping all germs out before cutting began.",
-          "desc": "By the 1880s, Lister’s chemical sprays evolved into aseptic surgery , keeping all germs out before cutting began.",
+          "desc": "Despite male medical opposition, Elizabeth Garrett Anderson qualified via the Society of Apothecaries (1865) and helped open medicine to women.",
           "connective": "This advance shaped medicine by 1948.",
           "prose_hash": "106a92e1aa",
           "content": "<p>[5.1] Despite expanding hospitals, Victorian society largely shut women out of formal medical degrees. Pioneer <strong>Elizabeth Garrett Anderson</strong> bypassed reluctant universities by earning the Society of Apothecaries licence in 1865. Becoming Britain’s first qualified female doctor, she opened a London dispensary for women.</p><p>[5.2] Fellow campaigner <strong>Sophia Jex-Blake</strong> led the “Edinburgh Seven” fighting hostile male students and professors to study medicine in Scotland. Persistent lobbying finally won Parliament’s 1876 Medical Act permitting universities to license women. Together with trained nurses, female doctors steadily widened access and compassion inside Victorian healthcare.</p>",
-          "theme_heading": "Aseptic Operating Theatres & Women Doctors",
-          "act_title": "Aseptic Operating Theatres & Women Doctors"
+          "theme_heading": "Elizabeth Garrett Anderson & Women Doctors",
+          "act_title": "Elizabeth Garrett Anderson & Women Doctors"
         }
       ],
       "workbook_stages": [
@@ -638,33 +638,33 @@
           "stage_num": 3,
           "title": "The Black Period of Surgery",
           "date": "1847–1865",
-          "question": "Why did pain-free surgery trigger the deadly Black Period of Surgery?",
-          "questionHeading": "Why did pain-free surgery trigger the deadly Black Period of Surgery?",
+          "question": "Why did death rates rise during the Black Period of Surgery between 1847 and 1865?",
+          "questionHeading": "Why did death rates rise during the Black Period of Surgery between 1847 and 1865?",
           "para_ref": "[3.1–3.2]",
           "step": 3,
-          "heading": "Why did pain-free surgery trigger the deadly Black Period of Surgery?",
+          "heading": "Why did death rates rise during the Black Period of Surgery between 1847 and 1865?",
           "prose_hash": "b68c05b139"
         },
         {
           "stage_num": 4,
-          "title": "Early Victorian Barriers to Progress",
-          "date": "c.1848–1865",
-          "question": "Which barriers slowed early Victorian medicine?",
-          "questionHeading": "Which barriers slowed early Victorian medicine?",
+          "title": "Early Victorian Barriers to Medical Progress",
+          "date": "1848–1860",
+          "question": "What stubborn barriers slowed early Victorian medical progress?",
+          "questionHeading": "What stubborn barriers slowed early Victorian medical progress?",
           "para_ref": "[4.1–4.2]",
           "step": 4,
-          "heading": "Which barriers slowed early Victorian medicine?",
+          "heading": "What stubborn barriers slowed early Victorian medical progress?",
           "prose_hash": "3f414d9d98"
         },
         {
           "stage_num": 5,
-          "title": "Women Enter Victorian Medicine",
+          "title": "Elizabeth Garrett Anderson & Women Doctors",
           "date": "1865–1876",
-          "question": "How did Elizabeth Garrett Anderson and Sophia Jex-Blake open medicine to women?",
-          "questionHeading": "How did Elizabeth Garrett Anderson and Sophia Jex-Blake open medicine to women?",
+          "question": "How did Elizabeth Garrett Anderson qualify as Britain’s first female doctor?",
+          "questionHeading": "How did Elizabeth Garrett Anderson qualify as Britain’s first female doctor?",
           "para_ref": "[5.1–5.2]",
           "step": 5,
-          "heading": "How did Elizabeth Garrett Anderson and Sophia Jex-Blake open medicine to women?",
+          "heading": "How did Elizabeth Garrett Anderson qualify as Britain’s first female doctor?",
           "prose_hash": "c4be4e305d"
         }
       ],
@@ -700,22 +700,22 @@
             "stage": 3,
             "date": "1847–1865",
             "title": "The Black Period of Surgery",
-            "question": "Why did pain-free surgery trigger the deadly Black Period of Surgery?",
+            "question": "Why did death rates rise during the Black Period of Surgery between 1847 and 1865?",
             "actor": "Victorian Surgeons",
             "trigger": "Unconscious patients let surgeons cut deeper inside bodies using unwashed hands, dirty tools, and blood-caked coats.",
-            "desc": "Refusing to accept invisible microbes, surgeons introduced fatal infection, gangrene, and blood poisoning, pushing hospital amputation death rates up near fifty per cent.",
+            "desc": "Because anaesthetics let surgeons cut deeper without antiseptic hygiene, post-operative sepsis deaths surged during the Black Period of Surgery.",
             "connective": "New evidence soon pushed reform further.",
             "step": 3,
             "prose_hash": "b68c05b139"
           },
           {
             "stage": 4,
-            "date": "c.1848–1865",
-            "title": "Early Victorian Barriers to Progress",
-            "question": "Which barriers slowed early Victorian medicine?",
+            "date": "1848–1860",
+            "title": "Early Victorian Barriers to Medical Progress",
+            "question": "What stubborn barriers slowed early Victorian medical progress?",
             "actor": "Physicians & Taxpayers",
             "trigger": "Physicians blamed miasma amid weak microscopes, while laissez-faire taxpayers refused funds and senior surgeons blocked change.",
-            "desc": "Early Victorian medicine lacked reliable science, relying on old textbooks until reformers like Simpson, Nightingale, and John Snow used statistical evidence.",
+            "desc": "Belief in miasma, spontaneous generation, laissez-faire attitudes, and lack of germ knowledge blocked mid-Victorian medical progress.",
             "connective": "New evidence soon pushed reform further.",
             "step": 4,
             "prose_hash": "3f414d9d98"
@@ -723,11 +723,11 @@
           {
             "stage": 5,
             "date": "1865–1876",
-            "title": "Women Enter Victorian Medicine",
-            "question": "How did Elizabeth Garrett Anderson and Sophia Jex-Blake open medicine to women?",
+            "title": "Elizabeth Garrett Anderson & Women Doctors",
+            "question": "How did Elizabeth Garrett Anderson qualify as Britain’s first female doctor?",
             "actor": "Female Pioneers",
             "trigger": "Garrett Anderson won the 1865 Apothecaries licence while Jex-Blake’s Edinburgh Seven lobbied for the 1876 Medical Act.",
-            "desc": "Shut out of male universities, persistent campaigning by Elizabeth Garrett Anderson and Sophia Jex-Blake finally won legal licensing for female doctors in 1876.",
+            "desc": "Despite male medical opposition, Elizabeth Garrett Anderson qualified via the Society of Apothecaries (1865) and helped open medicine to women.",
             "connective": "This advance shaped medicine by 1948.",
             "step": 5,
             "prose_hash": "c4be4e305d"
@@ -833,60 +833,36 @@
       ],
       "vocab": [
         {
-          "term": "Anaesthetics",
-          "definition": "Pain-blocking drugs such as ether and chloroform that rendered surgical patients unconscious and stopped surgical shock.",
-          "syllables": "Anaesthetics",
-          "phonetic": "Anaesthetics",
-          "tier": 3
+          "term": "Miasma",
+          "definition": "Victorian belief that foul smells and rotting filth directly caused epidemic disease."
         },
         {
-          "term": "Chloroform",
-          "definition": "Smooth, non-flammable anaesthetic discovered by James Simpson in Edinburgh in 1847 and endorsed by Queen Victoria in 1853.",
-          "syllables": "Chloroform",
-          "phonetic": "KLOR-oh-form",
-          "tier": 3
+          "term": "Spontaneous Generation",
+          "definition": "Pre-1861 theory claiming germs appeared out of decaying matter rather than causing it."
+        },
+        {
+          "term": "Chloroform (1847)",
+          "definition": "Inhaled anaesthetic introduced by James Simpson to eliminate pain during surgery."
+        },
+        {
+          "term": "Hannah Greener",
+          "definition": "Fifteen-year-old girl who died from a chloroform overdose in 1848, sparking caution."
+        },
+        {
+          "term": "John Snow’s Inhaler",
+          "definition": "Regulated chloroform inhaler used for Queen Victoria in 1853, making anaesthesia respectable."
         },
         {
           "term": "Black Period of Surgery",
-          "definition": "The 1850s–1860s when anaesthetics let surgeons attempt longer, deeper operations with dirty hands, causing infection deaths to rise.",
-          "syllables": "Black Period of Surgery",
-          "phonetic": "Black Period of Surgery",
-          "tier": 3
+          "definition": "Era (1847–1865) when deeper pain-free operations increased deadly post-operative infection."
         },
         {
-          "term": "Antiseptic surgery",
-          "definition": "Joseph Lister’s 1865 method of using carbolic acid to kill germs on wounds, hands, instruments, and air during operations.",
-          "syllables": "Antiseptic surgery",
-          "phonetic": "Antiseptic surgery",
-          "tier": 3
-        },
-        {
-          "term": "Carbolic acid",
-          "definition": "Strong germ-killing chemical adapted from sewage treatment by Joseph Lister in 1865 to slash ward gangrene mortality.",
-          "syllables": "Carbolic acid",
-          "phonetic": "kar-BOL-ik AS-id",
-          "tier": 3
-        },
-        {
-          "term": "Aseptic surgery",
-          "definition": "Late nineteenth-century practice of keeping all germs out of operating theatres beforehand via steam sterilisers, gowns, masks, and gloves.",
-          "syllables": "Aseptic surgery",
-          "phonetic": "Aseptic surgery",
-          "tier": 3
-        },
-        {
-          "term": "Autoclave",
-          "definition": "Pressurised steam steriliser introduced by Ernst von Bergmann in 1886 to boil surgical instruments and dressings completely germ-free.",
-          "syllables": "Autoclave",
-          "phonetic": "Autoclave",
-          "tier": 3
+          "term": "Laissez-Faire",
+          "definition": "Government reluctance to interfere in citizens’ health, housing, or town sanitation."
         },
         {
           "term": "Elizabeth Garrett Anderson",
-          "definition": "Britain’s first qualified female doctor (1865), who fought male college bans and founded London’s New Hospital for Women.",
-          "syllables": "Elizabeth Garrett Anderson",
-          "phonetic": "Elizabeth Garrett Anderson",
-          "tier": 3
+          "definition": "Britain’s first qualified female doctor (1865), breaking male monopolies in medicine."
         }
       ],
       "vocab_cloze_text": "James Simpson’s 1847 discovery of [Chloroform] introduced effective [Anaesthetics], yet deeper cuts with dirty tools triggered the deadly [Black Period of Surgery]. Applying Germ Theory in 1865, Joseph Lister pioneered [Antiseptic surgery] using [Carbolic acid], which evolved into germ-free [Aseptic surgery] using Ernst von Bergmann’s steam [Autoclave] while [Elizabeth Garrett Anderson] broke barriers for women doctors.",
@@ -1806,8 +1782,8 @@
       "grouping_id": "kt1",
       "prefix": "KT 1.2",
       "thematic_strand": "med_1848",
-      "title": "KT 1.2: Florence Nightingale, Nursing & Chadwick’s Early Reforms (1848–1860s)",
-      "enquiry": "How did Florence Nightingale and Edwin Chadwick begin transforming hospitals and public health?",
+      "title": "KT 1.2: Florence Nightingale, Nursing & Hospital Reform (1848–1890s)",
+      "enquiry": "How did Florence Nightingale and Mary Seacole transform hospitals and nursing in the nineteenth century?",
       "enquiryQuestion": "How did Florence Nightingale and Edwin Chadwick begin transforming hospitals and public health?",
       "enquiry_question": "How did Florence Nightingale and Edwin Chadwick begin transforming hospitals and public health?",
       "specification_anchor": "KT1: Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow.",
@@ -2940,7 +2916,7 @@
         "ktBadge": "KT 1.2",
         "topicLabel": "Progress in the mid-nineteenth century",
         "datesBadge": "1848–1890",
-        "title": "KT 1.2: Florence Nightingale, Nursing & Chadwick’s Early Reforms (1848–1860s)",
+        "title": "Florence Nightingale, Nursing & Hospital Reform (1848–1890s)",
         "spokenTitle": "KT 1.2: Florence Nightingale, Nursing & Chadwick’s Early Reforms (1848–1860s). How did Florence Nightingale and Edwin Chadwick begin transforming hospitals and public health?",
         "enquiry": "How did Florence Nightingale and Edwin Chadwick begin transforming hospitals and public health?",
         "bridges": [
@@ -3158,7 +3134,7 @@
           "actor": "British Doctors & Reformers",
           "tag": "MEDICINE",
           "trigger": "Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and.",
-          "desc": "Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and.",
+          "desc": "Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and London.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "b4d9bdc778",
           "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and London. Seeking quick profits near mills, builders crammed rows of cheap <strong>back-to-back housing</strong> sharing three walls. With no back windows or indoor plumbing, families slept on damp straw in dark cellars.</p>\n<p><span class=\"para-ref\">[1.2]</span> Severe <strong>overcrowding</strong> shattered older drains. Twenty or thirty houses often shared one overflowing courtyard toilet built inches from a communal water pump, letting sewage leak invisibly into drinking water. By the 1840s, average life expectancy for a Manchester labourer fell to seventeen years, as typhoid, tuberculosis, and diarrhoea killed half of city children before age five.</p>",
@@ -5908,7 +5884,7 @@
           "actor": "British Doctors & Reformers",
           "tag": "MEDICINE",
           "trigger": "Surgery turned a corner in 1865 under Scottish surgeon Joseph Lister at Glasgow Royal Infirmary, showing the combined impact of anaesthetics and.",
-          "desc": "Surgery turned a corner in 1865 under Scottish surgeon Joseph Lister at Glasgow Royal Infirmary, showing the combined impact of anaesthetics and.",
+          "desc": "Surgery turned a corner in 1865 under Scottish surgeon Joseph Lister at Glasgow Royal Infirmary, showing the combined impact of anaesthetics and antiseptics.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "3756d3749a",
           "content": "<p>[4.1] In 1865 Glasgow surgeon <strong>Joseph Lister</strong> connected Louis Pasteur’s 1861 Germ Theory with carbolic acid used to deodorise town sewage. Wrapping eleven-year-old Jamie Greenlees’s crushed compound fracture in carbolic-soaked lint healed the boy cleanly without amputation, launching revolutionary <strong>carbolic acid antiseptics</strong> across surgical wards.</p><p>[4.2] Lister soaked instruments, washed hands, and misted operating air with carbolic spray, slashing ward deaths from 46% to 15% by 1867. Yet Lister met fierce <strong>opposition</strong>: foul fumes cracked hands, rivals disliked slower routines, and senior doctors doubted invisible germs until Koch proved wound sepsis in 1878.</p>",
@@ -6073,7 +6049,7 @@
             "question": "How did Lister apply Germ Theory to solve hospital gangrene?",
             "actor": "British Doctors & Reformers",
             "trigger": "Surgery turned a corner in 1865 under Scottish surgeon Joseph Lister at Glasgow Royal Infirmary, showing the combined impact of anaesthetics and.",
-            "desc": "Surgery turned a corner in 1865 under Scottish surgeon Joseph Lister at Glasgow Royal Infirmary, showing the combined impact of anaesthetics and antiseptics on surgery.",
+            "desc": "Surgery turned a corner in 1865 under Scottish surgeon Joseph Lister at Glasgow Royal Infirmary, showing the combined impact of anaesthetics and antiseptics.",
             "connective": "New evidence soon pushed reform further.",
             "step": 4,
             "prose_hash": "35b972ef22"
@@ -7145,10 +7121,10 @@
         {
           "id": "igcse_edexcel_medicine_l6_b1",
           "stage_num": 1,
-          "date": "1861–1875",
-          "title": "Louis Pasteur’s Germ Theory (1861)",
-          "heading": "1879–1896: Pasteur’s Vaccines & Almroth Wright",
-          "question": "How did Louis Pasteur prove Germ Theory (1861) over spontaneous generation?",
+          "date": "1879–1896",
+          "title": "Pasteur’s Vaccines & Almroth Wright’s Typhoid Shield",
+          "heading": "Pasteur’s Vaccines & Almroth Wright’s Typhoid Shield",
+          "question": "How did Pasteur, Chamberland, and Wright create vaccines from 1879 to 1896?",
           "para_ref": "[1.1–1.2]",
           "text": "<p>[1.1] Once Pasteur’s Germ Theory and Koch’s bacteriology revealed specific microbes, rival French and German teams raced to stop disease before infection struck. In 1879, Pasteur’s assistant Charles Chamberland accidentally left chicken cholera cultures out over summer; weakened germs safely trained birds’ bodies against lethal future doses.</p><p>[1.2] Turning that lucky clue into science, Pasteur produced <strong>vaccines</strong> against anthrax in 1881 and deadly rabies in 1885, saving nine-year-old Joseph Meister. In Britain, army scientist <strong>Almroth Wright</strong> developed an 1896 typhoid vaccine, protecting thousands of troops fighting abroad from fatal fever outbreaks.</p>",
           "image": "/images/aqa_health_people/l10_b1_pasteur_swan_neck_flask.jpg",
@@ -7157,20 +7133,20 @@
           "actor": "British Doctors & Reformers",
           "tag": "MEDICINE",
           "trigger": "In 1860, most British doctors still blamed sickness on miasma (bad smells) or spontaneous generation , the mistaken belief that rotting food or.",
-          "desc": "In 1860, most British doctors still blamed sickness on miasma (bad smells) or spontaneous generation , the mistaken belief that rotting food or.",
+          "desc": "Building on Germ Theory, Pasteur and Chamberland developed chicken cholera, anthrax, and rabies vaccines before Almroth Wright’s 1896 typhoid vaccine.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "5d3098dc01",
           "content": "<p>[1.1] Once Pasteur’s Germ Theory and Koch’s bacteriology revealed specific microbes, rival French and German teams raced to stop disease before infection struck. In 1879, Pasteur’s assistant Charles Chamberland accidentally left chicken cholera cultures out over summer; weakened germs safely trained birds’ bodies against lethal future doses.</p><p>[1.2] Turning that lucky clue into science, Pasteur produced <strong>vaccines</strong> against anthrax in 1881 and deadly rabies in 1885, saving nine-year-old Joseph Meister. In Britain, army scientist <strong>Almroth Wright</strong> developed an 1896 typhoid vaccine, protecting thousands of troops fighting abroad from fatal fever outbreaks.</p>",
-          "theme_heading": "Louis Pasteur’s Germ Theory (1861)",
-          "act_title": "Louis Pasteur’s Germ Theory (1861)"
+          "theme_heading": "Pasteur’s Vaccines & Almroth Wright’s Typhoid Shield",
+          "act_title": "Pasteur’s Vaccines & Almroth Wright’s Typhoid Shield"
         },
         {
           "id": "igcse_edexcel_medicine_l6_b2",
           "stage_num": 2,
-          "date": "1876–1883",
-          "title": "Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)",
-          "heading": "1895–1901: Röntgen’s X-Rays & Landsteiner’s Blood Groups",
-          "question": "How did Robert Koch advance microbe hunting between 1876 and 1883?",
+          "date": "1895–1901",
+          "title": "Röntgen’s X-Rays & Landsteiner’s ABO Blood Groups",
+          "heading": "Röntgen’s X-Rays & Landsteiner’s ABO Blood Groups",
+          "question": "How did Röntgen’s 1895 X-rays and Landsteiner’s blood groups aid doctors?",
           "para_ref": "[2.1–2.2]",
           "text": "<p>[2.1] Physics and laboratory biology solved two more barriers beside germs. In 1895, German physicist <strong>Wilhelm Röntgen</strong> discovered mysterious rays capable of photographing human bones inside living flesh without cutting skin. Hospitals quickly installed <strong>X-rays</strong> to locate bullets, needles, and complex bone fractures before surgery began.</p><p>[2.2] Simultaneously, blood loss still killed surgical patients because random transfusions frequently clotted fatally inside veins. In 1901, Austrian doctor <strong>Karl Landsteiner</strong> discovered distinct ABO <strong>blood groups</strong>—A, B, AB, and O. Explaining why mismatched blood clumped unlocked safe matched transfusions inside operating theatres.</p>",
           "image": "/images/aqa_health_people/l10_b2_koch_laboratory.jpg",
@@ -7179,12 +7155,12 @@
           "actor": "British Doctors & Reformers",
           "tag": "MEDICINE",
           "trigger": "Pasteur proved germs caused decay, yet had not linked single microbes to specific human illnesses.",
-          "desc": "Pasteur proved germs caused decay, yet had not linked single microbes to specific human illnesses.",
+          "desc": "Wilhelm Röntgen’s 1895 X-rays let doctors see inside bodies while Karl Landsteiner’s 1901 ABO blood groups made transfusions far safer.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "92c9b24fb2",
           "content": "<p>[2.1] Physics and laboratory biology solved two more barriers beside germs. In 1895, German physicist <strong>Wilhelm Röntgen</strong> discovered mysterious rays capable of photographing human bones inside living flesh without cutting skin. Hospitals quickly installed <strong>X-rays</strong> to locate bullets, needles, and complex bone fractures before surgery began.</p><p>[2.2] Simultaneously, blood loss still killed surgical patients because random transfusions frequently clotted fatally inside veins. In 1901, Austrian doctor <strong>Karl Landsteiner</strong> discovered distinct ABO <strong>blood groups</strong>—A, B, AB, and O. Explaining why mismatched blood clumped unlocked safe matched transfusions inside operating theatres.</p>",
-          "theme_heading": "Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)",
-          "act_title": "Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)"
+          "theme_heading": "Röntgen’s X-Rays & Landsteiner’s ABO Blood Groups",
+          "act_title": "Röntgen’s X-Rays & Landsteiner’s ABO Blood Groups"
         },
         {
           "id": "igcse_edexcel_medicine_l6_b3",
@@ -7281,24 +7257,24 @@
       "workbook_stages": [
         {
           "stage_num": 1,
-          "title": "Vaccines for Anthrax, Rabies & Typhoid",
+          "title": "Pasteur’s Vaccines & Almroth Wright’s Typhoid Shield",
           "date": "1879–1896",
-          "question": "How did Pasteur and Almroth Wright turn weak microbes into vaccines?",
-          "questionHeading": "How did Pasteur and Almroth Wright turn weak microbes into vaccines?",
+          "question": "How did Pasteur, Chamberland, and Wright create vaccines from 1879 to 1896?",
+          "questionHeading": "How did Pasteur, Chamberland, and Wright create vaccines from 1879 to 1896?",
           "para_ref": "[1.1–1.2]",
           "step": 1,
-          "heading": "How did Pasteur and Almroth Wright turn weak microbes into vaccines?",
+          "heading": "How did Pasteur, Chamberland, and Wright create vaccines from 1879 to 1896?",
           "prose_hash": "d023d16c83"
         },
         {
           "stage_num": 2,
-          "title": "X-Rays & ABO Blood Groups",
+          "title": "Röntgen’s X-Rays & Landsteiner’s ABO Blood Groups",
           "date": "1895–1901",
-          "question": "How did Röntgen’s X-rays and Landsteiner’s blood groups transform surgery?",
-          "questionHeading": "How did Röntgen’s X-rays and Landsteiner’s blood groups transform surgery?",
+          "question": "How did Röntgen’s 1895 X-rays and Landsteiner’s blood groups aid doctors?",
+          "questionHeading": "How did Röntgen’s 1895 X-rays and Landsteiner’s blood groups aid doctors?",
           "para_ref": "[2.1–2.2]",
           "step": 2,
-          "heading": "How did Röntgen’s X-rays and Landsteiner’s blood groups transform surgery?",
+          "heading": "How did Röntgen’s 1895 X-rays and Landsteiner’s blood groups aid doctors?",
           "prose_hash": "d48a21c4c4"
         },
         {
@@ -7342,11 +7318,11 @@
           {
             "stage": 1,
             "date": "1879–1896",
-            "title": "Vaccines for Anthrax, Rabies & Typhoid",
-            "question": "How did Pasteur and Almroth Wright turn weak microbes into vaccines?",
+            "title": "Pasteur’s Vaccines & Almroth Wright’s Typhoid Shield",
+            "question": "How did Pasteur, Chamberland, and Wright create vaccines from 1879 to 1896?",
             "actor": "Pasteur & Wright",
             "trigger": "Charles Chamberland’s aged chicken cholera germs inspired anthrax, rabies, and Britain’s 1896 typhoid vaccines.",
-            "desc": "Weakened microbes trained bodies safely against lethal doses, saving nine-year-old Joseph Meister from rabies and protecting thousands of British troops from typhoid.",
+            "desc": "Building on Germ Theory, Pasteur and Chamberland developed chicken cholera, anthrax, and rabies vaccines before Almroth Wright’s 1896 typhoid vaccine.",
             "connective": "New evidence soon pushed reform further.",
             "step": 1,
             "prose_hash": "d023d16c83"
@@ -7354,11 +7330,11 @@
           {
             "stage": 2,
             "date": "1895–1901",
-            "title": "X-Rays & ABO Blood Groups",
-            "question": "How did Röntgen’s X-rays and Landsteiner’s blood groups transform surgery?",
+            "title": "Röntgen’s X-Rays & Landsteiner’s ABO Blood Groups",
+            "question": "How did Röntgen’s 1895 X-rays and Landsteiner’s blood groups aid doctors?",
             "actor": "Röntgen & Landsteiner",
             "trigger": "X-rays photographed bones inside living flesh while ABO blood groups explained why random transfusions clotted fatally.",
-            "desc": "Wilhelm Röntgen’s 1895 X-rays located bullets and fractures before surgery, and Karl Landsteiner’s 1901 ABO discovery unlocked safe matched blood transfusions.",
+            "desc": "Wilhelm Röntgen’s 1895 X-rays let doctors see inside bodies while Karl Landsteiner’s 1901 ABO blood groups made transfusions far safer.",
             "connective": "New evidence soon pushed reform further.",
             "step": 2,
             "prose_hash": "d48a21c4c4"
@@ -8072,7 +8048,7 @@
             "marks": 16,
             "spag_marks": 0,
             "time_minutes": 24,
-            "question": "‘Paul Ehrlich and magic bullets were the biggest advance in medicine between 1875 and 1905.’ How far do you agree? Explain your answer. [16 marks]",
+            "question": "‘Paul Ehrlich and magic bullets were the biggest advance in medicine between 1875 and 1910.’ How far do you agree? Explain your answer. [16 marks]",
             "stimulus": [
               "Vaccines and germ-specific research",
               "Paul Ehrlich and Salvarsan 606"
@@ -11197,7 +11173,7 @@
           "actor": "British Doctors & Reformers",
           "tag": "MEDICINE",
           "trigger": "By the early twentieth century , city hospitals understood germs and had moved toward aseptic surgery , yet clean peacetime habits broke down in.",
-          "desc": "By the early twentieth century , city hospitals understood germs and had moved toward aseptic surgery , yet clean peacetime habits broke down in.",
+          "desc": "By the early twentieth century, city hospitals understood germs and had moved toward aseptic surgery, yet clean peacetime habits broke down in muddy trenches.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "eb4ba162a0",
           "content": "<p><span class=\"para-ref\">[1.1]</span> By the <strong>early twentieth century</strong>, city hospitals understood germs and had moved toward <strong>aseptic surgery</strong>, yet clean peacetime habits broke down in Flanders mud. In <strong>1914</strong>, harsh carbolic acid burned healthy flesh, and stitching wounds shut trapped soil germs inside deep, airless shrapnel pockets.</p><p><span class=\"para-ref\">[1.2]</span> Urgent <strong>experiments in surgery and medicine</strong> brought new <strong>techniques</strong> in the <strong>treatment of wounds</strong> and infection. Frontline surgeons adopted <strong>wound debridement</strong>, carefully cutting away dead flesh and dirty uniform cloth under anaesthetic. They then left wounds open to fresh air for forty-eight hours before stitching them once infection cleared.</p>",
@@ -11405,7 +11381,7 @@
             "question": "Why was surgical excision of dead tissue more effective than chemical antiseptics?",
             "actor": "British Doctors & Reformers",
             "trigger": "By the early twentieth century , city hospitals understood germs and had moved toward aseptic surgery , yet clean peacetime habits broke down in.",
-            "desc": "By the early twentieth century, city hospitals understood germs and had moved toward aseptic surgery, yet clean peacetime habits broke down in Flanders mud.",
+            "desc": "By the early twentieth century, city hospitals understood germs and had moved toward aseptic surgery, yet clean peacetime habits broke down in muddy trenches.",
             "connective": "New evidence soon pushed reform further.",
             "step": 1,
             "prose_hash": "bcca6b17d8"
@@ -13908,7 +13884,7 @@
           "actor": "British Doctors & Reformers",
           "tag": "MEDICINE",
           "trigger": "Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July 1941 with mould spores hidden in.",
-          "desc": "Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July 1941 with mould spores hidden in.",
+          "desc": "Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July 1941 with mould spores hidden in coat linings.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "6798b4b1f6",
           "content": "<p><span class=\"para-ref\">[4.1]</span> Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July <strong>1941</strong> with mould spores hidden in their coats. In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times. After December 1941, huge <strong>US government money</strong> funded giant drug plants.</p><p><span class=\"para-ref\">[4.2]</span> American firms built vast <strong>deep fermentation tanks</strong> pumped with clean air to brew pure <strong>penicillin</strong> day and night. By D-Day in <strong>June 1944</strong>, US factories supplied <strong>2.3 million doses</strong> for Allied troops, stopping wound gangrene and saving thousands of injured soldiers from losing limbs.</p>",
@@ -13933,8 +13909,8 @@
           "id": "igcse_edexcel_medicine_l11_b5",
           "stage_num": 5,
           "date": "1944–1948",
-          "title": "D-Day Allied Victory & Post-War Penicillin (1944–1948)",
-          "heading": "1944–1948: D-Day Allied Victory & Post-War Penicillin (1944–1948)",
+          "title": "D-Day Penicillin & Post-War Resistance",
+          "heading": "D-Day Penicillin & Post-War Resistance",
           "question": "How did penicillin help Allied soldiers and post-war NHS patients by 1948?",
           "para_ref": "[5.1–5.2]",
           "text": "<p>[5.1] By June 1944, American factories shipped 2.3 million doses of pure <strong>penicillin</strong> directly to Allied troops landing in Normandy on D-Day. Treating shattered limbs quickly stopped deadly wound gangrene, cutting amputations and battlefield deaths dramatically compared with the horrifying infection rates of 1914–1918.</p><p>[5.2] In 1945, Fleming, Florey, and Chain shared the Nobel Prize for Medicine. Yet Fleming warned in his acceptance speech that half-finished courses let tougher microbes build dangerous <strong>antibiotic resistance</strong>. That warning still shapes modern global healthcare today.</p>",
@@ -13973,8 +13949,8 @@
             "discussion_prompt": "Who deserves the greatest credit for penicillin saving millions of lives: Fleming, the Oxford team, or US wartime funding?",
             "prose_hash": "ad253568667a"
           },
-          "theme_heading": "D-Day Allied Victory & Post-War Penicillin (1944–1948)",
-          "act_title": "D-Day Allied Victory & Post-War Penicillin (1944–1948)"
+          "theme_heading": "D-Day Penicillin & Post-War Resistance",
+          "act_title": "D-Day Penicillin & Post-War Resistance"
         }
       ],
       "workbook_stages": [
@@ -14024,8 +14000,8 @@
         },
         {
           "stage_num": 5,
-          "title": "D-Day Penicillin & Resistance Warning",
-          "date": "1944–1945",
+          "title": "D-Day Penicillin & Post-War Resistance",
+          "date": "1944–1948",
           "question": "How did D-Day penicillin save lives and what did Fleming warn in 1945?",
           "questionHeading": "How did D-Day penicillin save lives and what did Fleming warn in 1945?",
           "para_ref": "[5.1–5.2]",
@@ -14081,15 +14057,15 @@
             "question": "How did US industrial fermentation enable mass production?",
             "actor": "British Doctors & Reformers",
             "trigger": "Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July 1941 with mould spores hidden in.",
-            "desc": "Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July 1941 with mould spores hidden in their coats.",
+            "desc": "Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July 1941 with mould spores hidden in coat linings.",
             "connective": "New evidence soon pushed reform further.",
             "step": 4,
             "prose_hash": "77c73aa1f1"
           },
           {
             "stage": 5,
-            "date": "1944–1945",
-            "title": "D-Day Penicillin & Resistance Warning",
+            "date": "1944–1948",
+            "title": "D-Day Penicillin & Post-War Resistance",
             "question": "How did D-Day penicillin save lives and what did Fleming warn in 1945?",
             "actor": "Allied Medics & Fleming",
             "trigger": "2.3 million doses slashed gangrene and amputations, while Fleming warned half-finished courses breed antibiotic resistance.",
@@ -15153,10 +15129,10 @@
         {
           "id": "igcse_edexcel_medicine_l12_b1",
           "stage_num": 1,
-          "date": "1906–1909",
-          "title": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
-          "heading": "1939–1945: WWII Surgery: Archibald McIndoe & Dried Blood Plasma",
-          "question": "Why was Salvarsan 606 termed the first \"magic bullet\"?",
+          "date": "1939–1945",
+          "title": "WWII Surgery, Archibald McIndoe & Freeze-Dried Plasma",
+          "heading": "WWII Surgery, Archibald McIndoe & Freeze-Dried Plasma",
+          "question": "What advances did WWII surgery, McIndoe, and freeze-dried plasma bring?",
           "para_ref": "[1.1–1.2]",
           "text": "<p>[1.1] Second World War surgery jumped sharply beyond First World War limits. Building on Harold Gillies’s work, New Zealand surgeon <strong>Archibald McIndoe</strong> treated badly burned RAF pilots at East Grinstead. Replacing harsh tannic acid with soothing <strong>saline baths</strong> and bold skin grafts healed facial burns, while his famous <strong>Guinea Pig Club</strong> rebuilt confidence alongside surgical recovery.</p><p>[1.2] Blood storage also transformed completely. Britain’s <strong>National Blood Transfusion Service</strong> collected volunteer blood and freeze-dried <strong>plasma</strong> needing zero refrigeration. Unlike Cambrai’s fragile iced depots, medics rescued shocked casualties across deserts, ships, and Normandy.</p>",
           "image": "/images/edexcel_medicine/kt4/med_kt4_3_b0_ehrlich_hata_salvarsan_wellcome.jpg",
@@ -15165,19 +15141,19 @@
           "actor": "British Doctors & Reformers",
           "tag": "MEDICINE",
           "trigger": "Once Robert Koch showed how to stain and spot single germs, German scientist Paul Ehrlich led new advances in medicines by hunting magic bullets .",
-          "desc": "Once Robert Koch showed how to stain and spot single germs, German scientist Paul Ehrlich led new advances in medicines by hunting magic bullets .",
+          "desc": "Second World War trauma spurred Archibald McIndoe’s burn grafts for RAF pilots, freeze-dried blood plasma, and safer wartime surgery.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "a69dbd565a",
           "content": "<p>[1.1] Second World War surgery jumped sharply beyond First World War limits. Building on Harold Gillies’s work, New Zealand surgeon <strong>Archibald McIndoe</strong> treated badly burned RAF pilots at East Grinstead. Replacing harsh tannic acid with soothing <strong>saline baths</strong> and bold skin grafts healed facial burns, while his famous <strong>Guinea Pig Club</strong> rebuilt confidence alongside surgical recovery.</p><p>[1.2] Blood storage also transformed completely. Britain’s <strong>National Blood Transfusion Service</strong> collected volunteer blood and freeze-dried <strong>plasma</strong> needing zero refrigeration. Unlike Cambrai’s fragile iced depots, medics rescued shocked casualties across deserts, ships, and Normandy.</p>",
-          "theme_heading": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
-          "act_title": "Paul Ehrlich & Salvarsan 606 (1906–1909)"
+          "theme_heading": "WWII Surgery, Archibald McIndoe & Freeze-Dried Plasma",
+          "act_title": "WWII Surgery, Archibald McIndoe & Freeze-Dried Plasma"
         },
         {
           "id": "igcse_edexcel_medicine_l12_b2",
           "stage_num": 2,
           "date": "1932–1935",
           "title": "Gerhard Domagk & Prontosil (1932–1935)",
-          "heading": "1932–1939: Prontosil, Sulphonamides & Early Chemical Cures",
+          "heading": "Gerhard Domagk & Prontosil (1932–1935)",
           "question": "How did Prontosil prove synthetic drugs could kill microbes?",
           "para_ref": "[2.1–2.2]",
           "text": "<p>[2.1] Following Paul Ehrlich’s 1909 Salvarsan 606 magic bullet, German chemist <strong>Gerhard Domagk</strong> tested hundreds of red Bayer industrial dyes. In 1932, he proved <strong>Prontosil</strong> cured deadly blood-poisoning streptococcus germs in mice—and in 1935 famously saved his own dying daughter after an infected needle prick.</p><p>[2.2] French researchers soon isolated its active chemical, <strong>sulphonamide</strong>. Cheap pills slashed deaths from childbed fever, scarlet fever, and pneumonia across the late 1930s. Opening the age of synthetic antibacterial drugs (chemotherapy), sulphonamides paved the crucial way for true mould-derived antibiotics like penicillin during the 1940s.</p>",
@@ -15197,9 +15173,9 @@
         {
           "id": "igcse_edexcel_medicine_l12_b3",
           "stage_num": 3,
-          "date": "1911–1945",
-          "title": "Unequal Access & The Wartime Emergency Medical Service (1911–1945)",
-          "heading": "1918–1939: Interwar Public Health: Ministry of Health & Housing",
+          "date": "1918–1939",
+          "title": "Interwar Public Health & Housing Acts",
+          "heading": "Interwar Public Health & Housing Acts",
           "question": "How did unequal care before 1948 and WWII boost demand for universal care?",
           "para_ref": "[3.1–3.2]",
           "text": "<p>[3.1] After 1918, peacetime governments widened public health responsibility decisively. The 1918 <strong>Maternity and Child Welfare Act</strong> trained midwives and Health Visitors to lower infant deaths. Parliament also created the <strong>Ministry of Health in 1919</strong> to coordinate hospitals and prevention.</p><p>[3.2] Housing also improved through state intervention. The 1919 <strong>Addison Act</strong> launched council housing promising “homes fit for heroes”, and 1930s slum clearance laws demolished rotten Victorian courts across major cities. Yet uneven 1911 National Insurance still left wives, children, and pensioners facing steep bills until 1948.</p>",
@@ -15213,8 +15189,8 @@
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "c7d9f0699f",
           "content": "<p>[3.1] After 1918, peacetime governments widened public health responsibility decisively. The 1918 <strong>Maternity and Child Welfare Act</strong> trained midwives and Health Visitors to lower infant deaths. Parliament also created the <strong>Ministry of Health in 1919</strong> to coordinate hospitals and prevention.</p><p>[3.2] Housing also improved through state intervention. The 1919 <strong>Addison Act</strong> launched council housing promising “homes fit for heroes”, and 1930s slum clearance laws demolished rotten Victorian courts across major cities. Yet uneven 1911 National Insurance still left wives, children, and pensioners facing steep bills until 1948.</p>",
-          "theme_heading": "Unequal Access & The Wartime Emergency Medical Service (1911–1945)",
-          "act_title": "Unequal Access & The Wartime Emergency Medical Service (1911–1945)"
+          "theme_heading": "Interwar Public Health & Housing Acts",
+          "act_title": "Interwar Public Health & Housing Acts"
         },
         {
           "id": "igcse_edexcel_medicine_l12_b4",
@@ -15309,18 +15285,18 @@
       "workbook_stages": [
         {
           "stage_num": 1,
-          "title": "WWII Burns Surgery & Freeze-Dried Plasma",
+          "title": "WWII Surgery, Archibald McIndoe & Freeze-Dried Plasma",
           "date": "1939–1945",
-          "question": "How did Archibald McIndoe and freeze-dried plasma transform WWII surgery?",
-          "questionHeading": "How did Archibald McIndoe and freeze-dried plasma transform WWII surgery?",
+          "question": "What advances did WWII surgery, McIndoe, and freeze-dried plasma bring?",
+          "questionHeading": "What advances did WWII surgery, McIndoe, and freeze-dried plasma bring?",
           "para_ref": "[1.1–1.2]",
           "step": 1,
-          "heading": "How did Archibald McIndoe and freeze-dried plasma transform WWII surgery?",
+          "heading": "What advances did WWII surgery, McIndoe, and freeze-dried plasma bring?",
           "prose_hash": "57b81e610c"
         },
         {
           "stage_num": 2,
-          "title": "Prontosil, Sulphonamides & Early Chemical Cures",
+          "title": "Gerhard Domagk & Prontosil (1932–1935)",
           "date": "1932–1935",
           "question": "How did Prontosil prove synthetic drugs could kill microbes?",
           "questionHeading": "How did Prontosil prove synthetic drugs could kill microbes?",
@@ -15370,11 +15346,11 @@
           {
             "stage": 1,
             "date": "1939–1945",
-            "title": "WWII Burns Surgery & Freeze-Dried Plasma",
-            "question": "How did Archibald McIndoe and freeze-dried plasma transform WWII surgery?",
+            "title": "WWII Surgery, Archibald McIndoe & Freeze-Dried Plasma",
+            "question": "What advances did WWII surgery, McIndoe, and freeze-dried plasma bring?",
             "actor": "McIndoe & Blood Service",
             "trigger": "Saline baths, skin grafts, and the Guinea Pig Club healed burns while dried plasma needed zero refrigeration.",
-            "desc": "At East Grinstead, New Zealand surgeon Archibald McIndoe rebuilt burned RAF pilots, while Britain’s National Blood Transfusion Service rescued shocked casualties worldwide.",
+            "desc": "Second World War trauma spurred Archibald McIndoe’s burn grafts for RAF pilots, freeze-dried blood plasma, and safer wartime surgery.",
             "connective": "New evidence soon pushed reform further.",
             "step": 1,
             "prose_hash": "57b81e610c"

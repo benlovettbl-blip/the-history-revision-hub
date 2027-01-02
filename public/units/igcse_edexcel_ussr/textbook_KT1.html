@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Power Struggle, Kulaks, Great Famine &amp; Five-Year Plans</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1924–1934</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Explore how Stalin won power by 1929 and reshaped Soviet farming and industry.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1183,33 +1190,33 @@
         
       <div class="ms-row">
         <div class="ms-date-col">
-          <span class="ms-date-pill">1922–Jan 1924</span>
+          <span class="ms-date-pill">1922–May 1924</span>
         </div>
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
         </div>
         <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title" style="font-size: 7.8pt;">Lenin’s Testament &amp; the Funeral Trick</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Lenin’s Death &amp; the Suppressed Testament</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Before his death in January 1924, Lenin wrote a private letter— Lenin’s Testament —warning that Stalin had gathered dangerous power and urging.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Lenin died in January 1924 warning comrades to remove Stalin, yet uneasy rivals hid the Testament in May 1924 because it criticised them too.</p>
         </div>
       </div>
 
       <div class="ms-row">
         <div class="ms-date-col">
-          <span class="ms-date-pill">1928–1929</span>
+          <span class="ms-date-pill">1921–1927</span>
         </div>
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
         <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title" style="font-size: 7.8pt;">Removing Bukharin &amp; Total Politburo Control</span>
+            <span class="ms-title" style="font-size: 7.8pt;">The 1921 Ban on Factions &amp; Stalin’s Majority</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">With the Left defeated, Stalin suddenly flipped again in 1928.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Once Stalin stacked party congresses with loyal delegates, Lenin’s 1921 Ban on Factions turned any opposition into disloyal factionalism.</p>
         </div>
       </div>
 
@@ -1334,13 +1341,18 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">1922–Jan 1924</div>
-          <div class="flow-lbl">Lenin’s Testament &amp; the Funeral Trick</div>
+          <div class="flow-kicker">1922–May 1924</div>
+          <div class="flow-lbl">Lenin’s Death &amp; the Suppressed Testament</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1922–1926</div>
-          <div class="flow-lbl">Stalin’s Power as General Secretary</div>
+          <div class="flow-kicker">1924</div>
+          <div class="flow-lbl">Five Contenders for Power</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1922–1924</div>
+          <div class="flow-lbl">General Secretary Patronage, Lenin Enrolment &amp; Funeral</div>
         </div>
 
         <div class="flow-st">
@@ -1349,13 +1361,8 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1924–1927</div>
-          <div class="flow-lbl">Defeating Trotsky, Zinoviev &amp; Kamenev</div>
-        </div>
-
-        <div class="flow-st">
-          <div class="flow-kicker">1928–1929</div>
-          <div class="flow-lbl">Removing Bukharin &amp; Total Politburo Control</div>
+          <div class="flow-kicker">1921–1927</div>
+          <div class="flow-lbl">1921 Ban on Factions &amp; Stalin’s Majority</div>
         </div>
       </div>
 
@@ -1377,34 +1384,34 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.13pt;">Lenin’s Testament &amp; the Funeral Trick</span>
-              <span class="block-date">1922–Jan 1924</span>
+              <span class="block-title" style="font-size: 10.03pt;">Lenin’s Death &amp; the Suppressed Testament</span>
+              <span class="block-date">1922–May 1924</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 12.5px;">Suffering severe strokes from 1922, Bolshevik founder Vladimir Lenin died in January 1924 without naming a legal successor. Because the Communist Party tolerated zero rival parties or open elections, Lenin’s passing triggered a bitter private struggle inside the seven-member Politburo over Russia’s future direction.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 0px;">Before dying, Lenin dictated a secret letter called <strong>Lenin’s Testament</strong>, warning that <strong>Joseph Stalin</strong> had gathered unlimited power as General Secretary and urging comrades to remove him. Yet because the Testament also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, uneasy rivals voted in May 1924 to keep it hidden, sparing Stalin’s career at its weakest moment.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.69; margin-bottom: 11.7px;">Suffering severe strokes from 1922, Bolshevik founder Vladimir Lenin died in January 1924 without naming a legal successor. Because the Communist Party tolerated zero rival parties or open elections, Lenin’s passing triggered a bitter private struggle inside the seven-member Politburo over Russia’s future direction.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.69; margin-bottom: 0px;">Before dying, Lenin dictated a secret letter called <strong>Lenin’s Testament</strong>, warning that <strong>Joseph Stalin</strong> had gathered unlimited power as General Secretary and urging comrades to remove him. Yet because the Testament also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, uneasy rivals voted in May 1924 to keep it hidden, sparing Stalin’s career at its weakest moment.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>1.</strong> How did Lenin’s Testament and funeral give Stalin an early edge?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.75pt;"><strong>1.</strong> Why did rival Politburo leaders vote in May 1924 to keep Lenin’s Testament secret?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.13pt;">Stalin’s Power as General Secretary</span>
-              <span class="block-date">1922–1926</span>
+              <span class="block-title" style="font-size: 10.03pt;">The Five Contenders for Power</span>
+              <span class="block-date">1924</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 12.5px;">Five senior leaders competed to inherit Lenin’s mantle. <strong>Leon Trotsky</strong> shone as Russia’s finest orator and Civil War hero, yet seemed arrogant and had joined the Bolsheviks only in 1917. <strong>Grigory Zinoviev</strong> led Leningrad and <strong>Lev Kamenev</strong> chaired Moscow, though both had hesitated in October 1917.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 0px;">Moderate <strong>Nikolai Bukharin</strong> enjoyed genuine popularity for backing Lenin’s NEP, yet lacked ruthless bureaucratic control. Meanwhile, rivals dismissed quiet <strong>Joseph Stalin</strong> as a dull filing clerk. Underestimating Stalin proved fatal because his control over Communist Party records quietly outweighed speeches, popularity, or revolutionary prestige.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.69; margin-bottom: 11.7px;">Five senior leaders competed to inherit Lenin’s mantle. <strong>Leon Trotsky</strong> shone as Russia’s finest orator and Civil War hero, yet seemed arrogant and had joined the Bolsheviks only in 1917. <strong>Grigory Zinoviev</strong> led Leningrad and <strong>Lev Kamenev</strong> chaired Moscow, though both had hesitated in October 1917.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.69; margin-bottom: 0px;">Moderate <strong>Nikolai Bukharin</strong> enjoyed genuine popularity for backing Lenin’s NEP, yet lacked ruthless bureaucratic control. Meanwhile, rivals dismissed quiet <strong>Joseph Stalin</strong> as a dull filing clerk. Underestimating Stalin proved fatal because his control over Communist Party records quietly outweighed speeches, popularity, or revolutionary prestige.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>2.</strong> Why did senior Communist rivals underestimate Joseph Stalin?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.75pt;"><strong>2.</strong> Why did senior Bolshevik rivals dangerously underestimate Joseph Stalin?</div>
           </div>
       </div>
     </div>
 
-    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: Socialism in One Country vs Permanent Revolution · Stage 4: Defeating Trotsky, Zinoviev &amp; Kamenev · Stage 5: Removing Bukharin &amp; Total Politburo Control</span></div>
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: General Secretary Patronage, Lenin Enrolment &amp; Funeral · Stage 4: Socialism in One Country vs Permanent Revolution · Stage 5: The 1921 Ban on Factions &amp; Stalin’s Majority</span></div>
 
     <footer class="ftr">
       <span>HistoryStep · Enquiry 01: Lenin’s Legacy, Testament &amp; the Rival Contenders</span>
@@ -1421,9 +1428,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USSR, 1924–53 · KT1 (1924–1934)</div>
-          <h2 class="hdr-h2">Lenin’s Legacy, Testament &amp; the Rival Contenders — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Lenin’s Legacy, Testament &amp; the Rival Contenders — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1924–1929</div>
+        <div class="hdr-dt" style="background: var(--navy);">1921–1927</div>
       </div>
     </div>
 
@@ -1433,21 +1440,21 @@
           <div class="block-section spread-block" style="margin-bottom: 12.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 9.93pt;">Socialism in One Country vs Permanent Revolution</span>
-              <span class="block-date">1924–1927</span>
+              <span class="block-title" style="font-size: 9.93pt;">General Secretary Patronage, Lenin Enrolment &amp; Funeral</span>
+              <span class="block-date">1922–1924</span>
             </div>
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 7.2px;">Appointed <strong>General Secretary</strong> in 1922, Stalin commanded hiring, promoting, transferring, and expelling Communist Party officials across every city, republic, and factory branch. Whenever regional congresses met, delegates who owed their desks, apartments, and rations directly to Stalin lined up reliably to support his proposals.</p>
 <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 0px;">In 1924 Stalin launched the <strong>Lenin Enrolment</strong>, recruiting half a million young, lightly educated industrial workers into the party. Grateful newcomers cared little for subtle Marxist theory and backed Stalin loudly against intellectual rivals. Meanwhile, Stalin acted as chief mourner at Lenin’s funeral while Trotsky missed it, casting Trotsky as disrespectful.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>3.</strong> How did the General Secretary post and Lenin Enrolment boost Stalin?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>3.</strong> How did General Secretary powers and the Lenin Enrolment aid Stalin?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 12.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 9.93pt;">Defeating Trotsky, Zinoviev &amp; Kamenev</span>
+              <span class="block-title" style="font-size: 9.93pt;">Socialism in One Country vs Permanent Revolution</span>
               <span class="block-date">1924–1927</span>
             </div>
             
@@ -1455,21 +1462,21 @@
               <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 7.2px;">Ideology sharpened personal rivalry into two competing visions of survival. Trotsky championed <strong>Permanent Revolution</strong>, arguing backward Soviet Russia could only endure by sparking workers’ revolutions quickly across wealthier industrial countries like Germany and Britain. Exhausted Russians dreaded endless foreign conflict after years of world war and famine.</p>
 <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 0px;">By contrast, Stalin unveiled <strong>Socialism in One Country</strong> in late 1924. Telling weary party members that Russia was strong enough to build modern socialism independently inside its own borders flattered patriotic pride. Stalin’s comforting, practical slogan resonated far more widely than Trotsky’s risky global gamble.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>4.</strong> Why did Socialism in One Country beat Permanent Revolution?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>4.</strong> Why did Socialism in One Country beat Trotsky’s Permanent Revolution?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 9.93pt;">Removing Bukharin &amp; Total Politburo Control</span>
-              <span class="block-date">1928–1929</span>
+              <span class="block-title" style="font-size: 9.93pt;">The 1921 Ban on Factions &amp; Stalin’s Majority</span>
+              <span class="block-date">1921–1927</span>
             </div>
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 7.2px;">Another hidden weapon sat inside Communist Party rules themselves. In March 1921, alarmed by Kronstadt unrest, Lenin had introduced a strict <strong>Ban on Factions</strong> forbidding members from grouping together against decisions passed by party congresses. Breaking that rule carried immediate expulsion from the party.</p>
 <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 0px;">Once Stalin stacked congresses with loyal regional nominees, the Ban on Factions turned debate into a deadly trap. Any rival who challenged Stalin’s majority looked like a treacherous splitter betraying Lenin’s sacred unity. Before a single vote shifted in 1925, the machinery of dictatorship already stood in Stalin’s hands.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>5.</strong> How did the 1921 Ban on Factions trap Stalin’s rivals?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>5.</strong> How did Lenin’s 1921 Ban on Factions help Stalin trap and silence his rivals?</div>
           </div>
       </div>
     </div>
@@ -1530,7 +1537,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">As the young Soviet Union steadied after years of crisis, its towering founder neared the end of his life. With strong rivals split over Russia's path, a ruthless contest loomed over who would claim full rule.</p>
+        <p class="prologue-txt">As the young Soviet Union steadied after years of crisis, its towering founder neared the end of his life. With strong rivals split over Russia’s path, a ruthless contest loomed over who would claim full rule.</p>
       </div>
     </div>
 
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USSR, 1924–53 · KT1 (1924–1934)</div>
-          <h2 class="hdr-h2">Stalin’s Tactical Defeat of Left &amp; Right — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Stalin’s Tactical Defeat of Left &amp; Right — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1924–1953</div>
       </div>
@@ -1747,16 +1754,16 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USSR, 1924–53 · KT1 (1924–1934)</div>
-          <h2 class="hdr-h2">Collectivisation, Kulaks, Kolkhoz &amp; the Great Famine — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Collectivisation, Kulaks, Kolkhoz &amp; the Great Famine — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1929–1941</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 8mm;">
+      <div class="prose-columns" style="column-gap: 8.15mm; padding-top: 0.6px;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 14px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title" style="font-size: 10pt;">Kolkhoz Collective Farms &amp; Peasant Resistance</span>
@@ -1764,13 +1771,13 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13pt; line-height: 1.63; margin-bottom: 7.5px;">Forced into huge <strong>kolkhoz</strong> collective farms or state-owned <strong>sovkhoz</strong> estates, peasants lost personal land, horses, and harvest control. Party managers seized quotas first at rock-bottom prices, leaving villagers paid tiny “workday” shares afterwards. Promised tractors stayed scarce while <strong>Motor Tractor Stations (MTS)</strong> charged steep grain fees.</p>
-<p class="prose-p" style="font-size: 13pt; line-height: 1.63; margin-bottom: 0px;">Angered at losing independence, villagers resisted through protests, including women’s “bab’i bunty” demonstrations. Rather than hand animals to the state, families slaughtered cows, pigs, horses, and sheep. By 1933 Soviet cattle and horse herds had fallen by nearly half, slowing ploughing across the USSR for a decade.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.66; margin-bottom: 8.4px;">Forced into huge <strong>kolkhoz</strong> collective farms or state-owned <strong>sovkhoz</strong> estates, peasants lost personal land, horses, and harvest control. Party managers seized quotas first at rock-bottom prices, leaving villagers paid tiny “workday” shares afterwards. Promised tractors stayed scarce while <strong>Motor Tractor Stations (MTS)</strong> charged steep grain fees.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.66; margin-bottom: 0px;">Angered at losing independence, villagers resisted through protests, including women’s “bab’i bunty” demonstrations. Rather than hand animals to the state, families slaughtered cows, pigs, horses, and sheep. By 1933 Soviet cattle and horse herds had fallen by nearly half, slowing ploughing across the USSR for a decade.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>3.</strong> How did ordinary peasants resist forced entry into kolkhoz collective farms?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 14px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title" style="font-size: 10pt;">The Holodomor &amp; Catastrophic Soviet Famine</span>
@@ -1778,10 +1785,10 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13pt; line-height: 1.63; margin-bottom: 7.5px;">Poor harvests followed chaos and lost horses—yet Stalin refused to cut state grain quotas. Armed brigades searched huts with iron rods, confiscating even seed grain and hidden crumbs. A terrible famine swept southern Russia, the Volga, <strong>Kazakhstan</strong> (losing over a third of its population), and above all <strong>Ukraine</strong>.</p>
-<p class="prose-p" style="font-size: 13pt; line-height: 1.63; margin-bottom: 0px;">Ukrainians remember this man-made disaster as the <strong>Holodomor</strong> (“death by hunger”). Armed guards sealed Ukrainian borders so starving families could not flee to cities for bread, while the USSR kept exporting grain abroad. Many historians estimate roughly four to seven million people died across the USSR during 1932–33.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.66; margin-bottom: 8.4px;">Poor harvests followed chaos and lost horses—yet Stalin refused to cut state grain quotas. Armed brigades searched huts with iron rods, confiscating even seed grain and hidden crumbs. A terrible famine swept southern Russia, the Volga, <strong>Kazakhstan</strong> (losing over a third of its population), and above all <strong>Ukraine</strong>.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.66; margin-bottom: 0px;">Ukrainians remember this man-made disaster as the <strong>Holodomor</strong> (“death by hunger”). Armed guards sealed Ukrainian borders so starving families could not flee to cities for bread, while the USSR kept exporting grain abroad. Many historians estimate roughly four to seven million people died across the USSR during 1932–33.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>4.</strong> Why was the 1932–33 famine across Ukraine, Kazakhstan, and southern Russia so?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>4.</strong> Why was the 1932–33 famine in Ukraine and Kazakhstan so deadly?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1792,8 +1799,8 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13pt; line-height: 1.63; margin-bottom: 7.5px;">Facing chaos and revolt in March 1930, Stalin briefly published <strong>“Dizzy with Success”</strong>, blaming local officials for moving too fast before resuming ruthless compulsion months later. By 1939 over 95 per cent of farmland lay inside collective or state farms firmly under party control, ending peasant independence forever.</p>
-<p class="prose-p" style="font-size: 13pt; line-height: 1.63; margin-bottom: 0px;">State grain procurement doubled compared with 1928, feeding booming cities and funding foreign machinery—while millions of displaced villagers poured into factory towns. Yet total harvests did not exceed 1913 levels until the late 1930s, leaving survival reliant on tiny private garden plots bought at immense human suffering.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.66; margin-bottom: 8.4px;">Facing chaos and revolt in March 1930, Stalin briefly published <strong>“Dizzy with Success”</strong>, blaming local officials for moving too fast before resuming ruthless compulsion months later. By 1939 over 95 per cent of farmland lay inside collective or state farms firmly under party control, ending peasant independence forever.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.66; margin-bottom: 0px;">State grain procurement doubled compared with 1928, feeding booming cities and funding foreign machinery—while millions of displaced villagers poured into factory towns. Yet total harvests did not exceed 1913 levels until the late 1930s, leaving survival reliant on tiny private garden plots bought at immense human suffering.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>5.</strong> How far did collectivisation succeed economically despite its immense human cost?</div>
           </div>
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USSR, 1924–53 · KT1 (1924–1934)</div>
-          <h2 class="hdr-h2">Gosplan, Five-Year Plans &amp; Stakhanovites — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Gosplan, Five-Year Plans &amp; Stakhanovites — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1924–1953</div>
       </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">THE USSR, 1924–53 · KT1 (1924–1934) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2005,7 +2012,7 @@
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
           <ol class="quiz-ol" start="6" style="font-size: 11.75pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.5px;">When did Vladimir Lenin die without leaving an agreed legal successor?</li><li style="margin-bottom: 5.5px;">What did Lenin advise Party leaders to do regarding Joseph Stalin in his secret Political Testament?</li><li style="margin-bottom: 5.5px;">Why did Politburo rivals rescue Joseph Stalin in May 1924 despite Lenin's warning to remove him?</li><li style="margin-bottom: 5.5px;">Why did Lenin’s Testament also weaken Leon Trotsky politically?</li><li style="margin-bottom: 0px;">What Party post gave Stalin secret control over regional appointments and Congress delegates?</li>
+            <li style="margin-bottom: 5.5px;">When did Vladimir Lenin die without leaving an agreed legal successor?</li><li style="margin-bottom: 5.5px;">What did Lenin advise Party leaders to do regarding Joseph Stalin in his secret Political Testament?</li><li style="margin-bottom: 5.5px;">Why did Politburo rivals rescue Joseph Stalin in May 1924 despite Lenin’s warning to remove him?</li><li style="margin-bottom: 5.5px;">Why did Lenin’s Testament also weaken Leon Trotsky politically?</li><li style="margin-bottom: 0px;">What Party post gave Stalin secret control over regional appointments and Congress delegates?</li>
           </ol>
         </div>
 
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.5px;">Why did Stalin insist in 1931 that the USSR had only ten years to catch up with advanced industrial states?</li><li style="margin-bottom: 5.5px;">Why did “Socialism in One Country” require rapid heavy industrialisation?</li><li style="margin-bottom: 5.5px;">How did the 1929 Western Great Depression aid Soviet industrial propaganda?</li><li style="margin-bottom: 5.5px;">How did external military fears and Gosplan priorities shape the shift across the three Five-Year Plans?</li><li style="margin-bottom: 0px;">What was the chief role of “Gosplan”?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

@@ -1,5 +1,4 @@
-// Auto-generated unit module for igcse_edexcel_cold_war (Pearson Edexcel 4HI1 Depth Study)
-export default {
+window.UNIT_DATA = {
   "id": "igcse_edexcel_cold_war",
   "title": "A world divided: superpower relations, 1943–72",
   "subtitle": "Pearson Edexcel International GCSE History (4HI1/01) • Option 6 (2027–2029)",
@@ -435,7 +434,7 @@ export default {
       "grouping_id": "kt1",
       "prefix": "KT 1.1",
       "thematic_strand": "cw_origins",
-      "title": "KT 1.1: Ideology & the Tehran Conference (1943)",
+      "title": "KT 1.1: Ideology & the Grand Alliance Conferences (1941–45)",
       "enquiry": "Why did ideological differences strain the Grand Alliance even during the Second World War?",
       "enquiryQuestion": "Why did ideological differences strain the Grand Alliance even during the Second World War?",
       "enquiry_question": "Why did ideological differences strain the Grand Alliance even during the Second World War?",
@@ -1938,7 +1937,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by Britain, France, the USA,.",
-          "desc": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by Britain, France, the USA,.",
+          "desc": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany—run by Britain, France, the USA, and the USSR.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "dfc860fd06",
           "content": "<p><span class=\"para-ref\">[4.1]</span> Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four <strong>occupation zones in Germany</strong>—run by Britain, France, the USA, and the USSR. Berlin itself, lying deep inside the Soviet zone, was also split into four sectors. Yet Truman and Stalin argued angrily over Germany’s economic future.</p>\n<p><span class=\"para-ref\">[4.2]</span> Having lost twenty-seven million Soviet citizens, Stalin demanded huge industrial reparations to rebuild Russia and keep Germany weak. Truman resisted, remembering how harsh reparations after 1919 had bred Hitler’s rise. They compromised by letting each power take reparations from its own zone, while Stalin insisted on controlling <strong>Poland</strong> as a friendly buffer zone against future German invasion.</p>",
@@ -2072,7 +2071,7 @@ export default {
             "question": "Why did Germany and Poland cause fierce arguments at Potsdam?",
             "actor": "Superpowers",
             "trigger": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by Britain, France, the USA,.",
-            "desc": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by Britain, France, the USA, and the USSR.",
+            "desc": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany—run by Britain, France, the USA, and the USSR.",
             "connective": "Tensions soon deepened further.",
             "step": 4,
             "prose_hash": "dfc860fd06"
@@ -4623,7 +4622,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and.",
-          "desc": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and.",
+          "desc": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and weaken Moscow’s control.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "fcef7e7958",
           "concept_widget": {
@@ -4787,7 +4786,7 @@ export default {
             "question": "How did Stalin retaliate against the Truman Doctrine and Marshall Plan?",
             "actor": "Superpowers",
             "trigger": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and.",
-            "desc": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and lure satellites toward Western trade.",
+            "desc": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and weaken Moscow’s control.",
             "connective": "Tensions soon deepened further.",
             "step": 4,
             "prose_hash": "4c87b9c87d"
@@ -7293,10 +7292,10 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l6_b3",
           "stage_num": 3,
-          "date": "1957–1960s",
-          "title": "ICBMs, Polaris & Mutually Assured Destruction",
-          "heading": "1953–1955: Eisenhower’s New Look, Khrushchev & Peaceful Coexistence",
-          "question": "How did ICBMs and Polaris submarines change the nuclear Arms Race?",
+          "date": "1953–1955",
+          "title": "Khrushchev’s Peaceful Coexistence & Eisenhower’s New Look",
+          "heading": "Khrushchev’s Peaceful Coexistence & Eisenhower’s New Look",
+          "question": "How did Khrushchev’s Peaceful Coexistence clash with Eisenhower’s New Look?",
           "para_ref": "[3.1–3.2]",
           "text": "<p>[3.1] Stalin’s death in March 1953 opened brief hopes of thawing rivalry. Emerging leader <strong>Nikita Khrushchev</strong> promoted <strong>peaceful coexistence</strong>—arguing communism and capitalism could compete economically without suicidal nuclear war. In 1955, superpowers agreed the neutral <strong>Austrian State Treaty</strong> and met cordially at the <strong>Geneva Summit</strong> for the first Big Four talks since Potsdam.</p><p>[3.2] Yet suspicion stayed sharp. President Dwight Eisenhower and John Foster Dulles backed a hardline <strong>New Look</strong> strategy promising <strong>Massive Retaliation</strong>. They used cheaper nuclear threats to deter Soviet advances instead of matching huge armies.</p>",
           "image": "/images/aqa_cold_war/l07_b3_polaris_missile_launch.jpg",
@@ -7305,7 +7304,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Until the mid-1950s, nuclear weapons depended on slow bombers taking hours to cross oceans.",
-          "desc": "Until the mid-1950s, nuclear weapons depended on slow bombers taking hours to cross oceans.",
+          "desc": "Stalin’s death in March 1953 brought Khrushchev’s call for peaceful coexistence and the 1955 Geneva Summit, yet Eisenhower’s New Look kept rivalry sharp.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "4e6d36f18e",
           "concept_widget": {
@@ -7352,16 +7351,16 @@ export default {
               "caption": "U.S. Civil Defense Fallout Shelter Sign (1961–1962): Three yellow triangles bolted onto brick—bringing October 1962 nuclear dread onto ordinary American streets."
             }
           ],
-          "theme_heading": "ICBMs, Polaris & Mutually Assured Destruction",
-          "act_title": "ICBMs, Polaris & Mutually Assured Destruction"
+          "theme_heading": "Khrushchev’s Peaceful Coexistence & Eisenhower’s New Look",
+          "act_title": "Khrushchev’s Peaceful Coexistence & Eisenhower’s New Look"
         },
         {
           "id": "igcse_edexcel_cold_war_l6_b4",
           "stage_num": 4,
-          "date": "1957–1963",
-          "title": "The Space Race: Sputnik & Yuri Gagarin",
-          "heading": "1957–1969: ICBMs, Mutually Assured Destruction & the Space Race",
-          "question": "Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?",
+          "date": "1957–1969",
+          "title": "ICBMs, MAD & the Space Race (Sputnik to Apollo)",
+          "heading": "ICBMs, MAD & the Space Race (Sputnik to Apollo)",
+          "question": "How did ICBMs, Sputnik, and the Space Race reshape superpower rivalry?",
           "para_ref": "[4.1–4.2]",
           "text": "<p>[4.1] Rocket science slashed nuclear warning times overnight. In August 1957, Moscow tested the first <strong>Intercontinental Ballistic Missile (ICBM)</strong> crossing continents in thirty minutes. Washington answered with Minuteman silos and submerged Polaris submarines, locking both powers into <strong>Mutually Assured Destruction (MAD)</strong> where neither dared strike first.</p><p>[4.2] Simultaneously, rocketry sparked the thrilling <strong>Space Race</strong>. Soviet engineer Sergei Korolev launched <strong>Sputnik</strong> in October 1957 and sent Yuri Gagarin into orbit in April 1961. Stung by humiliation, President Kennedy pledged an American Moon landing—achieved by NASA’s Apollo 11 crew, Neil Armstrong and Buzz Aldrin, on 20 July 1969.</p>",
           "image": "/images/aqa_cold_war/l07_b4_sputnik_1_1957.jpg",
@@ -7370,20 +7369,20 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race .",
-          "desc": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race",
+          "desc": "ICBMs, Sputnik (1957), Yuri Gagarin (1961), and Kennedy’s Apollo moon landing turned rocketry and space into arenas of nuclear deterrence and prestige.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "36e9f4c9ce",
           "content": "<p>[4.1] Rocket science slashed nuclear warning times overnight. In August 1957, Moscow tested the first <strong>Intercontinental Ballistic Missile (ICBM)</strong> crossing continents in thirty minutes. Washington answered with Minuteman silos and submerged Polaris submarines, locking both powers into <strong>Mutually Assured Destruction (MAD)</strong> where neither dared strike first.</p><p>[4.2] Simultaneously, rocketry sparked the thrilling <strong>Space Race</strong>. Soviet engineer Sergei Korolev launched <strong>Sputnik</strong> in October 1957 and sent Yuri Gagarin into orbit in April 1961. Stung by humiliation, President Kennedy pledged an American Moon landing—achieved by NASA’s Apollo 11 crew, Neil Armstrong and Buzz Aldrin, on 20 July 1969.</p>",
-          "theme_heading": "The Space Race: Sputnik & Yuri Gagarin",
-          "act_title": "The Space Race: Sputnik & Yuri Gagarin"
+          "theme_heading": "ICBMs, MAD & the Space Race (Sputnik to Apollo)",
+          "act_title": "ICBMs, MAD & the Space Race (Sputnik to Apollo)"
         },
         {
           "id": "igcse_edexcel_cold_war_l6_b5",
           "stage_num": 5,
-          "date": "1961–1969",
-          "title": "Kennedy’s Challenge & the Apollo Programme",
-          "heading": "1953–1960s: Limits of Peaceful Coexistence & Costs of Rivalry",
-          "question": "How did the Apollo programme reverse Soviet space prestige by July 1969?",
+          "date": "1955–1956",
+          "title": "Limits of Peaceful Coexistence & 1956 Unrest",
+          "heading": "Limits of Peaceful Coexistence & 1956 Unrest",
+          "question": "Why did Peaceful Coexistence fail to end superpower distrust by 1956?",
           "para_ref": "[5.1–5.2]",
           "text": "<p>[5.1] Despite friendly summit smiles at Geneva in 1955 and Eisenhower’s nuclear restraint pledges, <strong>peaceful coexistence</strong> never stopped fierce superpower competition. Both capitals poured tens of billions into hydrogen bombs, spy planes, submarines, and propaganda showcases—draining housing budgets, schools, and consumer goods inside both nations.</p><p>[5.2] Worse still, Khrushchev’s February 1956 “Secret Speech” denouncing Stalin unexpectedly unleashed bold demands for freedom across Eastern Europe. When reformers tested Moscow’s limits inside Poland and Hungary later in 1956, the world quickly discovered how sharply Khrushchev’s talk of coexistence stopped dead at the Warsaw Pact border.</p>",
           "image": "/images/aqa_cold_war/l07_b5_apollo_11_moon_1969.jpg",
@@ -7391,13 +7390,13 @@ export default {
           "caption": "Apollo 11 astronaut Buzz Aldrin on the Moon on 20 July 1969—a triumph of NASA’s Apollo programme seen by 600 million TV viewers (NASA / Public Domain).",
           "actor": "Superpowers",
           "tag": "COLD WAR",
-          "trigger": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster.",
-          "desc": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster.",
+          "trigger": "Despite Geneva summit smiles and Khrushchev’s 1956 Secret Speech, arms stockpiles and Eastern Bloc unrest kept superpower tensions intense.",
+          "desc": "Despite Geneva summit smiles and Khrushchev’s 1956 Secret Speech, arms stockpiles and Eastern Bloc unrest kept Cold War tensions intensely dangerous.",
           "connective": "This turning point reshaped superpower rivalry.",
           "prose_hash": "89a65a1372",
           "content": "<p>[5.1] Despite friendly summit smiles at Geneva in 1955 and Eisenhower’s nuclear restraint pledges, <strong>peaceful coexistence</strong> never stopped fierce superpower competition. Both capitals poured tens of billions into hydrogen bombs, spy planes, submarines, and propaganda showcases—draining housing budgets, schools, and consumer goods inside both nations.</p><p>[5.2] Worse still, Khrushchev’s February 1956 “Secret Speech” denouncing Stalin unexpectedly unleashed bold demands for freedom across Eastern Europe. When reformers tested Moscow’s limits inside Poland and Hungary later in 1956, the world quickly discovered how sharply Khrushchev’s talk of coexistence stopped dead at the Warsaw Pact border.</p>",
-          "theme_heading": "Kennedy’s Challenge & the Apollo Programme",
-          "act_title": "Kennedy’s Challenge & the Apollo Programme"
+          "theme_heading": "Limits of Peaceful Coexistence & 1956 Unrest",
+          "act_title": "Limits of Peaceful Coexistence & 1956 Unrest"
         }
       ],
       "workbook_stages": [
@@ -7425,35 +7424,35 @@ export default {
         },
         {
           "stage_num": 3,
-          "title": "Peaceful Coexistence & Eisenhower’s New Look",
+          "title": "Khrushchev’s Peaceful Coexistence & Eisenhower’s New Look",
           "date": "1953–1955",
-          "question": "How did peaceful coexistence clash with Eisenhower’s New Look strategy?",
-          "questionHeading": "How did peaceful coexistence clash with Eisenhower’s New Look strategy?",
+          "question": "How did Khrushchev’s Peaceful Coexistence clash with Eisenhower’s New Look?",
+          "questionHeading": "How did Khrushchev’s Peaceful Coexistence clash with Eisenhower’s New Look?",
           "para_ref": "[3.1–3.2]",
           "step": 3,
-          "heading": "How did peaceful coexistence clash with Eisenhower’s New Look strategy?",
+          "heading": "How did Khrushchev’s Peaceful Coexistence clash with Eisenhower’s New Look?",
           "prose_hash": "eb4a8f0022"
         },
         {
           "stage_num": 4,
-          "title": "ICBMs, Mutually Assured Destruction & the Space Race",
-          "date": "1957–1963",
-          "question": "Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?",
-          "questionHeading": "Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?",
+          "title": "ICBMs, MAD & the Space Race (Sputnik to Apollo)",
+          "date": "1957–1969",
+          "question": "How did ICBMs, Sputnik, and the Space Race reshape superpower rivalry?",
+          "questionHeading": "How did ICBMs, Sputnik, and the Space Race reshape superpower rivalry?",
           "para_ref": "[4.1–4.2]",
           "step": 4,
-          "heading": "Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?",
+          "heading": "How did ICBMs, Sputnik, and the Space Race reshape superpower rivalry?",
           "prose_hash": "9d3e773bf4"
         },
         {
           "stage_num": 5,
-          "title": "Limits of Peaceful Coexistence & Secret Speech",
+          "title": "Limits of Peaceful Coexistence & 1956 Unrest",
           "date": "1955–1956",
-          "question": "Why did peaceful coexistence fail to stop competition or 1956 unrest?",
-          "questionHeading": "Why did peaceful coexistence fail to stop competition or 1956 unrest?",
+          "question": "Why did Peaceful Coexistence fail to end superpower distrust by 1956?",
+          "questionHeading": "Why did Peaceful Coexistence fail to end superpower distrust by 1956?",
           "para_ref": "[5.1–5.2]",
           "step": 5,
-          "heading": "Why did peaceful coexistence fail to stop competition or 1956 unrest?",
+          "heading": "Why did Peaceful Coexistence fail to end superpower distrust by 1956?",
           "prose_hash": "fdfddc5428"
         }
       ],
@@ -7488,23 +7487,23 @@ export default {
           {
             "stage": 3,
             "date": "1953–1955",
-            "title": "Peaceful Coexistence & Eisenhower’s New Look",
-            "question": "How did peaceful coexistence clash with Eisenhower’s New Look strategy?",
+            "title": "Khrushchev’s Peaceful Coexistence & Eisenhower’s New Look",
+            "question": "How did Khrushchev’s Peaceful Coexistence clash with Eisenhower’s New Look?",
             "actor": "Khrushchev & Eisenhower",
             "trigger": "Despite the 1955 Austrian State Treaty and Geneva Summit, Dulles backed Massive Retaliation using nuclear threats.",
-            "desc": "Khrushchev promoted peaceful coexistence after Stalin’s death, meeting Big Four leaders at Geneva in 1955 while Eisenhower and Dulles relied on cheaper nuclear deterrence.",
+            "desc": "Stalin’s death in March 1953 brought Khrushchev’s call for peaceful coexistence and the 1955 Geneva Summit, yet Eisenhower’s New Look kept rivalry sharp.",
             "connective": "Tensions soon deepened further.",
             "step": 3,
             "prose_hash": "eb4a8f0022"
           },
           {
             "stage": 4,
-            "date": "1957–1963",
-            "title": "The Space Race: Sputnik & Yuri Gagarin",
-            "question": "Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?",
+            "date": "1957–1969",
+            "title": "ICBMs, MAD & the Space Race (Sputnik to Apollo)",
+            "question": "How did ICBMs, Sputnik, and the Space Race reshape superpower rivalry?",
             "actor": "Superpowers",
             "trigger": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race .",
-            "desc": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race.",
+            "desc": "ICBMs, Sputnik (1957), Yuri Gagarin (1961), and Kennedy’s Apollo moon landing turned rocketry and space into arenas of nuclear deterrence and prestige.",
             "connective": "Tensions soon deepened further.",
             "step": 4,
             "prose_hash": "9d3e773bf4"
@@ -7512,11 +7511,11 @@ export default {
           {
             "stage": 5,
             "date": "1955–1956",
-            "title": "Limits of Peaceful Coexistence & Secret Speech",
-            "question": "Why did peaceful coexistence fail to stop competition or 1956 unrest?",
+            "title": "Limits of Peaceful Coexistence & 1956 Unrest",
+            "question": "Why did Peaceful Coexistence fail to end superpower distrust by 1956?",
             "actor": "Nikita Khrushchev",
             "trigger": "Billions poured into bombs and spy planes while Khrushchev’s 1956 Secret Speech sparked demands in Poland and Hungary.",
-            "desc": "Geneva smiles never stopped superpower rivalry or draining defence budgets, and Khrushchev’s February 1956 Secret Speech unleashed unrest hitting Warsaw Pact borders.",
+            "desc": "Despite Geneva summit smiles and Khrushchev’s 1956 Secret Speech, arms stockpiles and Eastern Bloc unrest kept Cold War tensions intensely dangerous.",
             "connective": "This turning point reshaped superpower rivalry.",
             "step": 5,
             "prose_hash": "fdfddc5428"
@@ -8308,7 +8307,7 @@ export default {
           },
           {
             "objective": "Kennedy’s Challenge & the Apollo Programme: How did the Apollo programme reverse Soviet space prestige by July 1969?",
-            "primer": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster.",
+            "primer": "Despite Geneva summit smiles and Khrushchev’s 1956 Secret Speech, arms stockpiles and Eastern Bloc unrest kept superpower tensions intense.",
             "question": "How did the Apollo programme reverse Soviet space prestige by July 1969?"
           }
         ],
@@ -8510,10 +8509,10 @@ export default {
             "title": "Kennedy’s Challenge & the Apollo Programme",
             "heading": "Kennedy’s Challenge",
             "shortHeading": "Kennedy’s Challenge",
-            "text": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster.",
-            "html": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster.",
-            "spoken": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster. In May 1961, President John F. Kennedy announced a bold Cold War race: landing a human on the Moon before 1970. Congress poured twenty-five billion dollars into NASA’s Apollo programme, aided by mathematicians like Katherine Johnson. Both sides suffered tragic setbacks, including the 1966 death of Soviet designer Korolev. Even so, Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon on 20 July 1969 before 600 million viewers. Both the Arms Race and Space Race cost tens of billions of dollars, straining superpower budgets.",
-            "spokenText": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster. In May 1961, President John F. Kennedy announced a bold Cold War race: landing a human on the Moon before 1970. Congress poured twenty-five billion dollars into NASA’s Apollo programme, aided by mathematicians like Katherine Johnson. Both sides suffered tragic setbacks, including the 1966 death of Soviet designer Korolev. Even so, Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon on 20 July 1969 before 600 million viewers. Both the Arms Race and Space Race cost tens of billions of dollars, straining superpower budgets.",
+            "text": "Despite Geneva summit smiles and Khrushchev’s 1956 Secret Speech, arms stockpiles and Eastern Bloc unrest kept superpower tensions intense.",
+            "html": "Despite Geneva summit smiles and Khrushchev’s 1956 Secret Speech, arms stockpiles and Eastern Bloc unrest kept superpower tensions intense.",
+            "spoken": "Despite friendly summit smiles at Geneva in 1955 and Eisenhower’s nuclear restraint pledges, peaceful coexistence never stopped fierce superpower competition. Both capitals poured tens of billions into hydrogen bombs, spy planes, submarines, and propaganda showcases—draining housing budgets, schools, and consumer goods inside both nations. Worse still, Khrushchev’s February 1956 Secret Speech denouncing Stalin unexpectedly unleashed bold demands for freedom across Eastern Europe, revealing how sharply Khrushchev’s talk of coexistence stopped dead at the Warsaw Pact border.",
+            "spokenText": "Despite friendly summit smiles at Geneva in 1955 and Eisenhower’s nuclear restraint pledges, peaceful coexistence never stopped fierce superpower competition. Both capitals poured tens of billions into hydrogen bombs, spy planes, submarines, and propaganda showcases—draining housing budgets, schools, and consumer goods inside both nations. Worse still, Khrushchev’s February 1956 Secret Speech denouncing Stalin unexpectedly unleashed bold demands for freedom across Eastern Europe, revealing how sharply Khrushchev’s talk of coexistence stopped dead at the Warsaw Pact border.",
             "paired_prose_hash": "89a65a1372",
             "question": "How did the Apollo programme reverse Soviet space prestige by July 1969?",
             "img": "/images/aqa_cold_war/l07_b5_apollo_11_moon_1969.jpg",
@@ -8569,7 +8568,7 @@ export default {
         },
         {
           "label": "Long-Term Consequence",
-          "detail": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster."
+          "detail": "Despite Geneva summit smiles and Khrushchev’s 1956 Secret Speech, arms stockpiles and Eastern Bloc unrest kept superpower tensions intense."
         }
       ],
       "prologue_audio": "/audio/lessons/igcse_edexcel_cold_war/lesson_6_prologue.mp3",
@@ -8614,7 +8613,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l7_b1",
           "stage_num": 1,
-          "date": "May 1955",
+          "date": "1949–Oct 1956",
           "title": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
           "heading": "1949–Oct 1956: Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
           "question": "How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?",
@@ -8636,7 +8635,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l7_b2",
           "stage_num": 2,
-          "date": "Feb 1956",
+          "date": "Oct–Nov 1956",
           "title": "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
           "heading": "Oct–Nov 1956: Imre Nagy’s Reforms & Leaving the Warsaw Pact",
           "question": "Why did Imre Nagy’s Warsaw Pact withdrawal alarm Moscow?",
@@ -8751,7 +8750,7 @@ export default {
         {
           "stage_num": 1,
           "title": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
-          "date": "May 1955",
+          "date": "1949–Oct 1956",
           "question": "How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?",
           "questionHeading": "How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?",
           "para_ref": "[1.1–1.2]",
@@ -8762,7 +8761,7 @@ export default {
         {
           "stage_num": 2,
           "title": "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
-          "date": "Feb 1956",
+          "date": "Oct–Nov 1956",
           "question": "Why did Imre Nagy’s Warsaw Pact withdrawal alarm Moscow?",
           "questionHeading": "Why did Imre Nagy’s Warsaw Pact withdrawal alarm Moscow?",
           "para_ref": "[2.1–2.2]",
@@ -8810,7 +8809,7 @@ export default {
         "stages": [
           {
             "stage": 1,
-            "date": "May 1955",
+            "date": "1949–Oct 1956",
             "title": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
             "question": "How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?",
             "actor": "Superpowers",
@@ -8822,7 +8821,7 @@ export default {
           },
           {
             "stage": 2,
-            "date": "Feb 1956",
+            "date": "Oct–Nov 1956",
             "title": "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
             "question": "Why did Imre Nagy’s Warsaw Pact withdrawal alarm Moscow?",
             "actor": "Superpowers",
@@ -11314,7 +11313,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l9_b1",
           "stage_num": 1,
-          "date": "Apr 1961",
+          "date": "1959–Jan 1961",
           "title": "The Cuban Revolution & Castro’s Shift Toward Moscow",
           "heading": "1959–1961: The Cuban Revolution & Castro’s Shift Toward Moscow",
           "question": "Why did Castro turn from Washington toward the Soviet Union?",
@@ -11336,7 +11335,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l9_b2",
           "stage_num": 2,
-          "date": "14 Oct 1962",
+          "date": "Apr 1961–May 1962",
           "title": "The Bay of Pigs Invasion & Soviet Missiles",
           "heading": "Apr 1961–May 1962: The Bay of Pigs Invasion & Soviet Missiles",
           "question": "What triggered Khrushchev to place Soviet missiles in Cuba?",
@@ -11470,7 +11469,7 @@ export default {
         {
           "stage_num": 1,
           "title": "The Cuban Revolution & Castro’s Shift Toward Moscow",
-          "date": "Apr 1961",
+          "date": "1959–Jan 1961",
           "question": "Why did Castro turn from Washington toward the Soviet Union?",
           "questionHeading": "Why did Castro turn from Washington toward the Soviet Union?",
           "para_ref": "[1.1–1.2]",
@@ -11481,7 +11480,7 @@ export default {
         {
           "stage_num": 2,
           "title": "The Bay of Pigs Invasion & Soviet Missiles",
-          "date": "14 Oct 1962",
+          "date": "Apr 1961–May 1962",
           "question": "What triggered Khrushchev to place Soviet missiles in Cuba?",
           "questionHeading": "What triggered Khrushchev to place Soviet missiles in Cuba?",
           "para_ref": "[2.1–2.2]",
@@ -11529,7 +11528,7 @@ export default {
         "stages": [
           {
             "stage": 1,
-            "date": "Apr 1961",
+            "date": "1959–Jan 1961",
             "title": "The Cuban Revolution & Castro’s Shift Toward Moscow",
             "question": "Why did Castro turn from Washington toward the Soviet Union?",
             "actor": "Superpowers",
@@ -11541,7 +11540,7 @@ export default {
           },
           {
             "stage": 2,
-            "date": "14 Oct 1962",
+            "date": "Apr 1961–May 1962",
             "title": "The Bay of Pigs Invasion & Soviet Missiles",
             "question": "What triggered Khrushchev to place Soviet missiles in Cuba?",
             "actor": "Superpowers",
@@ -12267,7 +12266,7 @@ export default {
             "question": "‘The secret US missile deal was the main reason the Cuban Missile Crisis ended peacefully in 1962.’ How far do you agree? Explain your answer. [16 marks]",
             "stimulus": [
               "Kennedy’s naval quarantine",
-              "The Hotline and Test Ban Treaty"
+              "Khrushchev’s two letters & the US non-invasion pledge"
             ],
             "model": "<p>During thirteen terrifying days in October 1962, the USA and USSR stood closer to nuclear war than ever before or since. Judging the main reason peace held requires separating urgent crisis management from the final diplomatic trade. Assessed carefully, Kennedy’s secret Turkey missile pledge closed the deal peacefully, yet his restrained naval quarantine—and both leaders’ terror of nuclear ruin—made agreement possible.</p><p>First, the secret Turkey missile bargain gave Khrushchev an essential face-saving exit. On 27 October, Attorney General Robert Kennedy secretly told Soviet Ambassador Dobrynin that America would quietly remove its ageing Jupiter nuclear missiles from Turkey within months, provided Moscow stayed silent about the link. Paired with America’s public promise never to invade Cuba, Khrushchev could claim protection for Castro while removing weapons threatening Moscow—preventing angry Soviet generals from overturning his retreat.</p><p>Second, Kennedy’s naval quarantine created essential breathing space without instant war. Brushing aside military chiefs pressing immediate air strikes against Cuban missile pads, Kennedy chose a firm yet reversible blockade that stopped Soviet cargo vessels calmly. That restraint gave both capitals precious hours to study conflicting telegrams, answer Khrushchev’s calmer first letter, and keep channels open even after a US U-2 plane was shot down over Cuba.</p><p>Third, mutual dread of annihilation turned short-term survival into constructive thaw. Both leaders understood that one rogue submarine captain or panicked pilot could trigger global ruin. That chilling realisation swiftly inspired the direct Moscow–Washington Hotline in June 1963 and the Limited Test Ban Treaty in August 1963—banning atmospheric nuclear testing and proving superpower diplomacy could step back from disaster.</p><p>Overall, I agree largely that the secret Turkey missile deal was the decisive final factor ending the crisis peacefully on 28 October 1962. Yet viewed alongside the whole thirteen days, Kennedy’s calm quarantine and both leaders’ sober refusal to launch nuclear war provided the vital bridge that enabled that secret bargain to save the world from nuclear ruin. Without both compromise and restraint, October 1962 could easily have ended in catastrophe.</p>",
             "model_tiers": {
@@ -14027,9 +14026,9 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l11_b1",
           "stage_num": 1,
-          "date": "1968–1971",
-          "title": "Hotline, Test Ban Treaty & Early Thaw",
-          "heading": "1963: The Moscow–Washington Hotline & Test Ban Treaty",
+          "date": "1963",
+          "title": "Hotline & Partial Test Ban Treaty (1963)",
+          "heading": "Hotline & Partial Test Ban Treaty (1963)",
           "question": "How did the Hotline and Test Ban Treaty lower nuclear risk in 1963?",
           "para_ref": "[1.1–1.2]",
           "text": "<p>[1.1] Deeply shaken after staring into nuclear extinction during October 1962’s Cuban Missile Crisis, Kennedy and Khrushchev sought practical safety rails to stop accidental war. In June 1963, engineers activated a direct Moscow–Washington <strong>Hotline</strong> teletype link enabling instant crisis communication without slow embassy codes or confused delays.</p><p>[1.2] Two months later, the USA, USSR, and Britain signed the <strong>Limited Test Ban Treaty</strong> in August 1963. It banned atmospheric, underwater, and space tests to cut toxic fallout. Underground testing still continued freely, yet both rivals proved sworn enemies could sign binding arms rules.</p>",
@@ -14039,20 +14038,20 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent misunderstandings instantly.",
-          "desc": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent misunderstandings instantly.",
+          "desc": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline and signed the August 1963 Partial Test Ban Treaty.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "f92450edfc",
           "content": "<p>[1.1] Deeply shaken after staring into nuclear extinction during October 1962’s Cuban Missile Crisis, Kennedy and Khrushchev sought practical safety rails to stop accidental war. In June 1963, engineers activated a direct Moscow–Washington <strong>Hotline</strong> teletype link enabling instant crisis communication without slow embassy codes or confused delays.</p><p>[1.2] Two months later, the USA, USSR, and Britain signed the <strong>Limited Test Ban Treaty</strong> in August 1963. It banned atmospheric, underwater, and space tests to cut toxic fallout. Underground testing still continued freely, yet both rivals proved sworn enemies could sign binding arms rules.</p>",
-          "theme_heading": "Hotline, Test Ban Treaty & Early Thaw",
-          "act_title": "Hotline, Test Ban Treaty & Early Thaw"
+          "theme_heading": "Hotline & Partial Test Ban Treaty (1963)",
+          "act_title": "Hotline & Partial Test Ban Treaty (1963)"
         },
         {
           "id": "igcse_edexcel_cold_war_l11_b2",
           "stage_num": 2,
-          "date": "1968–1972",
-          "title": "Nuclear Non-Proliferation Treaty (1968)",
-          "heading": "1967–1968: Outer Space & Nuclear Non-Proliferation Treaties",
-          "question": "Why did superpowers sign the 1968 Nuclear Non-Proliferation Treaty?",
+          "date": "1967–1968",
+          "title": "Outer Space & Nuclear Non-Proliferation Treaties",
+          "heading": "Outer Space & Nuclear Non-Proliferation Treaties",
+          "question": "Why did superpowers sign the 1967 Outer Space and 1968 nuclear treaties?",
           "para_ref": "[2.1–2.2]",
           "text": "<p>[2.1] Building cautiously on 1963’s thaw, diplomats forged two further global safeguards. The January 1967 <strong>Outer Space Treaty</strong> barred nations from placing nuclear weapons in Earth orbit or claiming the Moon for military bases—keeping Cold War rivalry out of weapons-free space.</p><p>[2.2] In July 1968, superpowers signed the landmark <strong>Nuclear Non-Proliferation Treaty</strong>. Existing atomic powers pledged never to share weapons with non-nuclear nations, while signatories promised peaceful nuclear energy only. Even while fighting raged in Vietnam and Czechoslovakia, practical treaties kept Cold War diplomacy alive behind bitter headlines.</p>",
           "image": "/images/aqa_cold_war/l12_b2_andrei_sakharov.jpg",
@@ -14061,20 +14060,20 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Fearing dozens of nations might build atomic bombs, superpowers signed the Non-Proliferation Treaty in July 1968.",
-          "desc": "Fearing dozens of nations might build atomic bombs, superpowers signed the Non-Proliferation Treaty in July 1968.",
+          "desc": "Building on the 1963 thaw, diplomats banned nuclear weapons in space (1967) and curbed nuclear spread through the 1968 Non-Proliferation Treaty.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "3151da7611",
           "content": "<p>[2.1] Building cautiously on 1963’s thaw, diplomats forged two further global safeguards. The January 1967 <strong>Outer Space Treaty</strong> barred nations from placing nuclear weapons in Earth orbit or claiming the Moon for military bases—keeping Cold War rivalry out of weapons-free space.</p><p>[2.2] In July 1968, superpowers signed the landmark <strong>Nuclear Non-Proliferation Treaty</strong>. Existing atomic powers pledged never to share weapons with non-nuclear nations, while signatories promised peaceful nuclear energy only. Even while fighting raged in Vietnam and Czechoslovakia, practical treaties kept Cold War diplomacy alive behind bitter headlines.</p>",
-          "theme_heading": "Nuclear Non-Proliferation Treaty (1968)",
-          "act_title": "Nuclear Non-Proliferation Treaty (1968)"
+          "theme_heading": "Outer Space & Nuclear Non-Proliferation Treaties",
+          "act_title": "Outer Space & Nuclear Non-Proliferation Treaties"
         },
         {
           "id": "igcse_edexcel_cold_war_l11_b3",
           "stage_num": 3,
-          "date": "1969–Feb 1972",
-          "title": "Reasons for Détente: Economic Strain, Vietnam & China",
-          "heading": "1968–1969: Apollo 8, Strategic Parity & Shared Fear",
-          "question": "What were the main reasons for Détente by 1972?",
+          "date": "1968–1969",
+          "title": "Nuclear Parity, ABM Shields & Apollo 8",
+          "heading": "Nuclear Parity, ABM Shields & Apollo 8",
+          "question": "How did nuclear parity and Apollo 8 push both superpowers toward talks?",
           "para_ref": "[3.1–3.2]",
           "text": "<p>[3.1] By the late 1960s, changing military arithmetic pushed both superpowers steadily toward talks. Decades of costly missile spending had delivered rough <strong>nuclear parity</strong>, meaning neither America nor the USSR could wipe out the other safely. Proposed anti-ballistic missile shields threatened a ruinous fresh spending spiral costing hundreds of billions.</p><p>[3.2] Culture shifted quietly too. In December 1968, Apollo 8 photographed Earth rising like a fragile blue marble above the Moon. That image reminded citizens nuclear war risked humanity’s shared home, boosting demand for arms caps.</p>",
           "image": "/images/aqa_cold_war/l12_b3_nixon_china_1972.jpg",
@@ -14083,7 +14082,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "By 1969, practical pressures pushed both superpowers toward Détente —a deliberate easing of Cold War tension.",
-          "desc": "By 1969, practical pressures pushed both superpowers toward Détente —a deliberate easing of Cold War tension.",
+          "desc": "Rough nuclear parity, costly ABM missile defences, and Apollo 8 encouraged Washington and Moscow to negotiate strategic limits.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "062f3613b3",
           "content": "<p>[3.1] By the late 1960s, changing military arithmetic pushed both superpowers steadily toward talks. Decades of costly missile spending had delivered rough <strong>nuclear parity</strong>, meaning neither America nor the USSR could wipe out the other safely. Proposed anti-ballistic missile shields threatened a ruinous fresh spending spiral costing hundreds of billions.</p><p>[3.2] Culture shifted quietly too. In December 1968, Apollo 8 photographed Earth rising like a fragile blue marble above the Moon. That image reminded citizens nuclear war risked humanity’s shared home, boosting demand for arms caps.</p>",
@@ -14101,16 +14100,16 @@ export default {
               "caption": "Apollo 11 Stainless Steel Lunar Plaque (July 1969): An engraved promise of human peace launched atop rockets born from nuclear missile rivalry."
             }
           ],
-          "theme_heading": "Reasons for Détente: Economic Strain, Vietnam & China",
-          "act_title": "Reasons for Détente: Economic Strain, Vietnam & China"
+          "theme_heading": "Nuclear Parity, ABM Shields & Apollo 8",
+          "act_title": "Nuclear Parity, ABM Shields & Apollo 8"
         },
         {
           "id": "igcse_edexcel_cold_war_l11_b4",
           "stage_num": 4,
-          "date": "1969–1972",
-          "title": "Ostpolitik & the Logic of Superpower Parity",
-          "heading": "1969–1971: Superpower Economic Strain & Vietnam Pressure",
-          "question": "How did Ostpolitik and nuclear parity unlock Détente by 1972?",
+          "date": "1969–1971",
+          "title": "Vietnam War Costs & Soviet Economic Strain",
+          "heading": "Vietnam War Costs & Soviet Economic Strain",
+          "question": "Why did Vietnam War costs and Soviet shortages push leaders toward Détente?",
           "para_ref": "[4.1–4.2]",
           "text": "<p>[4.1] Hard domestic pressures pushed leaders harder than idealism. The United States was bleeding money, unity, and global trust inside the <strong>Vietnam War</strong>, paying $150 billion while losing 58,000 lives and facing surging anti-war marches and inflation. President Richard Nixon and adviser Henry Kissinger hoped Soviet influence over Hanoi might speed American withdrawal.</p><p>[4.2] Simultaneously, Leonid Brezhnev confronted severe <strong>Soviet economic trouble</strong>. Crushing defence bills starved farms and shops, leaving empty shelves and poor harvests. Moscow had to buy American wheat and Western industrial technology, making easing tensions urgent.</p>",
           "image": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
@@ -14119,7 +14118,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Before Washington and Moscow shook hands in 1972, German tensions had to ease to unlock Détente.",
-          "desc": "Before Washington and Moscow shook hands in 1972, German tensions had to ease to unlock Détente.",
+          "desc": "Heavy Vietnam War spending, US social unrest, and Soviet consumer shortages gave both leaders urgent domestic reasons to reduce tensions.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "5ddb100aa4",
           "concept_widget": {
@@ -14152,16 +14151,16 @@ export default {
             "prose_hash": "1aaedb39b6ea"
           },
           "content": "<p>[4.1] Hard domestic pressures pushed leaders harder than idealism. The United States was bleeding money, unity, and global trust inside the <strong>Vietnam War</strong>, paying $150 billion while losing 58,000 lives and facing surging anti-war marches and inflation. President Richard Nixon and adviser Henry Kissinger hoped Soviet influence over Hanoi might speed American withdrawal.</p><p>[4.2] Simultaneously, Leonid Brezhnev confronted severe <strong>Soviet economic trouble</strong>. Crushing defence bills starved farms and shops, leaving empty shelves and poor harvests. Moscow had to buy American wheat and Western industrial technology, making easing tensions urgent.</p>",
-          "theme_heading": "Ostpolitik & the Logic of Superpower Parity",
-          "act_title": "Ostpolitik & the Logic of Superpower Parity"
+          "theme_heading": "Vietnam War Costs & Soviet Economic Strain",
+          "act_title": "Vietnam War Costs & Soviet Economic Strain"
         },
         {
           "id": "igcse_edexcel_cold_war_l11_b5",
           "stage_num": 5,
-          "date": "26 May 1972",
-          "title": "SALT I & the May 1972 Moscow Summit",
-          "heading": "1969–1971: The Sino-Soviet Split Opens the Road to Détente",
-          "question": "What did SALT I achieve in May 1972—and what were its limits?",
+          "date": "1969–1971",
+          "title": "Sino-Soviet Split & Triangular Diplomacy",
+          "heading": "Sino-Soviet Split & Triangular Diplomacy",
+          "question": "How did the 1969 Sino-Soviet split open Nixon’s triangular diplomacy?",
           "para_ref": "[5.1–5.2]",
           "text": "<p>[5.1] One decisive geopolitical crack unlocked dramatic diplomacy after 1969: the bitter <strong>Sino-Soviet split</strong>. Once communist allies, the USSR and Mao’s China clashed violently along their Asian river border, leaving Moscow terrified of facing hostile American and Chinese armies simultaneously on two giant fronts.</p><p>[5.2] Seeing opportunity, Nixon and Kissinger quietly opened secret talks through Pakistan to build triangular diplomacy playing Beijing against Moscow. By late 1971, Cold War confrontation was shifting decisively from 1950s brinkmanship into the calculated era of <strong>Détente</strong>—driven by survival, trade, and pragmatic balance of power.</p>",
           "image": "/images/aqa_cold_war/l12_b5_salt1_signing_moscow_1972.jpg",
@@ -14170,19 +14169,19 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "In May 1972, Richard Nixon became the first serving American president ever to visit Moscow.",
-          "desc": "In May 1972, Richard Nixon became the first serving American president ever to visit Moscow.",
+          "desc": "Armed clashes along the Ussuri River split Moscow and Beijing, giving Richard Nixon leverage to play both communist rivals through triangular diplomacy.",
           "connective": "This turning point reshaped superpower rivalry.",
           "prose_hash": "3d858ee3a8",
           "content": "<p>[5.1] One decisive geopolitical crack unlocked dramatic diplomacy after 1969: the bitter <strong>Sino-Soviet split</strong>. Once communist allies, the USSR and Mao’s China clashed violently along their Asian river border, leaving Moscow terrified of facing hostile American and Chinese armies simultaneously on two giant fronts.</p><p>[5.2] Seeing opportunity, Nixon and Kissinger quietly opened secret talks through Pakistan to build triangular diplomacy playing Beijing against Moscow. By late 1971, Cold War confrontation was shifting decisively from 1950s brinkmanship into the calculated era of <strong>Détente</strong>—driven by survival, trade, and pragmatic balance of power.</p>",
-          "theme_heading": "SALT I & the May 1972 Moscow Summit",
-          "act_title": "SALT I & the May 1972 Moscow Summit"
+          "theme_heading": "Sino-Soviet Split & Triangular Diplomacy",
+          "act_title": "Sino-Soviet Split & Triangular Diplomacy"
         }
       ],
       "workbook_stages": [
         {
           "stage_num": 1,
-          "title": "Hotline & Limited Test Ban Treaty",
-          "date": "1968–1971",
+          "title": "Hotline & Partial Test Ban Treaty (1963)",
+          "date": "1963",
           "question": "How did the Hotline and Test Ban Treaty lower nuclear risk in 1963?",
           "questionHeading": "How did the Hotline and Test Ban Treaty lower nuclear risk in 1963?",
           "para_ref": "[1.1–1.2]",
@@ -14192,46 +14191,46 @@ export default {
         },
         {
           "stage_num": 2,
-          "title": "Outer Space & Non-Proliferation Treaties",
-          "date": "1968–1972",
-          "question": "Why did superpowers sign the 1968 Nuclear Non-Proliferation Treaty?",
-          "questionHeading": "Why did superpowers sign the 1968 Nuclear Non-Proliferation Treaty?",
+          "title": "Outer Space & Nuclear Non-Proliferation Treaties",
+          "date": "1967–1968",
+          "question": "Why did superpowers sign the 1967 Outer Space and 1968 nuclear treaties?",
+          "questionHeading": "Why did superpowers sign the 1967 Outer Space and 1968 nuclear treaties?",
           "para_ref": "[2.1–2.2]",
           "step": 2,
-          "heading": "Why did superpowers sign the 1968 Nuclear Non-Proliferation Treaty?",
+          "heading": "Why did superpowers sign the 1967 Outer Space and 1968 nuclear treaties?",
           "prose_hash": "dc95a0ca59"
         },
         {
           "stage_num": 3,
-          "title": "Nuclear Parity & Apollo 8’s Earthrise",
-          "date": "Late 1960s",
-          "question": "How did nuclear parity and Apollo 8 boost demand for arms caps?",
-          "questionHeading": "How did nuclear parity and Apollo 8 boost demand for arms caps?",
+          "title": "Nuclear Parity, ABM Shields & Apollo 8",
+          "date": "1968–1969",
+          "question": "How did nuclear parity and Apollo 8 push both superpowers toward talks?",
+          "questionHeading": "How did nuclear parity and Apollo 8 push both superpowers toward talks?",
           "para_ref": "[3.1–3.2]",
           "step": 3,
-          "heading": "How did nuclear parity and Apollo 8 boost demand for arms caps?",
+          "heading": "How did nuclear parity and Apollo 8 push both superpowers toward talks?",
           "prose_hash": "33dfb16278"
         },
         {
           "stage_num": 4,
-          "title": "Vietnam Strain & Soviet Economic Trouble",
+          "title": "Vietnam War Costs & Soviet Economic Strain",
           "date": "1969–1971",
-          "question": "Why did Vietnam costs and Soviet farm shortages push leaders toward talks?",
-          "questionHeading": "Why did Vietnam costs and Soviet farm shortages push leaders toward talks?",
+          "question": "Why did Vietnam War costs and Soviet shortages push leaders toward Détente?",
+          "questionHeading": "Why did Vietnam War costs and Soviet shortages push leaders toward Détente?",
           "para_ref": "[4.1–4.2]",
           "step": 4,
-          "heading": "Why did Vietnam costs and Soviet farm shortages push leaders toward talks?",
+          "heading": "Why did Vietnam War costs and Soviet shortages push leaders toward Détente?",
           "prose_hash": "1aaedb39b6"
         },
         {
           "stage_num": 5,
           "title": "Sino-Soviet Split & Triangular Diplomacy",
           "date": "1969–1971",
-          "question": "How did the Sino-Soviet split unlock triangular diplomacy by 1971?",
-          "questionHeading": "How did the Sino-Soviet split unlock triangular diplomacy by 1971?",
+          "question": "How did the 1969 Sino-Soviet split open Nixon’s triangular diplomacy?",
+          "questionHeading": "How did the 1969 Sino-Soviet split open Nixon’s triangular diplomacy?",
           "para_ref": "[5.1–5.2]",
           "step": 5,
-          "heading": "How did the Sino-Soviet split unlock triangular diplomacy by 1971?",
+          "heading": "How did the 1969 Sino-Soviet split open Nixon’s triangular diplomacy?",
           "prose_hash": "9782648b3a"
         }
       ],
@@ -14241,36 +14240,36 @@ export default {
         "stages": [
           {
             "stage": 1,
-            "date": "1968–1971",
-            "title": "Hotline, Test Ban Treaty & Early Thaw",
+            "date": "1963",
+            "title": "Hotline & Partial Test Ban Treaty (1963)",
             "question": "How did the Hotline and Test Ban Treaty lower nuclear risk in 1963?",
             "actor": "Superpowers",
             "trigger": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent misunderstandings instantly.",
-            "desc": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent misunderstandings instantly.",
+            "desc": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline and signed the August 1963 Partial Test Ban Treaty.",
             "connective": "Tensions soon deepened further.",
             "step": 1,
             "prose_hash": "7ccea65880"
           },
           {
             "stage": 2,
-            "date": "1968–1972",
-            "title": "Nuclear Non-Proliferation Treaty (1968)",
-            "question": "Why did superpowers sign the 1968 Nuclear Non-Proliferation Treaty?",
+            "date": "1967–1968",
+            "title": "Outer Space & Nuclear Non-Proliferation Treaties",
+            "question": "Why did superpowers sign the 1967 Outer Space and 1968 nuclear treaties?",
             "actor": "Superpowers",
             "trigger": "Fearing dozens of nations might build atomic bombs, superpowers signed the Non-Proliferation Treaty in July 1968.",
-            "desc": "Fearing dozens of nations might build atomic bombs, superpowers signed the Non-Proliferation Treaty in July 1968.",
+            "desc": "Building on the 1963 thaw, diplomats banned nuclear weapons in space (1967) and curbed nuclear spread through the 1968 Non-Proliferation Treaty.",
             "connective": "Tensions soon deepened further.",
             "step": 2,
             "prose_hash": "dc95a0ca59"
           },
           {
             "stage": 3,
-            "date": "Late 1960s",
-            "title": "Nuclear Parity & Apollo 8’s Earthrise",
-            "question": "How did nuclear parity and Apollo 8 boost demand for arms caps?",
+            "date": "1968–1969",
+            "title": "Nuclear Parity, ABM Shields & Apollo 8",
+            "question": "How did nuclear parity and Apollo 8 push both superpowers toward talks?",
             "actor": "Superpowers & Public",
             "trigger": "Proposed anti-ballistic missile shields threatened ruinous costs while Apollo 8 showed Earth as a fragile blue marble.",
-            "desc": "Rough nuclear parity prevented safe first strikes, and December 1968’s Apollo 8 photograph strengthened global public demand for negotiated arms limits.",
+            "desc": "Rough nuclear parity, costly ABM missile defences, and Apollo 8 encouraged Washington and Moscow to negotiate strategic limits.",
             "connective": "Tensions soon deepened further.",
             "step": 3,
             "prose_hash": "33dfb16278"
@@ -14278,11 +14277,11 @@ export default {
           {
             "stage": 4,
             "date": "1969–1971",
-            "title": "Vietnam Strain & Soviet Economic Trouble",
-            "question": "Why did Vietnam costs and Soviet farm shortages push leaders toward talks?",
+            "title": "Vietnam War Costs & Soviet Economic Strain",
+            "question": "Why did Vietnam War costs and Soviet shortages push leaders toward Détente?",
             "actor": "Nixon & Brezhnev",
             "trigger": "Vietnam cost $150 billion and 58,000 lives, while Soviet defence bills left empty shelves needing American wheat.",
-            "desc": "President Nixon and Henry Kissinger sought Soviet help ending Vietnam, while Leonid Brezhnev needed American wheat and Western industrial technology to ease shortages.",
+            "desc": "Heavy Vietnam War spending, US social unrest, and Soviet consumer shortages gave both leaders urgent domestic reasons to reduce tensions.",
             "connective": "Tensions soon deepened further.",
             "step": 4,
             "prose_hash": "1aaedb39b6"
@@ -14291,10 +14290,10 @@ export default {
             "stage": 5,
             "date": "1969–1971",
             "title": "Sino-Soviet Split & Triangular Diplomacy",
-            "question": "How did the Sino-Soviet split unlock triangular diplomacy by 1971?",
+            "question": "How did the 1969 Sino-Soviet split open Nixon’s triangular diplomacy?",
             "actor": "Nixon, Kissinger & Mao",
             "trigger": "River border clashes left Moscow fearing two hostile fronts, letting Nixon open secret China talks via Pakistan.",
-            "desc": "Violent Sino-Soviet border clashes let Nixon and Kissinger play Beijing against Moscow, shifting Cold War confrontation into the pragmatic era of Détente.",
+            "desc": "Armed clashes along the Ussuri River split Moscow and Beijing, giving Richard Nixon leverage to play both communist rivals through triangular diplomacy.",
             "connective": "This turning point reshaped superpower rivalry.",
             "step": 5,
             "prose_hash": "9782648b3a"
@@ -14400,60 +14399,36 @@ export default {
       ],
       "vocab": [
         {
-          "term": "Détente",
-          "definition": "The deliberate easing of Cold War superpower tension between 1969 and 1972 through treaties and trade.",
-          "syllables": "Détente",
-          "phonetic": "day-TAHNT",
-          "tier": 3
+          "term": "Hotline (1963)",
+          "definition": "Direct Washington–Moscow teletype link installed after Cuba to prevent accidental nuclear war."
         },
         {
-          "term": "Dissidents",
-          "definition": "Courageous Soviet writers, scientists, and citizens who openly challenged censorship and political repression.",
-          "syllables": "Dissidents",
-          "phonetic": "Dissidents",
-          "tier": 3
+          "term": "Partial Test Ban Treaty (1963)",
+          "definition": "Agreement banning nuclear weapon tests in the atmosphere, outer space, and underwater."
         },
         {
-          "term": "Samizdat",
-          "definition": "Banned underground newspapers and books secretly typed and passed hand-to-hand across the Soviet Union.",
-          "syllables": "Samizdat",
-          "phonetic": "Samizdat",
-          "tier": 3
+          "term": "Outer Space Treaty (1967)",
+          "definition": "International treaty banning nuclear weapons from Earth orbit, the Moon, and celestial bodies."
         },
         {
-          "term": "Andrei Sakharov",
-          "definition": "Top Soviet physicist who became a leading human-rights dissident founding Moscow’s Human Rights Committee in 1970.",
-          "syllables": "Andrei Sakharov",
-          "phonetic": "Andrei Sakharov",
-          "tier": 3
+          "term": "Non-Proliferation Treaty (1968)",
+          "definition": "Pact barring nuclear powers from sharing atomic weapons with non-nuclear states."
         },
         {
-          "term": "Nuclear parity",
-          "definition": "Rough equality in nuclear weapons reached by the USA and USSR by 1969–70, making further races futile.",
-          "syllables": "Nuclear parity",
-          "phonetic": "Nuclear parity",
-          "tier": 3
+          "term": "Nuclear Parity",
+          "definition": "Rough equality in nuclear arsenals between the USA and USSR by the late 1960s."
         },
         {
-          "term": "Ostpolitik",
-          "definition": "West German Chancellor Willy Brandt’s policy improving relations and confirming 1945 borders with Eastern Europe.",
-          "syllables": "Ostpolitik",
-          "phonetic": "Ostpolitik",
-          "tier": 3
+          "term": "ABM Systems",
+          "definition": "Anti-ballistic missile defences designed to intercept incoming nuclear warheads."
         },
         {
-          "term": "SALT I",
-          "definition": "The May 1972 Strategic Arms Limitation Talks agreement signed by Nixon and Brezhnev capping ICBMs and submarine missiles.",
-          "syllables": "SALT I",
-          "phonetic": "SALT I",
-          "tier": 3
+          "term": "Sino-Soviet Split",
+          "definition": "Ideological and border rift between the USSR and Communist China culminating in 1969 clashes."
         },
         {
-          "term": "ABM Treaty",
-          "definition": "The May 1972 SALT I treaty limiting defensive anti-ballistic missile sites to two per superpower so neither sought first-strike safety.",
-          "syllables": "ABM Treaty",
-          "phonetic": "ABM Treaty",
-          "tier": 3
+          "term": "Triangular Diplomacy",
+          "definition": "Nixon and Kissinger’s strategy of improving ties with China to pressure Moscow into deals."
         }
       ],
       "vocab_cloze_text": "Although brave Soviet [Dissidents] such as physicist [Andrei Sakharov] circulated underground [Samizdat] writings exposing human rights abuses, superpowers moved toward [Détente] by 1972. Aided by [Nuclear parity] and Willy Brandt’s [Ostpolitik], Richard Nixon and Leonid Brezhnev met in Moscow to sign [SALT I], freezing offensive missile numbers alongside the defensive [ABM Treaty].",
@@ -15382,20 +15357,20 @@ export default {
       "prologue": "After years of costly arms races and bitter crises, both Cold War rivals entered a new decade needing calm. Yet as leaders finally met to limit deadly weapons, deep mistrust tested how far peace could really go.",
       "learning_objective": "Evaluate the significance of Nixon’s February 1972 Beijing visit and the May 1972 SALT 1 agreements.",
       "learning_objectives": [
-        "Superpower Pressures Behind Détente: Why did both superpowers feel pressure toward Détente by 1970?",
-        "The Moscow Summit & SALT 1 Agreements: What did Nixon and Brezhnev sign in Moscow in May 1972?",
-        "Ostpolitik & European Relaxation (1969–72): How did Ostpolitik ease tensions between West and East Germany?",
-        "Nixon’s Visit to China (February 1972): Why did Nixon’s 1972 visit to China worry Soviet leader Brezhnev?",
+        "Willy Brandt’s Ostpolitik & European Relaxation: How did Willy Brandt’s Ostpolitik ease German tensions from 1969 to 1972?",
+        "Nixon’s Visit to China & Shanghai Communiqué: What did Nixon and Brezhnev sign in Moscow in May 1972?",
+        "The Moscow Summit, SALT 1 & ABM Treaty: How did Ostpolitik ease tensions between West and East Germany?",
+        "Basic Principles Agreement & Cooperation: Why did Nixon’s 1972 visit to China worry Soviet leader Brezhnev?",
         "Limits & Significance of Détente by 1972: What limits remained despite the 1972 SALT 1 agreements?"
       ],
       "narrative_blocks": [
         {
           "id": "igcse_edexcel_cold_war_l12_b1",
           "stage_num": 1,
-          "date": "1969–1971",
-          "title": "Superpower Pressures Behind Détente",
-          "heading": "1969–1972: Ostpolitik & Easing Tension in Divided Europe",
-          "question": "Why did both superpowers feel pressure toward Détente by 1970?",
+          "date": "1969–1972",
+          "title": "Willy Brandt’s Ostpolitik & European Relaxation",
+          "heading": "Willy Brandt’s Ostpolitik & European Relaxation",
+          "question": "How did Willy Brandt’s Ostpolitik ease German tensions from 1969 to 1972?",
           "para_ref": "[1.1–1.2]",
           "text": "<p>[1.1] Before Washington and Moscow shook hands in 1972, European borders had to cool down. From 1969, West German Chancellor <strong>Willy Brandt</strong> championed <strong>Ostpolitik</strong>, pursuing warmer trade and diplomatic ties with communist Eastern Europe instead of stubborn Cold War isolation.</p><p>[1.2] Brandt signed landmark 1970 treaties with Moscow and Warsaw accepting post-1945 frontiers, reducing sudden war fears across Germany. In September 1971, the <strong>Four-Power Berlin Agreement</strong> secured guaranteed Western access into West Berlin. Then December 1972’s <strong>Basic Treaty</strong> saw West and East Germany officially recognise one another.</p>",
           "image": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
@@ -15404,7 +15379,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA .",
-          "desc": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA",
+          "desc": "West German Chancellor Willy Brandt’s Ostpolitik recognised eastern borders and signed the 1972 Basic Treaty with East Germany.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "1233cefb63",
           "concept_widget": {
@@ -15439,16 +15414,16 @@ export default {
             "prose_hash": "38593653386d"
           },
           "content": "<p>[1.1] Before Washington and Moscow shook hands in 1972, European borders had to cool down. From 1969, West German Chancellor <strong>Willy Brandt</strong> championed <strong>Ostpolitik</strong>, pursuing warmer trade and diplomatic ties with communist Eastern Europe instead of stubborn Cold War isolation.</p><p>[1.2] Brandt signed landmark 1970 treaties with Moscow and Warsaw accepting post-1945 frontiers, reducing sudden war fears across Germany. In September 1971, the <strong>Four-Power Berlin Agreement</strong> secured guaranteed Western access into West Berlin. Then December 1972’s <strong>Basic Treaty</strong> saw West and East Germany officially recognise one another.</p>",
-          "theme_heading": "Superpower Pressures Behind Détente",
-          "act_title": "Superpower Pressures Behind Détente"
+          "theme_heading": "Willy Brandt’s Ostpolitik & European Relaxation",
+          "act_title": "Willy Brandt’s Ostpolitik & European Relaxation"
         },
         {
           "id": "igcse_edexcel_cold_war_l12_b2",
           "stage_num": 2,
-          "date": "May 1972",
-          "title": "The Moscow Summit & SALT 1 Agreements",
-          "heading": "Feb 1972: Nixon’s Historic Visit to China",
-          "question": "What did Nixon and Brezhnev sign in Moscow in May 1972?",
+          "date": "Feb 1972",
+          "title": "Nixon’s Visit to China & Shanghai Communiqué",
+          "heading": "Nixon’s Visit to China & Shanghai Communiqué",
+          "question": "Why did Nixon’s 1972 visit to China push Brezhnev to negotiate?",
           "para_ref": "[2.1–2.2]",
           "text": "<p>[2.1] On 21 February 1972, President Richard Nixon stunned the entire world by landing in Beijing—ending twenty-two years of frozen hostility with communist China. Touring the Great Wall and meeting Chairman <strong>Mao Zedong</strong>, Nixon turned triangular diplomacy into dramatic live television watched globally.</p><p>[2.2] Both nations issued the <strong>Shanghai Communiqué</strong> pledging peaceful ties and expanding trade while agreeing not to dominate Asia. Fearful that Washington and Beijing might align directly against Russia’s long eastern border, Soviet leader Leonid Brezhnev immediately rushed to welcome Nixon warmly to Moscow just three months later.</p>",
           "image": "/images/gcse_cold_war/nixon_brezhnev_salt1_1972.jpg",
@@ -15457,20 +15432,20 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1 , their first nuclear arms cap.",
-          "desc": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1 their first nuclear arms cap.",
+          "desc": "President Nixon’s historic February 1972 visit to Beijing and the Shanghai Communiqué alarmed Moscow and accelerated superpower arms talks.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "96ef19d69c",
           "content": "<p>[2.1] On 21 February 1972, President Richard Nixon stunned the entire world by landing in Beijing—ending twenty-two years of frozen hostility with communist China. Touring the Great Wall and meeting Chairman <strong>Mao Zedong</strong>, Nixon turned triangular diplomacy into dramatic live television watched globally.</p><p>[2.2] Both nations issued the <strong>Shanghai Communiqué</strong> pledging peaceful ties and expanding trade while agreeing not to dominate Asia. Fearful that Washington and Beijing might align directly against Russia’s long eastern border, Soviet leader Leonid Brezhnev immediately rushed to welcome Nixon warmly to Moscow just three months later.</p>",
-          "theme_heading": "The Moscow Summit & SALT 1 Agreements",
-          "act_title": "The Moscow Summit & SALT 1 Agreements"
+          "theme_heading": "Nixon’s Visit to China & Shanghai Communiqué",
+          "act_title": "Nixon’s Visit to China & Shanghai Communiqué"
         },
         {
           "id": "igcse_edexcel_cold_war_l12_b3",
           "stage_num": 3,
-          "date": "1969–1972",
-          "title": "Ostpolitik & European Relaxation (1969–72)",
-          "heading": "May 1972: The Moscow Summit & SALT 1 Agreements",
-          "question": "How did Ostpolitik ease tensions between West and East Germany?",
+          "date": "May 1972",
+          "title": "The Moscow Summit, SALT 1 & ABM Treaty",
+          "heading": "The Moscow Summit, SALT 1 & ABM Treaty",
+          "question": "What nuclear limits did Nixon and Brezhnev sign in Moscow in May 1972?",
           "para_ref": "[3.1–3.2]",
           "text": "<p>[3.1] In May 1972, Nixon became the first serving American president ever to visit Moscow. Inside the gilded Kremlin hall, Nixon and Brezhnev signed the historic <strong>SALT 1</strong> agreements—the first treaties directly limiting superpower strategic nuclear arsenals since the Cold War began.</p><p>[3.2] The five-year <strong>Interim Agreement</strong> froze land-based ICBM and submarine missile launchers at existing levels, locking in rough parity. Alongside it, the <strong>Anti-Ballistic Missile (ABM) Treaty</strong> limited each superpower to two defensive missile sites. Guarding one capital and one missile field eased fears of a defensive shield race.</p>",
           "image": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
@@ -15479,7 +15454,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Alongside superpower talks, West German Chancellor Willy Brandt launched Ostpolitik from 1969 to improve relations with communist neighbours.",
-          "desc": "Alongside superpower talks, West German Chancellor Willy Brandt launched Ostpolitik from 1969 to improve relations with communist neighbours.",
+          "desc": "In May 1972, Nixon and Brezhnev signed SALT 1—freezing ICBM and SLBM launchers for five years—alongside the ABM Treaty.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "12f878a25a",
           "content": "<p>[3.1] In May 1972, Nixon became the first serving American president ever to visit Moscow. Inside the gilded Kremlin hall, Nixon and Brezhnev signed the historic <strong>SALT 1</strong> agreements—the first treaties directly limiting superpower strategic nuclear arsenals since the Cold War began.</p><p>[3.2] The five-year <strong>Interim Agreement</strong> froze land-based ICBM and submarine missile launchers at existing levels, locking in rough parity. Alongside it, the <strong>Anti-Ballistic Missile (ABM) Treaty</strong> limited each superpower to two defensive missile sites. Guarding one capital and one missile field eased fears of a defensive shield race.</p>",
@@ -15497,16 +15472,16 @@ export default {
               "caption": "East German Trabant 601 S “Delux” (1988): A smoky resin-bodied East German saloon families waited fifteen years on lists to own."
             }
           ],
-          "theme_heading": "Ostpolitik & European Relaxation (1969–72)",
-          "act_title": "Ostpolitik & European Relaxation (1969–72)"
+          "theme_heading": "The Moscow Summit, SALT 1 & ABM Treaty",
+          "act_title": "The Moscow Summit, SALT 1 & ABM Treaty"
         },
         {
           "id": "igcse_edexcel_cold_war_l12_b4",
           "stage_num": 4,
-          "date": "Feb 1972",
-          "title": "Nixon’s Visit to China (February 1972)",
-          "heading": "May 1972: Basic Principles & Superpower Cooperation",
-          "question": "Why did Nixon’s 1972 visit to China worry Soviet leader Brezhnev?",
+          "date": "May 1972",
+          "title": "Basic Principles Agreement & Cooperation",
+          "heading": "Basic Principles Agreement & Cooperation",
+          "question": "How did the Basic Principles Agreement, trade, and space deals symbolise Détente?",
           "para_ref": "[4.1–4.2]",
           "text": "<p>[4.1] Alongside nuclear limits, Nixon and Brezhnev signed the symbolic <strong>Basic Principles Agreement</strong> on 29 May 1972. Both powers pledged to negotiate disputes calmly, avoid dangerous military confrontations, and treat one another as equal partners committed to preventing nuclear catastrophe worldwide.</p><p>[4.2] Practical cooperation spread fast behind summit cameras. Washington sold massive grain shipments feeding Russian bakeries while both capitals sketched joint space docking plans for Apollo and Soyuz crews. Compared with 1962’s Cuban Missile Crisis ten years earlier, superpower relations stood calmer than at any point since 1945.</p>",
           "image": "/images/aqa_cold_war/l12_b3_nixon_china_1972.jpg",
@@ -15515,19 +15490,19 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Exploiting the bitter Sino-Soviet split, President Richard Nixon stunned the world with Nixon’s visit to China in February 1972.",
-          "desc": "Exploiting the bitter Sino-Soviet split, President Richard Nixon stunned the world with Nixon’s visit to China in February 1972.",
+          "desc": "Nixon and Brezhnev pledged peaceful coexistence in the Basic Principles Agreement alongside US grain sales and the Apollo–Soyuz space plan.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "ab7a0de7ed",
           "content": "<p>[4.1] Alongside nuclear limits, Nixon and Brezhnev signed the symbolic <strong>Basic Principles Agreement</strong> on 29 May 1972. Both powers pledged to negotiate disputes calmly, avoid dangerous military confrontations, and treat one another as equal partners committed to preventing nuclear catastrophe worldwide.</p><p>[4.2] Practical cooperation spread fast behind summit cameras. Washington sold massive grain shipments feeding Russian bakeries while both capitals sketched joint space docking plans for Apollo and Soyuz crews. Compared with 1962’s Cuban Missile Crisis ten years earlier, superpower relations stood calmer than at any point since 1945.</p>",
-          "theme_heading": "Nixon’s Visit to China (February 1972)",
-          "act_title": "Nixon’s Visit to China (February 1972)"
+          "theme_heading": "Basic Principles Agreement & Cooperation",
+          "act_title": "Basic Principles Agreement & Cooperation"
         },
         {
           "id": "igcse_edexcel_cold_war_l12_b5",
           "stage_num": 5,
           "date": "May–Dec 1972",
           "title": "Limits & Significance of Détente by 1972",
-          "heading": "1972: Real Limits of Détente by the End of 1972",
+          "heading": "Limits & Significance of Détente by 1972",
           "question": "What limits remained despite the 1972 SALT 1 agreements?",
           "para_ref": "[5.1–5.2]",
           "text": "<p>[5.1] Yet serious cracks lurked beneath May 1972’s smiling photographs. Above all, <strong>SALT 1</strong> froze missile launcher tubes rather than total nuclear warheads. Single rockets carrying multiple warheads—known as <strong>MIRVs</strong>—stayed completely unrestricted, along with long-range bombers and cruise missiles, letting destructive stockpiles keep rising rapidly through the 1970s.</p><p>[5.2] Neither superpower abandoned ideology or proxy conflicts; American bombing in Vietnam continued right through 1972, while Soviet police still silenced dissidents like Aleksandr Solzhenitsyn. Détente successfully lowered immediate nuclear danger by late 1972, yet left deep Cold War rivalry simmering underneath.</p>",
@@ -15548,51 +15523,51 @@ export default {
       "workbook_stages": [
         {
           "stage_num": 1,
-          "title": "Willy Brandt’s Ostpolitik & Berlin Access",
+          "title": "Willy Brandt’s Ostpolitik & European Relaxation",
           "date": "1969–1972",
-          "question": "Why did both superpowers feel pressure toward Détente by 1970?",
-          "questionHeading": "Why did both superpowers feel pressure toward Détente by 1970?",
+          "question": "How did Willy Brandt’s Ostpolitik ease German tensions from 1969 to 1972?",
+          "questionHeading": "How did Willy Brandt’s Ostpolitik ease German tensions from 1969 to 1972?",
           "para_ref": "[1.1–1.2]",
           "step": 1,
-          "heading": "Why did both superpowers feel pressure toward Détente by 1970?",
+          "heading": "How did Willy Brandt’s Ostpolitik ease German tensions from 1969 to 1972?",
           "prose_hash": "3859365338"
         },
         {
           "stage_num": 2,
-          "title": "Nixon’s February 1972 Visit to China",
+          "title": "Nixon’s Visit to China & Shanghai Communiqué",
           "date": "Feb 1972",
-          "question": "Why did Nixon’s February 1972 China visit push Brezhnev toward talks?",
-          "questionHeading": "Why did Nixon’s February 1972 China visit push Brezhnev toward talks?",
+          "question": "Why did Nixon’s 1972 visit to China push Brezhnev to negotiate?",
+          "questionHeading": "Why did Nixon’s 1972 visit to China push Brezhnev to negotiate?",
           "para_ref": "[2.1–2.2]",
           "step": 2,
-          "heading": "Why did Nixon’s February 1972 China visit push Brezhnev toward talks?",
+          "heading": "Why did Nixon’s 1972 visit to China push Brezhnev to negotiate?",
           "prose_hash": "ac03a6b919"
         },
         {
           "stage_num": 3,
-          "title": "SALT 1 & the 1972 ABM Treaty",
+          "title": "The Moscow Summit, SALT 1 & ABM Treaty",
           "date": "May 1972",
-          "question": "What did the May 1972 SALT 1 and ABM treaties restrict?",
-          "questionHeading": "What did the May 1972 SALT 1 and ABM treaties restrict?",
+          "question": "What nuclear limits did Nixon and Brezhnev sign in Moscow in May 1972?",
+          "questionHeading": "What nuclear limits did Nixon and Brezhnev sign in Moscow in May 1972?",
           "para_ref": "[3.1–3.2]",
           "step": 3,
-          "heading": "What did the May 1972 SALT 1 and ABM treaties restrict?",
+          "heading": "What nuclear limits did Nixon and Brezhnev sign in Moscow in May 1972?",
           "prose_hash": "85fccdce1a"
         },
         {
           "stage_num": 4,
           "title": "Basic Principles Agreement & Cooperation",
           "date": "May 1972",
-          "question": "How did the Basic Principles Agreement and trade calm superpower ties?",
-          "questionHeading": "How did the Basic Principles Agreement and trade calm superpower ties?",
+          "question": "How did the Basic Principles Agreement, trade, and space deals symbolise Détente?",
+          "questionHeading": "How did the Basic Principles Agreement, trade, and space deals symbolise Détente?",
           "para_ref": "[4.1–4.2]",
           "step": 4,
-          "heading": "How did the Basic Principles Agreement and trade calm superpower ties?",
+          "heading": "How did the Basic Principles Agreement, trade, and space deals symbolise Détente?",
           "prose_hash": "da579bef42"
         },
         {
           "stage_num": 5,
-          "title": "Real Limits of Détente by Late 1972",
+          "title": "Limits & Significance of Détente by 1972",
           "date": "May–Dec 1972",
           "question": "What limits remained despite the 1972 SALT 1 agreements?",
           "questionHeading": "What limits remained despite the 1972 SALT 1 agreements?",
@@ -15609,11 +15584,11 @@ export default {
           {
             "stage": 1,
             "date": "1969–1972",
-            "title": "Willy Brandt’s Ostpolitik & Berlin Access",
-            "question": "Why did both superpowers feel pressure toward Détente by 1970?",
+            "title": "Willy Brandt’s Ostpolitik & European Relaxation",
+            "question": "How did Willy Brandt’s Ostpolitik ease German tensions from 1969 to 1972?",
             "actor": "Superpowers",
             "trigger": "1970 treaties with Moscow and Warsaw accepted post-1945 frontiers, followed by 1971’s Four-Power Berlin Agreement.",
-            "desc": "West German Chancellor Willy Brandt championed Ostpolitik, securing Western access into West Berlin and official mutual recognition under December 1972’s Basic Treaty.",
+            "desc": "West German Chancellor Willy Brandt’s Ostpolitik recognised eastern borders and signed the 1972 Basic Treaty with East Germany.",
             "connective": "Tensions soon deepened further.",
             "step": 1,
             "prose_hash": "3859365338"
@@ -15621,11 +15596,11 @@ export default {
           {
             "stage": 2,
             "date": "Feb 1972",
-            "title": "Nixon’s February 1972 Visit to China",
-            "question": "Why did Nixon’s February 1972 China visit push Brezhnev toward talks?",
+            "title": "Nixon’s Visit to China & Shanghai Communiqué",
+            "question": "Why did Nixon’s 1972 visit to China push Brezhnev to negotiate?",
             "actor": "Nixon, Mao & Brezhnev",
             "trigger": "Meeting Mao Zedong and issuing the Shanghai Communiqué alarmed Moscow about a possible US–China alignment.",
-            "desc": "Landing in Beijing ended twenty-two years of frozen hostility, pushing fearful Soviet leader Leonid Brezhnev to host Nixon in Moscow three months later.",
+            "desc": "President Nixon’s historic February 1972 visit to Beijing and the Shanghai Communiqué alarmed Moscow and accelerated superpower arms talks.",
             "connective": "Tensions soon deepened further.",
             "step": 2,
             "prose_hash": "ac03a6b919"
@@ -15633,11 +15608,11 @@ export default {
           {
             "stage": 3,
             "date": "May 1972",
-            "title": "SALT 1 & the 1972 ABM Treaty",
-            "question": "What did the May 1972 SALT 1 and ABM treaties restrict?",
+            "title": "The Moscow Summit, SALT 1 & ABM Treaty",
+            "question": "What nuclear limits did Nixon and Brezhnev sign in Moscow in May 1972?",
             "actor": "Nixon & Brezhnev",
             "trigger": "The five-year Interim Agreement froze ICBM and submarine launchers, while the ABM Treaty capped defensive sites at two.",
-            "desc": "Inside the Kremlin, Nixon and Brezhnev signed SALT 1, locking in rough nuclear parity and easing fears of a destabilising anti-ballistic missile shield race.",
+            "desc": "In May 1972, Nixon and Brezhnev signed SALT 1—freezing ICBM and SLBM launchers for five years—alongside the ABM Treaty.",
             "connective": "Tensions soon deepened further.",
             "step": 3,
             "prose_hash": "85fccdce1a"
@@ -15646,10 +15621,10 @@ export default {
             "stage": 4,
             "date": "May 1972",
             "title": "Basic Principles Agreement & Cooperation",
-            "question": "How did the Basic Principles Agreement and trade calm superpower ties?",
+            "question": "How did the Basic Principles Agreement, trade, and space deals symbolise Détente?",
             "actor": "Washington & Moscow",
             "trigger": "Both powers pledged calm negotiation, massive grain shipments, and joint Apollo–Soyuz space docking plans.",
-            "desc": "Signed on 29 May 1972, the Basic Principles Agreement paired nuclear limits with practical grain trade and space cooperation, creating the calmest ties since 1945.",
+            "desc": "Nixon and Brezhnev pledged peaceful coexistence in the Basic Principles Agreement alongside US grain sales and the Apollo–Soyuz space plan.",
             "connective": "Tensions soon deepened further.",
             "step": 4,
             "prose_hash": "da579bef42"
@@ -16432,22 +16407,22 @@ export default {
         "primer": "Evaluate the significance of Nixon’s February 1972 Beijing visit and the May 1972 SALT 1 agreements. Spec Anchor: KT5: SALT 1 (1972) and Nixon’s visit to China.",
         "objectives": [
           {
-            "objective": "Superpower Pressures Behind Détente: Why did both superpowers feel pressure toward Détente by 1970?",
+            "objective": "Willy Brandt’s Ostpolitik & European Relaxation: How did Willy Brandt’s Ostpolitik ease German tensions from 1969 to 1972?",
             "primer": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA .",
-            "question": "Why did both superpowers feel pressure toward Détente by 1970?"
+            "question": "How did Willy Brandt’s Ostpolitik ease German tensions from 1969 to 1972?"
           },
           {
-            "objective": "The Moscow Summit & SALT 1 Agreements: What did Nixon and Brezhnev sign in Moscow in May 1972?",
+            "objective": "Nixon’s Visit to China & Shanghai Communiqué: What did Nixon and Brezhnev sign in Moscow in May 1972?",
             "primer": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1 , their first nuclear arms cap.",
             "question": "What did Nixon and Brezhnev sign in Moscow in May 1972?"
           },
           {
-            "objective": "Ostpolitik & European Relaxation (1969–72): How did Ostpolitik ease tensions between West and East Germany?",
+            "objective": "The Moscow Summit, SALT 1 & ABM Treaty: How did Ostpolitik ease tensions between West and East Germany?",
             "primer": "Alongside superpower talks, West German Chancellor Willy Brandt launched Ostpolitik from 1969 to improve relations with communist neighbours.",
             "question": "How did Ostpolitik ease tensions between West and East Germany?"
           },
           {
-            "objective": "Nixon’s Visit to China (February 1972): Why did Nixon’s 1972 visit to China worry Soviet leader Brezhnev?",
+            "objective": "Basic Principles Agreement & Cooperation: Why did Nixon’s 1972 visit to China worry Soviet leader Brezhnev?",
             "primer": "Exploiting the bitter Sino-Soviet split, President Richard Nixon stunned the world with Nixon’s visit to China in February 1972.",
             "question": "Why did Nixon’s 1972 visit to China worry Soviet leader Brezhnev?"
           },
@@ -16580,15 +16555,15 @@ export default {
             "num": 1,
             "role": "stage",
             "badge": "1969–1971",
-            "title": "Superpower Pressures Behind Détente",
-            "heading": "Superpower Pressures Behind Détente",
-            "shortHeading": "Superpower Pressures Behind Détente",
+            "title": "Willy Brandt’s Ostpolitik & European Relaxation",
+            "heading": "Willy Brandt’s Ostpolitik & European Relaxation",
+            "shortHeading": "Willy Brandt’s Ostpolitik & European Relaxation",
             "text": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA.",
             "html": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA.",
             "spoken": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA. Both sides also dreaded Mutually Assured Destruction (MAD). Together, rising costs pushed the USA and USSR toward Détente, meaning steady attempts to reduce tensions in the 1970s through talks. Soviet boss Leonid Brezhnev faced empty shops and bleak farms at home that badly needed Western grain and industrial tools. Having split with China, Moscow also feared standing alone after Nixon shook hands in Beijing in February 1972, pushing Moscow to talk.",
             "spokenText": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA. Both sides also dreaded Mutually Assured Destruction (MAD). Together, rising costs pushed the USA and USSR toward Détente, meaning steady attempts to reduce tensions in the 1970s through talks. Soviet boss Leonid Brezhnev faced empty shops and bleak farms at home that badly needed Western grain and industrial tools. Having split with China, Moscow also feared standing alone after Nixon shook hands in Beijing in February 1972, pushing Moscow to talk.",
             "paired_prose_hash": "1233cefb63",
-            "question": "Why did both superpowers feel pressure toward Détente by 1970?",
+            "question": "How did Willy Brandt’s Ostpolitik ease German tensions from 1969 to 1972?",
             "img": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
             "image": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
             "caption": "Nixon and National Security Adviser Henry Kissinger planning Détente diplomacy at Camp David, 1972 (Public Domain).",
@@ -16598,7 +16573,7 @@ export default {
             "num": 2,
             "role": "stage",
             "badge": "May 1972",
-            "title": "The Moscow Summit & SALT 1 Agreements",
+            "title": "Nixon’s Visit to China & Shanghai Communiqué",
             "heading": "The Moscow Summit",
             "shortHeading": "The Moscow Summit",
             "text": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1, their first nuclear arms cap.",
@@ -16616,7 +16591,7 @@ export default {
             "num": 3,
             "role": "stage",
             "badge": "1969–1972",
-            "title": "Ostpolitik & European Relaxation (1969–72)",
+            "title": "The Moscow Summit, SALT 1 & ABM Treaty",
             "heading": "Ostpolitik & European Relaxation",
             "shortHeading": "Ostpolitik & European Relaxation",
             "text": "Alongside superpower talks, West German Chancellor Willy Brandt launched Ostpolitik from 1969 to improve relations with communist neighbours.",
@@ -16634,7 +16609,7 @@ export default {
             "num": 4,
             "role": "stage",
             "badge": "Feb 1972",
-            "title": "Nixon’s Visit to China (February 1972)",
+            "title": "Basic Principles Agreement & Cooperation",
             "heading": "Nixon’s Visit to China",
             "shortHeading": "Nixon’s Visit to China",
             "text": "Exploiting the bitter Sino-Soviet split, President Richard Nixon stunned the world with Nixon’s visit to China in February 1972.",

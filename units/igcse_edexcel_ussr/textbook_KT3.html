@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Women, Minorities, Barbarossa, Stalingrad &amp; Post-War Control</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1924–1953</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Examine Soviet women and minorities, the Great Patriotic War, and post-war rebuilding to 1953.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1382,7 +1389,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.45pt; line-height: 1.76; margin-bottom: 14.2px;">By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished <strong>Zhenotdel</strong> in 1930. Policy swung sharply back toward traditional <strong>family life</strong>.</p>
+              <p class="prose-p" style="font-size: 14.45pt; line-height: 1.76; margin-bottom: 14.2px;">By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished <strong>Zhenotdel</strong> in 1930. Policy swung sharply back towards traditional <strong>family life</strong>.</p>
 <p class="prose-p" style="font-size: 14.45pt; line-height: 1.76; margin-bottom: 0px;">Unveiled in June 1936, Stalin’s <strong>Family Code</strong> outlawed abortion except for severe medical danger. Divorce fees rose steeply from 50 roubles to 300 roubles, while large-family mothers received cash grants. State posters praised loyal motherhood alongside factory shifts.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.45pt;"><strong>1.</strong> Why did the 1936 Family Code restrict abortion and divorce?</div>
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USSR, 1924–53 · KT3 (1924–1953)</div>
-          <h2 class="hdr-h2">Women, Family Life, Religion &amp; Ethnic Minorities — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Women, Family Life, Religion &amp; Ethnic Minorities — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1924–1953</div>
       </div>
@@ -1430,46 +1437,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.13pt;">The Political Position of Women</span>
+              <span class="block-title" style="font-size: 9.98pt;">The Political Position of Women</span>
               <span class="block-date">1924–1953</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.5px;">Despite posters hailing "Soviet Women Equals", the true <strong>political position of women</strong> stayed sharply restricted across the USSR. Closing Zhenotdel ended any dedicated Party lobby for female rights, while female Party membership stayed below 15 per cent.</p>
-<p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">Women held around 19 per cent of seats in ceremonial Supreme Soviet assemblies and local welfare panels. However, Stalin’s decisive Politburo, NKVD command and Red Army leadership remained completely male. Even veteran feminist Aleksandra Kollontai stayed safely posted abroad.</p>
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 7.4px;">Despite posters hailing “Soviet Women Equals”, the real <strong>political position of women</strong> stayed sharply limited throughout the 1930s. Closing Zhenotdel in 1930 abolished the sole dedicated Party lobby defending female rights. Female Communist Party membership lagged stubbornly below 15 per cent, even as millions filled demanding factory shifts.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 0px;">Women occupied roughly 19 per cent of seats inside ceremonial Supreme Soviet assemblies and local welfare committees. Yet Stalin’s decisive Politburo, NKVD command, and Red Army leadership remained completely male. Even veteran feminist Aleksandra Kollontai stayed safely posted abroad as a distant diplomat.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>3.</strong> What limits kept women out of top Party power?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>3.</strong> What limits kept women out of top Party power?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.13pt;">From National Tolerance to Russification &amp; Purges</span>
+              <span class="block-title" style="font-size: 9.98pt;">From National Tolerance to Russification &amp; Purges</span>
               <span class="block-date">1924–1953</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.5px;">During the 1920s, early Bolshevik policy briefly tolerated local languages, native schools, and national cultures inside non-Russian republics. Under Stalin, Moscow reversed course ruthlessly toward forced <strong>Russification</strong>. From 1938 Russian became compulsory across every Soviet school, while Cyrillic replaced Latin and Arabic scripts across Central Asia and the Caucasus.</p>
-<p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">In Central Asia, party activists also pushed the dramatic <strong>Hujum</strong> unveiling campaign challenging traditional Islamic customs, provoking fierce local backlash. Local poets, teachers, and republic leaders celebrating regional pride faced NKVD arrest as bourgeois nationalists, erasing cultural autonomy across the empire.</p>
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 7.4px;">During the 1920s, early Bolshevik policy briefly tolerated local languages, native schools, and national cultures inside non-Russian republics. Under Stalin, Moscow reversed course ruthlessly towards forced <strong>Russification</strong>. From 1938 Russian became compulsory across every Soviet school, while Cyrillic replaced Latin and Arabic scripts across Central Asia and the Caucasus.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 0px;">In Central Asia, party activists also pushed the dramatic <strong>Hujum</strong> unveiling campaign challenging traditional Islamic customs, provoking fierce local backlash. Local poets, teachers, and republic leaders celebrating regional pride faced NKVD arrest as bourgeois nationalists, erasing cultural autonomy across the empire.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>4.</strong> How did Stalin replace local languages with Russian rule?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>4.</strong> How did Stalin replace local languages with Russian rule?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.13pt;">Ethnic Operations &amp; Mass Borderland Deportations</span>
+              <span class="block-title" style="font-size: 9.98pt;">Ethnic Operations &amp; Mass Borderland Deportations</span>
               <span class="block-date">1924–1953</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.5px;">Between 1935 and 1941, growing fear of foreign spies turned Soviet terror directly against entire borderland ethnic groups. In 1937, the NKVD rounded up roughly <strong>172,000 Soviet Koreans</strong> in the Far East, packing families onto freezing freight trains and dumping them across barren Kazakhstan and Uzbekistan steppes.</p>
-<p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">Poles, Germans, Finns, and Baltic minorities living near western Soviet frontiers likewise faced sweeping arrests, executions, and internal exile under secret NKVD ethnic operations. By June 1941, rigid loyalty to Moscow overrode birthplace, language, or faith—rehearsing even larger wartime mass deportations soon to follow.</p>
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 7.4px;">Between 1935 and 1941, growing fear of foreign spies turned Soviet terror directly against entire borderland ethnic groups. In 1937, the NKVD rounded up roughly <strong>172,000 Soviet Koreans</strong> in the Far East, packing families onto freezing freight trains and dumping them across barren Kazakhstan and Uzbekistan steppes.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 0px;">Poles, Germans, Finns, and Baltic minorities living near western Soviet frontiers likewise faced sweeping arrests, executions, and internal exile under secret NKVD ethnic operations. By June 1941, rigid loyalty to Moscow overrode birthplace, language, or faith—rehearsing even larger wartime mass deportations soon to follow.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>5.</strong> Why did the NKVD deport borderland ethnic groups before 1941?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>5.</strong> Why did the NKVD deport borderland ethnic groups before 1941?</div>
           </div>
       </div>
     </div>
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USSR, 1924–53 · KT3 (1924–1953)</div>
-          <h2 class="hdr-h2">German Invasion &amp; the Great Patriotic War — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">German Invasion &amp; the Great Patriotic War — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1941–1942</div>
       </div>
@@ -1615,7 +1622,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">By October 1941, exhausted German armies drove within twenty miles of <strong>Moscow</strong>, sending panic waves across government offices. Yet Hitler had diverted armoured divisions south toward Kyiv earlier, delaying the final strike until thick autumn mud bogged down trucks and brutal minus-thirty winter frost froze tank engines solid.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">By October 1941, exhausted German armies drove within twenty miles of <strong>Moscow</strong>, sending panic waves across government offices. Yet Hitler had diverted armoured divisions south towards Kyiv earlier, delaying the final strike until thick autumn mud bogged down trucks and brutal minus-thirty winter frost froze tank engines solid.</p>
 <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;">Lacking warm winter coats and spare fuel, German soldiers stalled completely. Seizing the moment, Marshal <strong>Georgy Zhukov</strong> rushed fresh Siberian divisions trained specifically for snow combat to the front. In December 1941, fierce Soviet counter-attacks hurled German forces permanently back from the gates of the capital.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>4.</strong> How did harsh winter and Zhukov’s reserves halt Germany outside Moscow?</div>
@@ -1693,7 +1700,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">Inside the shattered cellars of Stalingrad, Soviet soldiers refused to yield a single stairwell. When Zhukov’s winter pincer trapped Germany’s Sixth Army in early 1943, the entire war pivoted westward toward Berlin.</p>
+        <p class="prologue-txt">Inside the shattered cellars of Stalingrad, Soviet soldiers refused to yield a single stairwell. When Zhukov’s winter pincer trapped Germany’s Sixth Army in early 1943, the entire war pivoted westward towards Berlin.</p>
       </div>
     </div>
 
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USSR, 1924–53 · KT3 (1924–1953)</div>
-          <h2 class="hdr-h2">Stalingrad, Total War &amp; Soviet Victory — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Stalingrad, Total War &amp; Soviet Victory — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1942–1945</div>
       </div>
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USSR, 1924–53 · KT3 (1924–1953)</div>
-          <h2 class="hdr-h2">Post-War Reconstruction, Control &amp; Stalin’s Death — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Post-War Reconstruction, Control &amp; Stalin’s Death — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1945–1953</div>
       </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">THE USSR, 1924–53 · KT3 (1924–1953) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1995,7 +2002,7 @@
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
           <ol class="quiz-ol" start="1" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Why did Stalin’s government disband the Party’s Women’s Department (Zhenotdel) in 1930?</li><li style="margin-bottom: 5.9px;">What dramatic changes did Stalin’s June 1936 Family Code enforce?</li><li style="margin-bottom: 5.9px;">Why did Stalin's 1930s family and labour policies create a heavy 'double burden' for Soviet women?</li><li style="margin-bottom: 5.9px;">Who were the street orphans alarming Soviet city authorities in the early 1930s?</li><li style="margin-bottom: 0px;">Roughly how many women were working in paid Soviet urban and industrial employment by 1940?</li>
+            <li style="margin-bottom: 5.9px;">Why did Stalin’s government disband the Party’s Women’s Department (Zhenotdel) in 1930?</li><li style="margin-bottom: 5.9px;">What dramatic changes did Stalin’s June 1936 Family Code enforce?</li><li style="margin-bottom: 5.9px;">Why did Stalin’s 1930s family and labour policies create a heavy ‘double burden’ for Soviet women?</li><li style="margin-bottom: 5.9px;">Who were the street orphans alarming Soviet city authorities in the early 1930s?</li><li style="margin-bottom: 0px;">Roughly how many women were working in paid Soviet urban and industrial employment by 1940?</li>
           </ol>
         </div>
 
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">When did the Fourth Five-Year Plan run?</li><li style="margin-bottom: 5.9px;">From where did Stalin take dismantled factories as war reparations?</li><li style="margin-bottom: 5.9px;">When did heavy Soviet output surpass pre-war 1940 levels?</li><li style="margin-bottom: 5.9px;">What caused the deadly 1946–47 post-war famine?</li><li style="margin-bottom: 0px;">When did the USSR detonate its first atomic bomb?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

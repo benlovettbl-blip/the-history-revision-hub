@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Speakeasies, KKK, Quotas, Wall Street Crash &amp; Dust Bowl</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1920–1933</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Investigate Prohibition crime, intolerance, the 1929 Crash, and Depression hardship.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1012,7 +1019,7 @@
               <div class="dir-title" style="font-size: 12.5pt;">Red Scare, Ku Klux Klan &amp; Immigration Quotas</div>
               <div class="dir-eq" style="font-size: 10.9pt;">What caused fierce intolerance toward immigrants, radicals, and Black Americans in the 1920s?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1919–1925</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1919–1929</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 6–7</td>
           </tr>
 
@@ -1020,7 +1027,7 @@
             <td class="dir-code" style="padding: 11.5px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
             <td class="dir-main" style="padding: 11.5px 10px;">
               <div class="dir-title" style="font-size: 12.5pt;">Wall Street Crash: Causes &amp; Immediate Effects</div>
-              <div class="dir-eq" style="font-size: 10.9pt;">What caused the Wall Street Crash of October 1929, and why did it wreck banks so fast?</div>
+              <div class="dir-eq" style="font-size: 10.9pt;">What caused the 1929 Wall Street Crash, and why did it wreck banks so fast?</div>
             </td>
             <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1929</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 8–9</td>
@@ -1372,34 +1379,34 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 9.05mm; padding-top: 4.2px;">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.6pt;">Eighteenth Amendment &amp; Volstead Act</span>
+              <span class="block-title" style="font-size: 9.93pt;">Eighteenth Amendment &amp; Volstead Act</span>
               <span class="block-date">1917–1920</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.95; margin-bottom: 18.8px;">Powerful religious <strong>temperance groups</strong> like the Anti-Saloon League blamed alcohol for poverty, crime, and broken homes. During WWI, <strong>wartime anti-German feeling</strong> turned drinkers against German-named brewers, while grain saving felt patriotic.</p>
-<p class="prose-p" style="font-size: 15.2pt; line-height: 1.95; margin-bottom: 0px;">In 1919, the <strong>Eighteenth Amendment</strong> banned making, selling, and transporting intoxicating liquor. Passed alongside it, the <strong>Volstead Act</strong> enforced the dry ban from January 1920—hailed optimistically as the “Noble Experiment”.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 11px;">Powerful religious <strong>temperance groups</strong>—led by the Anti-Saloon League and the Women’s Christian Temperance Union, or <strong>WCTU</strong>—blamed alcohol for poverty, street violence, and broken families. During the First World War, wartime anti-German feeling turned citizens against German-named brewers while saving grain felt deeply patriotic.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Momentum culminated in 1919 with the <strong>Eighteenth Amendment</strong>, outlawing the manufacture, sale, and transport of intoxicating liquor nationwide. Passed alongside it, the <strong>Volstead Act</strong> enforced the dry ban from January 1920—optimistically hailed across dry rural America as the “Noble Experiment”.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> Why did temperance groups introduce the 1920 alcohol ban?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>1.</strong> Why did temperance groups introduce the 1920 alcohol ban?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.6pt;">Bootleggers, Speakeasies &amp; Moonshine</span>
+              <span class="block-title" style="font-size: 9.93pt;">Bootleggers, Speakeasies &amp; Moonshine</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.95; margin-bottom: 18.8px;">Millions of ordinary Americans refused to stop drinking. Smugglers called <strong>bootleggers</strong> hauled Canadian whisky across vast borders and coastlines, while secret illegal bars called <strong>speakeasies</strong> opened behind locked doors requiring passwords.</p>
-<p class="prose-p" style="font-size: 15.2pt; line-height: 1.95; margin-bottom: 0px;">At home, illegal stills brewed cheap, dangerous <strong>moonshine</strong>—sometimes poisoning drinkers blind or dead with industrial spirits. By 1929, New York City alone held over 30,000 hidden speakeasies.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 11px;">Despite the Eighteenth Amendment, millions of ordinary Americans simply refused to stop drinking alcohol. Organised smugglers called <strong>bootleggers</strong> hauled lorry-loads of Canadian whisky across vast northern lakes, remote forests, and dark coastal inlets. Across every major city, secret illegal bars known as <strong>speakeasies</strong> flourished behind locked doors and peepholes requiring customers to whisper passwords before stepping inside.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Inside tenements and backwoods barns, illicit stills brewed cheap, unregulated <strong>moonshine</strong> liquor. Poorly distilled batches contaminated with industrial spirits frequently blinded or killed unsuspecting drinkers. By 1929, New York City alone hosted more than 30,000 hidden speakeasies, mocking federal dry laws daily.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> How did bootleggers, speakeasies, and moonshine defeat the dry law?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>2.</strong> How did bootleggers, speakeasies, and moonshine defeat the dry law?</div>
           </div>
       </div>
     </div>
@@ -1421,55 +1428,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USA, 1918–41 · KT2 (1920–1933)</div>
-          <h2 class="hdr-h2">Prohibition, Speakeasies &amp; Organised Crime — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Prohibition, Speakeasies &amp; Organised Crime — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1920–1933</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 8.9mm; padding-top: 4.6px;">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 28.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.6pt;">Corrupt Police &amp; Failure of Agents</span>
+              <span class="block-title" style="font-size: 10.2pt;">Corrupt Police &amp; Failure of Agents</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.94; margin-bottom: 18.4px;">The government hired barely 1,500–3,000 poorly paid <strong>Prohibition agents</strong> to patrol 18,000 miles of borders and millions of thirsty citizens. Smugglers outran old police boats using faster cars and speedboats.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.94; margin-bottom: 0px;">Huge illegal profits bought massive bribery. <strong>Corrupt police</strong>, judges, and mayors took cash to ignore speakeasies or warn gang bosses before raids—causing a sharp <strong>failure of Prohibition agents</strong> across major cities.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Washington hired barely 1,500 to 3,000 poorly paid <strong>Prohibition agents</strong> to patrol 18,000 miles of borders, lakes, and coastlines against millions of thirsty drinkers. Bootleggers easily outran ageing patrol boats using faster cars and sleek speedboats packed with Canadian whisky.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Staggering illegal profits funded relentless bribery. Corrupt police officers, judges, and city mayors took cash to ignore speakeasies or warn gang bosses before raids—causing widespread <strong>failure of Prohibition agents</strong> across major cities. Honest federal teams like <strong>Eliot Ness</strong> and his “Untouchables” stayed rare exceptions against massive gang power.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>3.</strong> Why did corrupt police and Prohibition agents fail to enforce the ban?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>3.</strong> Why did corrupt police and Prohibition agents fail to enforce the ban?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 28.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.6pt;">Al Capone &amp; Gang Warfare</span>
+              <span class="block-title" style="font-size: 10.2pt;">Al Capone &amp; Gang Warfare</span>
               <span class="block-date">1925–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.94; margin-bottom: 18.4px;">In Chicago, ruthless gangster <strong>Al Capone</strong> built an empire worth $60 million a year controlling illegal breweries, speakeasies, gambling, and bribed city officials. Rival Italian and Irish gangs fought brutally in <strong>gang warfare</strong> over rich street territory.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.94; margin-bottom: 0px;">Horror peaked at the <strong>St Valentine’s Day Massacre</strong> in February 1929, when gunmen disguised as police shot dead seven unarmed rival gang members against a garage wall. Juries stayed terrified while public disgust soared.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">In Chicago, mob boss <strong>Al Capone</strong> built a $60 million yearly empire. He controlled illegal breweries, bars, gambling, and bribed local police and city staff. Rival gangs killed hundreds in fierce <strong>gang warfare</strong> over rich bootleg routes and valuable city turf.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Public horror peaked in February 1929 with the <strong>St Valentine’s Day Massacre</strong>. Gunmen dressed as police officers shot seven unarmed rival gang members against a brick garage wall. Juries stayed too scared to convict, and public anger against Prohibition grew quickly nationwide.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>4.</strong> How did Al Capone profit from violent gang warfare?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>4.</strong> How did Al Capone profit from violent gang warfare?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.6pt;">Capone Jailed &amp; 1933 Repeal</span>
+              <span class="block-title" style="font-size: 10.2pt;">Capone Jailed &amp; 1933 Repeal</span>
               <span class="block-date">1931–1933</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.94; margin-bottom: 18.4px;">Federal officers finally jailed Al Capone in 1931—not for murder, but for unpaid income tax. By then, the Great Depression had ruined budgets while gang violence shamed American law abroad.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.94; margin-bottom: 0px;">Campaigners argued legalising alcohol would create jobs, raise tax cash, and smash gangsters’ profits. Franklin D. Roosevelt signed the Twenty-First Amendment, achieving <strong>1933 repeal</strong> and ending the failed Noble Experiment.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Federal Treasury agents led by Eliot Ness finally trapped Chicago mobster Al Capone in 1931, convicting him not for murder or racketeering but for unpaid federal income tax. By that year, the Great Depression had drained government budgets while brazen gangland shootings shamed American policing and law enforcement across the wider world.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Critics argued that legalising beer and spirits would create thousands of honest brewery jobs, deliver vital tax revenue, and destroy gangsters’ illegal profits overnight. In December 1933, President Franklin D. Roosevelt signed the Twenty-First Amendment, delivering <strong>1933 repeal</strong> and formally ending America’s failed Noble Experiment.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>5.</strong> Why was the alcohol ban repealed in 1933?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>5.</strong> Why was the alcohol ban repealed in 1933?</div>
           </div>
       </div>
     </div>
@@ -1491,7 +1498,7 @@
           <div class="hdr-kt">THE USA, 1918–41 · KT2 (1920–1933)</div>
           <h2 class="hdr-h2">Red Scare, Ku Klux Klan &amp; Immigration Quotas</h2>
         </div>
-        <div class="hdr-dt">1919–1925</div>
+        <div class="hdr-dt">1919–1929</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1525,7 +1532,7 @@
       
       <div class="eq-bar">
         <span class="eq-pill">KEY ENQUIRY</span>
-        <span class="eq-txt">“What caused fierce intolerance toward immigrants, radicals, and Black Americans in the 1920s?”</span>
+        <span class="eq-txt">“What caused fierce intolerance towards immigrants, radicals, and Black Americans in the 1920s?”</span>
       </div>
       
       <div class="lesson-prologue">
@@ -1535,34 +1542,34 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 8.15mm; padding-top: 0.6px;">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.6pt;">Red Scare, Palmer Raids &amp; Sacco and Vanzetti</span>
+              <span class="block-title" style="font-size: 10.09pt;">Red Scare, Palmer Raids &amp; Sacco and Vanzetti</span>
               <span class="block-date">1919–1927</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.89; margin-bottom: 16.4px;">After Russia’s 1917 revolution, fear of communism—the <strong>Red Scare</strong>—swept America during 1919 strikes and bombings. Attorney General Mitchell Palmer launched violent <strong>Palmer Raids</strong>, arresting thousands of suspected radicals without warrants and deporting hundreds abroad.</p>
-<p class="prose-p" style="font-size: 15.2pt; line-height: 1.89; margin-bottom: 0px;">Anti-immigrant fear peaked in the unfair <strong>Sacco and Vanzetti trial</strong>. Two Italian anarchist workers faced murder charges on weak evidence before a biased judge. Despite global protests, both men were executed in 1927.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 12.2px;">After Russia’s 1917 revolt, fear of reds—the <strong>Red Scare</strong>—hit America during 1919 strikes and bombings. Attorney General Mitchell Palmer led harsh <strong>Palmer Raids</strong>. Agents jailed thousands of suspects without legal warrants and sent hundreds of foreign-born workers straight back abroad.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 0px;">Fear of outsiders peaked in the unfair <strong>Sacco and Vanzetti trial</strong>. Two Italian anarchist workers faced murder charges resting on weak proof before a biased judge. Despite massive global protests saying they were framed, both men died in 1927.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> How did the Red Scare and Palmer Raids lead to injustice?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>1.</strong> How did the Red Scare and Palmer Raids lead to injustice?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.6pt;">Closing the Doors: 1921–24 Immigration Quotas</span>
+              <span class="block-title" style="font-size: 10.09pt;">Closing the Doors: 1921–24 Immigration Quotas</span>
               <span class="block-date">1921–1924</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.89; margin-bottom: 16.4px;">Ending centuries of open entry, Congress passed strict <strong>1921–24 immigration quotas</strong>. The 1921 Emergency Quota Act capped newcomers at three per cent of each group’s 1910 US numbers. Then the 1924 National Origins Act slashed it to two per cent using 1890 figures.</p>
-<p class="prose-p" style="font-size: 15.2pt; line-height: 1.89; margin-bottom: 0px;">Choosing 1890 deliberately favoured white British, German, and Scandinavian Protestants while sharply blocking Jews, Italians, and Eastern Europeans—and barring Asian immigrants completely.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 12.2px;">Ending centuries of largely open European entry, Congress passed strict <strong>1921–24 immigration quotas</strong> driven by nativist fear and job worries. First, the 1921 Emergency Quota Act capped annual newcomers at three per cent of each nationality’s population recorded in the 1910 census. Three years later, the 1924 National Origins Act slashed that ceiling to two per cent calculated from 1890 figures.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 0px;">Picking 1890 deliberately favoured white Protestant migrants from Britain, Germany, and Scandinavia who had arrived earlier. At the same time, those rules sharply restricted Jewish, Italian, and Eastern European refugees and barred Asian immigration to America almost completely.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> How did the 1921–24 immigration quotas reshape who could enter America?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>2.</strong> How did the 1921–24 immigration quotas reshape who could enter America?</div>
           </div>
       </div>
     </div>
@@ -1584,55 +1591,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USA, 1918–41 · KT2 (1920–1933)</div>
-          <h2 class="hdr-h2">Red Scare, Ku Klux Klan &amp; Immigration Quotas — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Red Scare, Ku Klux Klan &amp; Immigration Quotas — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1920–1925</div>
+        <div class="hdr-dt" style="background: var(--navy);">1919–1929</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 18.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.6pt;">Ku Klux Klan Revival</span>
+              <span class="block-title" style="font-size: 10.35pt;">Ku Klux Klan Revival</span>
               <span class="block-date">1920–1925</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 10.5px;">Reborn in 1915, the <strong>Ku Klux Klan revival</strong> surged past four to five million members by 1925. Klan crowds even marched openly down Pennsylvania Avenue in Washington D.C. They attacked Black Americans, Catholics, Jews, immigrants, and anyone breaking strict Protestant rules.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 0px;">Local police, mayors, and judges often joined or shielded Klan terror, making fair trials rare. Membership collapsed sharply only after a 1925 Indiana Klan leader was convicted of brutal murder.</p>
+              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 9px;">Glorified by the hit 1915 film <strong>The Birth of a Nation</strong>, the <strong>Ku Klux Klan revival</strong> exploded across small-town America. It swelled past four million members by 1925. Klan crowds marched openly down Washington’s Pennsylvania Avenue, terrorising Black Americans, Catholics, Jews, and recent immigrants alike.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 0px;">Sympathetic local police, mayors, and judges often joined or shielded Klan violence, making fair trials almost impossible. Membership collapsed sharply only after 1925 when Indiana Klan leader <strong>D. C. Stephenson</strong> was convicted of a brutal murder, shattering the Klan’s moral disguise.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>3.</strong> Why did the Ku Klux Klan revive to five million members by 1925?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.7pt;"><strong>3.</strong> Why did the Ku Klux Klan revive to five million members by 1925?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 18.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.6pt;">Jim Crow, Lynching &amp; the Great Migration North</span>
+              <span class="block-title" style="font-size: 10.35pt;">Jim Crow, Lynching &amp; the Great Migration North</span>
               <span class="block-date">1919–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 10.5px;">Southern states enforced <strong>Jim Crow segregation</strong>, forcing Black families into separate, poorly funded schools, buses, cafes, and waiting rooms while blocking voting rights. Horrific mob murders known as <strong>lynching</strong> killed hundreds during the decade while white courts rarely punished killers.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 0px;">Escaping violence and low-paid sharecropping, over a million Black Americans joined the <strong>Great Migration north</strong> to Chicago, Detroit, and Harlem. Northern cities brought better wages and votes—yet still imposed housing segregation and fierce competition for jobs.</p>
+              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 9px;">Southern states enforced ruthless <strong>Jim Crow segregation</strong>, trapping Black families in underfunded schools, separate buses, and barred voting booths while mob <strong>lynchings</strong> killed hundreds unpunished. Over one million Black Americans fled along the <strong>Great Migration north</strong> to Chicago, Detroit, and New York seeking safety and industrial wages.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 0px;">Northern cities sparked dazzling Black cultural pride during the <strong>Harlem Renaissance</strong> alongside campaigning by the <strong>NAACP</strong> against lynching and <strong>Marcus Garvey</strong>’s <strong>UNIA</strong> movement for Black self-reliance. Still, northern ghettos imposed fierce housing discrimination and bitter job rivalry.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>4.</strong> Why did Jim Crow and lynching push the Great Migration north?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.7pt;"><strong>4.</strong> Why did Jim Crow and lynching push the Great Migration north?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.6pt;">The Monkey Trial</span>
+              <span class="block-title" style="font-size: 10.35pt;">The Monkey Trial</span>
               <span class="block-date">Scopes 1925</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 10.5px;">Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the famous <strong>Monkey Trial</strong> (<strong>Scopes 1925</strong>), teacher John Scopes broke the law to test freedom of teaching, sparking a heated radio-broadcast clash of <strong>traditional religion versus modern science</strong>.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 0px;">Famous lawyer Clarence Darrow humiliated William Jennings Bryan under questioning—yet the jury still fined Scopes $100. The trial exposed America’s deep split between modern cities and conservative rural belief.</p>
+              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 9px;">In 1925, Tennessee banned teaching Darwin’s ideas in public schools. Strict Christians read the Bible word for word. In the <strong>Monkey Trial</strong> (<strong>Scopes 1925</strong>), teacher John Scopes broke that law on purpose. Live radio carried the clash of <strong>traditional religion versus modern science</strong>.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 0px;">Lawyer Clarence Darrow grilled William Jennings Bryan about Bible tales on the witness stand. Yet the rural jury still fined Scopes $100 for teaching evolution. The case showed the deep split between modern cities and strict small towns across America.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>5.</strong> Why did the 1925 Monkey Trial divide religion versus science?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.7pt;"><strong>5.</strong> Why did the 1925 Monkey Trial divide religion versus science?</div>
           </div>
       </div>
     </div>
@@ -1688,7 +1695,7 @@
       
       <div class="eq-bar">
         <span class="eq-pill">KEY ENQUIRY</span>
-        <span class="eq-txt">“What caused the Wall Street Crash of October 1929, and why did it wreck banks so fast?”</span>
+        <span class="eq-txt">“What caused the 1929 Wall Street Crash, and why did it wreck banks so fast?”</span>
       </div>
       
       <div class="lesson-prologue">
@@ -1703,29 +1710,29 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.5pt;">Overproduction &amp; Falling Farm Incomes</span>
+              <span class="block-title" style="font-size: 10.35pt;">Overproduction &amp; Falling Farm Incomes</span>
               <span class="block-date">1925–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.95pt; line-height: 1.78; margin-bottom: 15.3px;">Long before October 1929, serious <strong>long-term weaknesses</strong> hid beneath America’s boom. Factories kept turning out more cars, radios, and fridges than ordinary families could afford to keep buying. That <strong>overproduction</strong> left unsold stock piling up inside warehouses by 1928.</p>
-<p class="prose-p" style="font-size: 14.95pt; line-height: 1.78; margin-bottom: 0px;">At the same time, <strong>falling farm incomes</strong> pushed millions of rural families deeper into debt. Overseas sales shrank because angry <strong>European tariff walls</strong> struck back against American import duties, stopping US factories and farms from selling spare goods abroad.</p>
+              <p class="prose-p" style="font-size: 14.55pt; line-height: 1.75; margin-bottom: 14.1px;">Long before October 1929, dangerous <strong>long-term weaknesses</strong> lurked beneath America’s dazzling boom. Factory wages lagged far behind corporate profits, limiting what ordinary families could keep buying. That widening gap caused severe <strong>overproduction</strong>, leaving unsold cars, radios, and fridges piling inside warehouses by 1928.</p>
+<p class="prose-p" style="font-size: 14.55pt; line-height: 1.75; margin-bottom: 0px;">Meanwhile, <strong>falling farm incomes</strong> pushed millions of rural families deeper into mortgage debt as crop prices stayed low. Overseas buyers vanished too, because angry <strong>European tariff walls</strong> struck back against American import duties, sealing foreign markets against spare US farm goods and factory products.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.95pt;"><strong>1.</strong> How did overproduction and falling farm incomes weaken the US economy?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.55pt;"><strong>1.</strong> How did overproduction and falling farm incomes weaken the US economy?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.5pt;">Speculation Fever &amp; Buying on the Margin</span>
+              <span class="block-title" style="font-size: 10.35pt;">Speculation Fever &amp; Buying on the Margin</span>
               <span class="block-date">1927–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.95pt; line-height: 1.78; margin-bottom: 15.3px;">Millions of ordinary savers caught <strong>speculation fever</strong>—buying company shares purely to resell them quickly for easy profit. Newspapers celebrated stories of clerks and barbers doubling their money within weeks, pushing <strong>inflated share prices</strong> far higher than true company earnings.</p>
-<p class="prose-p" style="font-size: 14.95pt; line-height: 1.78; margin-bottom: 0px;">Reckless <strong>buying on the margin</strong> turned that gamble into a trap. Buyers paid only ten per cent cash upfront and covered the rest with <strong>easy loans</strong> from brokers and banks. As long as prices climbed, debts looked harmless—yet any drop would trigger ruin.</p>
+              <p class="prose-p" style="font-size: 14.55pt; line-height: 1.75; margin-bottom: 14.1px;">Millions of ordinary savers caught <strong>speculation fever</strong>—buying company shares purely to resell them quickly for easy profit. Newspapers celebrated stories of clerks and barbers doubling their money within weeks, pushing <strong>inflated share prices</strong> far higher than true company earnings.</p>
+<p class="prose-p" style="font-size: 14.55pt; line-height: 1.75; margin-bottom: 0px;">Reckless <strong>buying on the margin</strong> turned that gamble into a trap. Buyers paid only ten per cent cash upfront and covered the rest with <strong>easy loans</strong> from brokers and banks. As long as prices climbed, debts looked harmless—yet any drop would trigger ruin.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.95pt;"><strong>2.</strong> Why did speculation fever and buying on the margin inflate share prices?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.55pt;"><strong>2.</strong> Why did speculation fever and buying on the margin inflate share prices?</div>
           </div>
       </div>
     </div>
@@ -1747,55 +1754,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USA, 1918–41 · KT2 (1920–1933)</div>
-          <h2 class="hdr-h2">Wall Street Crash: Causes &amp; Immediate Effects — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Wall Street Crash: Causes &amp; Immediate Effects — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Summer–Oct 1929</div>
+        <div class="hdr-dt" style="background: var(--navy);">Oct–Nov 1929</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 21.7px;">
+          <div class="block-section spread-block" style="margin-bottom: 13px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.6pt;">Uneven Trade &amp; Global Warning Signs</span>
+              <span class="block-title" style="font-size: 10.03pt;">Uneven Trade &amp; Global Warning Signs</span>
               <span class="block-date">Summer–Oct 1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.88; margin-bottom: 13.2px;">Car sales dipped in mid-1929 once most middle-class homes already owned a vehicle. Meanwhile, harsh <strong>European tariff walls</strong> blocked American grain and steel, leaving company profits much thinner than Wall Street tickers suggested.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.88; margin-bottom: 0px;">By September 1929, experienced financiers saw real profits falling and quietly sold shares. Ordinary margin buyers ignored those warnings, trusting the booming bull market could never lose money.</p>
+              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 7.6px;">Even before autumn 1929, warning cracks appeared beneath Wall Street’s glossy headline numbers. Car and housing sales dipped noticeably in mid-1929 once most middle-class families already owned a vehicle, leaving warehouses stocked with unsold goods. Meanwhile, harsh <strong>European tariff walls</strong> blocked American grain and steel exports, squeezing real company profits far thinner than excited share tickers suggested.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">By September 1929, experienced financiers like Joseph Kennedy noticed declining industrial output and quietly sold off their holdings. Ordinary citizens buying shares on borrowed margin ignored those warnings, blindly trusting a booming bull market that seemed guaranteed to rise forever.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>3.</strong> Why did weak exports and European tariff walls worry investors in 1929?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>3.</strong> Why did weak exports and European tariff walls worry investors in 1929?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 21.7px;">
+          <div class="block-section spread-block" style="margin-bottom: 13px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.6pt;">Black Thursday &amp; Black Tuesday</span>
+              <span class="block-title" style="font-size: 10.03pt;">Black Thursday &amp; Black Tuesday</span>
               <span class="block-date">24–29 Oct 1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.88; margin-bottom: 13.2px;">On <strong>Black Thursday</strong>, 24 October 1929, frantic traders dumped nearly thirteen million shares on Wall Street. Major bankers briefly pooled cash to buy stocks and steady nerves, yet fear flared again once the weekend passed.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.88; margin-bottom: 0px;">On <strong>Black Tuesday</strong>, 29 October 1929, unstoppable <strong>panic selling</strong> swamped the exchange as sixteen million shares crashed in value. Brokers frantically shouted orders nobody wanted to buy, sending ticker tapes hours behind reality.</p>
+              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 7.6px;">On <strong>Black Thursday</strong>, 24 October 1929, terrified traders dumped nearly thirteen million shares across the Wall Street floor. Leading New York bankers briefly pooled emergency cash to buy stocks and calm panicked crowds, yet investor nerves fractured again as soon as the weekend ended.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">On <strong>Black Tuesday</strong>, 29 October 1929, unstoppable <strong>panic selling</strong> swamped the exchange as sixteen million shares crashed in a single day, wiping out billions in paper wealth. Shouting brokers collapsed beside ticker tapes running hours behind reality, sparking global financial ruin.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>4.</strong> What happened on Black Thursday and Black Tuesday in October 1929?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>4.</strong> What happened on Black Thursday and Black Tuesday in October 1929?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.6pt;">Instant Collapse of Fortunes</span>
+              <span class="block-title" style="font-size: 10.03pt;">Instant Collapse of Fortunes</span>
               <span class="block-date">Nov–Dec 1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.88; margin-bottom: 13.2px;">The <strong>instant collapse of fortunes</strong> wiped out thirty billion dollars in market value within weeks. Ordinary margin buyers still owed brokers massive loans for shares now worth pennies, losing homes, cars, and lifetime savings overnight.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.88; margin-bottom: 0px;">Worse still, reckless banks had gambled customers’ deposits on the very same falling shares. As frightened families rushed to withdraw cash, American prosperity tumbled straight into the Great Depression.</p>
+              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 7.6px;">Wall Street’s <strong>instant collapse of fortunes</strong> wiped out thirty billion dollars in paper market value inside a few frantic weeks. Ordinary buyers who had purchased shares on tiny ten per cent margin deposits still owed brokers massive loans for certificates now worth mere pennies. Countless families lost homes, motor cars, and lifetime savings almost overnight.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">Worse still, reckless commercial banks had gambled ordinary customers’ savings on those exact same crashing shares. As terrified savers formed frantic queues demanding cash before vaults emptied, hundreds of banks closed their doors and American prosperity tumbled straight into the Great Depression.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>5.</strong> How did the instant collapse of fortunes destroy banks and confidence?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>5.</strong> How did the instant collapse of fortunes destroy banks and confidence?</div>
           </div>
       </div>
     </div>
@@ -1861,34 +1868,34 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 8mm;">
+      <div class="prose-columns" style="column-gap: 8.15mm; padding-top: 0.6px;">
         
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.35pt;">Bank Collapses &amp; Wiped-Out Savings</span>
+              <span class="block-title" style="font-size: 10.19pt;">Bank Collapses &amp; Wiped-Out Savings</span>
               <span class="block-date">1929–1933</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.55pt; line-height: 1.79; margin-bottom: 15px;">Between 1929 and 1933, over five thousand <strong>bank collapses</strong> swept America. With no government insurance guarding deposits, <strong>wiped-out savings</strong> left cautious pensioners and working families penniless overnight. Terrified crowds stopped spending, starving shops and factories of customers.</p>
-<p class="prose-p" style="font-size: 14.55pt; line-height: 1.79; margin-bottom: 0px;">Brutal <strong>factory closures</strong> followed fast—car output tumbled by nearly three-quarters. By early 1933, more than <strong>12 million unemployed</strong> Americans—one worker in four—roamed streets searching for any shift, while pay for those still employed dropped sharply.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.75; margin-bottom: 13.8px;">Between 1929 and 1933, over five thousand <strong>bank collapses</strong> battered towns across America. With zero federal deposit insurance guarding accounts, <strong>wiped-out savings</strong> left cautious pensioners and thrifty families penniless overnight. Frightened households stopped spending immediately, starving local shops, wholesalers, and factories of paying customers.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.75; margin-bottom: 0px;">Severe <strong>factory closures</strong> followed swiftly, with American car production tumbling nearly three-quarters within three years. By early 1933, more than <strong>12 million unemployed</strong> workers—one citizen in four—roamed cities seeking any job, while those still working endured brutal wage cuts.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.55pt;"><strong>1.</strong> How did bank collapses and factory closures leave 12 million unemployed?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>1.</strong> How did bank collapses and factory closures leave 12 million unemployed?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.35pt;">Breadlines, Hoovervilles &amp; Rising Poverty</span>
+              <span class="block-title" style="font-size: 10.19pt;">Breadlines, Hoovervilles &amp; Rising Poverty</span>
               <span class="block-date">1930–1933</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.55pt; line-height: 1.79; margin-bottom: 15px;">With federal welfare almost absent, desperate families queued in freezing <strong>breadlines</strong> run by churches and local charities. Thousands lost mortgaged homes and packed into scrap-wood <strong>shanty towns called Hoovervilles</strong>—mockingly named after President Hoover—where tin roofs and cardboard walls barely held back rain.</p>
-<p class="prose-p" style="font-size: 14.55pt; line-height: 1.79; margin-bottom: 0px;">Across the nation, roughly two million homeless travellers called <strong>hobos</strong> hopped freight trains hunting seasonal labour. Deep <strong>rising family poverty</strong> forced children to skip school, split broken households, and left many too ashamed to ask neighbours for food.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.75; margin-bottom: 13.8px;">With federal welfare almost absent, desperate families queued in freezing <strong>breadlines</strong> run by churches and local charities. Thousands lost mortgaged homes and packed into scrap-wood <strong>shanty towns called Hoovervilles</strong>—mockingly named after President Hoover—where tin roofs and cardboard walls barely held back rain.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.75; margin-bottom: 0px;">Across the nation, roughly two million homeless travellers called <strong>hobos</strong> hopped freight trains hunting seasonal labour. Deep <strong>rising family poverty</strong> forced children to skip school, split broken households, and left many too ashamed to ask neighbours for food.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.55pt;"><strong>2.</strong> Why did breadlines, Hoovervilles, and hobos appear across American cities?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>2.</strong> Why did breadlines, Hoovervilles, and hobos appear across American cities?</div>
           </div>
       </div>
     </div>
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USA, 1918–41 · KT2 (1920–1933)</div>
-          <h2 class="hdr-h2">Unemployment, Hoovervilles &amp; the Dust Bowl — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Unemployment, Hoovervilles &amp; the Dust Bowl — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1931–1939</div>
       </div>
@@ -1919,46 +1926,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 16.9px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.53pt;">Hardship for Black Workers &amp; Women</span>
+              <span class="block-title" style="font-size: 10.25pt;">Hardship for Black Workers &amp; Women</span>
               <span class="block-date">1931–1935</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.73; margin-bottom: 9.7px;">Discrimination sharpened every blow. Black workers were often “last hired, first fired,” pushing Black urban unemployment roughly double the white rate. In the South, plummeting cotton prices crushed sharecroppers already trapped by Jim Crow segregation.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.73; margin-bottom: 0px;">Many married women faced angry pressure to give up jobs to men, even when their families desperately needed income. Still, thousands kept low-paid domestic, laundry, and clerical roles holding households together while fathers searched in vain.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Discrimination sharpened every blow of the Depression across America. Black workers were routinely “last hired, first fired”. Black urban joblessness hit roughly double the white rate. In the South, falling cotton prices crushed Black sharecroppers already trapped by harsh Jim Crow rules and poor schools.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Married women were pressured to quit jobs so unemployed men could take scarce shifts. That hurt families relying on a wife’s paycheque. Still, thousands kept low-paid maid, wash, and office jobs just to keep hungry homes fed.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.05pt;"><strong>3.</strong> Why did rising family poverty hit Black workers and women especially hard?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>3.</strong> Why did rising family poverty hit Black workers and women especially hard?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 16.9px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.53pt;">Dust Bowl Drought on the Great Plains</span>
+              <span class="block-title" style="font-size: 10.25pt;">Dust Bowl Drought on the Great Plains</span>
               <span class="block-date">1931–1936</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.73; margin-bottom: 9.7px;">Years of careless deep ploughing during the 1920s stripped wild grasses holding prairie topsoil together. When severe <strong>Dust Bowl drought</strong> struck the <strong>Great Plains</strong> from 1931, blistering winds whipped dry earth into towering black clouds called “black blizzards.”</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.73; margin-bottom: 0px;">Grit choked lungs, buried tractors, killed livestock, and darkened midday skies across Oklahoma, Kansas, and Texas. Thousands of ruined farmers watched banks seize their land when crops failed year after year.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Years of careless deep ploughing during the 1920s stripped away tough wild prairie grasses whose deep roots bound fertile topsoil against wind. When severe <strong>Dust Bowl drought</strong> struck the <strong>Great Plains</strong> from 1931 onwards, scorching summer heat dried out exposed soil completely. Blistering winds whipped millions of tonnes of loose earth into towering dark walls famously called “black blizzards.”</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Thick airborne grit choked human lungs, buried tractors and fences, killed suffocated livestock, and turned midday skies pitch black across Oklahoma, Kansas, and northern Texas. As harvests failed repeatedly, thousands of ruined families watched banks foreclose and seize their ancestral farmland.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.05pt;"><strong>4.</strong> How did the Dust Bowl drought devastate the Great Plains?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>4.</strong> How did the Dust Bowl drought devastate the Great Plains?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.53pt;">Okie Migration to California</span>
+              <span class="block-title" style="font-size: 10.25pt;">Okie Migration to California</span>
               <span class="block-date">1934–1939</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.73; margin-bottom: 9.7px;">Nearly three million desperate residents abandoned the Plains—many from Oklahoma, earning the nickname “Okies.” This <strong>Okie migration to California</strong> jammed Route 66 with rattling trucks piled high with mattresses, pots, and hungry children.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.73; margin-bottom: 0px;">Flyers promised sunny orchard work, yet overcrowded camps met newcomers with hostility and starvation wages. Instead of easy recovery, migrant families lived in leaky tents chasing brief fruit-picking seasons—captured vividly by photographer Dorothea Lange.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Nearly three million ruined residents abandoned the parched Plains—many from Oklahoma, earning the nickname “Okies”. This massive <strong>Okie migration to California</strong> jammed Route 66 with rattling trucks piled high with mattresses, pots, and hungry children seeking advertised orchard jobs.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Instead of easy recovery, crowded migrant camps met newcomers with hostile police and starvation wages. Families endured leaky tents chasing brief fruit-picking seasons—immortalised in haunting photographs by <strong>Dorothea Lange</strong> and later captured vividly inside <strong>John Steinbeck</strong>’s classic novel <em>The Grapes of Wrath</em>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.05pt;"><strong>5.</strong> Why did Okie migration to California bring disappointment for many?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>5.</strong> Why did Okie migration to California bring disappointment for many?</div>
           </div>
       </div>
     </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">THE USA, 1918–41 · KT2 (1920–1933) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">How many banks collapsed between 1929 and 1933?</li><li style="margin-bottom: 5.9px;">Why were savers left penniless when banks shut?</li><li style="margin-bottom: 5.9px;">How many Americans were unemployed by early 1933?</li><li style="margin-bottom: 5.9px;">How much did US car output tumble during the slump?</li><li style="margin-bottom: 0px;">What were street queues for free charity soup called?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

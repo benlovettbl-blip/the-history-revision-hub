@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Bonus Army, Hundred Days, Second New Deal, Court Clash &amp; Lend-Lease</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1932–1941</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Assess Hoover’s defeat, Alphabet Agencies, Social Security, Supreme Court clashes, social groups, and 1941 wartime recovery.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1012,7 +1019,7 @@
               <div class="dir-title" style="font-size: 12.5pt;">Franklin D. Roosevelt, Hundred Days &amp; First New Deal</div>
               <div class="dir-eq" style="font-size: 10.9pt;">How did Roosevelt’s Hundred Days and First New Deal restore hope in 1933?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1933–1934</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1933–1935</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 6–7</td>
           </tr>
 
@@ -1022,7 +1029,7 @@
               <div class="dir-title" style="font-size: 12.5pt;">Second New Deal &amp; Opposition to Roosevelt</div>
               <div class="dir-eq" style="font-size: 10.9pt;">Why did the Second New Deal trigger fierce opposition from business, demagogues, and the Supreme Court?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1935–1937</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1934–1937</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 8–9</td>
           </tr>
 
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USA, 1919–41 · KT3 (1932–1941)</div>
-          <h2 class="hdr-h2">President Hoover’s Response, Bonus Army &amp; 1932 Election — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">President Hoover’s Response, Bonus Army &amp; 1932 Election — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1931–1932</div>
       </div>
@@ -1491,7 +1498,7 @@
           <div class="hdr-kt">THE USA, 1919–41 · KT3 (1932–1941)</div>
           <h2 class="hdr-h2">Franklin D. Roosevelt, Hundred Days &amp; First New Deal</h2>
         </div>
-        <div class="hdr-dt">1933–1934</div>
+        <div class="hdr-dt">1933–1935</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1545,7 +1552,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 12.8px;">Telling fearful Americans they had “nothing to fear but fear itself,” <strong>Franklin D. Roosevelt</strong> closed every US bank for a four-day <strong>Bank Holiday</strong> in March 1933. Congress quickly passed the Emergency Banking Act. Treasury inspectors then reopened only sound banks backed by federal loans, calming panicked queues swiftly.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 12.8px;">Telling fearful Americans they had “nothing to fear but fear itself”, <strong>Franklin D. Roosevelt</strong> closed every US bank for a four-day <strong>Bank Holiday</strong> in March 1933. Congress quickly passed the Emergency Banking Act. Treasury inspectors then reopened only sound banks backed by federal loans, calming panicked queues swiftly.</p>
 <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 0px;"><strong>FDR’s</strong> calm Sunday <strong>fireside chats</strong> on family radios brought restored trust nationwide. Over a billion dollars flowed back into deposits within weeks. Later in 1933, the <strong>Glass-Steagall Act</strong> split risky bets from ordinary savings and launched the <strong>FDIC</strong> to insure deposits, joined in 1934 by the SEC.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>1.</strong> How did FDR’s fireside chats and Bank Holiday restore trust?</div>
@@ -1584,9 +1591,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USA, 1919–41 · KT3 (1932–1941)</div>
-          <h2 class="hdr-h2">Franklin D. Roosevelt, Hundred Days &amp; First New Deal — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Franklin D. Roosevelt, Hundred Days &amp; First New Deal — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1933–1934</div>
+        <div class="hdr-dt" style="background: var(--navy);">1933–1935</div>
       </div>
     </div>
 
@@ -1630,7 +1637,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Together, Roosevelt’s Hundred Days balanced three clear aims: <strong>relief, recovery, and reform</strong>. Urgent relief delivered food, housing aid, and public work schemes helping millions find temporary work rapidly across every state. Recovery pumped federal cash into struggling farms, factories, and local shops to restart spending. Reform tightened bank and Wall Street rules so devastating crashes could not easily repeat.</p>
-<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">By late 1934, federal grants steadied desperate households and stopped misery turning into extremism or revolution. Even so, nearly ten million Americans stayed unemployed, driving Roosevelt toward an even bolder Second New Deal during spring 1935.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">By late 1934, federal grants steadied desperate households and stopped misery turning into extremism or revolution. Even so, nearly ten million Americans stayed unemployed, driving Roosevelt towards an even bolder Second New Deal during spring 1935.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>5.</strong> How did relief, recovery, and reform help millions find temporary work?</div>
           </div>
@@ -1654,7 +1661,7 @@
           <div class="hdr-kt">THE USA, 1919–41 · KT3 (1932–1941)</div>
           <h2 class="hdr-h2">Second New Deal &amp; Opposition to Roosevelt</h2>
         </div>
-        <div class="hdr-dt">1935–1937</div>
+        <div class="hdr-dt">1934–1937</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USA, 1919–41 · KT3 (1932–1941)</div>
-          <h2 class="hdr-h2">Second New Deal &amp; Opposition to Roosevelt — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Second New Deal &amp; Opposition to Roosevelt — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1934–1937</div>
       </div>
@@ -1778,7 +1785,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.6; margin-bottom: 7px;">Populist critics attacked Roosevelt from the left for favouring bankers over ordinary citizens. Louisiana Senator <strong>Huey Long</strong> championed “Share Our Wealth” clubs, claiming millions of supporters while urging millionaire taxes to fund $5,000 family grants and $2,000 yearly income. An assassin shot him dead in September 1935. Catholic priest <strong>Father Coughlin</strong> broadcast fiery weekly attacks to thirty million listeners, drifting toward harsh antisemitism.</p>
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.6; margin-bottom: 7px;">Populist critics attacked Roosevelt from the left for favouring bankers over ordinary citizens. Louisiana Senator <strong>Huey Long</strong> championed “Share Our Wealth” clubs, claiming millions of supporters while urging millionaire taxes to fund $5,000 family grants and $2,000 yearly income. An assassin shot him dead in September 1935. Catholic priest <strong>Father Coughlin</strong> broadcast fiery weekly attacks to thirty million listeners, drifting towards harsh antisemitism.</p>
 <p class="prose-p" style="font-size: 12.75pt; line-height: 1.6; margin-bottom: 0px;">Meanwhile, retired doctor <strong>Francis Townsend</strong> rallied millions demanding $200 monthly pensions for Americans aged over sixty. Growing pressure from Long, Coughlin, and Townsend pushed Roosevelt leftwards into passing the 1935 Social Security Act.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.75pt;"><strong>4.</strong> Why did Huey Long and Father Coughlin draw huge crowds demanding more?</div>
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USA, 1919–41 · KT3 (1932–1941)</div>
-          <h2 class="hdr-h2">Overall Success &amp; Impact on US Society — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Overall Success &amp; Impact on US Society — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1934–1941</div>
       </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">THE USA, 1919–41 · KT3 (1932–1941) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">What happened to unemployment between 1933 and early 1937?</li><li style="margin-bottom: 5.9px;">What triggered the sharp 1937 recession?</li><li style="margin-bottom: 5.9px;">How many Americans stayed unemployed in 1939?</li><li style="margin-bottom: 5.9px;">Who stayed trapped by slow farm recovery?</li><li style="margin-bottom: 0px;">Who became the first female US Cabinet minister?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

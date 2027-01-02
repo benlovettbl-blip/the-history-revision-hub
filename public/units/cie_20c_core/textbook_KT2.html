@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Hitler’s Aims, Appeasement, Nazi–Soviet Pact, Yalta–Potsdam &amp; Berlin Airlift</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1933–1949</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.14pt;">Trace Hitler’s dismantling of Versailles through Rhineland, Anschluss, Munich, and the Nazi–Soviet Pact; then explore how Yalta, Potsdam, salami tactics, Marshall Aid, and the Berlin Blockade locked Europe into Cold War.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1383,7 +1390,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 14.5pt; line-height: 1.79; margin-bottom: 14.8px;">Adolf Hitler exploited the <strong>long-term consequences</strong> of the <strong>Treaty of Versailles</strong> and the <strong>failures</strong> of the <strong>League of Nations</strong>. Bitter German resentment over land losses and weak Allied action in Manchuria convinced him Britain and France lacked the nerve to fight.</p>
-<p class="prose-p" style="font-size: 14.5pt; line-height: 1.79; margin-bottom: 0px;">Hitler became Chancellor in January 1933 with stark <strong>foreign policy aims</strong> set out in his 1925 book Mein Kampf. These meant overturning Versailles, <strong>uniting Germans</strong> inside one Greater Reich, <strong>ending communism</strong>, and seizing eastern land for living space, called <strong>Lebensraum</strong>. Those goals pointed straight toward war across Eastern Europe and the USSR.</p>
+<p class="prose-p" style="font-size: 14.5pt; line-height: 1.79; margin-bottom: 0px;">Hitler became Chancellor in January 1933 with stark <strong>foreign policy aims</strong> set out in his 1925 book Mein Kampf. These meant overturning Versailles, <strong>uniting Germans</strong> inside one Greater Reich, <strong>ending communism</strong>, and seizing eastern land for living space, called <strong>Lebensraum</strong>. Those goals pointed straight towards war across Eastern Europe and the USSR.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.5pt;"><strong>1.</strong> What were Hitler’s main foreign policy aims when he took power in 1933?</div>
           </div>
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">20TH CENTURY CORE, 1919–1989 · KT2 (1933–1949)</div>
-          <h2 class="hdr-h2">Hitler’s Aims, Rearmament, Rhineland &amp; Anschluss — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Hitler’s Aims, Rearmament, Rhineland &amp; Anschluss — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1936–1938</div>
       </div>
@@ -1584,9 +1591,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">20TH CENTURY CORE, 1919–1989 · KT2 (1933–1949)</div>
-          <h2 class="hdr-h2">Appeasement, Munich, Nazi–Soviet Pact &amp; Outbreak of War — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Appeasement, Munich, Nazi–Soviet Pact &amp; Outbreak of War — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Mar 1939</div>
+        <div class="hdr-dt" style="background: var(--navy);">Mar–Sept 1939</div>
       </div>
     </div>
 
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">20TH CENTURY CORE, 1919–1989 · KT2 (1933–1949)</div>
-          <h2 class="hdr-h2">Wartime Conferences &amp; Soviet Control of Eastern Europe — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Wartime Conferences &amp; Soviet Control of Eastern Europe — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1945–1948</div>
       </div>
@@ -1872,7 +1879,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 14.35pt; line-height: 1.73; margin-bottom: 13.5px;">In February 1947, Britain warned it could no longer afford to support Greece and Turkey against communist pressure. Next month, President Truman launched the <strong>Truman Doctrine</strong>, asking Congress for $400 million to help free nations resist outside rule. That pledge ended US isolation and made <strong>containment</strong> official policy.</p>
-<p class="prose-p" style="font-size: 14.35pt; line-height: 1.73; margin-bottom: 0px;">In June 1947 came the <strong>Marshall Plan</strong>: $13 billion in US aid to rebuild Western European factories, farms, and homes. Recovery aimed to keep hungry voters away from communism. Stalin blocked satellite states from joining, calling it “dollar imperialism,” and formed Comecon in 1949 for bloc trade.</p>
+<p class="prose-p" style="font-size: 14.35pt; line-height: 1.73; margin-bottom: 0px;">In June 1947 came the <strong>Marshall Plan</strong>: $13 billion in US aid to rebuild Western European factories, farms, and homes. Recovery aimed to keep hungry voters away from communism. Stalin blocked satellite states from joining, calling it “dollar imperialism”, and formed Comecon in 1949 for bloc trade.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.35pt;"><strong>1.</strong> How did the Truman Doctrine and Marshall Plan put containment into action?</div>
           </div>
@@ -1910,9 +1917,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">20TH CENTURY CORE, 1919–1989 · KT2 (1933–1949)</div>
-          <h2 class="hdr-h2">US Containment, Berlin Blockade &amp; Cold War Blame — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">US Containment, Berlin Blockade &amp; Cold War Blame — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1948–1949</div>
+        <div class="hdr-dt" style="background: var(--navy);">1945–1955</div>
       </div>
     </div>
 
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">20TH CENTURY CORE, 1919–1989 · KT2 (1933–1949) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">What US policy aimed to stop communism spreading beyond existing borders?</li><li style="margin-bottom: 5.9px;">Which 1947 pledge promised US help to nations resisting communism?</li><li style="margin-bottom: 5.9px;">How much aid did the Marshall Plan send to rebuild Western Europe?</li><li style="margin-bottom: 5.9px;">How did Stalin mock the Marshall Plan in 1947?</li><li style="margin-bottom: 0px;">What new 1948 Western currency sparked the Berlin Blockade?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

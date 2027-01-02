@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Airlift, NATO, Warsaw Pact, Budapest 1956 &amp; Berlin Wall</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1948–1961</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Trace military alliances, nuclear escalation, Khrushchev’s Hungary crackdown, and the 1961 Berlin Wall.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1012,7 +1019,7 @@
               <div class="dir-title" style="font-size: 12.5pt;">The Nuclear Arms Race, Khrushchev &amp; Peaceful Coexistence</div>
               <div class="dir-eq" style="font-size: 10.9pt;">How did hydrogen bombs, rockets, and Khrushchev’s peaceful coexistence shape the 1950s?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1949–1956</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1949–1969</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 6–7</td>
           </tr>
 
@@ -1231,23 +1238,23 @@
 
       <div class="ms-row">
         <div class="ms-date-col">
-          <span class="ms-date-pill">1961–1969</span>
+          <span class="ms-date-pill">1955–1956</span>
         </div>
         <div class="ms-dot-col">
           <span class="ms-dot">4</span>
         </div>
         <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title" style="font-size: 7.8pt;">Kennedy’s Challenge &amp; the Apollo Programme</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Limits of Peaceful Coexistence &amp; 1956 Unrest</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Despite Geneva summit smiles and Khrushchev’s 1956 Secret Speech, arms stockpiles and Eastern Bloc unrest kept Cold War tensions intensely dangerous.</p>
         </div>
       </div>
 
       <div class="ms-row">
         <div class="ms-date-col">
-          <span class="ms-date-pill">May 1955</span>
+          <span class="ms-date-pill">1949–Oct 1956</span>
         </div>
         <div class="ms-dot-col">
           <span class="ms-dot">5</span>
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">SUPERPOWER RELATIONS, 1943–72 · KT2 (1948–1961)</div>
-          <h2 class="hdr-h2">The Berlin Blockade, Airlift &amp; Formation of NATO — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Berlin Blockade, Airlift &amp; Formation of NATO — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1948–1949</div>
       </div>
@@ -1491,7 +1498,7 @@
           <div class="hdr-kt">SUPERPOWER RELATIONS, 1943–72 · KT2 (1948–1961)</div>
           <h2 class="hdr-h2">The Nuclear Arms Race, Khrushchev &amp; Peaceful Coexistence</h2>
         </div>
-        <div class="hdr-dt">1949–1956</div>
+        <div class="hdr-dt">1949–1969</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1508,17 +1515,17 @@
 
         <div class="flow-st">
           <div class="flow-kicker">1953–1955</div>
-          <div class="flow-lbl">ICBMs, Polaris &amp; Mutually Assured Destruction</div>
+          <div class="flow-lbl">Khrushchev’s Peaceful Coexistence &amp; Eisenhower’s New Look</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1957–1963</div>
-          <div class="flow-lbl">Space Race: Sputnik &amp; Yuri Gagarin</div>
+          <div class="flow-kicker">1957–1969</div>
+          <div class="flow-lbl">ICBMs, MAD &amp; the Space Race (Sputnik to Apollo)</div>
         </div>
 
         <div class="flow-st">
           <div class="flow-kicker">1955–1956</div>
-          <div class="flow-lbl">Kennedy’s Challenge &amp; the Apollo Programme</div>
+          <div class="flow-lbl">Limits of Peaceful Coexistence &amp; 1956 Unrest</div>
         </div>
       </div>
 
@@ -1540,34 +1547,34 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.13pt;">Escalation of the Nuclear Arms Race</span>
+              <span class="block-title" style="font-size: 10.09pt;">Escalation of the Nuclear Arms Race</span>
               <span class="block-date">1949–1954</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 12.5px;">For four years after Hiroshima, America relied on its nuclear monopoly to deter Soviet armies in Europe. That shield vanished in August 1949 when the USSR tested its first atomic bomb. Fear gripped Washington, triggering an unstoppable <strong>nuclear Arms Race</strong> where neither superpower dared fall behind.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 0px;">Soon both nations built thermonuclear hydrogen bombs ("H-bombs"), unleashing blasts hundreds of times stronger than Hiroshima. America tested its first H-bomb in 1952; the USSR followed in 1953. In March 1954, America’s Castle Bravo test exploded at fifteen megatons, spreading widespread radioactive fallout harming civilians and islands.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 12.2px;">For four years after Hiroshima, America relied on its nuclear monopoly to deter Soviet armies in Europe. That shield vanished in August 1949 when the USSR tested its first atomic bomb. Fear gripped Washington, triggering an unstoppable <strong>nuclear Arms Race</strong> where neither superpower dared fall behind.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 0px;">Soon both nations built thermonuclear hydrogen bombs ("H-bombs"), unleashing blasts hundreds of times stronger than Hiroshima. America tested its first H-bomb in 1952; the USSR followed in 1953. In March 1954, America’s Castle Bravo test exploded at fifteen megatons, spreading widespread radioactive fallout harming civilians and islands.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>1.</strong> How did the nuclear Arms Race escalate dramatically between 1949 and 1954?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>1.</strong> How did the nuclear Arms Race escalate dramatically between 1949 and 1954?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.13pt;">Formation of the Warsaw Pact</span>
+              <span class="block-title" style="font-size: 10.09pt;">Formation of the Warsaw Pact</span>
               <span class="block-date">1955</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 12.5px;">By 1955, nuclear rivalry had hardened Europe’s military alliances too. Fearing Soviet tank superiority, Western leaders invited democratic West Germany (FRG) to rearm and join NATO on 6 May 1955. Having lost 27 million people fighting Germany, Russians viewed a rearmed West Germany inside NATO with alarm.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 0px;">Nine days later, on 14 May 1955, Moscow announced the <strong>Formation of the Warsaw Pact (1955)</strong>. Signed in Poland by eight communist countries—with Tito’s Yugoslavia staying outside—it placed Eastern armies under a Soviet commander. This gave Soviet forces legal authority to remain stationed inside satellite states.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 12.2px;">By 1955, nuclear rivalry had hardened Europe’s military alliances too. Fearing Soviet tank superiority, Western leaders invited democratic West Germany (FRG) to rearm and join NATO on 6 May 1955. Having lost 27 million people fighting Germany, Russians viewed a rearmed West Germany inside NATO with alarm.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 0px;">Nine days later, on 14 May 1955, Moscow announced the <strong>Formation of the Warsaw Pact (1955)</strong>. Signed in Poland by eight communist countries—with Tito’s Yugoslavia staying outside—it placed Eastern armies under a Soviet commander. This gave Soviet forces legal authority to remain stationed inside satellite states.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>2.</strong> Why did Moscow announce the formation of the Warsaw Pact in May 1955?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>2.</strong> Why did Moscow announce the formation of the Warsaw Pact in May 1955?</div>
           </div>
       </div>
     </div>
 
-    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: ICBMs, Polaris &amp; Mutually Assured Destruction · Stage 4: The Space Race: Sputnik &amp; Yuri Gagarin · Stage 5: Kennedy’s Challenge &amp; the Apollo Programme</span></div>
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: Khrushchev’s Peaceful Coexistence &amp; Eisenhower’s New Look · Stage 4: ICBMs, MAD &amp; the Space Race (Sputnik to Apollo) · Stage 5: Limits of Peaceful Coexistence &amp; 1956 Unrest</span></div>
 
     <footer class="ftr">
       <span>HistoryStep · Enquiry 02: The Nuclear Arms Race, Khrushchev &amp; Peaceful Coexistence</span>
@@ -1584,9 +1591,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">SUPERPOWER RELATIONS, 1943–72 · KT2 (1948–1961)</div>
-          <h2 class="hdr-h2">The Nuclear Arms Race, Khrushchev &amp; Peaceful Coexistence — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Nuclear Arms Race, Khrushchev &amp; Peaceful Coexistence — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1953–1956</div>
+        <div class="hdr-dt" style="background: var(--navy);">1953–1969</div>
       </div>
     </div>
 
@@ -1596,7 +1603,7 @@
           <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10pt;">ICBMs, Polaris &amp; Mutually Assured Destruction</span>
+              <span class="block-title" style="font-size: 10pt;">Khrushchev’s Peaceful Coexistence &amp; Eisenhower’s New Look</span>
               <span class="block-date">1953–1955</span>
             </div>
             
@@ -1604,27 +1611,27 @@
               <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 8px;">Stalin’s death in March 1953 opened brief hopes of thawing rivalry. Emerging leader <strong>Nikita Khrushchev</strong> promoted <strong>peaceful coexistence</strong>—arguing communism and capitalism could compete economically without suicidal nuclear war. In 1955, superpowers agreed the neutral <strong>Austrian State Treaty</strong> and met cordially at the <strong>Geneva Summit</strong> for the first Big Four talks since Potsdam.</p>
 <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">Yet suspicion stayed sharp. President Dwight Eisenhower and John Foster Dulles backed a hardline <strong>New Look</strong> strategy promising <strong>Massive Retaliation</strong>. They used cheaper nuclear threats to deter Soviet advances instead of matching huge armies.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>3.</strong> How did peaceful coexistence clash with Eisenhower’s New Look strategy?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>3.</strong> How did Khrushchev’s Peaceful Coexistence clash with Eisenhower’s New Look?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10pt;">The Space Race: Sputnik &amp; Yuri Gagarin</span>
-              <span class="block-date">1957–1963</span>
+              <span class="block-title" style="font-size: 10pt;">ICBMs, MAD &amp; the Space Race (Sputnik to Apollo)</span>
+              <span class="block-date">1957–1969</span>
             </div>
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 8px;">Rocket science slashed nuclear warning times overnight. In August 1957, Moscow tested the first <strong>Intercontinental Ballistic Missile (ICBM)</strong> crossing continents in thirty minutes. Washington answered with Minuteman silos and submerged Polaris submarines, locking both powers into <strong>Mutually Assured Destruction (MAD)</strong> where neither dared strike first.</p>
 <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">Simultaneously, rocketry sparked the thrilling <strong>Space Race</strong>. Soviet engineer Sergei Korolev launched <strong>Sputnik</strong> in October 1957 and sent Yuri Gagarin into orbit in April 1961. Stung by humiliation, President Kennedy pledged an American Moon landing—achieved by NASA’s Apollo 11 crew, Neil Armstrong and Buzz Aldrin, on 20 July 1969.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>4.</strong> Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>4.</strong> How did ICBMs, Sputnik, and the Space Race reshape superpower rivalry?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10pt;">Kennedy’s Challenge &amp; the Apollo Programme</span>
+              <span class="block-title" style="font-size: 10pt;">Limits of Peaceful Coexistence &amp; 1956 Unrest</span>
               <span class="block-date">1955–1956</span>
             </div>
             
@@ -1632,7 +1639,7 @@
               <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 8px;">Despite friendly summit smiles at Geneva in 1955 and Eisenhower’s nuclear restraint pledges, <strong>peaceful coexistence</strong> never stopped fierce superpower competition. Both capitals poured tens of billions into hydrogen bombs, spy planes, submarines, and propaganda showcases—draining housing budgets, schools, and consumer goods inside both nations.</p>
 <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">Worse still, Khrushchev’s February 1956 “Secret Speech” denouncing Stalin unexpectedly unleashed bold demands for freedom across Eastern Europe. When reformers tested Moscow’s limits inside Poland and Hungary later in 1956, the world quickly discovered how sharply Khrushchev’s talk of coexistence stopped dead at the Warsaw Pact border.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>5.</strong> Why did peaceful coexistence fail to stop competition or 1956 unrest?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>5.</strong> Why did Peaceful Coexistence fail to end superpower distrust by 1956?</div>
           </div>
       </div>
     </div>
@@ -1660,12 +1667,12 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">May 1955</div>
+          <div class="flow-kicker">1949–Oct 1956</div>
           <div class="flow-lbl">Rákosi’s Terror &amp; Khrushchev’s "Secret Speech"</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">Feb 1956</div>
+          <div class="flow-kicker">Oct–Nov 1956</div>
           <div class="flow-lbl">Imre Nagy’s Reforms &amp; Leaving the Warsaw Pact</div>
         </div>
 
@@ -1698,34 +1705,34 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 8.15mm; padding-top: 0.6px;">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.21pt;">Rákosi’s Terror &amp; Khrushchev’s "Secret Speech"</span>
-              <span class="block-date">May 1955</span>
+              <span class="block-title" style="font-size: 10.19pt;">Rákosi’s Terror &amp; Khrushchev’s "Secret Speech"</span>
+              <span class="block-date">1949–Oct 1956</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.73; margin-bottom: 13.5px;">Late-night knocks haunted Budapest homes after 1949 under harsh Stalinist boss <strong>Mátyás Rákosi</strong>, who bragged of being "<em>Stalin’s best pupil</em>". His <strong>ÁVH</strong> secret police jailed over 380,000 people, executed thousands, silenced newspapers, and locked up Cardinal Mindszenty, while Comecon shipped Hungarian coal and goods east for low return.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.73; margin-bottom: 0px;">Hope stirred after Stalin died in 1953, when Nikita Khrushchev shocked Communists with his February 1956 "<strong>Secret Speech</strong>" attacking Stalin’s terror and promising de-Stalinisation. On 23 October 1956, Budapest students marched for free votes, sparked the <strong>Hungarian Uprising</strong>, and sawed Stalin’s bronze statue down to its empty boots.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.72; margin-bottom: 12.9px;">Late-night knocks haunted Budapest homes after 1949 under harsh Stalinist boss <strong>Mátyás Rákosi</strong>, who bragged of being "<em>Stalin’s best pupil</em>". His <strong>ÁVH</strong> secret police jailed over 380,000 people, executed thousands, silenced newspapers, and locked up Cardinal Mindszenty, while Comecon shipped Hungarian coal and goods east for low return.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.72; margin-bottom: 0px;">Hope stirred after Stalin died in 1953, when Nikita Khrushchev shocked Communists with his February 1956 "<strong>Secret Speech</strong>" attacking Stalin’s terror and promising de-Stalinisation. On 23 October 1956, Budapest students marched for free votes, sparked the <strong>Hungarian Uprising</strong>, and sawed Stalin’s bronze statue down to its empty boots.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>1.</strong> How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>1.</strong> How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.21pt;">Imre Nagy’s Reforms &amp; Leaving the Warsaw Pact</span>
-              <span class="block-date">Feb 1956</span>
+              <span class="block-title" style="font-size: 10.19pt;">Imre Nagy’s Reforms &amp; Leaving the Warsaw Pact</span>
+              <span class="block-date">Oct–Nov 1956</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.73; margin-bottom: 13.5px;">Hoping a trusted face would quiet Budapest’s gunfire, Khrushchev named reformer <strong>Imre Nagy</strong> Prime Minister on 24 October 1956 and pulled Soviet tanks out. At first Moscow watched warily. Within days, though, Nagy swept far past mild Polish changes: he dissolved the hated ÁVH, freed prisoners, ended one-party rule, and invited non-communists into coalition <strong>free elections</strong>.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.73; margin-bottom: 0px;">Then on 1 November 1956, Nagy stepped across Moscow’s red line. Speaking on national radio, he declared Hungary would pull out of the <strong>Warsaw Pact</strong> as a neutral state like Austria, asking the <strong>United Nations</strong> to guard Hungary against Soviet attack.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.72; margin-bottom: 12.9px;">Hoping a trusted face would quiet Budapest’s gunfire, Khrushchev named reformer <strong>Imre Nagy</strong> Prime Minister on 24 October 1956 and pulled Soviet tanks out. At first Moscow watched warily. Within days, though, Nagy swept far past mild Polish changes: he dissolved the hated ÁVH, freed prisoners, ended one-party rule, and invited non-communists into coalition <strong>free elections</strong>.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.72; margin-bottom: 0px;">Then on 1 November 1956, Nagy stepped across Moscow’s red line. Speaking on national radio, he declared Hungary would pull out of the <strong>Warsaw Pact</strong> as a neutral state like Austria, asking the <strong>United Nations</strong> to guard Hungary against Soviet attack.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>2.</strong> Why did Imre Nagy’s Warsaw Pact withdrawal alarm Moscow?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>2.</strong> Why did Imre Nagy’s Warsaw Pact withdrawal alarm Moscow?</div>
           </div>
       </div>
     </div>
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">SUPERPOWER RELATIONS, 1943–72 · KT2 (1948–1961)</div>
-          <h2 class="hdr-h2">The Warsaw Pact &amp; Hungarian Uprising — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Warsaw Pact &amp; Hungarian Uprising — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">Oct 1956</div>
       </div>
@@ -1765,7 +1772,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 7.6px;">Khrushchev could stomach mild home reforms, yet letting Hungary leave the <strong>Warsaw Pact</strong> would split Moscow’s defensive shield across Poland, East Germany, and Czechoslovakia. Pressed hard by Kremlin hawks and Chinese leader <strong>Mao Zedong</strong> to hold the bloc together, Khrushchev chose iron force.</p>
-<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">Before dawn on 4 November 1956, Operation Whirlwind began the <strong>Soviet invasion of Hungary</strong> as over 1,000 tanks thundered into Budapest. Using rifles and petrol bombs thrown from rooftops, workers and students held out for two bloody weeks. Around 2,500 Hungarians and 700 Soviet troops died, while 200,000 refugees fled across snow toward Austria.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">Before dawn on 4 November 1956, Operation Whirlwind began the <strong>Soviet invasion of Hungary</strong> as over 1,000 tanks thundered into Budapest. Using rifles and petrol bombs thrown from rooftops, workers and students held out for two bloody weeks. Around 2,500 Hungarians and 700 Soviet troops died, while 200,000 refugees fled across snow towards Austria.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>3.</strong> What happened when Soviet tanks entered Budapest in 1956?</div>
           </div>
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">SUPERPOWER RELATIONS, 1943–72 · KT2 (1948–1961)</div>
-          <h2 class="hdr-h2">Berlin Ultimatum, Vienna Summit &amp; Berlin Wall — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Berlin Ultimatum, Vienna Summit &amp; Berlin Wall — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">Jun 1961</div>
       </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">SUPERPOWER RELATIONS, 1943–72 · KT2 (1948–1961) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2015,7 +2022,7 @@
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
           <ol class="quiz-ol" start="11" style="font-size: 10.95pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.6px;">Which alliance did Imre Nagy threaten to leave on 1 November 1956?</li><li style="margin-bottom: 4.6px;">What were the initials of Hungary’s hated Communist state security police under Rákosi?</li><li style="margin-bottom: 4.6px;">How did membership of Comecon fuel economic resentment across Hungary in the early 1950s?</li><li style="margin-bottom: 4.6px;">Which speech by Nikita Khrushchev in February 1956 raised hopes of reform across Eastern Europe?</li><li style="margin-bottom: 0px;">Why did Moscow's 1956 de-Stalinisation speech backfire inside Hungary's hardline Communist state?</li>
+            <li style="margin-bottom: 4.6px;">Which alliance did Imre Nagy threaten to leave on 1 November 1956?</li><li style="margin-bottom: 4.6px;">What were the initials of Hungary’s hated Communist state security police under Rákosi?</li><li style="margin-bottom: 4.6px;">How did membership of Comecon fuel economic resentment across Hungary in the early 1950s?</li><li style="margin-bottom: 4.6px;">Which speech by Nikita Khrushchev in February 1956 raised hopes of reform across Eastern Europe?</li><li style="margin-bottom: 0px;">Why did Moscow’s 1956 de-Stalinisation speech backfire inside Hungary’s hardline Communist state?</li>
           </ol>
         </div>
 
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 4.6px;">Roughly how many East Germans had fled westward via West Berlin between 1949 and August 1961?</li><li style="margin-bottom: 4.6px;">Who was the unpopular Communist leader of East Germany (GDR) aided by the Stasi secret police?</li><li style="margin-bottom: 4.6px;">What time limit did Khrushchev set in his 27 November 1958 Berlin Ultimatum for Western troops to leave?</li><li style="margin-bottom: 4.6px;">What new political status did Khrushchev demand for West Berlin in November 1958?</li><li style="margin-bottom: 0px;">At which September 1959 summit with President Eisenhower did Khrushchev withdraw his six-month Berlin Ultimatum?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

@@ -269,10 +269,20 @@ function buildCie20cCoreTextbookHtml() {
 
       const rectoAnchor = l.narrative_blocks[4]?.desc || l.enquiry;
 
+      const shortKtHeaders = [
+        'KT1: TREATY OF VERSAILLES & PEACE TREATIES (1919–23)',
+        'KT2: THE LEAGUE OF NATIONS & COLLECTIVE SECURITY (1920–36)',
+        'KT3: HITLER’S FOREIGN POLICY & ROAD TO WAR (1933–39)',
+        'KT4: WHO WAS TO BLAME FOR THE COLD WAR? (1945–49)',
+        'KT5: US CONTAINMENT OF COMMUNISM (1950–75)',
+        'KT6: USSR CONTROL OVER EASTERN EUROPE (1948–c.1989)',
+      ];
+      const rhKt = shortKtHeaders[Math.floor(idx / 2)] || l.prefix;
+
       return `
       <div class="a4-page verso textbook-page spread-density-medium" data-page="${versoP}" id="page-${versoP}">
         <header class="page-running-header">
-          <span class="rh-left">CIE 0470/0977 &bull; ${esc(l.key_topic.replace(/^Key\s*Topic\s*KT\d+:\s*Topic\s*\d+:\s*/i, `${l.key_topic.match(/KT\d+/i)?.[0] || 'KT'}: `).slice(0, 62).toUpperCase())}</span>
+          <span class="rh-left">CIE 0470/0977 &bull; ${esc(rhKt)}</span>
           <span class="rh-right">${esc(l.prefix)} &bull; PART I</span>
         </header>
         <div class="enquiry-title-banner">

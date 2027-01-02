@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Autocracy, 1905, Stolypin, WWI, March Revolution &amp; Dual Power</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1905–1917</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Examine why Romanov rule cracked in 1905, survived briefly under Stolypin, fell in March 1917, and gave way to Dual Power.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">RUSSIA, 1905–41 · KT1 (1905–1917)</div>
-          <h2 class="hdr-h2">Tsarist Autocracy, Society &amp; Opposition — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Tsarist Autocracy, Society &amp; Opposition — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1890–1905</div>
       </div>
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">RUSSIA, 1905–41 · KT1 (1905–1917)</div>
-          <h2 class="hdr-h2">The 1905 Revolution, October Manifesto, Dumas &amp; Stolypin — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The 1905 Revolution, October Manifesto, Dumas &amp; Stolypin — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1905–1914</div>
       </div>
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">RUSSIA, 1905–41 · KT1 (1905–1917)</div>
-          <h2 class="hdr-h2">The First World War, Rasputin &amp; the March 1917 Revolution — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The First World War, Rasputin &amp; the March 1917 Revolution — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">8 Mar 1917</div>
       </div>
@@ -1910,9 +1917,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">RUSSIA, 1905–41 · KT1 (1905–1917)</div>
-          <h2 class="hdr-h2">Dual Power, Provisional Government, Lenin’s April Theses &amp; Crises — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Dual Power, Provisional Government, Lenin’s April Theses &amp; Crises — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Apr 1917</div>
+        <div class="hdr-dt" style="background: var(--navy);">Apr–Aug 1917</div>
       </div>
     </div>
 
@@ -1955,7 +1962,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">In late August 1917, army commander <strong>General Kornilov</strong> marched troops toward Petrograd aiming to crush the Soviet and restore strict order. Desperate to defend the capital, Kerensky freed jailed Bolsheviks and issued thousands of rifles to factory workers forming the Bolshevik <strong>Red Guards</strong>.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">In late August 1917, army commander <strong>General Kornilov</strong> marched troops towards Petrograd aiming to crush the Soviet and restore strict order. Desperate to defend the capital, Kerensky freed jailed Bolsheviks and issued thousands of rifles to factory workers forming the Bolshevik <strong>Red Guards</strong>.</p>
 <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Railway workers sabotaged Kornilov’s tracks while Bolshevik agitators persuaded his soldiers to stand down without firing a shot. The <strong>Kornilov Affair</strong> ruined Kerensky (looking weak) and made Bolsheviks saviours of the revolution. By September, <strong>surging</strong> Bolshevik support and the <strong>arming</strong> of Red Guards won majorities in both Petrograd and Moscow Soviets.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>5.</strong> Why was the Kornilov Affair a decisive turning point for the Bolsheviks?</div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">RUSSIA, 1905–41 · KT1 (1905–1917) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">What term described the uneasy power-sharing in Petrograd after March 1917?</li><li style="margin-bottom: 5.9px;">Which group formed the temporary Provisional Government?</li><li style="margin-bottom: 5.9px;">What did the Petrograd Soviet represent?</li><li style="margin-bottom: 5.9px;">What did Soviet Order No. 1 tell Russian soldiers?</li><li style="margin-bottom: 0px;">Why did ministers refuse to leave the First World War in 1917?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

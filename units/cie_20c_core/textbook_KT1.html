@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Big Three Motives, Treaty of Versailles, Ruhr Crisis, 1920s Peacekeeping &amp; 1930s Failures</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1919–1936</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Examine the clashing aims of the Big Three, terms and fairness of the Treaty of Versailles, League organisation and humanitarian triumphs, and the Great Depression, Manchuria, and Abyssinia crises.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1421,9 +1428,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">20TH CENTURY CORE, 1919–1989 · KT1 (1919–1936)</div>
-          <h2 class="hdr-h2">The Paris Peace Conference &amp; Terms of Versailles — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Paris Peace Conference &amp; Terms of Versailles — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Mar–Apr 1919</div>
+        <div class="hdr-dt" style="background: var(--navy);">Mar–Jun 1919</div>
       </div>
     </div>
 
@@ -1584,9 +1591,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">20TH CENTURY CORE, 1919–1989 · KT1 (1919–1936)</div>
-          <h2 class="hdr-h2">Impact on Germany to 1923 &amp; Fairness of the Treaty — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Impact on Germany to 1923 &amp; Fairness of the Treaty — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1923–1919</div>
+        <div class="hdr-dt" style="background: var(--navy);">1919–1923</div>
       </div>
     </div>
 
@@ -1602,7 +1609,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 12.75pt; line-height: 1.62; margin-bottom: 7.4px;">To pay striking Ruhr workers without tax income from the valley, Germany printed billions of paper marks. Money lost value overnight, causing catastrophic <strong>hyperinflation</strong>. By November 1923, one loaf of bread cost 200 billion marks, and families pushed wheelbarrows of cash to buy food.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.62; margin-bottom: 0px;">The <strong>social</strong> shock hit ordinary people unevenly. Middle-class savers and pensioners watched lifetime savings vanish completely, deepening bitterness toward Weimar democracy. By contrast, businessmen with large loans cleared their debts cheaply. Gustav Stresemann, who became Chancellor in August 1923, called off passive resistance in September and introduced the Rentenmark in November.</p>
+<p class="prose-p" style="font-size: 12.75pt; line-height: 1.62; margin-bottom: 0px;">The <strong>social</strong> shock hit ordinary people unevenly. Middle-class savers and pensioners watched lifetime savings vanish completely, deepening bitterness towards Weimar democracy. By contrast, businessmen with large loans cleared their debts cheaply. Gustav Stresemann, who became Chancellor in August 1923, called off passive resistance in September and introduced the Rentenmark in November.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.75pt;"><strong>3.</strong> What was the social impact of hyperinflation in 1923?</div>
           </div>
@@ -1747,9 +1754,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">20TH CENTURY CORE, 1919–1989 · KT1 (1919–1936)</div>
-          <h2 class="hdr-h2">League Organisation, 1920s Peacekeeping &amp; Humanitarian Work — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">League Organisation, 1920s Peacekeeping &amp; Humanitarian Work — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1923–1929</div>
+        <div class="hdr-dt" style="background: var(--navy);">1920–1929</div>
       </div>
     </div>
 
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">20TH CENTURY CORE, 1919–1989 · KT1 (1919–1936)</div>
-          <h2 class="hdr-h2">The Great Depression, Manchuria &amp; Abyssinia — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Great Depression, Manchuria &amp; Abyssinia — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1932–1936</div>
       </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">20TH CENTURY CORE, 1919–1989 · KT1 (1919–1936) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">What economic disaster began in October 1929?</li><li style="margin-bottom: 5.9px;">Why did the Depression hurt League economic sanctions?</li><li style="margin-bottom: 5.9px;">Which region of north-east China did Japan invade in 1931?</li><li style="margin-bottom: 5.9px;">What staged explosion gave Japan an excuse to invade Manchuria?</li><li style="margin-bottom: 0px;">What puppet state did Japan set up in Manchuria in 1932?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

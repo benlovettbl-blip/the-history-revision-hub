@@ -8171,7 +8171,7 @@
             "marks": 25,
             "spag_marks": 0,
             "time_minutes": 35,
-            "question": "‘The Enabling Act was more important than the Night of the Long Knives in establishing Hitler’s dictatorship.’ How far do you agree? [25 marks]",
+            "question": "Discuss the importance of the Enabling Act in establishing Hitler’s dictatorship between 1933 and 1934. [25 marks]",
             "model_tiers": {
               "tier_1": {
                 "title": "Level 1 (5–10/25)",
@@ -9923,8 +9923,8 @@
       "learning_objectives": [
         "Goebbels, Rallies, Radio, Press & Book Burnings: How did Goebbels’s Ministry control everything Germans read, heard, and saw?",
         "The 1933 Boycott & 1935 Nuremberg Laws: How did Nazi antisemitism turn from street boycotts into racial laws by 1935?",
-        "Kristallnacht (Night of Broken Glass): What happened during Kristallnacht in November 1938 and why was it a turning?",
-        "Persecution of Roma, Disabled People & Homosexuals: Which other minority groups suffered systematic persecution under Nazi racial?",
+        "Kristallnacht (Night of Broken Glass): Why was Kristallnacht in November 1938 a major turning point?",
+        "Persecution of Roma, Disabled People & Homosexuals: Which other minorities suffered systematic Nazi racial persecution?",
         "The Holocaust (Final Solution): How did the invasion of Eastern Europe lead to the Holocaust?"
       ],
       "narrative_blocks": [
@@ -9978,7 +9978,7 @@
           "date": "9–10 Nov 1938",
           "title": "Kristallnacht (Night of Broken Glass)",
           "heading": "9–10 Nov 1938: Kristallnacht (Night of Broken Glass)",
-          "question": "What happened during Kristallnacht in November 1938 and why was it a turning?",
+          "question": "Why was Kristallnacht in November 1938 a major turning point?",
           "para_ref": "[3.1–3.2]",
           "text": "<p><span class=\"para-ref\">[3.1]</span> After Polish-Jewish teenager Herschel Grynszpan shot German diplomat Ernst vom Rath in Paris, Goebbels urged swift retaliation. On 9–10 November 1938, Nazi leaders unleashed <strong>Kristallnacht (November 1938)</strong>, the Night of Broken Glass. Stormtroopers burned over 1,000 synagogues, wrecked roughly 7,500 Jewish shops and homes, and murdered nearly 100 people while police stood aside.</p>\n<p><span class=\"para-ref\">[3.2]</span> Around 30,000 Jewish men were hurled into Dachau, Buchenwald, and Sachsenhausen. Cruelly, the regime fined the Jewish community one billion marks for the damage caused. Open terror drove desperate parents to send nearly 10,000 children to safety in Britain via the 1938–1939 Kindertransport.</p>",
           "image": "/images/aqa_germany/l11_src_c_kristallnacht_berlin_1938.jpg",
@@ -10014,7 +10014,7 @@
           "date": "1933–1945",
           "title": "Persecution of Roma, Disabled People & Homosexuals",
           "heading": "1933–1945: Persecution of Roma, Disabled People & Homosexuals",
-          "question": "Which other minority groups suffered systematic persecution under Nazi racial?",
+          "question": "Which other minorities suffered systematic Nazi racial persecution?",
           "para_ref": "[4.1–4.2]",
           "text": "<p><span class=\"para-ref\">[4.1]</span> Nazi ideology targeted anyone deemed outside its cruel myth of a “pure” community. The regime enforced brutal <strong>persecution of Roma</strong> (Sinti and Roma people), stripping rights, imprisoning families in camps, and later murdering hundreds of thousands across occupied Europe. Homosexual men were arrested under harsher laws, with around 50,000 convicted and thousands dying in camps.</p>\n<p><span class=\"para-ref\">[4.2]</span> From 1933, <strong>disabled people</strong> faced forced sterilisation to stop them having children. After 1939, the secret T4 programme systematically murdered over 70,000 disabled children and adults inside clinics before public protests by clergy such as Bishop Galen slowed the programme.</p>",
           "image": "/images/aqa_germany/l11_b1_neues_volk_eugenics_1937.jpg",
@@ -10110,22 +10110,22 @@
           "stage_num": 3,
           "title": "Kristallnacht (Night of Broken Glass)",
           "date": "9–10 Nov 1938",
-          "question": "What happened during Kristallnacht in November 1938 and why was it a turning?",
-          "questionHeading": "What happened during Kristallnacht in November 1938 and why was it a turning?",
+          "question": "Why was Kristallnacht in November 1938 a major turning point?",
+          "questionHeading": "Why was Kristallnacht in November 1938 a major turning point?",
           "para_ref": "[3.1–3.2]",
           "step": 3,
-          "heading": "What happened during Kristallnacht in November 1938 and why was it a turning?",
+          "heading": "Why was Kristallnacht in November 1938 a major turning point?",
           "prose_hash": "b442505eb9"
         },
         {
           "stage_num": 4,
           "title": "Persecution of Roma, Disabled People & Homosexuals",
           "date": "1933–1945",
-          "question": "Which other minority groups suffered systematic persecution under Nazi racial?",
-          "questionHeading": "Which other minority groups suffered systematic persecution under Nazi racial?",
+          "question": "Which other minorities suffered systematic Nazi racial persecution?",
+          "questionHeading": "Which other minorities suffered systematic Nazi racial persecution?",
           "para_ref": "[4.1–4.2]",
           "step": 4,
-          "heading": "Which other minority groups suffered systematic persecution under Nazi racial?",
+          "heading": "Which other minorities suffered systematic Nazi racial persecution?",
           "prose_hash": "e635d1a2d3"
         },
         {
@@ -10172,7 +10172,7 @@
             "stage": 3,
             "date": "9–10 Nov 1938",
             "title": "Kristallnacht (Night of Broken Glass)",
-            "question": "What happened during Kristallnacht in November 1938 and why was it a turning?",
+            "question": "Why was Kristallnacht in November 1938 a major turning point?",
             "actor": "SA & SS Mobs",
             "trigger": "Synagogues burned, shops were wrecked, nearly 100 murdered, and 30,000 Jewish men jailed in concentration camps.",
             "desc": "On 9–10 November 1938, Nazi leaders unleashed Kristallnacht (November 1938) —a coordinated nationwide attack on Jewish communities after a diplomat’s murder in Paris.",
@@ -10184,7 +10184,7 @@
             "stage": 4,
             "date": "1933–1945",
             "title": "Persecution of Roma, Disabled People & Homosexuals",
-            "question": "Which other minority groups suffered systematic persecution under Nazi racial?",
+            "question": "Which other minorities suffered systematic Nazi racial persecution?",
             "actor": "Racial Policy Office",
             "trigger": "Sinti and Roma, homosexuals, and disabled citizens faced sterilisation, imprisonment, and mass murder.",
             "desc": "Nazi ideology targeted anyone deemed outside its cruel myth of a “pure” community.",
@@ -10424,7 +10424,7 @@
             "stage": 4,
             "question": "How did Hitler break the 1933 Concordat?",
             "answer": "He shut Catholic youth clubs and harassed priests",
-            "explanation": "By 1937, the Pope protested publicly in *With Burning Anxiety*."
+            "explanation": "Hitler broke the 1933 Concordat’s promise of Church independence by shutting down Catholic youth clubs and harassing priests."
           }
         ]
       },
@@ -10976,14 +10976,14 @@
             "question": "How did Nazi antisemitism turn from street boycotts into racial laws by 1935?"
           },
           {
-            "objective": "Kristallnacht (Night of Broken Glass): What happened during Kristallnacht in November 1938 and why was it a turning?",
+            "objective": "Kristallnacht (Night of Broken Glass): Why was Kristallnacht in November 1938 a major turning point?",
             "primer": "Synagogues burned, shops were wrecked, nearly 100 murdered, and 30,000 Jewish men jailed in concentration camps.",
-            "question": "What happened during Kristallnacht in November 1938 and why was it a turning?"
+            "question": "Why was Kristallnacht in November 1938 a major turning point?"
           },
           {
-            "objective": "Persecution of Roma, Disabled People & Homosexuals: Which other minority groups suffered systematic persecution under Nazi racial?",
+            "objective": "Persecution of Roma, Disabled People & Homosexuals: Which other minorities suffered systematic Nazi racial persecution?",
             "primer": "Sinti and Roma, homosexuals, and disabled citizens faced sterilisation, imprisonment, and mass murder.",
-            "question": "Which other minority groups suffered systematic persecution under Nazi racial?"
+            "question": "Which other minorities suffered systematic Nazi racial persecution?"
           },
           {
             "objective": "The Holocaust (Final Solution): How did the invasion of Eastern Europe lead to the Holocaust?",
@@ -11158,7 +11158,7 @@
             "spoken": "On 9–10 November 1938, Nazi leaders unleashed Kristallnacht (November 1938) —a coordinated nationwide attack on Jewish communities after a diplomat’s murder in Paris. Stormtroopers burned over 1,000 synagogues, smashed roughly 7,500 Jewish shops and homes, and murdered nearly 100 people while police stood aside. Around 30,000 Jewish men were arrested and imprisoned in Dachau, Buchenwald, and Sachsenhausen. Cruelly, the regime fined the Jewish community one billion marks for the damage caused. Kristallnacht marked the grim leap to violent terror, pushing parents to rescue 10,000 children via the Kindertransport to Britain.",
             "spokenText": "On 9–10 November 1938, Nazi leaders unleashed Kristallnacht (November 1938) —a coordinated nationwide attack on Jewish communities after a diplomat’s murder in Paris. Stormtroopers burned over 1,000 synagogues, smashed roughly 7,500 Jewish shops and homes, and murdered nearly 100 people while police stood aside. Around 30,000 Jewish men were arrested and imprisoned in Dachau, Buchenwald, and Sachsenhausen. Cruelly, the regime fined the Jewish community one billion marks for the damage caused. Kristallnacht marked the grim leap to violent terror, pushing parents to rescue 10,000 children via the Kindertransport to Britain.",
             "paired_prose_hash": "d287e7307c",
-            "question": "What happened during Kristallnacht in November 1938 and why was it a turning?",
+            "question": "Why was Kristallnacht in November 1938 a major turning point?",
             "img": "/images/aqa_germany/l11_src_c_kristallnacht_berlin_1938.jpg",
             "image": "/images/aqa_germany/l11_src_c_kristallnacht_berlin_1938.jpg",
             "caption": "Shattered storefront of a Jewish business in Berlin following Kristallnacht, 10 November 1938 (Public Domain).",
@@ -11176,7 +11176,7 @@
             "spoken": "Nazi ideology targeted anyone deemed outside its cruel myth of a “pure” community. The regime enforced brutal persecution of Roma (Sinti and Roma people), stripping rights, imprisoning families in camps, and later murdering hundreds of thousands across occupied Europe. Homosexual men were arrested under harsher laws, with around 50,000 convicted and thousands dying in camps. From 1933, disabled people faced forced sterilisation to stop them having children. After 1939, the secret T4 programme systematically murdered over 70,000 disabled children and adults inside clinics before public protests by clergy such as Bishop Galen slowed the programme.",
             "spokenText": "Nazi ideology targeted anyone deemed outside its cruel myth of a “pure” community. The regime enforced brutal persecution of Roma (Sinti and Roma people), stripping rights, imprisoning families in camps, and later murdering hundreds of thousands across occupied Europe. Homosexual men were arrested under harsher laws, with around 50,000 convicted and thousands dying in camps. From 1933, disabled people faced forced sterilisation to stop them having children. After 1939, the secret T4 programme systematically murdered over 70,000 disabled children and adults inside clinics before public protests by clergy such as Bishop Galen slowed the programme.",
             "paired_prose_hash": "e635d1a2d3",
-            "question": "Which other minority groups suffered systematic persecution under Nazi racial?",
+            "question": "Which other minorities suffered systematic Nazi racial persecution?",
             "img": "/images/aqa_germany/l11_b1_neues_volk_eugenics_1937.jpg",
             "image": "/images/aqa_germany/l11_b1_neues_volk_eugenics_1937.jpg",
             "caption": "Nazi eugenics poster from Neues Volk (c. 1937) portraying disabled citizens as a financial burden (Public Domain).",
@@ -12235,7 +12235,7 @@
             "marks": 25,
             "spag_marks": 0,
             "time_minutes": 35,
-            "question": "‘Opposition inside Nazi Germany was largely ineffective between 1933 and 1945.’ How far do you agree? [25 marks]",
+            "question": "Discuss the extent to which opposition inside Nazi Germany was effective between 1933 and 1945. [25 marks]",
             "model_tiers": {
               "tier_1": {
                 "title": "Level 1 (5–10/25)",
@@ -14448,7 +14448,7 @@
             "stage": 1,
             "question": "Who served as Reich Youth Leader overseeing the Hitler Youth?",
             "answer": "Baldur von Schirach",
-            "explanation": "He merged or banned rival scout and church clubs from 1933."
+            "explanation": "Baldur von Schirach served as Reich Youth Leader, overseeing the Hitler Youth and shutting down or absorbing rival Catholic and Protestant youth clubs."
           },
           {
             "stage": 1,
@@ -15834,7 +15834,7 @@
             "stage": 3,
             "question": "What phrase described hiding Jews, women, and prisoners from jobless statistics?",
             "answer": "Invisible unemployment",
-            "explanation": "Official totals dropped under 500,000 by 1939 partly through exclusions."
+            "explanation": "Historians call hiding Jews, women, and prisoners from Nazi jobless statistics invisible unemployment, which helped push official figures below half a million by 1939."
           },
           {
             "stage": 4,

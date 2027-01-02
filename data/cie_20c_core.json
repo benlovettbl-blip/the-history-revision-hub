@@ -6789,7 +6789,7 @@
             "marks": 8,
             "spag_marks": 0,
             "time_minutes": 15,
-            "question": "Study Source C. How useful is this ballot paper to a historian studying Austrian support for the Anschluss in 1938? Explain using Source C and your own knowledge. [8 marks]",
+            "question": "Study Source E. How useful is this ballot paper to a historian studying Austrian support for the Anschluss in 1938? Explain using Source E and your own knowledge. [8 marks]",
             "model_tiers": {
               "tier_1": {
                 "title": "Level 1–2 (1–2/8)",
@@ -14081,7 +14081,7 @@
           "actor": "1956 vs 1968",
           "tag": "COMPARISON",
           "trigger": "A comparison with Czechoslovakia (1968) shows Hungary shared clear roots: economic anger, hatred of censorship, reformist communist leaders, crushing tank invasions, and Western.",
-          "desc": "A comparison with Czechoslovakia (1968) shows Hungary shared clear roots: economic anger, hatred of censorship, reformist communist leaders, crushing tank invasions, and Western.",
+          "desc": "A comparison with Czechoslovakia (1968) shows Hungary shared clear roots: economic anger, hatred of censorship, reformist communist leaders, crushing tank invasions, and Western refusal to intervene militarily.",
           "connective": "Next, Polish workers and Gorbachev finally broke Moscow’s grip.",
           "prose_hash": "2ab0d49dea",
           "content": "<p><p><span class=\"para-ref\">[5.1]</span> A comparison with Czechoslovakia (1968) shows Hungary in 1956 shared clear roots. Both crises grew from low living standards, anger at censorship, and reformist leaders. Each ended with Warsaw Pact tank invasions, while nuclear fears kept the USA from sending military help into Moscow’s sphere.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Sharp differences also separated the two events. Nagy quit the Warsaw Pact, triggering fierce street fighting, 2,500 deaths, and his later execution. By contrast, Dubček kept Prague inside the Warsaw Pact, citizens protested peacefully, and he survived in minor work. Together, both crises proved Soviet rule rested on tanks rather than consent.</p></p>",
@@ -14231,7 +14231,7 @@
             "question": "How similar were the crises in Hungary (1956) and Czechoslovakia (1968)?",
             "actor": "1956 vs 1968",
             "trigger": "A comparison with Czechoslovakia (1968) shows Hungary shared clear roots: economic anger, hatred of censorship, reformist communist leaders, crushing tank invasions, and Western.",
-            "desc": "A comparison with Czechoslovakia (1968) shows Hungary shared clear roots: economic anger, hatred of censorship, reformist communist leaders, crushing tank invasions, and Western.",
+            "desc": "A comparison with Czechoslovakia (1968) shows Hungary shared clear roots: economic anger, hatred of censorship, reformist communist leaders, crushing tank invasions, and Western refusal to intervene militarily.",
             "connective": "Next, Polish workers and Gorbachev finally broke Moscow’s grip.",
             "step": 5,
             "prose_hash": "2ab0d49dea"
@@ -14913,7 +14913,7 @@
             "marks": 8,
             "spag_marks": 0,
             "time_minutes": 15,
-            "question": "Study Source D. Why was this statement published in this Soviet newspaper in 1968? Explain using Source D and your own knowledge. [8 marks]",
+            "question": "Study Source E. Why was this statement published in this Soviet newspaper in 1968? Explain using Source E and your own knowledge. [8 marks]",
             "model_tiers": {
               "tier_1": {
                 "title": "Level 1–2 (1–2/8)",
@@ -15783,7 +15783,7 @@
             "stage": 4,
             "question": "What doctrine justified invading Czechoslovakia in 1968?",
             "answer": "The Brezhnev Doctrine",
-            "explanation": "It claimed Warsaw Pact states could force allies to stay communist."
+            "explanation": "The Brezhnev Doctrine justified invading Czechoslovakia in 1968 by declaring that Warsaw Pact forces could intervene to keep allied states under communist rule."
           },
           {
             "stage": 1,

@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Korea, Cuban Missile Crisis, Vietnam, Hungary, Prague, Solidarity &amp; Fall of the Wall</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1948–1989</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Assess US containment in Korea, Cuba, and Vietnam; then investigate Hungary (1956), the Berlin Wall (1961), the Prague Spring (1968), Solidarity in Poland, Gorbachev’s reforms, and the peaceful collapse of 1989.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1396,7 +1403,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.78; margin-bottom: 14.7px;">In September 1950, <strong>MacArthur</strong> staged daring landings at Inchon, freeing Seoul and driving North Koreans toward China’s Yalu River. Alarmed, Mao Zedong sent over 250,000 Chinese troops into Korea, pushing UN forces south again. When MacArthur publicly urged bombing China and even using atomic weapons, Truman fired him in April 1951 to keep the war limited.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.78; margin-bottom: 14.7px;">In September 1950, <strong>MacArthur</strong> staged daring landings at Inchon, freeing Seoul and driving North Koreans towards China’s Yalu River. Alarmed, Mao Zedong sent over 250,000 Chinese troops into Korea, pushing UN forces south again. When MacArthur publicly urged bombing China and even using atomic weapons, Truman fired him in April 1951 to keep the war limited.</p>
 <p class="prose-p" style="font-size: 14.3pt; line-height: 1.78; margin-bottom: 0px;">Two years of bitter stalemate followed while peace talks dragged on. President Eisenhower helped seal the July 1953 Panmunjom armistice. The <strong>outcome</strong> left Korea split near the 38th Parallel after over two million deaths, saving South Korea without uniting the peninsula.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.3pt;"><strong>2.</strong> What was the role of MacArthur and the outcome of the Korean War?</div>
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">20TH CENTURY CORE, 1919–1989 · KT3 (1948–1989)</div>
-          <h2 class="hdr-h2">US Containment in Korea (1950–53) &amp; Cuba — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">US Containment in Korea (1950–53) &amp; Cuba — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1959–1963</div>
       </div>
@@ -1560,7 +1567,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 11.3px;">Communist Vietcong fighters refused open battles against heavy US firepower. Instead, they used guerrilla warfare <strong>tactics</strong>: quick ambushes, booby traps, and vanishing into rural villages without uniforms. Underground bases like the Củ Chi tunnels hid fighters safely, while supplies moved by truck and bicycle through neighbouring Laos and Cambodia down the Ho Chi Minh Trail.</p>
-<p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 0px;">America trusted massive <strong>US technology</strong>: Operation Rolling Thunder bombing, napalm, chemical Agent Orange sprays, Huey helicopters, and search-and-destroy raids. Helicopters saved wounded soldiers quickly yet struggled in thick jungle. Heavy firepower killed civilians, wrecked farms, and drove villagers straight toward the Vietcong.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 0px;">America trusted massive <strong>US technology</strong>: Operation Rolling Thunder bombing, napalm, chemical Agent Orange sprays, Huey helicopters, and search-and-destroy raids. Helicopters saved wounded soldiers quickly yet struggled in thick jungle. Heavy firepower killed civilians, wrecked farms, and drove villagers straight towards the Vietcong.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.6pt;"><strong>2.</strong> Why did US high-tech tactics struggle against Vietcong guerrilla warfare?</div>
           </div>
@@ -1584,9 +1591,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">20TH CENTURY CORE, 1919–1989 · KT3 (1948–1989)</div>
-          <h2 class="hdr-h2">American Involvement in the Vietnam War — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">American Involvement in the Vietnam War — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1968–1975</div>
+        <div class="hdr-dt" style="background: var(--navy);">1967–1975</div>
       </div>
     </div>
 
@@ -1747,9 +1754,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">20TH CENTURY CORE, 1919–1989 · KT3 (1948–1989)</div>
-          <h2 class="hdr-h2">Hungary (1956), Berlin Wall (1961) &amp; Czechoslovakia — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Hungary (1956), Berlin Wall (1961) &amp; Czechoslovakia — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Jan–Aug 1968</div>
+        <div class="hdr-dt" style="background: var(--navy);">1956–1968</div>
       </div>
     </div>
 
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">20TH CENTURY CORE, 1919–1989 · KT3 (1948–1989)</div>
-          <h2 class="hdr-h2">Solidarity in Poland &amp; Collapse of Soviet Control — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Solidarity in Poland &amp; Collapse of Soviet Control — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1988–1989</div>
       </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">20TH CENTURY CORE, 1919–1989 · KT3 (1948–1989) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">Where did Solidarity begin in August 1980?</li><li style="margin-bottom: 5.9px;">Who was the electrician who led Poland’s Solidarity union?</li><li style="margin-bottom: 5.9px;">About how many Poles joined Solidarity before martial law?</li><li style="margin-bottom: 5.9px;">Which Polish leader imposed martial law in December 1981?</li><li style="margin-bottom: 0px;">Which Pope strongly supported Solidarity inside Catholic Poland?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

@@ -1,5 +1,4 @@
-// Auto-generated unit module for igcse_edexcel_germany (Pearson Edexcel 4HI1 Depth Study)
-export default {
+window.UNIT_DATA = {
   "id": "igcse_edexcel_germany",
   "title": "Germany: development of dictatorship, 1918–45",
   "subtitle": "Pearson Edexcel International GCSE History (4HI1/01) • Option 3 (2027–2029)",
@@ -9940,8 +9939,8 @@ export default {
       "learning_objectives": [
         "Goebbels, Rallies, Radio, Press & Book Burnings: How did Goebbels’s Ministry control everything Germans read, heard, and saw?",
         "The 1933 Boycott & 1935 Nuremberg Laws: How did Nazi antisemitism turn from street boycotts into racial laws by 1935?",
-        "Kristallnacht (Night of Broken Glass): What happened during Kristallnacht in November 1938 and why was it a turning?",
-        "Persecution of Roma, Disabled People & Homosexuals: Which other minority groups suffered systematic persecution under Nazi racial?",
+        "Kristallnacht (Night of Broken Glass): Why was Kristallnacht in November 1938 a major turning point?",
+        "Persecution of Roma, Disabled People & Homosexuals: Which other minorities suffered systematic Nazi racial persecution?",
         "The Holocaust (Final Solution): How did the invasion of Eastern Europe lead to the Holocaust?"
       ],
       "narrative_blocks": [
@@ -9995,7 +9994,7 @@ export default {
           "date": "9–10 Nov 1938",
           "title": "Kristallnacht (Night of Broken Glass)",
           "heading": "9–10 Nov 1938: Kristallnacht (Night of Broken Glass)",
-          "question": "What happened during Kristallnacht in November 1938 and why was it a turning?",
+          "question": "Why was Kristallnacht in November 1938 a major turning point?",
           "para_ref": "[3.1–3.2]",
           "text": "<p><span class=\"para-ref\">[3.1]</span> On 9–10 November 1938, Nazi leaders unleashed <strong>Kristallnacht (November 1938)</strong>—a coordinated nationwide attack on Jewish communities after a diplomat’s murder in Paris. Stormtroopers burned over 1,000 synagogues, smashed roughly 7,500 Jewish shops and homes, and murdered nearly 100 people while police stood aside.</p>\n<p><span class=\"para-ref\">[3.2]</span> Around 30,000 Jewish men were arrested and imprisoned in Dachau, Buchenwald, and Sachsenhausen. Cruelly, the regime fined the Jewish community one billion marks for the damage caused. Kristallnacht marked the grim leap to violent terror, pushing parents to rescue 10,000 children via the Kindertransport to Britain.</p>",
           "image": "/images/aqa_germany/l11_src_c_kristallnacht_berlin_1938.jpg",
@@ -10031,7 +10030,7 @@ export default {
           "date": "1933–1945",
           "title": "Persecution of Roma, Disabled People & Homosexuals",
           "heading": "1933–1945: Persecution of Roma, Disabled People & Homosexuals",
-          "question": "Which other minority groups suffered systematic persecution under Nazi racial?",
+          "question": "Which other minorities suffered systematic Nazi racial persecution?",
           "para_ref": "[4.1–4.2]",
           "text": "<p><span class=\"para-ref\">[4.1]</span> Nazi ideology targeted anyone deemed outside its cruel myth of a “pure” community. The regime enforced brutal <strong>persecution of Roma</strong> (Sinti and Roma people), stripping rights, imprisoning families in camps, and later murdering hundreds of thousands across occupied Europe. Homosexual men were arrested under harsher laws, with around 50,000 convicted and thousands dying in camps.</p>\n<p><span class=\"para-ref\">[4.2]</span> From 1933, <strong>disabled people</strong> faced forced sterilisation to stop them having children. After 1939, the secret T4 programme systematically murdered over 70,000 disabled children and adults inside clinics before public protests by clergy such as Bishop Galen slowed the programme.</p>",
           "image": "/images/aqa_germany/l11_b1_neues_volk_eugenics_1937.jpg",
@@ -10126,22 +10125,22 @@ export default {
           "stage_num": 3,
           "title": "Kristallnacht (Night of Broken Glass)",
           "date": "9–10 Nov 1938",
-          "question": "What happened during Kristallnacht in November 1938 and why was it a turning?",
-          "questionHeading": "What happened during Kristallnacht in November 1938 and why was it a turning?",
+          "question": "Why was Kristallnacht in November 1938 a major turning point?",
+          "questionHeading": "Why was Kristallnacht in November 1938 a major turning point?",
           "para_ref": "[3.1–3.2]",
           "step": 3,
-          "heading": "What happened during Kristallnacht in November 1938 and why was it a turning?",
+          "heading": "Why was Kristallnacht in November 1938 a major turning point?",
           "prose_hash": "d287e7307c"
         },
         {
           "stage_num": 4,
           "title": "Persecution of Roma, Disabled People & Homosexuals",
           "date": "1933–1945",
-          "question": "Which other minority groups suffered systematic persecution under Nazi racial?",
-          "questionHeading": "Which other minority groups suffered systematic persecution under Nazi racial?",
+          "question": "Which other minorities suffered systematic Nazi racial persecution?",
+          "questionHeading": "Which other minorities suffered systematic Nazi racial persecution?",
           "para_ref": "[4.1–4.2]",
           "step": 4,
-          "heading": "Which other minority groups suffered systematic persecution under Nazi racial?",
+          "heading": "Which other minorities suffered systematic Nazi racial persecution?",
           "prose_hash": "e635d1a2d3"
         },
         {
@@ -10188,7 +10187,7 @@ export default {
             "stage": 3,
             "date": "9–10 Nov 1938",
             "title": "Kristallnacht (Night of Broken Glass)",
-            "question": "What happened during Kristallnacht in November 1938 and why was it a turning?",
+            "question": "Why was Kristallnacht in November 1938 a major turning point?",
             "actor": "SA & SS Mobs",
             "trigger": "Synagogues burned, shops were wrecked, nearly 100 murdered, and 30,000 Jewish men jailed in concentration camps.",
             "desc": "On 9–10 November 1938, Nazi leaders unleashed Kristallnacht (November 1938) —a coordinated nationwide attack on Jewish communities after a diplomat’s murder in Paris.",
@@ -10200,7 +10199,7 @@ export default {
             "stage": 4,
             "date": "1933–1945",
             "title": "Persecution of Roma, Disabled People & Homosexuals",
-            "question": "Which other minority groups suffered systematic persecution under Nazi racial?",
+            "question": "Which other minorities suffered systematic Nazi racial persecution?",
             "actor": "Racial Policy Office",
             "trigger": "Sinti and Roma, homosexuals, and disabled citizens faced sterilisation, imprisonment, and mass murder.",
             "desc": "Nazi ideology targeted anyone deemed outside its cruel myth of a “pure” community.",
@@ -10996,14 +10995,14 @@ export default {
             "question": "How did Nazi antisemitism turn from street boycotts into racial laws by 1935?"
           },
           {
-            "objective": "Kristallnacht (Night of Broken Glass): What happened during Kristallnacht in November 1938 and why was it a turning?",
+            "objective": "Kristallnacht (Night of Broken Glass): Why was Kristallnacht in November 1938 a major turning point?",
             "primer": "Synagogues burned, shops were wrecked, nearly 100 murdered, and 30,000 Jewish men jailed in concentration camps.",
-            "question": "What happened during Kristallnacht in November 1938 and why was it a turning?"
+            "question": "Why was Kristallnacht in November 1938 a major turning point?"
           },
           {
-            "objective": "Persecution of Roma, Disabled People & Homosexuals: Which other minority groups suffered systematic persecution under Nazi racial?",
+            "objective": "Persecution of Roma, Disabled People & Homosexuals: Which other minorities suffered systematic Nazi racial persecution?",
             "primer": "Sinti and Roma, homosexuals, and disabled citizens faced sterilisation, imprisonment, and mass murder.",
-            "question": "Which other minority groups suffered systematic persecution under Nazi racial?"
+            "question": "Which other minorities suffered systematic Nazi racial persecution?"
           },
           {
             "objective": "The Holocaust (Final Solution): How did the invasion of Eastern Europe lead to the Holocaust?",
@@ -11178,7 +11177,7 @@ export default {
             "spoken": "On 9–10 November 1938, Nazi leaders unleashed Kristallnacht (November 1938) —a coordinated nationwide attack on Jewish communities after a diplomat’s murder in Paris. Stormtroopers burned over 1,000 synagogues, smashed roughly 7,500 Jewish shops and homes, and murdered nearly 100 people while police stood aside. Around 30,000 Jewish men were arrested and imprisoned in Dachau, Buchenwald, and Sachsenhausen. Cruelly, the regime fined the Jewish community one billion marks for the damage caused. Kristallnacht marked the grim leap to violent terror, pushing parents to rescue 10,000 children via the Kindertransport to Britain.",
             "spokenText": "On 9–10 November 1938, Nazi leaders unleashed Kristallnacht (November 1938) —a coordinated nationwide attack on Jewish communities after a diplomat’s murder in Paris. Stormtroopers burned over 1,000 synagogues, smashed roughly 7,500 Jewish shops and homes, and murdered nearly 100 people while police stood aside. Around 30,000 Jewish men were arrested and imprisoned in Dachau, Buchenwald, and Sachsenhausen. Cruelly, the regime fined the Jewish community one billion marks for the damage caused. Kristallnacht marked the grim leap to violent terror, pushing parents to rescue 10,000 children via the Kindertransport to Britain.",
             "paired_prose_hash": "d287e7307c",
-            "question": "What happened during Kristallnacht in November 1938 and why was it a turning?",
+            "question": "Why was Kristallnacht in November 1938 a major turning point?",
             "img": "/images/aqa_germany/l11_src_c_kristallnacht_berlin_1938.jpg",
             "image": "/images/aqa_germany/l11_src_c_kristallnacht_berlin_1938.jpg",
             "caption": "Shattered storefront of a Jewish business in Berlin following Kristallnacht, 10 November 1938 (Public Domain).",
@@ -11196,7 +11195,7 @@ export default {
             "spoken": "Nazi ideology targeted anyone deemed outside its cruel myth of a “pure” community. The regime enforced brutal persecution of Roma (Sinti and Roma people), stripping rights, imprisoning families in camps, and later murdering hundreds of thousands across occupied Europe. Homosexual men were arrested under harsher laws, with around 50,000 convicted and thousands dying in camps. From 1933, disabled people faced forced sterilisation to stop them having children. After 1939, the secret T4 programme systematically murdered over 70,000 disabled children and adults inside clinics before public protests by clergy such as Bishop Galen slowed the programme.",
             "spokenText": "Nazi ideology targeted anyone deemed outside its cruel myth of a “pure” community. The regime enforced brutal persecution of Roma (Sinti and Roma people), stripping rights, imprisoning families in camps, and later murdering hundreds of thousands across occupied Europe. Homosexual men were arrested under harsher laws, with around 50,000 convicted and thousands dying in camps. From 1933, disabled people faced forced sterilisation to stop them having children. After 1939, the secret T4 programme systematically murdered over 70,000 disabled children and adults inside clinics before public protests by clergy such as Bishop Galen slowed the programme.",
             "paired_prose_hash": "e635d1a2d3",
-            "question": "Which other minority groups suffered systematic persecution under Nazi racial?",
+            "question": "Which other minorities suffered systematic Nazi racial persecution?",
             "img": "/images/aqa_germany/l11_b1_neues_volk_eugenics_1937.jpg",
             "image": "/images/aqa_germany/l11_b1_neues_volk_eugenics_1937.jpg",
             "caption": "Nazi eugenics poster from Neues Volk (c. 1937) portraying disabled citizens as a financial burden (Public Domain).",
@@ -15438,9 +15437,9 @@ export default {
         {
           "id": "igcse_edexcel_germany_l12_b3",
           "stage_num": 3,
-          "date": "1942–1945",
-          "title": "Women in War Factories & Forced Foreign Labour",
-          "heading": "1939–1945: Occupied Territories, Forced Labour & the Final Solution",
+          "date": "1939–1945",
+          "title": "Occupied Europe, Forced Labour & the Final Solution",
+          "heading": "Occupied Europe, Forced Labour & the Final Solution",
           "question": "Who kept Germany’s wartime factories and mines running by 1943–1944?",
           "para_ref": "[3.1–3.2]",
           "text": "<p>[3.1] Across <strong>occupied territories</strong> in Europe, Nazi rule brought ruthless exploitation. In western countries like France, Vichy officials practised partial collaboration alongside daring Resistance sabotage. In eastern Europe, Germany ruled Poland through the brutal <strong>General Government</strong>, stripping food, enslaving over seven million <strong>forced foreign labourers</strong>, and murdering millions inside ghettos and shooting squads.</p><p>[3.2] From January 1942’s Wannsee Conference, SS officers launched the systematic <strong>Final Solution</strong>. Across camps like Auschwitz-Birkenau, Treblinka, and Sobibór, they murdered six million European Jews plus millions of Roma, Poles, and Soviet prisoners.</p>",
@@ -15454,8 +15453,8 @@ export default {
           "connective": "Above German cities, Allied bombers began burning whole districts to ash.",
           "prose_hash": "c9de8bc6c5",
           "content": "<p>[3.1] Across <strong>occupied territories</strong> in Europe, Nazi rule brought ruthless exploitation. In western countries like France, Vichy officials practised partial collaboration alongside daring Resistance sabotage. In eastern Europe, Germany ruled Poland through the brutal <strong>General Government</strong>, stripping food, enslaving over seven million <strong>forced foreign labourers</strong>, and murdering millions inside ghettos and shooting squads.</p><p>[3.2] From January 1942’s Wannsee Conference, SS officers launched the systematic <strong>Final Solution</strong>. Across camps like Auschwitz-Birkenau, Treblinka, and Sobibór, they murdered six million European Jews plus millions of Roma, Poles, and Soviet prisoners.</p>",
-          "theme_heading": "Women in War Factories & Forced Foreign Labour",
-          "act_title": "Women in War Factories & Forced Foreign Labour"
+          "theme_heading": "Occupied Europe, Forced Labour & the Final Solution",
+          "act_title": "Occupied Europe, Forced Labour & the Final Solution"
         },
         {
           "id": "igcse_edexcel_germany_l12_b4",
@@ -15556,7 +15555,7 @@ export default {
         },
         {
           "stage_num": 3,
-          "title": "Occupied Territories & the Final Solution",
+          "title": "Occupied Europe, Forced Labour & the Final Solution",
           "date": "1939–1945",
           "question": "How did Nazi rule exploit occupied territories and escalate the Final Solution?",
           "questionHeading": "How did Nazi rule exploit occupied territories and escalate the Final Solution?",
@@ -15619,7 +15618,7 @@ export default {
           {
             "stage": 3,
             "date": "1939–1945",
-            "title": "Occupied Territories & the Final Solution",
+            "title": "Occupied Europe, Forced Labour & the Final Solution",
             "question": "How did Nazi rule exploit occupied territories and escalate the Final Solution?",
             "actor": "SS & Occupied Peoples",
             "trigger": "Vichy collaboration contrasted with Poland’s brutal General Government, seven million forced foreign labourers, ghettos, and Wannsee.",

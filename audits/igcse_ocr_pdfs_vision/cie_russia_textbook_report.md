@@ -1,0 +1,39 @@
+# International & Ancient Print Vision Proofread — Cambridge IGCSE Russia 1905–41 Master Textbook
+
+- **Slug:** `cie_russia_textbook`
+- **Board / Option:** Cambridge IGCSE 0470/0977 Depth Study C
+- **Kind:** `textbook`
+- **Wave:** `cie-tb`
+- **Pages Audited:** 28 pp.
+- **Totals:** **4 HIGH** · **9 MED** · **9 LOW** (22 total)
+- **Tokens:** In `40,017` · Out `2,817` · Thoughts `20,177`
+
+## Summary
+Overall clean pure-narrative textbook layout, with a few genuine defects including truncated CHECK questions on pages 4 and 8, date-pill collisions on the page 3 timeline, a Tsushima chronology error on page 6, and minor house-style issues. Overall clean historical narrative and layout, but four CHECK questions are visibly truncated mid-phrase, one page has an awkward orphan wrap in the subheader, and one US spelling ('toward') appears. The 4-page slice is historically accurate and mostly well-laid out, with one header text collision on page 25, a missing word in a check question on page 26, and a US spelling on page 28. Overall clean narrative layout and accurate Cambridge IGCSE 0470/0977 content, but marred by three truncated or ungrammatical CHECK questions, one US spelling, and a minor header line-break split.
+
+## Findings (22)
+
+| Sev | Page | Category | Finding | Suggested Fix |
+| :--- | :--- | :--- | :--- | :--- |
+| **HIGH** | 17 | `layout_overflow` | Stage 3 CHECK question is truncated mid-phrase: 'Why did Stalin’s “Socialism in One Country” defeat Trotsky’s “Permanent?' (missing 'Revolution”'). | Restore the full question text: 'Why did Stalin’s “Socialism in One Country” defeat Trotsky’s “Permanent Revolution”?' and ensure the box accommodates it without clipping. |
+| **HIGH** | 21 | `layout_overflow` | Stage 4 CHECK question is truncated mid-sentence: 'How did Stalin try to destroy the power of the Russian Orthodox Church and?'. | Restore the missing ending (e.g. '...Russian Orthodox Church and other religions?') and check the text-box limit. |
+| **HIGH** | 21 | `layout_overflow` | Stage 5 CHECK question is truncated mid-phrase: 'Why did the 1936 Soviet Constitution look democratic yet hide one-party?'. | Restore the missing noun at the end (e.g. '...yet hide one-party dictatorship?'). |
+| **HIGH** | 23 | `layout_overflow` | Stage 4 CHECK question is truncated mid-phrase: 'Why was the 1932–33 famine across Ukraine, Kazakhstan, and southern Russia so?'. | Restore the missing adjective at the end (e.g. '...so devastating?' or '...so deadly?'). |
+| **MED** | 3 | `layout_overflow` | Across all sixteen timeline entries, the dark date pills ('Jan 1905', 'Oct 1905', through '1936–1941') butt directly against the bold milestone titles with zero horizontal spacing (e.g. 'Jan 1905Bloody Sunday Massacre'). | Add horizontal right margin/padding (e.g. 6–8pt) after each date pill before the milestone title. |
+| **MED** | 4 | `house_style_or_typo` | Stage 2 CHECK question is truncated/missing a noun: 'Why were Russian peasants impoverished and angry at the start of the twentieth?' | Add the missing word: 'Why were Russian peasants impoverished and angry at the start of the twentieth century?' |
+| **MED** | 6 | `historical_fact_error` | Stage 1 is dated '1904–Jan 1905' and places the sinking of Russia's Baltic fleet at Tsushima before Bloody Sunday (22 January 1905); the Battle of Tsushima actually occurred in May 1905, four months after Bloody Sunday. | Either refer to the earlier 1904 defeats (e.g. Port Arthur/Yalu River) in Stage 1 and move Tsushima to Stage 2 (Feb–Oct 1905), or adjust the Stage 1 date range and wording to avoid implying Tsushima preceded Bloody Sunday. |
+| **MED** | 8 | `house_style_or_typo` | Stage 2 CHECK question is truncated/missing a noun: 'Why did Nicholas taking command and Rasputin's influence ruin the royal?' | Complete the noun phrase: 'Why did Nicholas taking command and Rasputin's influence ruin the royal family's reputation?' (or 'ruin the royal family?'). |
+| **MED** | 12 | `house_style_or_typo` | Stage 2 CHECK box is missing the year at the end: 'How did early Bolshevik decrees and the Cheka strengthen Lenin’s grip in late?' | Complete the question to read: 'How did early Bolshevik decrees and the Cheka strengthen Lenin’s grip in late 1917?' |
+| **MED** | 16 | `house_style_or_typo` | Stage 1 CHECK box is truncated mid-phrase: 'How did suppressing Lenin’s Testament and staging the funeral give Stalin an?' | Complete the question, e.g.: 'How did suppressing Lenin’s Testament and staging the funeral give Stalin an advantage?' |
+| **MED** | 16 | `house_style_or_typo` | Stage 2 CHECK box is missing an article or noun at the end: 'Why did the job of General Secretary hand Stalin decisive control over party?' | Revise to 'Why did the job of General Secretary hand Stalin decisive control over the party?' (or 'over party machinery?'). |
+| **MED** | 25 | `layout_overflow` | In the top subheader strip, 'KT 4.2 PART II: CONTINUED (STAGES 3–' collides directly with 'Belomor Canal & the Stakhanovite Drive' with no horizontal gap, forcing '5)' onto an orphaned second line. | Add a column gap or widen the left/right subheader split (as on page 27) so '(STAGES 3–5)' wraps cleanly onto the second line without touching the right-hand topic list. |
+| **MED** | 26 | `house_style_or_typo` | The Stage 1 CHECK box asks 'How did urban living conditions contrast with showpiece pride like the Moscow?' — missing the word 'Metro'. | Change to 'How did urban living conditions contrast with showpiece pride like the Moscow Metro?' |
+| **LOW** | 1 | `house_style_or_typo` | Section header reads 'COURSE CONTENTS • 12 PURE NARRATIVE ENQUIRIES', exposing an internal production format label ('PURE NARRATIVE') on the student-facing cover. | Change to 'COURSE CONTENTS • 12 ENQUIRIES' or 'COURSE CONTENTS • 12 KEY TOPIC ENQUIRIES'. |
+| **LOW** | 3 | `house_style_or_typo` | US spelling 'toward' appears in the Apr 1906 entry ('tilted Dumas toward nobles'), inconsistent with UK English used elsewhere ('towards' on p. 6). | Change 'toward' to 'towards'. |
+| **LOW** | 3 | `historical_fact_error` | Timeline entries 13 and 14 are out of chronological order: '1929–1933 Collectivisation & Holodomor Famine' is listed before '1928–1940 Five-Year Plans & Magnitogorsk'. | Swap entries 13 and 14 so '1928–1940' precedes '1929–1933'. |
+| **LOW** | 5 | `layout_overflow` | The left subheader wraps awkwardly across two lines, splitting the stage range as 'KT 1.1 PART II: CONTINUED (STAGES 3–' / '5)'. | Widen the left subheader column slightly or shorten to 'KT 1.1 PART II (STAGES 3–5)' so it stays on one line. |
+| **LOW** | 11 | `house_style_or_typo` | Stage 5 body text uses the US spelling 'toward' ('General Kornilov marched troops toward Petrograd'). | Change 'toward' to UK English 'towards'. |
+| **LOW** | 13 | `layout_overflow` | Subheader splits the numeric range across two lines: 'KT 2.2 PART II: CONTINUED (STAGES 3–' followed by '5)' on the next line. | Use a non-breaking hyphen/en-dash or widen the left subheader column so '(STAGES 3–5)' stays together on one line. |
+| **LOW** | 19 | `layout_overflow` | Top-left subheader wraps awkwardly leaving an orphan '5)' on a second line: 'KT 3.2 PART II: CONTINUED (STAGES 3–' / '5)'. | Use a non-breaking en-dash or widen the left subheader column slightly so '(STAGES 3–5)' stays together on one line as on pages 17, 21, and 23. |
+| **LOW** | 24 | `house_style_or_typo` | US spelling 'toward' in Stage 1, paragraph 2: 'The Third Five-Year Plan (1938–41) switched urgently toward tanks, aircraft, and weapons...'. | Change 'toward' to UK spelling 'towards'. |
+| **LOW** | 28 | `house_style_or_typo` | Question 23 uses the US spelling 'toward' ('fired a blank signal shot toward the Winter Palace?'), inconsistent with UK house style and 'towards' in Question 54. | Change 'toward' to 'towards' in Question 23. |

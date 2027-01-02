@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Propaganda, 1936 Constitution, Holodomor, Plans &amp; Daily Life</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1928–1941</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.25pt;">Assess Socialist Realism, youth control, devastating collectivisation and famine, Five-Year Plan giants, women, and minorities.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1421,9 +1428,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">RUSSIA, 1905–41 · KT3 (1928–1941)</div>
-          <h2 class="hdr-h2">Propaganda, Censorship, Cult of Personality &amp; 1936 Constitution — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Propaganda, Censorship, Cult of Personality &amp; 1936 Constitution — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1929–1936</div>
+        <div class="hdr-dt" style="background: var(--navy);">1929–1941</div>
       </div>
     </div>
 
@@ -1438,7 +1445,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 7.2px;">Stalin reversed relaxed 1920s classroom freedom, restoring strict discipline, uniforms, formal exams, and regular homework. Literacy soared past eighty per cent across Soviet cities and villages. Yet compulsory textbooks taught strictly Stalinist history and praised loyalty to the Communist Party above even family ties, demanding daily gratitude toward the leader.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 7.2px;">Stalin reversed relaxed 1920s classroom freedom, restoring strict discipline, uniforms, formal exams, and regular homework. Literacy soared past eighty per cent across Soviet cities and villages. Yet compulsory textbooks taught strictly Stalinist history and praised loyalty to the Communist Party above even family ties, demanding daily gratitude towards the leader.</p>
 <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 0px;">Outside class, children joined the <strong>Young Pioneers</strong> (ages 10–15) wearing red neckerchiefs for camping, sports, rallies, and patriotic songs. Older youths progressed into the <strong>Komsomol</strong> (ages 15–28), where volunteering on factories, mines, and railways proved loyalty and opened doors to prized university places and senior party careers.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>3.</strong> How did schools, Pioneers, and Komsomol shape loyal youth?</div>
@@ -1455,7 +1462,7 @@
               <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 7.2px;">Communism rejected religion as an “opium” distracting workers from revolution, so Stalin attacked the <strong>Russian Orthodox Church</strong>, mosques, and synagogues. Militants from the League of the Militant Godless smashed bells, seized icons, closed thousands of buildings, and turned churches into clubs or warehouses. Priests faced arrest, labour camps, or execution.</p>
 <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 0px;">In December 1931, engineers dynamited Moscow’s vast Cathedral of Christ the Saviour for an enormous Palace of the Soviets that remained unbuilt. Yet private faith endured. When the 1937 census showed over half of respondents still declared religious belief, officials suppressed the results and purged its organisers.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>4.</strong> How did Stalin try to destroy the power of the Russian Orthodox Church and?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>4.</strong> How did Stalin attack the Russian Orthodox Church and religion?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1469,7 +1476,7 @@
               <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 7.2px;">In December 1936, Stalin unveiled the <strong>1936 Soviet Constitution</strong>, praised loudly as democratic <strong>versus</strong> the reality of <strong>one-party dictatorship</strong>. On paper it promised free speech, free press, religious freedom, secret ballots, and equal rights across ethnic republics. It also pledged guaranteed work, healthcare, education, and paid rest.</p>
 <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 0px;">Reality mocked every clause. Article 126 enshrined the <strong>Communist Party</strong> monopoly, ensuring only party-approved candidates stood on single-name ballots. Free speech ended in NKVD arrest while the Great Purges peaked. The document served mostly as foreign propaganda, reassuring Western democracies alarmed by Nazi Germany’s growing military threat.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>5.</strong> Why did the 1936 Soviet Constitution look democratic yet hide one-party?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>5.</strong> Why did the 1936 Soviet Constitution look democratic yet hide one-party rule?</div>
           </div>
       </div>
     </div>
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">RUSSIA, 1905–41 · KT3 (1928–1941)</div>
-          <h2 class="hdr-h2">Collectivisation, Dekulakisation &amp; Soviet Famine / Holodomor — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Collectivisation, Dekulakisation &amp; Soviet Famine / Holodomor — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1929–1941</div>
       </div>
@@ -1618,7 +1625,7 @@
               <p class="prose-p" style="font-size: 13pt; line-height: 1.63; margin-bottom: 7.5px;">Poor harvests followed chaos and lost horses—yet Stalin refused to cut state grain quotas. Armed brigades searched huts with iron rods, confiscating even seed grain and hidden crumbs. A terrible famine swept southern Russia, the Volga, <strong>Kazakhstan</strong> (losing over a third of its population), and above all <strong>Ukraine</strong>.</p>
 <p class="prose-p" style="font-size: 13pt; line-height: 1.63; margin-bottom: 0px;">Ukrainians remember this man-made disaster as the <strong>Holodomor</strong> (“death by hunger”). Armed guards sealed Ukrainian borders so starving families could not flee to cities for bread, while the USSR kept exporting grain abroad. Many historians estimate roughly four to seven million people died across the USSR during 1932–33.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>4.</strong> Why was the 1932–33 famine across Ukraine, Kazakhstan, and southern Russia so?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>4.</strong> Why was the 1932–33 famine in Ukraine and Kazakhstan so deadly?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1709,7 +1716,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.85pt; line-height: 1.69; margin-bottom: 12px;">In February 1931, Stalin warned that unless the USSR modernised within ten years, hostile capitalist nations would crush it. Central planners at <strong>Gosplan</strong> replaced market trade with rigid five-year targets for every mine, railway, and factory. Priority went strictly to <strong>heavy industry</strong> over everyday shoes or coats.</p>
-<p class="prose-p" style="font-size: 13.85pt; line-height: 1.69; margin-bottom: 0px;">The <strong>First Five-Year Plan</strong> (1928–32) drove coal, iron, steel, oil, and electricity. The <strong>Second Five-Year Plan</strong> (1933–37) widened railways, tractors, and chemicals while promising slightly more consumer goods. The <strong>Third Five-Year Plan</strong> (1938–41) switched urgently toward tanks, aircraft, artillery, and weapons before Nazi Germany invaded in June 1941.</p>
+<p class="prose-p" style="font-size: 13.85pt; line-height: 1.69; margin-bottom: 0px;">The <strong>First Five-Year Plan</strong> (1928–32) drove coal, iron, steel, oil, and electricity. The <strong>Second Five-Year Plan</strong> (1933–37) widened railways, tractors, and chemicals while promising slightly more consumer goods. The <strong>Third Five-Year Plan</strong> (1938–41) switched urgently towards tanks, aircraft, artillery, and weapons before Nazi Germany invaded in June 1941.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.85pt;"><strong>1.</strong> What did Gosplan’s three Five-Year Plans aim to achieve between 1928 and 1941?</div>
           </div>
@@ -1747,9 +1754,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">RUSSIA, 1905–41 · KT3 (1928–1941)</div>
-          <h2 class="hdr-h2">The Five-Year Plans, Heavy Industry &amp; Magnitogorsk — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Five-Year Plans, Heavy Industry &amp; Magnitogorsk — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1931–1941</div>
+        <div class="hdr-dt" style="background: var(--navy);">1928–1941</div>
       </div>
     </div>
 
@@ -1874,7 +1881,7 @@
               <p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 11.3px;">Rapid industrialisation poured millions of newcomers into cities faster than flats could be built. Families crowded into cramped <strong>kommunalka</strong> communal apartments sharing one kitchen and toilet, or slept inside wooden barracks without running water. Bread, meat, and butter faced strict <strong>rationing</strong> until 1935, leaving long queues for scarce everyday goods.</p>
 <p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 0px;">Yet propaganda delivered breathtaking symbols of collective pride. Opening in 1935, the glittering marble <strong>Moscow Metro</strong> boasted chandeliers and mosaics hailed as “palaces for the people”. Free healthcare, cheap holidays, subsidised canteens, and rising employment made some workers feel proud despite tight hardships above ground.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.6pt;"><strong>1.</strong> How did urban living conditions contrast with showpiece pride like the Moscow?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.6pt;"><strong>1.</strong> How did Soviet housing contrast with showpiece pride like the Moscow Metro?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1910,9 +1917,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">RUSSIA, 1905–41 · KT3 (1928–1941)</div>
-          <h2 class="hdr-h2">Daily Life Under Stalin: Workers, Peasants, Women &amp; Minorities — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Daily Life Under Stalin: Workers, Peasants, Women &amp; Minorities — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1928–1941</div>
+        <div class="hdr-dt" style="background: var(--navy);">1905–1941</div>
       </div>
     </div>
 
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">RUSSIA, 1905–41 · KT3 (1928–1941) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">What were crowded shared city apartments called?</li><li style="margin-bottom: 5.9px;">When did official food rationing temporarily end in the 1930s?</li><li style="margin-bottom: 5.9px;">What sparkling 1935 public landmark was hailed as “palaces for the people”?</li><li style="margin-bottom: 5.9px;">What December 1932 document controlled movement between towns?</li><li style="margin-bottom: 0px;">What punishment followed arriving twenty minutes late under 1940 laws?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

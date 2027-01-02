@@ -2172,7 +2172,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster. In May 1961, President John F. Kennedy vowed to land a human on the Moon before 1970."
+          "subtitle": "Despite Geneva summit smiles and Khrushchev’s 1956 Secret Speech, arms stockpiles and Eastern Bloc unrest kept superpower tensions intense. In May 1961, President John F. Kennedy vowed to land a human on the Moon before 1970."
         },
         {
           "id": "b9",
@@ -4115,14 +4115,14 @@
           "date": "1969–1971",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Superpower Pressures Behind Détente",
-            "sub": "Why did both superpowers feel pressure toward Détente by 1970?",
+            "title": "Willy Brandt’s Ostpolitik & European Relaxation",
+            "sub": "How did Willy Brandt’s Ostpolitik ease German tensions from 1969 to 1972?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "The Moscow Summit & SALT 1 Agreements",
+            "title": "Nixon’s Visit to China & Shanghai Communiqué",
             "sub": "Tensions soon deepened further.",
             "tone": "blue"
           }
@@ -4133,14 +4133,14 @@
           "date": "May 1972",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "The Moscow Summit & SALT 1 Agreements",
+            "title": "Nixon’s Visit to China & Shanghai Communiqué",
             "sub": "What did Nixon and Brezhnev sign in Moscow in May 1972?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Ostpolitik & European Relaxation (1969–72)",
+            "title": "The Moscow Summit, SALT 1 & ABM Treaty",
             "sub": "Tensions soon deepened further.",
             "tone": "gold"
           }
@@ -4151,14 +4151,14 @@
           "date": "1969–1972",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Ostpolitik & European Relaxation (1969–72)",
+            "title": "The Moscow Summit, SALT 1 & ABM Treaty",
             "sub": "How did Ostpolitik ease tensions between West and East Germany?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Nixon’s Visit to China (February 1972)",
+            "title": "Basic Principles Agreement & Cooperation",
             "sub": "Tensions soon deepened further.",
             "tone": "red"
           }
@@ -4169,7 +4169,7 @@
           "date": "Feb 1972",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Nixon’s Visit to China (February 1972)",
+            "title": "Basic Principles Agreement & Cooperation",
             "sub": "Why did Nixon’s 1972 visit to China worry Soviet leader Brezhnev?",
             "tone": "red"
           },
@@ -4206,13 +4206,13 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Superpower Pressures Behind Détente",
+              "title": "Willy Brandt’s Ostpolitik & European Relaxation",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Ostpolitik & European Relaxation (1969–72)",
+              "title": "The Moscow Summit, SALT 1 & ABM Treaty",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
@@ -4248,7 +4248,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Superpower Pressures Behind Détente",
+          "label": "2. Willy Brandt’s Ostpolitik & European Relaxation",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
@@ -4288,7 +4288,7 @@
         },
         {
           "id": "b3",
-          "label": "4. The Moscow Summit & SALT 1 Agreements",
+          "label": "4. Nixon’s Visit to China & Shanghai Communiqué",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
@@ -4308,7 +4308,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Ostpolitik & European Relaxation (1969–72)",
+          "label": "5. The Moscow Summit, SALT 1 & ABM Treaty",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_cold_war/l12_b3_nixon_china_1972.jpg",
@@ -4348,7 +4348,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Nixon’s Visit to China (February 1972)",
+          "label": "7. Basic Principles Agreement & Cooperation",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/units/usa/assets/sources/portraits/nixon.jpg",

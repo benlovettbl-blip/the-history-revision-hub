@@ -190,9 +190,9 @@ const OCR_WORKBOOK_UNITS = {
       {
         ktId: 'KT2',
         ktNum: 2,
-        dateRange: '334–331 BC',
-        title: 'Asia Minor, Issus, Tyre and Egypt',
-        subtitle: 'Granicus & Gordian Knot • Battle of Issus & Siege of Tyre • Pharaonic Rule & Siwa Oracle',
+        dateRange: '334–330 BC',
+        title: 'Asia Minor, Issus, Tyre, Egypt & Gaugamela',
+        subtitle: 'Granicus & Gordian Knot • Issus, Tyre & Egypt • Gaugamela, Persian Gates & Persepolis',
         lessonIndices: [3, 4, 5],
         cover: {
           img: '/images/ocr_ancient/alexander_cover_mosaic.jpg',
@@ -211,31 +211,10 @@ const OCR_WORKBOOK_UNITS = {
       {
         ktId: 'KT3',
         ktNum: 3,
-        dateRange: '331–327 BC',
-        title: 'Gaugamela, Persepolis and the Eastern Satrapies',
-        subtitle: 'Victory at Gaugamela • Burning of Persepolis & Death of Philotas • Cleitus & Proskynesis',
+        dateRange: '330–325 BC',
+        title: 'Eastern Satrapies, Proskynesis and India',
+        subtitle: 'Pursuits of Darius & Bessus • Cleitus, Proskynesis & Callisthenes • Aornus, Hydaspes & Hyphasis',
         lessonIndices: [6, 7, 8],
-        cover: {
-          img: '/images/ocr_ancient/alex_babylon_diary_gaugamela.jpg',
-          title: 'Babylonian Astronomical Diary Recording Gaugamela (BM 36761)',
-          date: 'October 331 BC',
-          repo: 'British Museum, London',
-          caption: 'Contemporary Babylonian clay cuneiform tablet recording Persian troops deserting Darius III at Gaugamela and Alexander’s entry into Babylon.',
-          clues: [
-            'Notice the dense Akkadian cuneiform wedges pressed into damp clay in 331 BC.',
-            'Contrast a contemporary Babylonian priest’s diary with Arrian writing 450 years later.',
-            'Consider how Babylonians viewed Alexander’s promise not to loot their homes.',
-          ],
-          discussion: 'Why is a contemporary Babylonian clay tablet so valuable for testing later Greek accounts of Gaugamela by Arrian and Plutarch?',
-        },
-      },
-      {
-        ktId: 'KT4',
-        ktNum: 4,
-        dateRange: '327–323 BC',
-        title: 'India, Gedrosia, Mutinies and Death in Babylon',
-        subtitle: 'Battle of the Hydaspes & Hyphasis Mutiny • Gedrosian Desert & Susa • Opis & Death at Babylon',
-        lessonIndices: [9, 10, 11],
         cover: {
           img: '/images/ocr_ancient/alex_porus_medallion.jpg',
           title: 'Silver "Porus Medallion" (5-Shekel / Decadrachm)',
@@ -248,6 +227,27 @@ const OCR_WORKBOOK_UNITS = {
             'Reflect on why Macedonian veterans refused to cross the Hyphasis soon afterwards.',
           ],
           discussion: 'What does this contemporary silver medallion reveal about how frightening Indian war elephants were to Alexander’s cavalry in 326 BC?',
+        },
+      },
+      {
+        ktId: 'KT4',
+        ktNum: 4,
+        dateRange: '325–323 BC',
+        title: 'Gedrosia, Susa, Opis and Death in Babylon',
+        subtitle: 'Gedrosian Desert & Satrap Purges • Susa Marriages & Opis Mutiny • Hephaestion & Death in Babylon',
+        lessonIndices: [9, 10, 11],
+        cover: {
+          img: '/images/ocr_ancient/alex_babylon_diary_gaugamela.jpg',
+          title: 'Babylonian Astronomical Diary Tablet (British Museum)',
+          date: '4th Century BC',
+          repo: 'British Museum, London',
+          caption: 'Contemporary Babylonian clay cuneiform tablet demonstrating how Babylonian priest-astronomers logged Alexander’s movements, omens, and royal events in Babylon.',
+          clues: [
+            'Notice the dense Akkadian cuneiform wedges pressed into damp clay by Babylonian priests.',
+            'Contrast contemporary Babylonian records with Arrian writing over 400 years later.',
+            'Consider why Babylonian Chaldean priests warned Alexander before entering Babylon in 323 BC.',
+          ],
+          discussion: 'Why are contemporary Babylonian clay tablets so valuable for testing later Greek accounts of Alexander’s final months in Babylon?',
         },
       },
     ],
@@ -303,7 +303,7 @@ const OCR_WORKBOOK_UNITS = {
           clues: [
             'Notice husband and wife reclining side by side in affectionate equality.',
             'Examine the braided hair, pointed shoes, and fine terracotta craftsmanship.',
-            'Connect prominent Etruscan women to Tanaquil, Tullia, and Lucretia in Livy Book 1.',
+            'Connect prominent Etruscan women such as Tanaquil and Tullia in Livy Book 1—contrasted with the Roman noblewoman Lucretia.',
           ],
           discussion: 'What does this Etruscan monument reveal about elite wealth and women’s public status during Rome’s sixth-century BC regal period?',
         },
@@ -390,9 +390,9 @@ const OCR_WORKBOOK_UNITS = {
       {
         ktId: 'KT2',
         ktNum: 2,
-        dateRange: '48–44 BC',
-        title: 'Cleopatra and Julius Caesar in Egypt and Rome',
-        subtitle: 'Pompey’s Murder & Alexandrian War • Birth of Caesarion & Nile Cruise • Cleopatra in Rome & 44 BC',
+        dateRange: '51–30 BC',
+        title: 'Graeco-Egyptian Persona, Domestic Rule & Rome',
+        subtitle: 'New Isis & Dendera Temple • Domestic Rule & Territorial Ambition • Cleopatra in Rome, 46–44 BC',
         lessonIndices: [3, 4, 5],
         cover: {
           img: '/images/ocr_ancient/cleo_eid_mar_coin.jpg',
@@ -628,12 +628,18 @@ function buildBookletConfig(unitId, ktId) {
     teacherRight: stripMdBold(m.impact || ''),
   }));
 
-  // Page 10 Workout: 6 shuffled chronology items + 3 Cause->Consequence chains
+  // Page 10 Workout: 6 shuffled chronology items + 3 Cause->Consequence chains (zero date leaks!)
+  const stripEmbeddedDates = (s) =>
+    String(s || '')
+      .replace(/\b(?:the\s+)?(?:c\.\s*)?\d{1,4}(?:\s*[–-]\s*\d{1,4})?\s*BC\b\s*/gi, '')
+      .replace(/\s*,\s*,/g, ',')
+      .replace(/\s{2,}/g, ' ')
+      .trim();
   const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
   const orderedSix = ktMilestones.slice(0, 6).map((m, idx) => ({
     chronOrder: idx + 1,
     year: String(m.shortDate || m.date || '').trim(),
-    event: stripMdBold(m.title || m.shortTitle || ''),
+    event: stripEmbeddedDates(stripMdBold(m.title || m.shortTitle || '')),
     catalyst: stripMdBold(m.catalyst || ''),
     impact: stripMdBold(m.impact || ''),
   }));
@@ -642,11 +648,11 @@ function buildBookletConfig(unitId, ktId) {
     letter: letters[idx],
   }));
 
-  const causeChains = [0, 2, 4]
+  const causeChains = [4, 0, 2]
     .map((i) => ktMilestones[i])
     .filter(Boolean)
     .map((m) => ({
-      cause: `${m.shortDate || m.date}: ${stripMdBold(m.title)}`,
+      cause: stripEmbeddedDates(stripMdBold(m.title)),
       prompt: 'State one specific historical detail and explain its direct consequence:',
       answer: `${stripMdBold(m.turningPoint)} → ${stripMdBold(m.impact)}`,
     }));
@@ -738,7 +744,7 @@ function renderFrontCover(booklet) {
             head: `${uCfg.qPrefix.accuracy} & ${uCfg.qPrefix.explain}`,
             badge: '5m + 10m',
             color: '#0f766e',
-            desc: `Evaluate Source A accuracy via author/purpose/context (5m, AO3) + Explain second-order concept (10m, 0 AO3).`,
+            desc: `Evaluate Source A accuracy via author/purpose/context (5m, AO3) + Explain second-order concept (10m, AO1/AO2).`,
           },
           {
             head: `${uCfg.qPrefix.essay} • Set-Source Essay`,
@@ -1043,7 +1049,7 @@ function renderLessonSpread(lesson, booklet) {
 
       <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 3.5px 7px; margin-bottom: 3px; background: #ffffff; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-          <strong style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">${esc(qExp.q_number || 'Explain')} &bull; Second-Order Analysis [10 Marks &bull; 0 AO3]</strong>
+          <strong style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">${esc(qExp.q_number || 'Explain')} &bull; Second-Order Analysis [10 Marks &bull; AO1/AO2]</strong>
           <span class="mark-pill">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 10</span>
         </div>
         <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.5pt; font-weight: 800; line-height: 1.18; margin-bottom: 2px;">${esc(qExp.question || '')}</div>
@@ -1113,7 +1119,7 @@ function renderLessonSpread(lesson, booklet) {
 
         <div style="flex: 1.1; min-height: 0; border: 1.3px solid #000000; border-radius: 3px; padding: 3px 7px; display: flex; flex-direction: column; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px; flex-shrink: 0;">
-            <strong style="font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">${esc(qExp.q_number || 'Explain')} &bull; Second-Order Analysis [10 Marks &bull; 0 AO3]</strong>
+            <strong style="font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">${esc(qExp.q_number || 'Explain')} &bull; Second-Order Analysis [10 Marks &bull; AO1/AO2]</strong>
             <span class="mark-pill">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 10</span>
           </div>
           <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.1pt; font-weight: 800; line-height: 1.16; margin-bottom: 2px; flex-shrink: 0;">${esc(qExp.question || '')}</div>
@@ -1157,7 +1163,7 @@ function renderCentrefoldSpread(booklet) {
             &#9666; Causes, Actors &amp; Ancient Evidence
           </div>
           <div style="background: #000000; color: #ffffff; padding: 4px 9px; border-radius: 20px; font-size: 7.0pt; font-weight: 900; text-align: center; white-space: nowrap; display: inline-flex; align-items: center; gap: 5px; box-shadow: 0 0 0 6px #ffffff; border: 1.5px solid #000000; flex-shrink: 0;">
-            <span style="background: #ffffff; color: #000000; padding: 1px 5px; border-radius: 10px; font-size: 6.1pt; font-weight: 900;">${esc(n.date)}</span>
+            <span class="cf-date-pill" style="background: #ffffff; color: #000000; padding: 1px 5px; border-radius: 10px; font-size: 6.1pt; font-weight: 900;">${esc(n.date)}</span>
             <span style="color: #ffffff;">${esc(n.title)}</span>
             <span style="font-size: 5.9pt; font-weight: 700; color: #ffffff;">(${esc(n.specCode)})</span>
           </div>
@@ -1426,6 +1432,11 @@ function buildBookletHtml(unitId, ktId) {
     .interior-monochrome [style*="background:#000000"],
     .interior-monochrome [style*="background:#000000"] * {
       color: #ffffff !important;
+    }
+    .interior-monochrome [style*="background: #000000"] .cf-date-pill,
+    .interior-monochrome [style*="background:#000000"] .cf-date-pill {
+      color: #000000 !important;
+      background: #ffffff !important;
     }
     .chk-box {
       display: inline-block;

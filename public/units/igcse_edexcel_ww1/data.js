@@ -1,5 +1,4 @@
-// Auto-generated unit module for igcse_edexcel_ww1 (Pearson Edexcel 4HI1 Depth Study)
-export default {
+window.UNIT_DATA = {
   "id": "igcse_edexcel_ww1",
   "title": "The origins and course of the First World War, 1905–18",
   "subtitle": "Pearson Edexcel International GCSE History (4HI1/02) • Option A1 (2027–2029)",
@@ -4710,7 +4709,7 @@ export default {
           "heading": "5 Jul 1914: The German Blank Cheque & Austrian Ultimatum",
           "question": "How did the German Blank Cheque push Austria-Hungary into war with Serbia?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand. Yet Vienna delayed for nearly a month to secure German backing first. On 5 July, Kaiser Wilhelm II issued the famous <strong>Blank Cheque</strong>, promising full German military support for whatever action Austria-Hungary took against Serbia—even if Russia intervened.</p>\n<p><span class=\"para-ref\">[2.2]</span> Emboldened during the <strong>July Crisis</strong>, Vienna delivered an intentionally humiliating 48-hour ultimatum to Belgrade on 23 July, demanding Austrian police operate inside Serbia. Desperate for peace, Serbia accepted nine of ten demands—yet Austria rejected the reply and declared war on 28 July, shelling Belgrade the next day.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand. Yet Vienna sought German backing before acting. On 5 July, Kaiser Wilhelm II issued the famous <strong>Blank Cheque</strong>, promising full German military support for whatever action Austria-Hungary took against Serbia—even if Russia intervened.</p>\n<p><span class=\"para-ref\">[2.2]</span> Emboldened during the <strong>July Crisis</strong>, Vienna delivered an intentionally humiliating 48-hour ultimatum to Belgrade on 23 July, demanding Austrian police operate inside Serbia. Desperate for peace, Serbia accepted nine of ten demands—yet Austria rejected the reply and declared war on 28 July, shelling Belgrade the next day.</p>",
           "image": "/images/aqa_conflict_ww1/l04_b3_blank_cheque_allies.jpg",
           "image_alt": "German Kaiser Wilhelm II and Austro-Hungarian Emperor Franz Joseph I standing side by side in military uniform",
           "caption": "Kaiser Wilhelm II and Austro-Hungarian Emperor Franz Joseph I; Germany’s 5 July 1914 \"Blank Cheque\" promised unconditional backing against Serbia (Public Domain).",
@@ -4720,14 +4719,14 @@ export default {
           "desc": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "cc7d9ac48b",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand. Yet Vienna delayed for nearly a month to secure German backing first. On 5 July, Kaiser Wilhelm II issued the famous <strong>Blank Cheque</strong>, promising full German military support for whatever action Austria-Hungary took against Serbia—even if Russia intervened.</p>\n<p><span class=\"para-ref\">[2.2]</span> Emboldened during the <strong>July Crisis</strong>, Vienna delivered an intentionally humiliating 48-hour ultimatum to Belgrade on 23 July, demanding Austrian police operate inside Serbia. Desperate for peace, Serbia accepted nine of ten demands—yet Austria rejected the reply and declared war on 28 July, shelling Belgrade the next day.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand. Yet Vienna sought German backing before acting. On 5 July, Kaiser Wilhelm II issued the famous <strong>Blank Cheque</strong>, promising full German military support for whatever action Austria-Hungary took against Serbia—even if Russia intervened.</p>\n<p><span class=\"para-ref\">[2.2]</span> Emboldened during the <strong>July Crisis</strong>, Vienna delivered an intentionally humiliating 48-hour ultimatum to Belgrade on 23 July, demanding Austrian police operate inside Serbia. Desperate for peace, Serbia accepted nine of ten demands—yet Austria rejected the reply and declared war on 28 July, shelling Belgrade the next day.</p>",
           "theme_heading": "The German Blank Cheque & Austrian Ultimatum",
           "act_title": "The German Blank Cheque & Austrian Ultimatum"
         },
         {
           "id": "igcse_edexcel_ww1_l4_b3",
           "stage_num": 3,
-          "date": "23–28 Jul 1914",
+          "date": "29 Jul–3 Aug 1914",
           "title": "Mobilisation & Germany’s Two-Front Gamble",
           "heading": "23–28 Jul 1914: Mobilisation & Germany’s Two-Front Gamble",
           "question": "Why did Russian mobilisation in July trigger German declarations of war?",
@@ -4749,7 +4748,7 @@ export default {
         {
           "id": "igcse_edexcel_ww1_l4_b4",
           "stage_num": 4,
-          "date": "29 Jul–3 Aug 1914",
+          "date": "4 Aug 1914",
           "title": "The Schlieffen Plan & Neutral Belgium",
           "heading": "29 Jul–3 Aug 1914: The Schlieffen Plan & Neutral Belgium",
           "question": "Why did Germany’s invasion of neutral Belgium bring Britain into the war?",
@@ -4798,9 +4797,9 @@ export default {
         {
           "id": "igcse_edexcel_ww1_l4_b5",
           "stage_num": 5,
-          "date": "4 Aug 1914",
-          "title": "Britain’s Entry & Responsibility for War (4 Aug 1914)",
-          "heading": "4 Aug 1914: Britain’s Entry & Responsibility for War (4 Aug 1914)",
+          "date": "Historiography",
+          "title": "Britain’s Entry & Responsibility for War",
+          "heading": "Britain’s Entry & Responsibility for War",
           "question": "Why do historians still disagree over who was most to blame for war?",
           "para_ref": "[5.1–5.2]",
           "text": "<p><span class=\"para-ref\">[5.1]</span> Within weeks of Sarajevo, five great powers and their global empires were locked in war. Historians still argue fiercely over blame. One school stresses German responsibility: issuing the Blank Cheque, declaring war on Russia and France, and invading Belgium under an inflexible Schlieffen Plan.</p>\n<p><span class=\"para-ref\">[5.2]</span> Other historians argue Europe \"sleepwalked\" into disaster together. Serbian intelligence officers armed the Black Hand; Austria-Hungary chose war on 28 July; Russia escalated first to general mobilisation; and British ambiguity failed to deter Berlin until too late. Across London, Paris, Berlin, and Vienna, cheering crowds greeted August—expecting victory by Christmas.</p>",
@@ -4814,8 +4813,8 @@ export default {
           "connective": "This turning point reshaped the conflict.",
           "prose_hash": "bd38cd8813",
           "content": "<p><span class=\"para-ref\">[5.1]</span> Within weeks of Sarajevo, five great powers and their global empires were locked in war. Historians still argue fiercely over blame. One school stresses German responsibility: issuing the Blank Cheque, declaring war on Russia and France, and invading Belgium under an inflexible Schlieffen Plan.</p>\n<p><span class=\"para-ref\">[5.2]</span> Other historians argue Europe \"sleepwalked\" into disaster together. Serbian intelligence officers armed the Black Hand; Austria-Hungary chose war on 28 July; Russia escalated first to general mobilisation; and British ambiguity failed to deter Berlin until too late. Across London, Paris, Berlin, and Vienna, cheering crowds greeted August—expecting victory by Christmas.</p>",
-          "theme_heading": "Britain’s Entry & Responsibility for War (4 Aug 1914)",
-          "act_title": "Britain’s Entry & Responsibility for War (4 Aug 1914)"
+          "theme_heading": "Britain’s Entry & Responsibility for War",
+          "act_title": "Britain’s Entry & Responsibility for War"
         }
       ],
       "workbook_stages": [
@@ -4839,12 +4838,12 @@ export default {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did the German Blank Cheque push Austria-Hungary into war with Serbia?",
-          "prose_hash": "62e2a3bf7a"
+          "prose_hash": "c9b9b97123"
         },
         {
           "stage_num": 3,
           "title": "Mobilisation & Germany’s Two-Front Gamble",
-          "date": "23–28 Jul 1914",
+          "date": "29 Jul–3 Aug 1914",
           "question": "Why did Russian mobilisation in July trigger German declarations of war?",
           "questionHeading": "Why did Russian mobilisation in July trigger German declarations of war?",
           "para_ref": "[3.1–3.2]",
@@ -4855,7 +4854,7 @@ export default {
         {
           "stage_num": 4,
           "title": "The Schlieffen Plan & Neutral Belgium",
-          "date": "29 Jul–3 Aug 1914",
+          "date": "4 Aug 1914",
           "question": "Why did Germany’s invasion of neutral Belgium bring Britain into the war?",
           "questionHeading": "Why did Germany’s invasion of neutral Belgium bring Britain into the war?",
           "para_ref": "[4.1–4.2]",
@@ -4865,8 +4864,8 @@ export default {
         },
         {
           "stage_num": 5,
-          "title": "Britain’s Entry & Responsibility for War (4 Aug 1914)",
-          "date": "4 Aug 1914",
+          "title": "Britain’s Entry & Responsibility for War",
+          "date": "Historiography",
           "question": "Why do historians still disagree over who was most to blame for war?",
           "questionHeading": "Why do historians still disagree over who was most to blame for war?",
           "para_ref": "[5.1–5.2]",
@@ -4901,11 +4900,11 @@ export default {
             "desc": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand.",
             "connective": "Tensions pushed events closer to the next turning point.",
             "step": 2,
-            "prose_hash": "62e2a3bf7a"
+            "prose_hash": "c9b9b97123"
           },
           {
             "stage": 3,
-            "date": "23–28 Jul 1914",
+            "date": "29 Jul–3 Aug 1914",
             "title": "Mobilisation & Germany’s Two-Front Gamble",
             "question": "Why did Russian mobilisation in July trigger German declarations of war?",
             "actor": "European Powers & Soldiers",
@@ -4917,7 +4916,7 @@ export default {
           },
           {
             "stage": 4,
-            "date": "29 Jul–3 Aug 1914",
+            "date": "4 Aug 1914",
             "title": "The Schlieffen Plan & Neutral Belgium",
             "question": "Why did Germany’s invasion of neutral Belgium bring Britain into the war?",
             "actor": "European Powers & Soldiers",
@@ -4929,8 +4928,8 @@ export default {
           },
           {
             "stage": 5,
-            "date": "4 Aug 1914",
-            "title": "Britain’s Entry & Responsibility for War (4 Aug 1914)",
+            "date": "Historiography",
+            "title": "Britain’s Entry & Responsibility for War",
             "question": "Why do historians still disagree over who was most to blame for war?",
             "actor": "European Powers & Soldiers",
             "trigger": "Within weeks of Sarajevo, five great powers and their global empires were locked in war.",
@@ -5898,8 +5897,8 @@ export default {
             "shortHeading": "The German Blank Cheque",
             "text": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand.",
             "html": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand.",
-            "spoken": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand. Yet Vienna delayed for nearly a month to secure German backing first. On 5 July, Kaiser Wilhelm II issued the famous Blank Cheque, promising full German military support for whatever action Austria-Hungary took against Serbia—even if Russia intervened. Emboldened during the July Crisis, Vienna delivered an intentionally humiliating 48-hour ultimatum to Belgrade on 23 July, demanding Austrian police operate inside Serbia. Desperate for peace, Serbia accepted nine of ten demands—yet Austria rejected the reply and declared war on 28 July, shelling Belgrade the next day.",
-            "spokenText": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand. Yet Vienna delayed for nearly a month to secure German backing first. On 5 July, Kaiser Wilhelm II issued the famous Blank Cheque, promising full German military support for whatever action Austria-Hungary took against Serbia—even if Russia intervened. Emboldened during the July Crisis, Vienna delivered an intentionally humiliating 48-hour ultimatum to Belgrade on 23 July, demanding Austrian police operate inside Serbia. Desperate for peace, Serbia accepted nine of ten demands—yet Austria rejected the reply and declared war on 28 July, shelling Belgrade the next day.",
+            "spoken": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand. Yet Vienna sought German backing before acting. On 5 July, Kaiser Wilhelm II issued the famous Blank Cheque, promising full German military support for whatever action Austria-Hungary took against Serbia—even if Russia intervened. Emboldened during the July Crisis, Vienna delivered an intentionally humiliating 48-hour ultimatum to Belgrade on 23 July, demanding Austrian police operate inside Serbia. Desperate for peace, Serbia accepted nine of ten demands—yet Austria rejected the reply and declared war on 28 July, shelling Belgrade the next day.",
+            "spokenText": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand. Yet Vienna sought German backing before acting. On 5 July, Kaiser Wilhelm II issued the famous Blank Cheque, promising full German military support for whatever action Austria-Hungary took against Serbia—even if Russia intervened. Emboldened during the July Crisis, Vienna delivered an intentionally humiliating 48-hour ultimatum to Belgrade on 23 July, demanding Austrian police operate inside Serbia. Desperate for peace, Serbia accepted nine of ten demands—yet Austria rejected the reply and declared war on 28 July, shelling Belgrade the next day.",
             "paired_prose_hash": "395d3ca4b0",
             "question": "How did the German Blank Cheque push Austria-Hungary into war with Serbia?",
             "img": "/images/aqa_conflict_ww1/l04_b3_blank_cheque_allies.jpg",
@@ -10260,7 +10259,7 @@ export default {
           "stage_num": 3,
           "date": "May 1915–May 1917",
           "title": "German U-Boats, Lusitania & Allied Convoy System",
-          "heading": "May 1915–1918: German U-Boats, Lusitania & Allied Convoy System",
+          "heading": "German U-Boats, Lusitania & Allied Convoy System",
           "question": "How did the convoy system defeat Germany’s U-boat campaign?",
           "para_ref": "[3.1–3.2]",
           "text": "<p>[3.1] Stealthy German <strong>U-boats</strong> hunted Allied merchant vessels carrying wheat and shells across the Atlantic. In May 1915, submarine U-20 torpedoed the passenger liner <strong>Lusitania</strong> off Ireland, killing 1,198 civilians including 128 Americans. Outrage in neutral America forced Berlin temporarily to restrict liner attacks.</p><p>[3.2] Desperate to starve Britain before US troops arrived, Germany launched <strong>unrestricted submarine warfare</strong> in February 1917, sinking over 860,000 tons in April alone and leaving barely six weeks of grain. Urged by Lloyd George, Britain adopted the escorted <strong>convoy system</strong> in May 1917, slashing losses and safely carrying two million American soldiers to France.</p>",
@@ -10379,7 +10378,7 @@ export default {
         {
           "stage_num": 3,
           "title": "German U-Boats, Lusitania & Allied Convoy System",
-          "date": "Feb 1917",
+          "date": "May 1915–May 1917",
           "question": "How did the convoy system defeat Germany’s U-boat campaign?",
           "questionHeading": "How did the convoy system defeat Germany’s U-boat campaign?",
           "para_ref": "[3.1–3.2]",
@@ -10440,7 +10439,7 @@ export default {
           },
           {
             "stage": 3,
-            "date": "Feb 1917",
+            "date": "May 1915–May 1917",
             "title": "German U-Boats, Lusitania & Allied Convoy System",
             "question": "How did the convoy system defeat Germany’s U-boat campaign?",
             "actor": "German U-Boats",
@@ -14380,7 +14379,7 @@ export default {
         {
           "id": "igcse_edexcel_ww1_l11_b3",
           "stage_num": 3,
-          "date": "8 Aug 1918",
+          "date": "May–Jul 1918",
           "title": "Exhausted Supplies & American Reinforcements",
           "heading": "Jun–Jul 1918: Exhausted Supplies & American Reinforcements",
           "question": "What halted Germany’s Spring Offensive by July 1918?",
@@ -14505,7 +14504,7 @@ export default {
         {
           "stage_num": 3,
           "title": "Exhausted Supplies & American Reinforcements",
-          "date": "8 Aug 1918",
+          "date": "May–Jul 1918",
           "question": "What halted Germany’s Spring Offensive by July 1918?",
           "questionHeading": "What halted Germany’s Spring Offensive by July 1918?",
           "para_ref": "[3.1–3.2]",
@@ -14566,7 +14565,7 @@ export default {
           },
           {
             "stage": 3,
-            "date": "8 Aug 1918",
+            "date": "May–Jul 1918",
             "title": "Exhausted Supplies & American Reinforcements",
             "question": "What halted Germany’s Spring Offensive by July 1918?",
             "actor": "Foch & US Forces",
@@ -15295,7 +15294,7 @@ export default {
             "marks": 16,
             "spag_marks": 0,
             "time_minutes": 25,
-            "question": "Extract C suggests that the Hundred Days was the main reason Germany’s 1918 Spring Offensive failed. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+            "question": "Extract C suggests that the Hundred Days was the main reason Germany was defeated in 1918. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
             "source_extract": {
               "label": "Extract C",
               "text": "Superior Allied tanks, accurate artillery, and aircraft shattered Germany’s final hopes decisively in summer 1918. Modern combined-arms attacks turned stalemate swiftly into unstoppable Allied victory."
@@ -15759,7 +15758,7 @@ export default {
         {
           "id": "igcse_edexcel_ww1_l12_b3",
           "stage_num": 3,
-          "date": "4–8 Nov 1918",
+          "date": "9 Nov 1918",
           "title": "Abdication of Kaiser Wilhelm II",
           "heading": "9 Nov 1918: Abdication of Kaiser Wilhelm II",
           "question": "Why did Kaiser Wilhelm II abdicate on 9 November 1918?",
@@ -15781,7 +15780,7 @@ export default {
         {
           "id": "igcse_edexcel_ww1_l12_b4",
           "stage_num": 4,
-          "date": "9 Nov 1918",
+          "date": "11 Nov 1918",
           "title": "Armistice Signed at Compiègne",
           "heading": "11 Nov 1918: Armistice Signed at Compiègne",
           "question": "What ended inside the railway carriage at Compiègne on 11 November 1918?",
@@ -15893,7 +15892,7 @@ export default {
         {
           "stage_num": 3,
           "title": "Abdication of Kaiser Wilhelm II",
-          "date": "4–8 Nov 1918",
+          "date": "9 Nov 1918",
           "question": "Why did Kaiser Wilhelm II abdicate on 9 November 1918?",
           "questionHeading": "Why did Kaiser Wilhelm II abdicate on 9 November 1918?",
           "para_ref": "[3.1–3.2]",
@@ -15904,7 +15903,7 @@ export default {
         {
           "stage_num": 4,
           "title": "Armistice Signed at Compiègne",
-          "date": "9 Nov 1918",
+          "date": "11 Nov 1918",
           "question": "What ended inside the railway carriage at Compiègne on 11 November 1918?",
           "questionHeading": "What ended inside the railway carriage at Compiègne on 11 November 1918?",
           "para_ref": "[4.1–4.2]",
@@ -15954,7 +15953,7 @@ export default {
           },
           {
             "stage": 3,
-            "date": "4–8 Nov 1918",
+            "date": "9 Nov 1918",
             "title": "Abdication of Kaiser Wilhelm II",
             "question": "Why did Kaiser Wilhelm II abdicate on 9 November 1918?",
             "actor": "Kaiser Wilhelm II",
@@ -15966,7 +15965,7 @@ export default {
           },
           {
             "stage": 4,
-            "date": "9 Nov 1918",
+            "date": "11 Nov 1918",
             "title": "Armistice Signed at Compiègne",
             "question": "What ended inside the railway carriage at Compiègne on 11 November 1918?",
             "actor": "Foch & German Delegates",

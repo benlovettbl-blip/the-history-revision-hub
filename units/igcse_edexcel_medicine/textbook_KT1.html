@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Simpson, Scutari, John Snow &amp; Pasteur’s Germ Theory</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1848–1875</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Explore Victorian pain relief, nursing reform, cholera, and Germ Theory.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1009,10 +1016,10 @@
           <tr>
             <td class="dir-code" style="padding: 11.5px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
             <td class="dir-main" style="padding: 11.5px 10px;">
-              <div class="dir-title" style="font-size: 12.5pt;">Florence Nightingale, Nursing &amp; Chadwick’s Early Reforms</div>
-              <div class="dir-eq" style="font-size: 10.9pt;">How did Florence Nightingale and Edwin Chadwick begin transforming hospitals and public health?</div>
+              <div class="dir-title" style="font-size: 12.5pt;">Florence Nightingale, Nursing &amp; Hospital Reform</div>
+              <div class="dir-eq" style="font-size: 10.9pt;">How did Florence Nightingale and Mary Seacole transform hospitals and nursing in the nineteenth century?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1848–1860s</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1848–1890s</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 6–7</td>
           </tr>
 
@@ -1116,13 +1123,13 @@
       <div class="ref-terms-grid">
         
       <div class="ref-term-row" style="padding: 12px 10px;">
-        <span class="ref-term-k">Anaesthetics</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Pain-blocking drugs such as ether and chloroform that rendered surgical patients unconscious and stopped surgical shock.</span>
+        <span class="ref-term-k">Miasma</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Victorian belief that foul smells and rotting filth directly caused epidemic disease.</span>
       </div>
 
       <div class="ref-term-row" style="padding: 12px 10px;">
-        <span class="ref-term-k">Chloroform</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Smooth, non-flammable anaesthetic discovered by James Simpson in Edinburgh in 1847 and endorsed by Queen Victoria in 1853.</span>
+        <span class="ref-term-k">Spontaneous Generation</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Pre-1861 theory claiming germs appeared out of decaying matter rather than causing it.</span>
       </div>
 
       <div class="ref-term-row" style="padding: 12px 10px;">
@@ -1199,17 +1206,17 @@
 
       <div class="ms-row">
         <div class="ms-date-col">
-          <span class="ms-date-pill">1880s–1890s</span>
+          <span class="ms-date-pill">1865–1876</span>
         </div>
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
         <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title" style="font-size: 7.8pt;">Aseptic Operating Theatres &amp; Women Doctors</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Elizabeth Garrett Anderson &amp; Women Doctors</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">By the 1880s, Lister’s chemical sprays evolved into aseptic surgery , keeping all germs out before cutting began.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Despite male medical opposition, Elizabeth Garrett Anderson qualified via the Society of Apothecaries (1865) and helped open medicine to women.</p>
         </div>
       </div>
 
@@ -1257,7 +1264,7 @@
             <span class="ms-title" style="font-size: 7.8pt;">Overcrowding &amp; Back-to-Back Housing</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and London.</p>
         </div>
       </div>
 
@@ -1344,18 +1351,18 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1865–1867</div>
-          <div class="flow-lbl">Joseph Lister &amp; Carbolic Acid Antiseptics</div>
+          <div class="flow-kicker">1847–1865</div>
+          <div class="flow-lbl">Black Period of Surgery</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1867–1875</div>
-          <div class="flow-lbl">Opposition to Joseph Lister’s Methods</div>
+          <div class="flow-kicker">1848–1860</div>
+          <div class="flow-lbl">Early Victorian Barriers to Medical Progress</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1880s–1890s</div>
-          <div class="flow-lbl">Aseptic Operating Theatres &amp; Women Doctors</div>
+          <div class="flow-kicker">1865–1876</div>
+          <div class="flow-lbl">Elizabeth Garrett Anderson &amp; Women Doctors</div>
         </div>
       </div>
 
@@ -1404,7 +1411,7 @@
       </div>
     </div>
 
-    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: Joseph Lister &amp; Carbolic Acid Antiseptics · Stage 4: Opposition to Joseph Lister’s Methods · Stage 5: Aseptic Operating Theatres &amp; Women Doctors</span></div>
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: The Black Period of Surgery · Stage 4: Early Victorian Barriers to Medical Progress · Stage 5: Elizabeth Garrett Anderson &amp; Women Doctors</span></div>
 
     <footer class="ftr">
       <span>HistoryStep · Enquiry 01: Barriers to Progress, Miasma &amp; Simpson’s Chloroform</span>
@@ -1421,55 +1428,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT1 (1848–1875)</div>
-          <h2 class="hdr-h2">Barriers to Progress, Miasma &amp; Simpson’s Chloroform — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Barriers to Progress, Miasma &amp; Simpson’s Chloroform — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1865–1890</div>
+        <div class="hdr-dt" style="background: var(--navy);">1847–1876</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 10.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.2px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 9.65pt;">Joseph Lister &amp; Carbolic Acid Antiseptics</span>
-              <span class="block-date">1865–1867</span>
+              <span class="block-title" style="font-size: 10.05pt;">The Black Period of Surgery</span>
+              <span class="block-date">1847–1865</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.56; margin-bottom: 6px;">The breakthrough against infection came from Glasgow surgeon <strong>Joseph Lister</strong>. Appalled that nearly half his amputation patients died of ward gangrene, Lister read Louis Pasteur’s 1861 Germ Theory and realised invisible microbes rotted wounds just as they spoiled beer. Knowing towns sprayed <strong>carbolic acid</strong> onto sewage, Lister tested it as a surgical <strong>antiseptic</strong>.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.56; margin-bottom: 0px;">In August 1865, eleven-year-old <strong>Jamie Greenlees</strong> arrived with a crushed leg bone poking through filthy skin. Instead of amputating, Lister dressed the wound with carbolic-soaked lint; six weeks later Jamie walked out healed. Lister added hand-washing, sterile catgut ligatures, and carbolic mist sprays. Published in <em>The Lancet</em>, his system cut ward deaths from 46% to 15% by 1867.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.64; margin-bottom: 7.7px;">Strangely, solving pain triggered the deadly <strong>Black Period of Surgery</strong> between 1847 and 1865. With unconscious patients lying still, surgeons attempted longer operations inside the abdomen and chest. They used bare, unwashed hands and dirty steel tools carried from earlier patients.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.64; margin-bottom: 0px;">Refusing to accept invisible microbes, proud Victorian surgeons wore stiff, blood-caked frock coats as badges of experience. Deep cuts introduced fatal <strong>infection</strong>, gangrene, and blood poisoning directly inside bodies, pushing hospital amputation death rates up near fifty per cent until antiseptic breakthroughs finally transformed operating safety.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.3pt;"><strong>3.</strong> How did Joseph Lister apply Germ Theory to create antiseptic surgery in 1865?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.1pt;"><strong>3.</strong> Why did death rates rise during the Black Period of Surgery between 1847 and 1865?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.2px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 9.65pt;">Opposition to Joseph Lister’s Methods</span>
-              <span class="block-date">1867–1875</span>
+              <span class="block-title" style="font-size: 10.05pt;">Early Victorian Barriers to Medical Progress</span>
+              <span class="block-date">1848–1860</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.56; margin-bottom: 6px;">Despite publishing dramatic survival numbers in <em>The Lancet</em>, Lister met fierce <strong>opposition to Lister</strong> across Britain. Practical complaints began immediately: carbolic acid smelled foul, cracked surgeons’ hands, stung their eyes, and made steel knives slippery. Nurses hated soaking heavy piles of bandages, and proud senior surgeons disliked slowing down their fast operating routines.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.56; margin-bottom: 0px;">Scientific doubt ran even deeper. Because quiet Lister repeatedly changed his spray tools, rivals called him inconsistent. Above all, throughout the 1860s and 1870s many top doctors still refused to believe Pasteur’s invisible germs killed patients, including James Simpson himself. Only after Robert Koch proved specific microbes caused wound sepsis in 1878 did resistance collapse.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.64; margin-bottom: 7.7px;">Early Victorian medicine struggled against stubborn <strong>barriers to progress</strong>. Most physicians still blamed sickness on <strong>miasma</strong> (foul smells rising from rotting waste) rather than unseen germs, while weak microscopes obscured tiny bacteria. Without reliable science, medical training favoured old textbooks over careful testing.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.64; margin-bottom: 0px;">Social attitudes slowed change further. Many taxpayers backed strict laissez-faire government rules refusing funds for sewers or hospitals, while conservative senior surgeons dismissed bold newcomers who questioned traditional authority. Overcoming these barriers required fearless individuals such as James Simpson, Florence Nightingale, and John Snow backed by statistical evidence.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.3pt;"><strong>4.</strong> Why did many British surgeons initially oppose Lister’s antiseptic methods?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.1pt;"><strong>4.</strong> What stubborn barriers slowed early Victorian medical progress?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 9.65pt;">Aseptic Operating Theatres &amp; Women Doctors</span>
-              <span class="block-date">1880s–1890s</span>
+              <span class="block-title" style="font-size: 10.05pt;">Elizabeth Garrett Anderson &amp; Women Doctors</span>
+              <span class="block-date">1865–1876</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.56; margin-bottom: 6px;">By the 1880s, Lister’s chemical sprays evolved into <strong>aseptic surgery</strong>, keeping all germs out before cutting began. In 1886, German surgeon Ernst von Bergmann introduced <strong>steam sterilisers</strong> to boil every metal instrument and dressing completely germ-free. In 1889, American surgeon William Halsted ordered thin <strong>rubber gloves</strong> to protect nurse Caroline Hampton’s carbolic-burned hands, setting a global rule.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.56; margin-bottom: 0px;">By 1900, stained wooden theatres became spotless white-tiled <strong>aseptic operating theatres</strong> with scrubbed floors, boiled gowns, caps, and gauze masks. Pain and infection beaten, surgeons safely tackled appendices and hearts once 1901 blood groups curbed bleeding. Meanwhile, <strong>Elizabeth Garrett Anderson</strong> (Britain’s first qualified female doctor, 1865) and Florence Nightingale’s trained nurses transformed hospital care.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.64; margin-bottom: 7.7px;">Despite expanding hospitals, Victorian society largely shut women out of formal medical degrees. Pioneer <strong>Elizabeth Garrett Anderson</strong> bypassed reluctant universities by earning the Society of Apothecaries licence in 1865. Becoming Britain’s first qualified female doctor, she opened a London dispensary for women.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.64; margin-bottom: 0px;">Fellow campaigner <strong>Sophia Jex-Blake</strong> led the “Edinburgh Seven” fighting hostile male students and professors to study medicine in Scotland. Persistent lobbying finally won Parliament’s 1876 Medical Act permitting universities to license women. Together with trained nurses, female doctors steadily widened access and compassion inside Victorian healthcare.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.3pt;"><strong>5.</strong> How did surgery evolve from Lister’s antiseptics to aseptic theatres by 1900?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.1pt;"><strong>5.</strong> How did Elizabeth Garrett Anderson qualify as Britain’s first female doctor?</div>
           </div>
       </div>
     </div>
@@ -1489,9 +1496,9 @@
         </div>
         <div class="hdr-tt">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT1 (1848–1875)</div>
-          <h2 class="hdr-h2">Florence Nightingale, Nursing &amp; Chadwick’s Early Reforms</h2>
+          <h2 class="hdr-h2">Florence Nightingale, Nursing &amp; Hospital Reform</h2>
         </div>
-        <div class="hdr-dt">1848–1860s</div>
+        <div class="hdr-dt">1848–1890s</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1525,7 +1532,7 @@
       
       <div class="eq-bar">
         <span class="eq-pill">KEY ENQUIRY</span>
-        <span class="eq-txt">“How did Florence Nightingale and Edwin Chadwick begin transforming hospitals and public health?”</span>
+        <span class="eq-txt">“How did Florence Nightingale and Mary Seacole transform hospitals and nursing in the nineteenth century?”</span>
       </div>
       
       <div class="lesson-prologue">
@@ -1570,7 +1577,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: Notes on Nursing and Statistical Reform · Stage 4: The Pavilion Plan: Revolutionising Hospital Architecture · Stage 5: Professional Nurse Training and Mary Seacole</span></div>
 
     <footer class="ftr">
-      <span>HistoryStep · Enquiry 02: Florence Nightingale, Nursing &amp; Chadwick’s Early Reforms</span>
+      <span>HistoryStep · Enquiry 02: Florence Nightingale, Nursing &amp; Hospital Reform</span>
       <span class="pg">Page 6 / 12</span>
     </footer>
   </section>
@@ -1584,61 +1591,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT1 (1848–1875)</div>
-          <h2 class="hdr-h2">Florence Nightingale, Nursing &amp; Chadwick’s Early Reforms — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Florence Nightingale, Nursing &amp; Hospital Reform — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1859–1890</div>
+        <div class="hdr-dt" style="background: var(--navy);">1859–1890s</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 8.15mm; padding-top: 0.6px;">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 16.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.28pt;">Notes on Nursing and Statistical Reform</span>
+              <span class="block-title" style="font-size: 10.25pt;">Notes on Nursing and Statistical Reform</span>
               <span class="block-date">1859</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.73; margin-bottom: 9.9px;">Returning home a national hero, Nightingale shaped <strong>nursing and hospitals in Britain</strong> for decades. In <strong>1859</strong>, she wrote <em>Notes on Nursing</em> for everyday homes. It called for five daily basics: fresh air, clean water, good drains, strict cleanliness, and daylight. Clearing bad smells swept away filth and germs.</p>
-<p class="prose-p" style="font-size: 13.55pt; line-height: 1.73; margin-bottom: 0px;">Skilled in hospital numbers, Nightingale drew wedge-shaped <strong>coxcomb charts</strong> to win over MPs, generals, and Queen Victoria. Her clear charts proved most army deaths came from sickness rather than wounds, winning funds to rebuild old barracks and wards.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Returning home a national hero, Nightingale shaped <strong>nursing and hospitals in Britain</strong> for decades. In <strong>1859</strong>, she wrote <em>Notes on Nursing</em> for everyday homes. It called for five daily basics: fresh air, clean water, good drains, strict cleanliness, and daylight. Clearing bad smells swept away filth and germs.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Skilled in hospital numbers, Nightingale drew wedge-shaped <strong>coxcomb charts</strong> to win over MPs, generals, and Queen Victoria. Her clear charts proved most army deaths came from sickness rather than wounds, winning funds to rebuild old barracks and wards.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.55pt;"><strong>3.</strong> Why did Nightingale’s belief in miasma still produce effective hygiene?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>3.</strong> Why did Nightingale’s belief in miasma still produce effective hygiene?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 16.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.28pt;">The Pavilion Plan: Revolutionising Hospital Architecture</span>
+              <span class="block-title" style="font-size: 10.25pt;">The Pavilion Plan: Revolutionising Hospital Architecture</span>
               <span class="block-date">1860s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.73; margin-bottom: 9.9px;">In 1859, Nightingale's second book, <em>Notes on Hospitals</em>, reshaped hospital design around her <strong>pavilion plan</strong>, used at St Thomas' Hospital beside the Thames. Instead of one cramped block, builders placed detached single-storey wings along covered walks so fever wards stayed apart from surgery rooms.</p>
-<p class="prose-p" style="font-size: 13.55pt; line-height: 1.73; margin-bottom: 0px;">Tall windows sat opposite each other to sweep fresh air across every bright ward. Polished wood floors and washable tiled walls replaced damp plaster so nurses could scrub rooms daily with <strong>carbolic wash</strong>, cutting deadly ward infections across British cities.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">In 1859, Nightingale's second book, <em>Notes on Hospitals</em>, reshaped hospital design around her <strong>pavilion plan</strong>, used at St Thomas' Hospital beside the Thames. Instead of one cramped block, builders placed detached single-storey wings along covered walks so fever wards stayed apart from surgery rooms.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Tall windows sat opposite each other to sweep fresh air across every bright ward. Polished wood floors and washable tiled walls replaced damp plaster so nurses could scrub rooms daily with <strong>carbolic wash</strong>, cutting deadly ward infections across British cities.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.55pt;"><strong>4.</strong> How did the pavilion plan prevent cross-infection between wards?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>4.</strong> How did the pavilion plan prevent cross-infection between wards?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.28pt;">Professional Nurse Training and Mary Seacole</span>
+              <span class="block-title" style="font-size: 10.25pt;">Professional Nurse Training and Mary Seacole</span>
               <span class="block-date">1860–1890s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.73; margin-bottom: 9.9px;">In <strong>1860</strong>, Nightingale turned <strong>nursing</strong> into a skilled career by opening the <strong>Nightingale Training School</strong> at St Thomas' Hospital in London. Paid for by the £44,000 public <strong>Nightingale Fund</strong>, trainee nurses learned strict ward hygiene, feeding, and patient care under trained matrons.</p>
-<p class="prose-p" style="font-size: 13.55pt; line-height: 1.73; margin-bottom: 0px;">Trained Nightingale matrons soon carried these habits into town and workhouse hospitals across Britain. By 1900, middle-class women saw nursing as a proud calling rather than drunken labour. Together with clean surgery, <strong>Nightingale's</strong> wards and nurses made British hospitals places of healing.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">In 1860, Nightingale turned nursing into a respected career by opening the <strong>Nightingale Training School</strong> at St Thomas’ Hospital in London, funded by £44,000 from public donations. Trained matrons spread strict ward hygiene, feeding, and patient care across Britain’s town and workhouse hospitals rapidly.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Meanwhile, Jamaican-British nurse <strong>Mary Seacole</strong> also transformed battlefield care during the Crimean War. Rejected by the War Office, she funded her own <strong>British Hotel</strong> near Balaclava. Mixing herbal remedies and nursing wounded troops under fire, she won lasting affection despite later neglect.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.55pt;"><strong>5.</strong> How did the Nightingale School transform nursing and hospitals across Britain?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>5.</strong> How did the Nightingale School transform nursing and hospitals across Britain?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>HistoryStep · Enquiry 02: Florence Nightingale, Nursing &amp; Chadwick’s Early Reforms</span>
+      <span>HistoryStep · Enquiry 02: Florence Nightingale, Nursing &amp; Hospital Reform</span>
       <span class="pg">Page 7 / 12</span>
     </footer>
   </section>
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT1 (1848–1875)</div>
-          <h2 class="hdr-h2">Cholera, the 1848 Act &amp; John Snow’s Broad Street Pump — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Cholera, the 1848 Act &amp; John Snow’s Broad Street Pump — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1842–1854</div>
       </div>
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT1 (1848–1875)</div>
-          <h2 class="hdr-h2">Louis Pasteur’s Germ Theory &amp; Robert Koch’s Bacteriology — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Louis Pasteur’s Germ Theory &amp; Robert Koch’s Bacteriology — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1867–1883</div>
       </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">CHANGES IN MEDICINE, c1848–c1948 · KT1 (1848–1875) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1995,13 +2002,13 @@
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
           <ol class="quiz-ol" start="1" style="font-size: 10.85pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.5px;">What were the three major barriers that made surgery deadly in 1800?</li><li style="margin-bottom: 4.5px;">Which chemist noticed in 1799 that nitrous oxide ("laughing gas") numbed toothache?</li><li style="margin-bottom: 4.5px;">Which Scottish surgeon performed Britain’s first public operation using ether in December 1846?</li><li style="margin-bottom: 4.5px;">Why did early Victorian painkillers accidentally cause surgical death rates to rise during the 1850s?</li><li style="margin-bottom: 0px;">In what year did Edinburgh professor James Simpson discover chloroform?</li>
+            <li style="margin-bottom: 4.5px;">What were the three major barriers that made surgery deadly in 1800?</li><li style="margin-bottom: 4.5px;">Which chemist noticed in 1799 that nitrous oxide (“laughing gas”) numbed toothache?</li><li style="margin-bottom: 4.5px;">Which Scottish surgeon performed Britain’s first public operation using ether in December 1846?</li><li style="margin-bottom: 4.5px;">Why did early Victorian painkillers accidentally cause surgical death rates to rise during the 1850s?</li><li style="margin-bottom: 0px;">In what year did Edinburgh professor James Simpson discover chloroform?</li>
           </ol>
         </div>
 
         <div class="quiz-card" style="padding: 10.3px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.46pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Florence Nightingale, Nursing &amp; Chadwick’s Early Reforms</span>
+            <span class="quiz-card-tt" style="font-size: 9.46pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Florence Nightingale, Nursing &amp; Hospital Reform</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
           <ol class="quiz-ol" start="6" style="font-size: 10.85pt; line-height: 1.46;">
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 4.5px;">How did curved glass necks in French laboratory experiments overturn the older medical view of rotting tissue?</li><li style="margin-bottom: 4.5px;">Under spontaneous generation, how did doctors mistakenly view the microbes seen in rotting tissue?</li><li style="margin-bottom: 4.5px;">Because of pre-bacteriology limits, what did municipal councils focus on removing instead of pathogens?</li><li style="margin-bottom: 4.5px;">In what year did French chemist Louis Pasteur publish his foundational Germ Theory?</li><li style="margin-bottom: 0px;">What industrial problem in Lille first led Louis Pasteur to investigate microscopic fermentation?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Censorship, COs, Zimmermann Telegram, Hundred Days &amp; 11 Nov 1918</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1914–1918</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Assess propaganda, dissent, US arrival, combined-arms breakthrough, Kiel Mutiny, and the 11 November 1918 Armistice.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1413,7 +1420,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">FIRST WORLD WAR, 1914–18 · KT3 (1914–1918)</div>
-          <h2 class="hdr-h2">Propaganda, Censorship &amp; Conscientious Objectors — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Propaganda, Censorship &amp; Conscientious Objectors — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1914–1918</div>
       </div>
@@ -1430,7 +1437,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.64; margin-bottom: 7.7px;">Neighbourhood scrutiny created sharp <strong>patriotic pressure</strong> from August 1914 onward. Launched in Folkestone by Admiral Charles Fitzgerald, a campaign sent women handing <strong>white feathers</strong> marking cowardice to young men out of uniform in parks and stations. Mistakes regularly shamed wounded veterans on leave or key munitions workers.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.64; margin-bottom: 7.7px;">Neighbourhood scrutiny created sharp <strong>patriotic pressure</strong> from August 1914 onwards. Launched in Folkestone by Admiral Charles Fitzgerald, a campaign sent women handing <strong>white feathers</strong> marking cowardice to young men out of uniform in parks and stations. Mistakes regularly shamed wounded veterans on leave or key munitions workers.</p>
 <p class="prose-p" style="font-size: 13.1pt; line-height: 1.64; margin-bottom: 0px;">Wartime fear also sparked ugly <strong>anti-German hostility</strong>, exploding into fierce riots after the May 1915 Lusitania sinking. Mobs wrecked German-named bakeries across London and northern towns while Britain interned over 30,000 innocent residents. In July 1917, King George V changed the royal family surname from Saxe-Coburg-Gotha to Windsor.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.1pt;"><strong>3.</strong> How did patriotic pressure and anti-German hostility affect ordinary lives?</div>
@@ -1540,7 +1547,7 @@
               <p class="prose-p" style="font-size: 14.2pt; line-height: 1.72; margin-bottom: 13.1px;">President Woodrow Wilson kept America neutral when war began in August 1914. Yet strong <strong>American trade ties</strong> pulled the nation close to Britain and France. Trade with the Allies tripled by 1916. US banks lent roughly $2.3 billion to the Allies, versus just $27 million to Germany. Bankers knew a German win would wipe out huge unpaid war debts.</p>
 <p class="prose-p" style="font-size: 14.2pt; line-height: 1.72; margin-bottom: 0px;">Britain’s naval blockade cut equal US trade with Berlin. Meanwhile, fierce <strong>Lusitania outrage</strong> lingered after 128 Americans drowned in May 1915. Quietly, public sympathy drifted strongly towards the Allies long before Congress voted for war in 1917.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>1.</strong> Why did American trade ties and Lusitania outrage lean toward the Allies?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>1.</strong> Why did American trade ties and Lusitania outrage lean towards the Allies?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1576,7 +1583,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">FIRST WORLD WAR, 1914–18 · KT3 (1914–1918)</div>
-          <h2 class="hdr-h2">Entry of the United States — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Entry of the United States — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1917–1918</div>
       </div>
@@ -1739,9 +1746,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">FIRST WORLD WAR, 1914–18 · KT3 (1914–1918)</div>
-          <h2 class="hdr-h2">Ludendorff Spring Offensive &amp; Allied Hundred Days — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Ludendorff Spring Offensive &amp; Allied Hundred Days — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">June–July 1918</div>
+        <div class="hdr-dt" style="background: var(--navy);">June–Sept 1918</div>
       </div>
     </div>
 
@@ -1877,7 +1884,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 12.8px;">With defeat looming in late October 1918, German admirals secretly ordered a final suicide battle against Britain’s Royal Navy. From 29 October onward, angry sailors at Wilhelmshaven and <strong>Kiel</strong> disarmed officers and freed jailed mates. Their defiance sparked the famous <strong>Kiel Mutiny</strong> by early November 1918.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 12.8px;">With defeat looming in late October 1918, German admirals secretly ordered a final suicide battle against Britain’s Royal Navy. From 29 October onwards, angry sailors at Wilhelmshaven and <strong>Kiel</strong> disarmed officers and freed jailed mates. Their defiance sparked the famous <strong>Kiel Mutiny</strong> by early November 1918.</p>
 <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 0px;">Within days, red flags flew over Hamburg, Munich on 7 November, and Berlin. Workers’ and soldiers’ councils seized town halls across northern and southern Germany in a swift <strong>nationwide revolution</strong>, pushing monarchs aside. Ordinary crowds flooded city streets demanding immediate peace, daily bread, and an end to imperial rule.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>2.</strong> How did the Kiel Mutiny trigger nationwide revolution across Germany?</div>
@@ -1902,7 +1909,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">FIRST WORLD WAR, 1914–18 · KT3 (1914–1918)</div>
-          <h2 class="hdr-h2">German Collapse, Kiel Mutiny &amp; November Armistice — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">German Collapse, Kiel Mutiny &amp; November Armistice — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">9 November 1918</div>
       </div>
@@ -1970,7 +1977,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">FIRST WORLD WAR, 1914–18 · KT3 (1914–1918) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2020,6 +2027,7 @@
             <li style="margin-bottom: 5.9px;">Which ally surrendered first in late September 1918?</li><li style="margin-bottom: 5.9px;">When did the Ottoman Empire sign its armistice?</li><li style="margin-bottom: 5.9px;">When did Austria-Hungary quit the war?</li><li style="margin-bottom: 5.9px;">What triggered the Kiel Mutiny?</li><li style="margin-bottom: 0px;">Where did sailors spread red flags within seventy-two hours?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

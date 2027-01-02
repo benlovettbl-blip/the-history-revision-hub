@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Thomas Splint, Blood Banks, Penicillin &amp; 5 July 1948</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1914–1948</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Examine battlefield surgery, antibiotic teamwork, and the birth of the NHS.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1029,10 +1036,10 @@
           <tr>
             <td class="dir-code" style="padding: 11.5px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
             <td class="dir-main" style="padding: 11.5px 10px;">
-              <div class="dir-title" style="font-size: 12.5pt;">Immunisation Campaigns &amp; Founding of the NHS</div>
+              <div class="dir-title" style="font-size: 12.5pt;">WWII Surgery, Interwar Public Health &amp; the NHS</div>
               <div class="dir-eq" style="font-size: 10.9pt;">How did immunisation drives and Aneurin Bevan’s 1948 NHS reshape British health?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1920–1948</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1918–48</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 10–11</td>
           </tr>
           </tbody>
@@ -1193,7 +1200,7 @@
             <span class="ms-title" style="font-size: 7.8pt;">Wound Debridement &amp; Surgical Excision (1914–1918)</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">By the early twentieth century , city hospitals understood germs and had moved toward aseptic surgery , yet clean peacetime habits broke down in.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">By the early twentieth century, city hospitals understood germs and had moved toward aseptic surgery, yet clean peacetime habits broke down in muddy trenches.</p>
         </div>
       </div>
 
@@ -1270,7 +1277,7 @@
         </div>
         <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title" style="font-size: 7.8pt;">D-Day Allied Victory &amp; Post-War Penicillin (1944–1948)</span>
+            <span class="ms-title" style="font-size: 7.8pt;">D-Day Penicillin &amp; Post-War Resistance</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
           <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">By June 1944, mass-made penicillin reached every Allied unit landing in Normandy—saving thousands of wounded soldiers from fatal wound infections.</p>
@@ -1279,17 +1286,17 @@
 
       <div class="ms-row">
         <div class="ms-date-col">
-          <span class="ms-date-pill">1906–1909</span>
+          <span class="ms-date-pill">1939–1945</span>
         </div>
         <div class="ms-dot-col">
           <span class="ms-dot">7</span>
         </div>
         <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title" style="font-size: 7.8pt;">Paul Ehrlich &amp; Salvarsan 606 (1906–1909)</span>
+            <span class="ms-title" style="font-size: 7.8pt;">WWII Surgery, Archibald McIndoe &amp; Freeze-Dried Plasma</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Once Robert Koch showed how to stain and spot single germs, German scientist Paul Ehrlich led new advances in medicines by hunting magic bullets .</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Second World War trauma spurred Archibald McIndoe’s burn grafts for RAF pilots, freeze-dried blood plasma, and safer wartime surgery.</p>
         </div>
       </div>
 
@@ -1382,7 +1389,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 12.8px;">By the <strong>early twentieth century</strong>, city hospitals understood germs and had moved toward <strong>aseptic surgery</strong>, yet clean peacetime habits broke down in Flanders mud. In <strong>1914</strong>, harsh carbolic acid burned healthy flesh, and stitching wounds shut trapped soil germs inside deep, airless shrapnel pockets.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 12.8px;">By the <strong>early twentieth century</strong>, city hospitals understood germs and had moved towards <strong>aseptic surgery</strong>, yet clean peacetime habits broke down in Flanders mud. In <strong>1914</strong>, harsh carbolic acid burned healthy flesh, and stitching wounds shut trapped soil germs inside deep, airless shrapnel pockets.</p>
 <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 0px;">Urgent <strong>experiments in surgery and medicine</strong> brought new <strong>techniques</strong> in the <strong>treatment of wounds</strong> and infection. Frontline surgeons adopted <strong>wound debridement</strong>, carefully cutting away dead flesh and dirty uniform cloth under anaesthetic. They then left wounds open to fresh air for forty-eight hours before stitching them once infection cleared.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>1.</strong> Why was surgical excision of dead tissue more effective than chemical antiseptics?</div>
@@ -1421,55 +1428,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT3 (1914–1948)</div>
-          <h2 class="hdr-h2">WWI Surgery: Thomas Splint, Debridement &amp; Mobile X-Rays — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">WWI Surgery: Thomas Splint, Debridement &amp; Mobile X-Rays — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1915–1918</div>
+        <div class="hdr-dt" style="background: var(--navy);">1914–1918</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 14.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.23pt;">The Thomas Splint Revolution</span>
+              <span class="block-title" style="font-size: 10.08pt;">The Thomas Splint Revolution</span>
               <span class="block-date">Dec 1915–1916</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.45pt; line-height: 1.67; margin-bottom: 8.4px;">Broken thigh bones were terribly deadly early in the war: <strong>eighty percent</strong> of British troops with shattered thigh bones died in 1914–1915 from blood loss and shock. On bumpy stretcher carries down narrow trenches, powerful leg muscles pulled sharp bone ends past each other, slicing the main <strong>thigh artery</strong>.</p>
-<p class="prose-p" style="font-size: 13.45pt; line-height: 1.67; margin-bottom: 0px;">In December <strong>1915</strong>, Welsh surgeon <strong>Robert Jones</strong> rolled out the <strong>Thomas splint</strong> across British units. Designed earlier by his uncle Hugh Owen Thomas, the rigid metal frame pulled the broken leg straight and held it steady. Stopping jagged bone movement raised survival from 20% to <strong>82%</strong> by 1916.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">Broken thigh bones were terribly deadly early in the war: <strong>eighty per cent</strong> of British troops with shattered thigh bones died in 1914–1915 from blood loss and shock. On bumpy stretcher carries down narrow trenches, powerful leg muscles pulled sharp bone ends past each other, slicing the main <strong>thigh artery</strong>.</p>
+<p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">In December <strong>1915</strong>, Welsh surgeon <strong>Robert Jones</strong> rolled out the <strong>Thomas splint</strong> across British units. Designed earlier by his uncle Hugh Owen Thomas, the rigid metal frame pulled the broken leg straight and held it steady. Stopping jagged bone movement raised survival from 20% to <strong>82%</strong> by 1916.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.45pt;"><strong>3.</strong> How did the Thomas splint stop broken thigh bones causing fatal blood loss?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>3.</strong> How did the Thomas splint stop broken thigh bones causing fatal blood loss?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 14.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.23pt;">Mobile X-Ray Units &amp; Radiology</span>
+              <span class="block-title" style="font-size: 10.08pt;">Mobile X-Ray Units &amp; Radiology</span>
               <span class="block-date">1914–1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.45pt; line-height: 1.67; margin-bottom: 8.4px;">Building on Wilhelm Röntgen's 1895 <strong>development of x-rays</strong>, military doctors stopped poking blindly into wounds with metal probes. Blind probing risked tearing major blood vessels or pushing soil germs deeper into flesh. Instead, the RAMC brought fleets of <strong>mobile x-ray units</strong> mounted inside light trucks straight to Casualty Clearing Stations.</p>
-<p class="prose-p" style="font-size: 13.45pt; line-height: 1.67; margin-bottom: 0px;">Powered by truck-engine generators, staff took two angled X-ray shadow plates before surgery began. These clear images revealed the exact depth and path of buried metal fragments, cutting operating times and helping stop deadly <strong>gas gangrene</strong>.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">Building on Wilhelm Röntgen’s 1895 discovery of <strong>X-rays</strong>, wartime doctors stopped probing blindly inside ragged wounds with metal rods that risked tearing arteries or pushing soil germs deeper. Instead, the RAMC deployed fleets of <strong>mobile X-ray units</strong> mounted inside light trucks directly behind fighting trenches.</p>
+<p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">Inspired by physicist <strong>Marie Curie</strong>—who built twenty portable “petites Curies” vans on the French front—operators powered machines from truck engines to take angled plates before surgery. Those images pinpointed buried bullets and shrapnel fragments quickly, cutting operating times and helping curb deadly gas gangrene.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.45pt;"><strong>4.</strong> Why was locating shrapnel on an X-ray vital before operating on gas gangrene?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>4.</strong> Why was locating shrapnel on an X-ray vital before operating on gas gangrene?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.23pt;">Tactical Limits of Battlefield X-Rays</span>
+              <span class="block-title" style="font-size: 10.08pt;">Tactical Limits of Battlefield X-Rays</span>
               <span class="block-date">1914–1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.45pt; line-height: 1.67; margin-bottom: 8.4px;">Under heavy Somme and Passchendaele casualty surges, however, battlefield X-rays hit frustrating practical limits. Busy operators had to stop scans repeatedly to cool fragile <strong>glass X-ray tubes</strong> that overheated quickly and risked cracking after several scans. Delicate glass photo plates also shattered when trucks bounced over shell-torn French roads.</p>
-<p class="prose-p" style="font-size: 13.45pt; line-height: 1.67; margin-bottom: 0px;">Long picture wait times slowed work outside crowded operating huts. Worst of all, X-ray beams passed straight through <strong>non-metal items</strong> like soil, wood splinters, and muddy cloth. Surgeons still had to explore every deep wound by hand because hidden wool scraps still bred deadly <strong>gas gangrene</strong>.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">Under heavy Somme and Passchendaele casualty surges, however, battlefield X-rays hit frustrating practical limits. Busy operators had to stop scans repeatedly to cool fragile <strong>glass X-ray tubes</strong> that overheated quickly and risked cracking after several scans. Delicate glass photo plates also shattered when trucks bounced over shell-torn French roads.</p>
+<p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">Long picture wait times slowed work outside crowded operating huts. Worst of all, X-ray beams passed straight through <strong>non-metal items</strong> like soil, wood splinters, and muddy cloth. Surgeons still had to explore every deep wound by hand because hidden wool scraps still bred deadly <strong>gas gangrene</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.45pt;"><strong>5.</strong> Why did undetected cloth fragments remain the primary cause of post-op gangrene?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>5.</strong> Why did undetected cloth fragments remain the primary cause of post-op gangrene?</div>
           </div>
       </div>
     </div>
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT3 (1914–1948)</div>
-          <h2 class="hdr-h2">WWI Blood Transfusions, Brain Surgery &amp; Plastic Surgery — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">WWI Blood Transfusions, Brain Surgery &amp; Plastic Surgery — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1917–1918</div>
       </div>
@@ -1681,7 +1688,7 @@
 
         <div class="flow-st">
           <div class="flow-kicker">1944–1948</div>
-          <div class="flow-lbl">D-Day Allied Victory &amp; Post-War Penicillin</div>
+          <div class="flow-lbl">D-Day Penicillin &amp; Post-War Resistance</div>
         </div>
       </div>
 
@@ -1730,7 +1737,7 @@
       </div>
     </div>
 
-    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: Mice Trials &amp; The Tragic Case of Albert Alexander · Stage 4: Peoria &amp; US Industrial Mass Production · Stage 5: D-Day Allied Victory &amp; Post-War Penicillin</span></div>
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: Mice Trials &amp; The Tragic Case of Albert Alexander · Stage 4: Peoria &amp; US Industrial Mass Production · Stage 5: D-Day Penicillin &amp; Post-War Resistance</span></div>
 
     <footer class="ftr">
       <span>HistoryStep · Enquiry 03: Penicillin: Fleming, Florey, Chain &amp; WWII Mass Production</span>
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT3 (1914–1948)</div>
-          <h2 class="hdr-h2">Penicillin: Fleming, Florey, Chain &amp; WWII Mass Production — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Penicillin: Fleming, Florey, Chain &amp; WWII Mass Production — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1940–1948</div>
       </div>
@@ -1756,46 +1763,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 15.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.38pt;">Mice Trials &amp; The Tragic Case of Albert Alexander</span>
+              <span class="block-title" style="font-size: 10.33pt;">Mice Trials &amp; The Tragic Case of Albert Alexander</span>
               <span class="block-date">1940–1941</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 9.1px;">In May <strong>1940</strong>, <strong>Florey and Chain's</strong> Oxford team ran a key mouse trial: eight mice caught deadly blood germs, and four got <strong>penicillin</strong>. Within one day, all four treated mice bounced back healthy while the four untreated mice died, proving pure penicillin cured deadly infections inside the body.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 0px;">First human tests began in February <strong>1941</strong> on Oxford policeman <strong>Albert Alexander</strong>, dying after a rose-thorn scratch turned septic. Alexander rallied fast at first, even while doctors saved scarce penicillin from his urine. Sadly, supplies ran out too soon and <strong>blood poisoning</strong> killed him days later.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">In May <strong>1940</strong>, <strong>Florey and Chain's</strong> Oxford team ran a key mouse trial: eight mice caught deadly blood germs, and four got <strong>penicillin</strong>. Within one day, all four treated mice bounced back healthy while the four untreated mice died, proving pure penicillin cured deadly infections inside the body.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">First human tests began in February <strong>1941</strong> on Oxford policeman <strong>Albert Alexander</strong>, dying after a rose-thorn scratch turned septic. Alexander rallied fast at first, even while doctors saved scarce penicillin from his urine. Sadly, supplies ran out too soon and <strong>blood poisoning</strong> killed him days later.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.75pt;"><strong>3.</strong> Why was Alexander’s trial both a success and a tragedy?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>3.</strong> Why was Alexander’s trial both a success and a tragedy?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 15.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.38pt;">Peoria &amp; US Industrial Mass Production</span>
+              <span class="block-title" style="font-size: 10.33pt;">Peoria &amp; US Industrial Mass Production</span>
               <span class="block-date">1941–1944</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 9.1px;">Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July <strong>1941</strong> with mould spores hidden in their coats. In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times. After December 1941, huge <strong>US government money</strong> funded giant drug plants.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 0px;">American firms built vast <strong>deep fermentation tanks</strong> pumped with clean air to brew pure <strong>penicillin</strong> day and night. By D-Day in <strong>June 1944</strong>, US factories supplied <strong>2.3 million doses</strong> for Allied troops, stopping wound gangrene and saving thousands of injured soldiers from losing limbs.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July <strong>1941</strong> with mould spores hidden in their coats. In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times. After December 1941, huge <strong>US government money</strong> funded giant drug plants.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">American firms built vast <strong>deep fermentation tanks</strong> pumped with clean air to brew pure <strong>penicillin</strong> day and night. By D-Day in <strong>June 1944</strong>, US factories supplied <strong>2.3 million doses</strong> for Allied troops, stopping wound gangrene and saving thousands of injured soldiers from losing limbs.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.75pt;"><strong>4.</strong> How did US industrial fermentation enable mass production?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>4.</strong> How did US industrial fermentation enable mass production?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.38pt;">D-Day Allied Victory &amp; Post-War Penicillin</span>
+              <span class="block-title" style="font-size: 10.33pt;">D-Day Penicillin &amp; Post-War Resistance</span>
               <span class="block-date">1944–1948</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 9.1px;">By June 1944, mass-made <strong>penicillin</strong> reached every Allied unit landing in Normandy—saving thousands of wounded soldiers from fatal wound infections. In 1945, <strong>Fleming, Florey, and Chain</strong> shared the Nobel Prize for turning mould into life-saving medicine.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 0px;">Free on Britain’s new <strong>NHS</strong> from July 1948, penicillin transformed everyday hospital wards by curing throat, chest, and blood infections rapidly. Yet in his 1945 Nobel lecture, Fleming warned doctors wisely that half-finished doses could let tougher germs survive.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">By June 1944, American factories shipped 2.3 million doses of pure <strong>penicillin</strong> directly to Allied troops landing in Normandy on D-Day. Treating shattered limbs quickly stopped deadly wound gangrene, cutting amputations and battlefield deaths dramatically compared with the horrifying infection rates of 1914–1918.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">In 1945, Fleming, Florey, and Chain shared the Nobel Prize for Medicine. Yet Fleming warned in his acceptance speech that half-finished courses let tougher microbes build dangerous <strong>antibiotic resistance</strong>. That warning still shapes modern global healthcare today.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.75pt;"><strong>5.</strong> How did penicillin help Allied soldiers and post-war NHS patients by 1948?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>5.</strong> How did D-Day penicillin save lives and what did Fleming warn in 1945?</div>
           </div>
       </div>
     </div>
@@ -1815,16 +1822,16 @@
         </div>
         <div class="hdr-tt">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT3 (1914–1948)</div>
-          <h2 class="hdr-h2">Immunisation Campaigns &amp; Founding of the NHS</h2>
+          <h2 class="hdr-h2">WWII Surgery, Interwar Public Health &amp; the NHS</h2>
         </div>
-        <div class="hdr-dt">1920–1948</div>
+        <div class="hdr-dt">1918–48</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">1906–1909</div>
-          <div class="flow-lbl">Paul Ehrlich &amp; Salvarsan 606</div>
+          <div class="flow-kicker">1939–1945</div>
+          <div class="flow-lbl">WWII Surgery, Archibald McIndoe &amp; Freeze-Dried Plasma</div>
         </div>
 
         <div class="flow-st">
@@ -1833,8 +1840,8 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1911–1945</div>
-          <div class="flow-lbl">Unequal Access &amp; The Wartime Emergency Medical Service</div>
+          <div class="flow-kicker">1918–1939</div>
+          <div class="flow-lbl">Interwar Public Health &amp; Housing Acts</div>
         </div>
 
         <div class="flow-st">
@@ -1866,37 +1873,37 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.31pt;">Paul Ehrlich &amp; Salvarsan 606</span>
-              <span class="block-date">1906–1909</span>
+              <span class="block-title" style="font-size: 10.15pt;">WWII Surgery, Archibald McIndoe &amp; Freeze-Dried Plasma</span>
+              <span class="block-date">1939–1945</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.45pt; line-height: 1.74; margin-bottom: 13.8px;">Once Robert Koch showed how to stain and spot single germs, German scientist <strong>Paul Ehrlich</strong> led new <strong>advances in medicines</strong> by hunting <strong>magic bullets</strong>. Just as dyes stuck to one kind of germ, Ehrlich searched for a man-made drug that could kill one disease inside the body without harming healthy flesh.</p>
-<p class="prose-p" style="font-size: 14.45pt; line-height: 1.74; margin-bottom: 0px;">With Japanese scientist <strong>Sahachiro Hata</strong>, Ehrlich tested hundreds of arsenic mixtures without luck. In <strong>1909</strong>, Hata checked their 606th trial again and found it worked. Sold worldwide as <strong>Salvarsan 606</strong>, it killed <strong>syphilis</strong> germs inside blood safely, becoming the world's first chemical cure.</p>
+              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.71; margin-bottom: 12.6px;">Second World War surgery jumped sharply beyond First World War limits. Building on Harold Gillies’s work, New Zealand surgeon <strong>Archibald McIndoe</strong> treated badly burned RAF pilots at East Grinstead. Replacing harsh tannic acid with soothing <strong>saline baths</strong> and bold skin grafts healed facial burns, while his famous <strong>Guinea Pig Club</strong> rebuilt confidence alongside surgical recovery.</p>
+<p class="prose-p" style="font-size: 14.05pt; line-height: 1.71; margin-bottom: 0px;">Blood storage also transformed completely. Britain’s <strong>National Blood Transfusion Service</strong> collected volunteer blood and freeze-dried <strong>plasma</strong> needing zero refrigeration. Unlike Cambrai’s fragile iced depots, medics rescued shocked casualties across deserts, ships, and Normandy.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.45pt;"><strong>1.</strong> Why was Salvarsan 606 termed the first "magic bullet"?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.05pt;"><strong>1.</strong> What advances did WWII surgery, McIndoe, and freeze-dried plasma bring?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.31pt;">Gerhard Domagk &amp; Prontosil</span>
+              <span class="block-title" style="font-size: 10.15pt;">Gerhard Domagk &amp; Prontosil</span>
               <span class="block-date">1932–1935</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.45pt; line-height: 1.74; margin-bottom: 13.8px;">Because Salvarsan 606 could not cure everyday blood poisoning, German doctor <strong>Gerhard Domagk</strong> tested hundreds of bright leather dyes at Bayer labs. In <strong>1932</strong>, Domagk found red <strong>Prontosil</strong> killed deadly strep germs in mice while sparing healthy organs. In 1935, he used it to save his own dying daughter after a needle prick.</p>
-<p class="prose-p" style="font-size: 14.45pt; line-height: 1.74; margin-bottom: 0px;">French scientists in Paris soon found Prontosil's active ingredient, <strong>sulphonamide</strong>, proving lab-made pills worked far beyond syphilis. Cheap sulphonamide pills slashed deaths from childbed fever, scarlet fever, and lung infections across the late 1930s, opening the age of <strong>antibiotics</strong>.</p>
+              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.71; margin-bottom: 12.6px;">Following Paul Ehrlich’s 1909 Salvarsan 606 magic bullet, German chemist <strong>Gerhard Domagk</strong> tested hundreds of red Bayer industrial dyes. In 1932, he proved <strong>Prontosil</strong> cured deadly blood-poisoning streptococcus germs in mice—and in 1935 famously saved his own dying daughter after an infected needle prick.</p>
+<p class="prose-p" style="font-size: 14.05pt; line-height: 1.71; margin-bottom: 0px;">French researchers soon isolated its active chemical, <strong>sulphonamide</strong>. Cheap pills slashed deaths from childbed fever, scarlet fever, and pneumonia across the late 1930s. Opening the age of synthetic antibacterial drugs (chemotherapy), sulphonamides paved the crucial way for true mould-derived antibiotics like penicillin during the 1940s.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.45pt;"><strong>2.</strong> How did Prontosil prove synthetic drugs could kill microbes?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.05pt;"><strong>2.</strong> How did Prontosil prove synthetic drugs could kill microbes?</div>
           </div>
       </div>
     </div>
 
-    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Unequal Access &amp; The Wartime Emergency Medical Service · Stage 4: Aneurin Bevan &amp; The Launch of the NHS · Stage 5: Immunisation Campaigns &amp; Universal Care by 1948</span></div>
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Interwar Public Health &amp; Housing Acts · Stage 4: Aneurin Bevan &amp; The Launch of the NHS · Stage 5: Immunisation Campaigns &amp; Universal Care by 1948</span></div>
 
     <footer class="ftr">
-      <span>HistoryStep · Enquiry 04: Immunisation Campaigns &amp; Founding of the NHS</span>
+      <span>HistoryStep · Enquiry 04: WWII Surgery, Interwar Public Health &amp; the NHS</span>
       <span class="pg">Page 10 / 12</span>
     </footer>
   </section>
@@ -1910,61 +1917,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT3 (1914–1948)</div>
-          <h2 class="hdr-h2">Immunisation Campaigns &amp; Founding of the NHS — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">WWII Surgery, Interwar Public Health &amp; the NHS — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1911–1948</div>
+        <div class="hdr-dt" style="background: var(--navy);">1918–1948</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 15px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.28pt;">Unequal Access &amp; The Wartime Emergency Medical Service</span>
-              <span class="block-date">1911–1945</span>
+              <span class="block-title" style="font-size: 10.08pt;">Interwar Public Health &amp; Housing Acts</span>
+              <span class="block-date">1918–1939</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 8.6px;">Despite stronger drugs, <strong>access to care</strong> in Britain before 1948 stayed deeply unfair under the <strong>1911 National Insurance Act</strong>. Only paying male workers got free GP visits, leaving wives, children, and old people facing steep doctor bills or charity wards. Many town hospitals struggled under heavy debts.</p>
-<p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 0px;">The Second World War broke that uneven system through the <strong>Emergency Medical Service</strong>, which linked charity and council hospitals to treat war casualties free. Wartime child evacuation exposed deep poverty, while the <strong>1942 Beveridge Report</strong> fuelled strong public demand for universal healthcare funded by taxes.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">After 1918, peacetime governments widened public health responsibility decisively. The 1918 <strong>Maternity and Child Welfare Act</strong> trained midwives and Health Visitors to lower infant deaths. Parliament also created the <strong>Ministry of Health in 1919</strong> to coordinate hospitals and prevention.</p>
+<p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">Housing also improved through state intervention. The 1919 <strong>Addison Act</strong> launched council housing promising “homes fit for heroes”, and 1930s slum clearance laws demolished rotten Victorian courts across major cities. Yet uneven 1911 National Insurance still left wives, children, and pensioners facing steep bills until 1948.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.55pt;"><strong>3.</strong> How did unequal care before 1948 and WWII boost demand for universal care?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>3.</strong> How did interwar health and housing acts widen state care after 1918?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 15px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.28pt;">Aneurin Bevan &amp; The Launch of the NHS</span>
+              <span class="block-title" style="font-size: 10.08pt;">Aneurin Bevan &amp; The Launch of the NHS</span>
               <span class="block-date">1945–1948</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 8.6px;">Britain's biggest shift in <strong>care and treatment</strong> arrived after 1945, when Health Minister <strong>Aneurin Bevan</strong> built the <strong>NHS</strong>. Over ninety percent of doctors first opposed state rules through the <strong>British Medical Association</strong>, fearing lost freedom and lower pay.</p>
-<p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 0px;">Bevan won doctors over by letting GPs keep per-patient fees and letting consultants keep private pay beds inside hospitals. Launched on <strong>5 July 1948</strong>, the NHS was <strong>free at the point</strong> of use. Soon the impact of the NHS gave everyone improved access to care and <strong>mass vaccinations</strong> against polio and diphtheria.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">Following the 1942 Beveridge Report and Labour’s 1945 victory, Health Minister <strong>Aneurin Bevan</strong> pushed the <strong>National Health Service Act 1946</strong> through Parliament. Over ninety per cent of doctors initially resisted through the British Medical Association, fearing lost professional freedom and fixed state salaries.</p>
+<p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">Bevan won doctors round by letting GPs keep per-patient fees and letting hospital consultants retain private pay beds. Opening on <strong>5 July 1948</strong>, the <strong>NHS</strong> delivered universal hospitals, GPs, dentists, and spectacles completely free at the point of use—ending unequal wage-based care permanently across Britain.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.55pt;"><strong>4.</strong> How did Bevan compromise to persuade resistant doctors?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>4.</strong> How did Bevan compromise to persuade resistant doctors?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.28pt;">Immunisation Campaigns &amp; Universal Care by 1948</span>
+              <span class="block-title" style="font-size: 10.08pt;">Immunisation Campaigns &amp; Universal Care by 1948</span>
               <span class="block-date">1920–1948</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 8.6px;">Alongside Bevan’s hospitals, national <strong>immunisation campaigns</strong> transformed childhood survival between the 1920s and 1948. During the Second World War, government posters urged parents to protect children against deadly <strong>diphtheria</strong>—slashing deaths from over three thousand yearly down to barely hundreds by 1948.</p>
-<p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 0px;">Combined with cleaner water, free milk, antibiotics, and the <strong>NHS</strong> opening on 5 July 1948, Britain closed a century of transformation. Care no longer depended on a family’s wages, marking the peak of state intervention since 1848.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">Alongside Bevan’s hospitals, national <strong>immunisation campaigns</strong> transformed childhood survival between 1920 and 1948. During WWII, posters urged parents to vaccinate children against deadly <strong>diphtheria</strong>, slashing deaths from over three thousand to barely hundreds. Campaigns also expanded whooping cough, tetanus, and BCG tuberculosis vaccines.</p>
+<p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">Combined with cleaner water, free school milk, antibiotics, and universal NHS hospitals, Britain closed a remarkable century of change. Between 1848 and 1948, medicine evolved from miasma and unwashed surgical blades to scientific cures and state-guaranteed healthcare for every citizen.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.55pt;"><strong>5.</strong> How did immunisation drives and the 1948 NHS transform British health?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>5.</strong> How did immunisation drives and the 1948 NHS transform British health?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>HistoryStep · Enquiry 04: Immunisation Campaigns &amp; Founding of the NHS</span>
+      <span>HistoryStep · Enquiry 04: WWII Surgery, Interwar Public Health &amp; the NHS</span>
       <span class="pg">Page 11 / 12</span>
     </footer>
   </section>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">CHANGES IN MEDICINE, c1848–c1948 · KT3 (1914–1948) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1987,47 +1994,48 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 9.9px;">
+      <div class="quiz-grid " style="gap: 9.7px;">
         
-        <div class="quiz-card" style="padding: 10.6px 12px;">
+        <div class="quiz-card" style="padding: 10.4px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.52pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: WWI Surgery: Thomas Splint, Debridement &amp; Mobile X-Rays</span>
+            <span class="quiz-card-tt" style="font-size: 9.48pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: WWI Surgery: Thomas Splint, Debridement &amp; Mobile X-Rays</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.7px;">Why did traditional carbolic antiseptics and immediate wound stitching fail on the Western Front in 1914?</li><li style="margin-bottom: 4.7px;">What aggressive surgical procedure did frontline surgeons adopt to save limbs from gas gangrene?</li><li style="margin-bottom: 4.7px;">After surgical debridement, how long were wounds left open before delayed primary closure?</li><li style="margin-bottom: 4.7px;">Why did frontline wound debridement outperform 1914 carbolic acid and immediate stitching?</li><li style="margin-bottom: 0px;">Which two scientists developed continuous antiseptic wound irrigation in 1915?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 10.9pt; line-height: 1.46;">
+            <li style="margin-bottom: 4.5px;">Why did traditional carbolic antiseptics and immediate wound stitching fail on the Western Front in 1914?</li><li style="margin-bottom: 4.5px;">What aggressive surgical procedure did frontline surgeons adopt to save limbs from gas gangrene?</li><li style="margin-bottom: 4.5px;">After surgical debridement, how long were wounds left open before delayed primary closure?</li><li style="margin-bottom: 4.5px;">Why did frontline wound debridement outperform 1914 carbolic acid and immediate stitching?</li><li style="margin-bottom: 0px;">Which two scientists developed continuous antiseptic wound irrigation in 1915?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.6px 12px;">
+        <div class="quiz-card" style="padding: 10.4px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.52pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: WWI Blood Transfusions, Brain Surgery &amp; Plastic Surgery</span>
+            <span class="quiz-card-tt" style="font-size: 9.48pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: WWI Blood Transfusions, Brain Surgery &amp; Plastic Surgery</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 11pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.7px;">Why were blood transfusions rare and impractical at chaotic frontline aid posts in 1914?</li><li style="margin-bottom: 4.7px;">Which American physician discovered in 1915 the safe concentration of sodium citrate for indirect transfusions?</li><li style="margin-bottom: 4.7px;">How did combining anticoagulants with glucose nourishment make blood stockpiling possible before big offensives?</li><li style="margin-bottom: 4.7px;">How did sodium citrate immediately transform emergency resuscitation on the Western Front?</li><li style="margin-bottom: 0px;">Before 1916, how quickly did citrated blood deteriorate as red blood cells broke down?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 10.9pt; line-height: 1.46;">
+            <li style="margin-bottom: 4.5px;">Why were blood transfusions rare and impractical at chaotic frontline aid posts in 1914?</li><li style="margin-bottom: 4.5px;">Which American physician discovered in 1915 the safe concentration of sodium citrate for indirect transfusions?</li><li style="margin-bottom: 4.5px;">How did combining anticoagulants with glucose nourishment make blood stockpiling possible before big offensives?</li><li style="margin-bottom: 4.5px;">How did sodium citrate immediately transform emergency resuscitation on the Western Front?</li><li style="margin-bottom: 0px;">Before 1916, how quickly did citrated blood deteriorate as red blood cells broke down?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.6px 12px;">
+        <div class="quiz-card" style="padding: 10.4px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.52pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Penicillin: Fleming, Florey, Chain &amp; WWII Mass Production</span>
+            <span class="quiz-card-tt" style="font-size: 9.48pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Penicillin: Fleming, Florey, Chain &amp; WWII Mass Production</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 11pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.7px;">Where and in what year did Alexander Fleming accidentally discover penicillin?</li><li style="margin-bottom: 4.7px;">From his First World War experience, why did Fleming know chemical antiseptics failed in deep wounds?</li><li style="margin-bottom: 4.7px;">Why did penicillin remain unused as a medicine for nearly ten years after Fleming published his paper in 1929?</li><li style="margin-bottom: 4.7px;">Why did ten years pass before mould broth became a usable clinical injection?</li><li style="margin-bottom: 0px;">Which two scientists at Oxford University revived Fleming's penicillin research in 1938?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 10.9pt; line-height: 1.46;">
+            <li style="margin-bottom: 4.5px;">Where and in what year did Alexander Fleming accidentally discover penicillin?</li><li style="margin-bottom: 4.5px;">From his First World War experience, why did Fleming know chemical antiseptics failed in deep wounds?</li><li style="margin-bottom: 4.5px;">Why did penicillin remain unused as a medicine for nearly ten years after Fleming published his paper in 1929?</li><li style="margin-bottom: 4.5px;">Why did ten years pass before mould broth became a usable clinical injection?</li><li style="margin-bottom: 0px;">Which two scientists at Oxford University revived Fleming’s penicillin research in 1938?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.6px 12px;">
+        <div class="quiz-card" style="padding: 10.4px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.52pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Immunisation Campaigns &amp; Founding of the NHS</span>
+            <span class="quiz-card-tt" style="font-size: 9.48pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: WWII Surgery, Interwar Public Health &amp; the NHS</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 11pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.7px;">Which German scientist pioneered chemotherapy and coined the 'magic bullet' concept?</li><li style="margin-bottom: 4.7px;">What was a 'magic bullet' designed to do inside a living patient's body?</li><li style="margin-bottom: 4.7px;">How did chemical dye research progress from curing syphilis to treating everyday streptococcal infections?</li><li style="margin-bottom: 4.7px;">What was the name of the 1909 arsenic compound—the world's first magic bullet—and what disease did it cure?</li><li style="margin-bottom: 0px;">Which German pathologist discovered in 1932 that the bright-red dye Prontosil killed streptococcal bacteria?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 10.9pt; line-height: 1.46;">
+            <li style="margin-bottom: 4.5px;">Which New Zealand surgeon treated badly burned RAF pilots at East Grinstead during WWII?</li><li style="margin-bottom: 4.5px;">Which patient support club did Archibald McIndoe form for burned RAF pilots?</li><li style="margin-bottom: 4.5px;">How did chemical dye research progress from curing syphilis to treating everyday streptococcal infections?</li><li style="margin-bottom: 4.5px;">What blood product needing zero refrigeration did Britain’s National Blood Transfusion Service store?</li><li style="margin-bottom: 0px;">Which German pathologist discovered in 1932 that the bright-red dye Prontosil killed streptococcal bacteria?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

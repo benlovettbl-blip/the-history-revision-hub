@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Turnip Winter, Russia, Spring Push, Hundred Days &amp; Armistice</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1917–1918</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Analyse Germany’s home-front crisis, US entry, and the 1918 Armistice.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1421,9 +1428,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE FIRST WORLD WAR, 1905–18 · KT3 (1917–1918)</div>
-          <h2 class="hdr-h2">German Home Front, Blockade &amp; Turnip Winter — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">German Home Front, Blockade &amp; Turnip Winter — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Jan 1918</div>
+        <div class="hdr-dt" style="background: var(--navy);">1917–1918</div>
       </div>
     </div>
 
@@ -1455,7 +1462,7 @@
               <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">Growing fury at starvation, unfair black markets, and endless bloodshed exploded into massive <strong>wartime strikes</strong>. In January 1918, roughly one million German metal and munitions workers walked out across Berlin and industrial hubs demanding bread, fair voting rights, and immediate peace without greedy foreign conquests.</p>
 <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">Months later during summer 1918, the lethal <strong>Spanish flu</strong> pandemic swept rapidly across Europe, striking half-starved German civilians and exhausted front-line soldiers especially hard. Overcrowded workshops and weakened bodies turned ordinary coughs into fatal fevers within days, straining hospitals and morale past breaking point.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>4.</strong> How did wartime strikes and Spanish flu push Germany toward collapse?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>4.</strong> How did wartime strikes and Spanish flu push Germany towards collapse?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE FIRST WORLD WAR, 1905–18 · KT3 (1917–1918)</div>
-          <h2 class="hdr-h2">Russian Withdrawal &amp; US Entry into the War — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Russian Withdrawal &amp; US Entry into the War — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1917–1918</div>
       </div>
@@ -1670,7 +1677,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">8 Aug 1918</div>
+          <div class="flow-kicker">May–Jul 1918</div>
           <div class="flow-lbl">Exhausted Supplies &amp; American Reinforcements</div>
         </div>
 
@@ -1747,9 +1754,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE FIRST WORLD WAR, 1905–18 · KT3 (1917–1918)</div>
-          <h2 class="hdr-h2">Spring Offensive &amp; Allied Hundred Days — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Spring Offensive &amp; Allied Hundred Days — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">8 Aug 1918</div>
+        <div class="hdr-dt" style="background: var(--navy);">May–Oct 1918</div>
       </div>
     </div>
 
@@ -1760,12 +1767,12 @@
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title" style="font-size: 10.03pt;">Exhausted Supplies &amp; American Reinforcements</span>
-              <span class="block-date">8 Aug 1918</span>
+              <span class="block-date">May–Jul 1918</span>
             </div>
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 7.6px;">Starving German soldiers overran captured Allied depots stacked with wine, chocolate, tinned meat, and sturdy boots, halting to loot instead of chasing retreating foes. By July 1918, <strong>exhausted supplies</strong> and irreplaceable elite stormtrooper casualties fatally drained momentum from the entire German Spring Offensive.</p>
-<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">Meanwhile, unified under French General Ferdinand Foch, Allied commanders poured fresh <strong>American reinforcements</strong> directly into the Second Battle of the Marne. Well-fed US divisions halted Germany’s final desperate push dead in July 1918, swinging strategic initiative permanently toward Britain, France, and America.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">Meanwhile, unified under French General Ferdinand Foch, Allied commanders poured fresh <strong>American reinforcements</strong> directly into the Second Battle of the Marne. Well-fed US divisions halted Germany’s final desperate push dead in July 1918, swinging strategic initiative permanently towards Britain, France, and America.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>3.</strong> What halted Germany’s Spring Offensive by July 1918?</div>
           </div>
@@ -1833,12 +1840,12 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">4–8 Nov 1918</div>
+          <div class="flow-kicker">9 Nov 1918</div>
           <div class="flow-lbl">Abdication of Kaiser Wilhelm II</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">9 Nov 1918</div>
+          <div class="flow-kicker">11 Nov 1918</div>
           <div class="flow-lbl">Armistice Signed at Compiègne</div>
         </div>
 
@@ -1910,9 +1917,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE FIRST WORLD WAR, 1905–18 · KT3 (1917–1918)</div>
-          <h2 class="hdr-h2">Kiel Mutiny, Abdication &amp; Armistice — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Kiel Mutiny, Abdication &amp; Armistice — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">4–8 Nov 1918</div>
+        <div class="hdr-dt" style="background: var(--navy);">9 Nov 1918</div>
       </div>
     </div>
 
@@ -1923,7 +1930,7 @@
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title" style="font-size: 10.2pt;">Abdication of Kaiser Wilhelm II</span>
-              <span class="block-date">4–8 Nov 1918</span>
+              <span class="block-date">9 Nov 1918</span>
             </div>
             
             <div class="block-prose">
@@ -1937,7 +1944,7 @@
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title" style="font-size: 10.2pt;">Armistice Signed at Compiègne</span>
-              <span class="block-date">9 Nov 1918</span>
+              <span class="block-date">11 Nov 1918</span>
             </div>
             
             <div class="block-prose">
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">THE FIRST WORLD WAR, 1905–18 · KT3 (1917–1918) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">Which ally surrendered first in late September 1918?</li><li style="margin-bottom: 5.9px;">When did the Ottoman Empire sign its armistice?</li><li style="margin-bottom: 5.9px;">When did Austria-Hungary quit the war?</li><li style="margin-bottom: 5.9px;">What triggered the Kiel Mutiny?</li><li style="margin-bottom: 0px;">Where did sailors spread red flags within seventy-two hours?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

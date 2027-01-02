@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Lister, Ehrlich’s Magic Bullets, 1875 Act &amp; Liberal Reforms</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1865–1914</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Investigate surgical safety, Salvarsan 606, clean sewers, and welfare origins.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1030,7 +1037,7 @@
             <td class="dir-code" style="padding: 11.5px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
             <td class="dir-main" style="padding: 11.5px 10px;">
               <div class="dir-title" style="font-size: 12.5pt;">Liberal Social Reforms (1906–14) &amp; the Origins of Welfare</div>
-              <div class="dir-eq" style="font-size: 10.9pt;">Why did the Liberal government break laissez-faire with school meals, pensions, and insurance?</div>
+              <div class="dir-eq" style="font-size: 10.9pt;">Why did the Liberal government introduce school meals, pensions, and health insurance?</div>
             </td>
             <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1900–1942</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 10–11</td>
@@ -1215,17 +1222,17 @@
 
       <div class="ms-row">
         <div class="ms-date-col">
-          <span class="ms-date-pill">1861–1875</span>
+          <span class="ms-date-pill">1879–1896</span>
         </div>
         <div class="ms-dot-col">
           <span class="ms-dot">3</span>
         </div>
         <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title" style="font-size: 7.8pt;">Louis Pasteur’s Germ Theory (1861)</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Pasteur’s Vaccines &amp; Almroth Wright’s Typhoid Shield</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">In 1860, most British doctors still blamed sickness on miasma (bad smells) or spontaneous generation , the mistaken belief that rotting food or.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Building on Germ Theory, Pasteur and Chamberland developed chicken cholera, anthrax, and rabies vaccines before Almroth Wright’s 1896 typhoid vaccine.</p>
         </div>
       </div>
 
@@ -1377,29 +1384,29 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.29pt;">Pre-Anaesthetic Surgery: Raw Speed and Agony</span>
+              <span class="block-title" style="font-size: 10.25pt;">Pre-Anaesthetic Surgery: Raw Speed and Agony</span>
               <span class="block-date">c1700–1846</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.4pt; line-height: 1.74; margin-bottom: 13.7px;">Before <strong>1846</strong>, surgery was a terrifying ordeal because awake patients felt every cut while strong helpers pinned them down. Surgeons raced the clock. London surgeon <strong>Robert Liston</strong> could saw off a leg in under thirty seconds, limiting operations to quick surface cuts and fast amputations.</p>
-<p class="prose-p" style="font-size: 14.4pt; line-height: 1.74; margin-bottom: 0px;">Agonising pain and heavy blood loss triggered fatal <strong>surgical shock</strong> on wooden tables. In December <strong>1846</strong>, Liston ran Britain's first major operation using <strong>ether anaesthetic</strong>, proving unconscious surgery worked. Yet ether still burned throats, caused vomiting, and risked exploding near open gas lamps.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 13.4px;">Before 1846, surgery remained a brutal race against agonising pain and fatal shock while strong assistants pinned conscious patients to stained tables. Introducing ether in December 1846 proved unconscious surgery worked, yet harsh fumes caused vomiting and threatened deadly explosions beside open Victorian gas lamps.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 0px;">Seeking gentler pain relief, Edinburgh doctor James Simpson discovered chloroform in 1847. Despite Hannah Greener’s 1848 overdose and religious doubts, Queen Victoria’s 1853 approval and John Snow’s inhaler spread chloroform widely. Yet deeper cuts using dirty tools soon unleashed deadly infection.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.4pt;"><strong>1.</strong> Why was surgical speed essential before the discovery of anaesthetics?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.3pt;"><strong>1.</strong> Why was surgical speed essential before the discovery of anaesthetics?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.29pt;">James Simpson and the Discovery of Chloroform</span>
+              <span class="block-title" style="font-size: 10.25pt;">James Simpson and the Discovery of Chloroform</span>
               <span class="block-date">1847</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.4pt; line-height: 1.74; margin-bottom: 13.7px;">Smooth pain relief arrived in November <strong>1847</strong>, when Edinburgh doctor <strong>James Young Simpson</strong> hunted a gentler gas for childbirth. Testing bottled liquids after dinner with two friends, Simpson breathed <strong>chloroform</strong> fumes and woke up under the dining table, thrilled by how fast and calmly it worked.</p>
-<p class="prose-p" style="font-size: 14.4pt; line-height: 1.74; margin-bottom: 0px;">Early <strong>anaesthetics</strong> still faced fierce doubts across Britain. Doctors feared deadly heart overdoses after fifteen-year-old Hannah Greener died in 1848, while priests claimed easing birth pain broke God's Bible curse. Doubt faded in 1853 when <strong>Queen Victoria</strong> used chloroform with <strong>Dr John Snow</strong> during Prince Leopold's birth.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 13.4px;">Smooth pain relief arrived in November <strong>1847</strong>, when Edinburgh doctor <strong>James Young Simpson</strong> hunted a gentler gas for childbirth. Testing bottled liquids after dinner with two friends, Simpson breathed <strong>chloroform</strong> fumes and woke up under the dining table, thrilled by how fast and calmly it worked.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 0px;">Early <strong>anaesthetics</strong> still faced fierce doubts across Britain. Doctors feared deadly heart overdoses after fifteen-year-old Hannah Greener died in 1848, while priests claimed easing birth pain broke God's Bible curse. Doubt faded in 1853 when <strong>Queen Victoria</strong> used chloroform with <strong>Dr John Snow</strong> during Prince Leopold's birth.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.4pt;"><strong>2.</strong> How did Simpson (1847) and Queen Victoria (1853) popularise chloroform?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.3pt;"><strong>2.</strong> How did Simpson (1847) and Queen Victoria (1853) popularise chloroform?</div>
           </div>
       </div>
     </div>
@@ -1421,55 +1428,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT2 (1865–1914)</div>
-          <h2 class="hdr-h2">Joseph Lister, Carbolic Acid &amp; the Surgical Revolution — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Joseph Lister, Carbolic Acid &amp; the Surgical Revolution — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1847–1890</div>
+        <div class="hdr-dt" style="background: var(--navy);">1847–1890s</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 14px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.33pt;">The Black Period of Surgery: Sepsis and Gangrene</span>
+              <span class="block-title" style="font-size: 10.15pt;">The Black Period of Surgery: Sepsis and Gangrene</span>
               <span class="block-date">1847–1865</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">Strangely, beating pain brought the <strong>Black Period of Surgery</strong> between <strong>1847 and 1865</strong>. With unconscious patients lying still on the table, surgeons tried longer, deeper operations inside the body using unwashed tools, exposing delicate organs to dirty ward air for far longer.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Rejecting Germ Theory, senior surgeons wore stiff, blood-caked coats as proud badges of skill. Working bare-handed with dirty knives and rags carried germs deep inside open cuts. Deadly <strong>hospital gangrene</strong> and blood poisoning surged through wards, killing up to <strong>half</strong> of all surgical patients.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">Strangely, anaesthetics triggered the <strong>Black Period of Surgery</strong> between 1847 and 1865. Freed from patients screaming in agony, surgeons attempted longer, deeper operations inside bodies without washing hands or boiling knives. Stiff, blood-caked coats remained proud symbols of hard-won Victorian hospital experience.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;">Carrying invisible microbes deep inside open wounds caused relentless <strong>hospital gangrene</strong> and blood poisoning. Mortality soared near fifty per cent on crowded surgical wards. Pain relief alone could never make operations safe until Joseph Lister tackled post-operative infection.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>3.</strong> Why did conquering surgical pain lead to higher patient death rates?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>3.</strong> Why did conquering surgical pain lead to higher patient death rates?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 14px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.33pt;">Joseph Lister and the Carbolic Acid Spray</span>
+              <span class="block-title" style="font-size: 10.15pt;">Joseph Lister and the Carbolic Acid Spray</span>
               <span class="block-date">1865–1870s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">Surgery turned a corner in <strong>1865</strong> under Scottish surgeon <strong>Joseph Lister</strong> at Glasgow Royal Infirmary, showing the combined impact of <strong>anaesthetics</strong> and <strong>antiseptics</strong> on surgery. Reading Pasteur's 1861 Germ Theory and seeing carbolic acid clean sewage safely in Carlisle, Lister saw living airborne germs rotted open wounds.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">In August 1865, Lister wrapped carbolic-soaked lint round eleven-year-old Jamie Greenlees's <strong>open broken leg</strong>, healing it cleanly without gangrene. Next, he washed tools in carbolic and sprayed operating air with a <strong>carbolic acid mist</strong>. Within three years, his surgical death rate fell from 46% down to <strong>15%</strong>.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">In 1865 Glasgow surgeon <strong>Joseph Lister</strong> connected Louis Pasteur’s 1861 Germ Theory with carbolic acid used to deodorise town sewage. Wrapping eleven-year-old Jamie Greenlees’s crushed compound fracture in carbolic-soaked lint healed the boy cleanly without amputation, launching revolutionary <strong>carbolic acid antiseptics</strong> across surgical wards.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;">Lister soaked instruments, washed hands, and misted operating air with carbolic spray, slashing ward deaths from 46% to 15% by 1867. Yet Lister met fierce <strong>opposition</strong>: foul fumes cracked hands, rivals disliked slower routines, and senior doctors doubted invisible germs until Koch proved wound sepsis in 1878.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>4.</strong> How did Lister apply Germ Theory to solve hospital gangrene?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>4.</strong> How did Lister apply Germ Theory to solve hospital gangrene?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.33pt;">From Antiseptic to Aseptic Surgery</span>
+              <span class="block-title" style="font-size: 10.15pt;">From Antiseptic to Aseptic Surgery</span>
               <span class="block-date">1880s–1890s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">Many doctors still hated Lister's harsh carbolic spray because it cracked hands, stung lungs, and made knives slippery. From the late 1880s, pioneers moved beyond <strong>antiseptics</strong> to <strong>aseptic surgery</strong>. Instead of spraying acid onto open wounds, aseptic theatres kept every germ out before cutting began.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Clean tiled rooms boiled steel knives inside <strong>steam sterilisers</strong> at 140°C before every operation. Staff scrubbed hands and wore <strong>rubber gloves</strong>, masks, and clean white gowns to block skin germs. Within fifty years, surgery moved from bloody thirty-second amputations to calm, germ-free operations.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">Many doctors still hated Lister's harsh carbolic spray because it cracked hands, stung lungs, and made knives slippery. From the late 1880s, pioneers moved beyond <strong>antiseptics</strong> to <strong>aseptic surgery</strong>. Instead of spraying acid onto open wounds, aseptic theatres kept every germ out before cutting began.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;">Clean tiled rooms boiled steel knives inside <strong>steam sterilisers</strong> at 140°C before every operation. Staff scrubbed hands and wore <strong>rubber gloves</strong>, masks, and clean white gowns to block skin germs. Within fifty years, surgery moved from bloody thirty-second amputations to calm, germ-free operations.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>5.</strong> What is the crucial difference between antiseptic and aseptic surgery?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>5.</strong> What is the crucial difference between antiseptic and aseptic surgery?</div>
           </div>
       </div>
     </div>
@@ -1497,13 +1504,13 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">1861–1875</div>
-          <div class="flow-lbl">Louis Pasteur’s Germ Theory</div>
+          <div class="flow-kicker">1879–1896</div>
+          <div class="flow-lbl">Pasteur’s Vaccines &amp; Almroth Wright’s Typhoid Shield</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1876–1883</div>
-          <div class="flow-lbl">Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)</div>
+          <div class="flow-kicker">1895–1901</div>
+          <div class="flow-lbl">Röntgen’s X-Rays &amp; Landsteiner’s ABO Blood Groups</div>
         </div>
 
         <div class="flow-st">
@@ -1525,7 +1532,7 @@
       
       <div class="eq-bar">
         <span class="eq-pill">KEY ENQUIRY</span>
-        <span class="eq-txt">“How did new vaccines and Paul Ehrlich’s magic bullets move medicine toward cures?”</span>
+        <span class="eq-txt">“How did new vaccines and Paul Ehrlich’s magic bullets move medicine towards cures?”</span>
       </div>
       
       <div class="lesson-prologue">
@@ -1540,29 +1547,29 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 9.97pt;">Louis Pasteur’s Germ Theory</span>
-              <span class="block-date">1861</span>
+              <span class="block-title" style="font-size: 10.13pt;">Pasteur’s Vaccines &amp; Almroth Wright’s Typhoid Shield</span>
+              <span class="block-date">1879–1896</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 11.3px;">In 1860, most British doctors still blamed sickness on <strong>miasma</strong> (bad smells) or <strong>spontaneous generation</strong>, the mistaken belief that rotting food or flesh magically created germs. Everything changed when French brewers asked chemist <strong>Louis Pasteur</strong> why wine and beer vats kept turning sour. Looking through stronger microscopes, Pasteur spotted living microorganisms inside spoiled liquid.</p>
-<p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 0px;">To win a French Academy prize in 1861, Pasteur boiled meat broth inside curved <strong>swan-neck flasks</strong> that let air in while trapping dust. Sealed flasks stayed clear forever; once he snapped a neck open, airborne microbes rushed in and spoiled the broth. Publishing <strong>Germ Theory (1861)</strong>, Pasteur proved invisible germs <em>caused</em> decay and silkworm disease.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.75; margin-bottom: 13.4px;">Once Pasteur’s Germ Theory and Koch’s bacteriology revealed specific microbes, rival French and German teams raced to stop disease before infection struck. In 1879, Pasteur’s assistant Charles Chamberland accidentally left chicken cholera cultures out over summer; weakened germs safely trained birds’ bodies against lethal future doses.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.75; margin-bottom: 0px;">Turning that lucky clue into science, Pasteur produced <strong>vaccines</strong> against anthrax in 1881 and deadly rabies in 1885, saving nine-year-old Joseph Meister. In Britain, army scientist <strong>Almroth Wright</strong> developed an 1896 typhoid vaccine, protecting thousands of troops fighting abroad from fatal fever outbreaks.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.6pt;"><strong>1.</strong> How did Louis Pasteur prove Germ Theory (1861) over spontaneous generation?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>1.</strong> How did Pasteur, Chamberland, and Wright create vaccines from 1879 to 1896?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 9.97pt;">Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)</span>
-              <span class="block-date">1876–1883</span>
+              <span class="block-title" style="font-size: 10.13pt;">Röntgen’s X-Rays &amp; Landsteiner’s ABO Blood Groups</span>
+              <span class="block-date">1895–1901</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 11.3px;">Pasteur proved germs caused decay, yet had not linked single microbes to specific human illnesses. That leap came from German doctor <strong>Robert Koch</strong>, spurred by patriotic rivalry with France after the 1870–71 Franco-Prussian War and state research grants. Koch pioneered <strong>microbe hunting</strong>, growing pure bacteria on potato slices and solid agar jelly in Petri dishes.</p>
-<p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 0px;">Using industrial chemical dyes to stain invisible bacteria purple or blue and photograph them through microscopes, Koch proved exact germs caused exact diseases. He identified the <strong>anthrax</strong> germ in 1876, wound sepsis in 1878, <strong>tuberculosis (TB)</strong> in 1882, and <strong>cholera</strong> in 1883. Scientists worldwide swiftly copied his methods to find typhoid and diphtheria germs.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.75; margin-bottom: 13.4px;">Physics and laboratory biology solved two more barriers beside germs. In 1895, German physicist <strong>Wilhelm Röntgen</strong> discovered mysterious rays capable of photographing human bones inside living flesh without cutting skin. Hospitals quickly installed <strong>X-rays</strong> to locate bullets, needles, and complex bone fractures before surgery began.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.75; margin-bottom: 0px;">Simultaneously, blood loss still killed surgical patients because random transfusions frequently clotted fatally inside veins. In 1901, Austrian doctor <strong>Karl Landsteiner</strong> discovered distinct ABO <strong>blood groups</strong>—A, B, AB, and O. Explaining why mismatched blood clumped unlocked safe matched transfusions inside operating theatres.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.6pt;"><strong>2.</strong> How did Robert Koch advance microbe hunting between 1876 and 1883?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>2.</strong> How did Röntgen’s 1895 X-rays and Landsteiner’s blood groups aid doctors?</div>
           </div>
       </div>
     </div>
@@ -1584,9 +1591,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT2 (1865–1914)</div>
-          <h2 class="hdr-h2">Vaccines, Paul Ehrlich &amp; Magic Bullets — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Vaccines, Paul Ehrlich &amp; Magic Bullets — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1880–1909</div>
+        <div class="hdr-dt" style="background: var(--navy);">1875–1909</div>
       </div>
     </div>
 
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT2 (1865–1914)</div>
-          <h2 class="hdr-h2">Great Stink, Clean Water &amp; the 1875 Public Health Act — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Great Stink, Clean Water &amp; the 1875 Public Health Act — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1861–1905</div>
       </div>
@@ -1851,7 +1858,7 @@
       
       <div class="eq-bar">
         <span class="eq-pill">KEY ENQUIRY</span>
-        <span class="eq-txt">“Why did the Liberal government break laissez-faire with school meals, pensions, and insurance?”</span>
+        <span class="eq-txt">“Why did the Liberal government introduce school meals, pensions, and health insurance?”</span>
       </div>
       
       <div class="lesson-prologue">
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">CHANGES IN MEDICINE, c1848–c1948 · KT2 (1865–1914)</div>
-          <h2 class="hdr-h2">Liberal Social Reforms (1906–14) &amp; the Origins of Welfare — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Liberal Social Reforms (1906–14) &amp; the Origins of Welfare — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1911–1942</div>
       </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">CHANGES IN MEDICINE, c1848–c1948 · KT2 (1865–1914) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1987,47 +1994,48 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 10.3px;">
+      <div class="quiz-grid " style="gap: 10.6px;">
         
-        <div class="quiz-card" style="padding: 11px 12px;">
+        <div class="quiz-card" style="padding: 11.4px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.6pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Joseph Lister, Carbolic Acid &amp; the Surgical Revolution</span>
+            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Joseph Lister, Carbolic Acid &amp; the Surgical Revolution</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11.2pt; line-height: 1.48;">
-            <li style="margin-bottom: 4.9px;">Why were surgeons before 1846 judged almost entirely on raw operating speed?</li><li style="margin-bottom: 4.9px;">Which renowned pre-anaesthetic surgeon could amputate a human leg in under thirty seconds?</li><li style="margin-bottom: 4.9px;">What fatal physiological crisis did intense pain frequently trigger on pre-anaesthetic operating tables?</li><li style="margin-bottom: 4.9px;">What drawbacks made surgeons search for an alternative to ether anaesthetic after 1846?</li><li style="margin-bottom: 0px;">Which Edinburgh professor discovered the potent anaesthetic properties of chloroform in November 1847?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.4pt; line-height: 1.49;">
+            <li style="margin-bottom: 5.1px;">Why were surgeons before 1846 judged almost entirely on raw operating speed?</li><li style="margin-bottom: 5.1px;">When was ether introduced for unconscious surgery?</li><li style="margin-bottom: 5.1px;">What fatal physiological crisis did intense pain frequently trigger on pre-anaesthetic operating tables?</li><li style="margin-bottom: 5.1px;">What drawbacks made surgeons search for an alternative to ether anaesthetic after 1846?</li><li style="margin-bottom: 0px;">Which Edinburgh professor discovered the potent anaesthetic properties of chloroform in November 1847?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11px 12px;">
+        <div class="quiz-card" style="padding: 11.4px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.6pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Vaccines, Paul Ehrlich &amp; Magic Bullets</span>
+            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Vaccines, Paul Ehrlich &amp; Magic Bullets</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 11.2pt; line-height: 1.48;">
-            <li style="margin-bottom: 4.9px;">What mistaken pre-1861 theory claimed rotting matter magically created germs?</li><li style="margin-bottom: 4.9px;">What practical French industry first asked Louis Pasteur why liquids turned sour?</li><li style="margin-bottom: 4.9px;">What glassware did Louis Pasteur use in 1861 to prove airborne microbes caused decay?</li><li style="margin-bottom: 4.9px;">How did Robert Koch turn Louis Pasteur's general Germ Theory into precise disease diagnosis?</li><li style="margin-bottom: 0px;">Which war sparked intense patriotic rivalry between France’s Pasteur and Germany’s Koch?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.4pt; line-height: 1.49;">
+            <li style="margin-bottom: 5.1px;">Which Pasteur assistant left chicken cholera cultures out in 1879?</li><li style="margin-bottom: 5.1px;">Which boy did Pasteur’s 1885 rabies vaccine save?</li><li style="margin-bottom: 5.1px;">Which 1896 vaccine did British army scientist Almroth Wright develop?</li><li style="margin-bottom: 5.1px;">What did Wilhelm Röntgen discover in 1895?</li><li style="margin-bottom: 0px;">Who discovered ABO blood groups in 1901?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11px 12px;">
+        <div class="quiz-card" style="padding: 11.4px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.6pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Great Stink, Clean Water &amp; the 1875 Public Health Act</span>
+            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Great Stink, Clean Water &amp; the 1875 Public Health Act</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 11.2pt; line-height: 1.48;">
-            <li style="margin-bottom: 4.9px;">Why did the River Thames smell unbearably foul during the scorching summer of 1858?</li><li style="margin-bottom: 4.9px;">What did MPs soak Westminster’s curtains in during the 1858 Great Stink?</li><li style="margin-bottom: 4.9px;">How did a scorching 1858 heatwave succeed where fifty thousand poor cholera deaths had failed?</li><li style="margin-bottom: 4.9px;">How much funding did Parliament rush through in eighteen days during the 1858 Great Stink?</li><li style="margin-bottom: 0px;">Who was the chief engineer who designed London’s vast brick sewer network (1858–1865)?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.4pt; line-height: 1.49;">
+            <li style="margin-bottom: 5.1px;">Why did the River Thames smell unbearably foul during the scorching summer of 1858?</li><li style="margin-bottom: 5.1px;">What did MPs soak Westminster’s curtains in during the 1858 Great Stink?</li><li style="margin-bottom: 5.1px;">How did a scorching 1858 heatwave succeed where fifty thousand poor cholera deaths had failed?</li><li style="margin-bottom: 5.1px;">How much funding did Parliament rush through in eighteen days during the 1858 Great Stink?</li><li style="margin-bottom: 0px;">Who was the chief engineer who designed London’s vast brick sewer network (1858–1865)?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11px 12px;">
+        <div class="quiz-card" style="padding: 11.4px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.6pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Liberal Social Reforms (1906–14) &amp; the Origins of Welfare</span>
+            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Liberal Social Reforms (1906–14) &amp; the Origins of Welfare</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 11.2pt; line-height: 1.48;">
-            <li style="margin-bottom: 4.9px;">What percentage of Londoners did Charles Booth’s 1889–1903 survey find living in poverty?</li><li style="margin-bottom: 4.9px;">In which city did Seebohm Rowntree conduct his 1901 poverty survey proving 28% fell below the poverty line?</li><li style="margin-bottom: 4.9px;">Roughly what proportion of British volunteers failed army medicals during the 1899–1902 Boer War?</li><li style="margin-bottom: 4.9px;">Which two leading New Liberal ministers drove the 1906–1911 Liberal Social Reforms?</li><li style="margin-bottom: 0px;">Which 1906 Liberal reform allowed local councils to feed hungry working-class schoolchildren?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.4pt; line-height: 1.49;">
+            <li style="margin-bottom: 5.1px;">What percentage of Londoners did Charles Booth’s 1889–1903 survey find living in poverty?</li><li style="margin-bottom: 5.1px;">In which city did Seebohm Rowntree conduct his 1901 poverty survey proving 28% fell below the poverty line?</li><li style="margin-bottom: 5.1px;">Roughly what proportion of British volunteers failed army medicals during the 1899–1902 Boer War?</li><li style="margin-bottom: 5.1px;">Which two leading New Liberal ministers drove the 1906–1911 Liberal Social Reforms?</li><li style="margin-bottom: 0px;">Which 1906 Liberal reform allowed local councils to feed hungry working-class schoolchildren?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Revolution, Versailles, Hyperinflation, Stresemann &amp; Munich Putsch</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1918–1929</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Explore how defeat, Versailles, and hyperinflation rocked Weimar before Stresemann’s recovery and Hitler’s early reorganisation.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">GERMANY, 1918–45 · KT1 (1918–1929)</div>
-          <h2 class="hdr-h2">Defeat in 1918, German Revolution &amp; Weimar Constitution — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Defeat in 1918, German Revolution &amp; Weimar Constitution — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1918–1920</div>
       </div>
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">GERMANY, 1918–45 · KT1 (1918–1929)</div>
-          <h2 class="hdr-h2">Versailles, Uprisings, Ruhr Crisis &amp; Hyperinflation — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Versailles, Uprisings, Ruhr Crisis &amp; Hyperinflation — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1920–1923</div>
       </div>
@@ -1688,12 +1695,12 @@
       
       <div class="eq-bar">
         <span class="eq-pill">KEY ENQUIRY</span>
-        <span class="eq-txt">“How far did Stresemann’s "Golden Twenties" truly solve Weimar’s deeper weaknesses?”</span>
+        <span class="eq-txt">“How far did Stresemann’s “Golden Twenties” truly solve Weimar’s deeper weaknesses?”</span>
       </div>
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">Between 1924 and 1929, Gustav Stresemann pulled Germany back from collapse. A new currency, American loans, international treaties, and dazzling Berlin culture created the "Golden Twenties"—yet fragile foreign debt waited beneath the surface.</p>
+        <p class="prologue-txt">Between 1924 and 1929, Gustav Stresemann pulled Germany back from collapse. A new currency, American loans, international treaties, and dazzling Berlin culture created the “Golden Twenties”—yet fragile foreign debt waited beneath the surface.</p>
       </div>
     </div>
 
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">GERMANY, 1918–45 · KT1 (1918–1929)</div>
-          <h2 class="hdr-h2">Stresemann’s Recovery, Foreign Policy &amp; Weimar Culture — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Stresemann’s Recovery, Foreign Policy &amp; Weimar Culture — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1924–1929</div>
       </div>
@@ -1756,46 +1763,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 14px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.15pt;">Golden Twenties Weimar Culture</span>
+              <span class="block-title" style="font-size: 10.05pt;">Golden Twenties Weimar Culture</span>
               <span class="block-date">1924–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">Free from the Kaiser’s strict censorship, <strong>Golden Twenties</strong> <strong>Weimar culture</strong> dazzled Europe. Architects in the <strong>Bauhaus</strong> movement, led by Walter Gropius, designed bold glass-and-steel buildings, furniture, and public housing. Artists such as Otto Dix and George Grosz painted raw, honest scenes criticising war and greed.</p>
-<p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;">German <strong>cinema</strong> boomed with visionary silent films like Fritz Lang’s <em>Metropolis</em> and <em>The Cabinet of Dr Caligari</em>. Berlin’s glittering <strong>nightlife</strong> welcomed jazz bands, cabaret theatres, and newfound freedom for modern women. Yet many traditional Germans viewed this urban modernism as shocking moral decay.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.66; margin-bottom: 8.2px;">Free from the Kaiser’s strict censorship, <strong>Golden Twenties</strong> <strong>Weimar culture</strong> dazzled Europe. Architects in the <strong>Bauhaus</strong> movement, led by Walter Gropius, designed bold glass-and-steel buildings, furniture, and public housing. Artists such as Otto Dix and George Grosz painted raw, honest scenes criticising war and greed.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.66; margin-bottom: 0px;">German <strong>cinema</strong> boomed with visionary silent films like Fritz Lang’s <em>Metropolis</em> and <em>The Cabinet of Dr Caligari</em>. Berlin’s glittering <strong>nightlife</strong> welcomed jazz bands, cabaret theatres, and newfound freedom for modern women. Yet many traditional Germans viewed this urban modernism as shocking moral decay.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>3.</strong> What made Weimar culture and nightlife so pioneering during the Golden Twenties?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.1pt;"><strong>3.</strong> What made Weimar culture and nightlife so pioneering during the Golden Twenties?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 14px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.15pt;">Dependence on Short-Term Foreign Loans</span>
+              <span class="block-title" style="font-size: 10.05pt;">Dependence on Short-Term Foreign Loans</span>
               <span class="block-date">1926–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">Even during good years, <strong>underlying weaknesses</strong> lingered underneath Germany’s recovery. Boom factories, roads, and housing relied almost entirely on short-term <strong>foreign loans</strong> from American banks. If Wall Street stopped lending or recalled cash, German businesses would collapse overnight.</p>
-<p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;">Prosperity never reached everyone equally. Small farmers faced falling food prices and crushing debts, while older middle-class savers never forgave 1923’s wiped-out deposits. As Stresemann famously warned shortly before his death in October 1929, Germany was “dancing on a volcano”.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.66; margin-bottom: 8.2px;">Even during golden years, <strong>underlying weaknesses</strong> lingered underneath Germany’s recovery. Boom factories, roads, and housing relied heavily on short-term <strong>foreign loans</strong> from American banks, many recallable within ninety days. Germany still imported more goods than it exported, leaving prosperity exposed. If Wall Street halted lending, German firms would collapse overnight.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.66; margin-bottom: 0px;">Recovery never reached every citizen equally. Small farmers suffered falling food prices and farm foreclosures after 1927, while older middle-class savers never forgave 1923’s wiped-out deposits. As Stresemann famously warned shortly before his death in October 1929, Germany was “dancing on a volcano”.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>4.</strong> Why did Stresemann warn that Germany was "dancing on a volcano"?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.1pt;"><strong>4.</strong> Why did Stresemann warn that Germany was “dancing on a volcano”?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.15pt;">Political &amp; Rural Fault Lines Beneath the Surface</span>
+              <span class="block-title" style="font-size: 10.05pt;">Political &amp; Rural Fault Lines Beneath the Surface</span>
               <span class="block-date">1925–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">Extremist parties polled weakly in 1928—the Nazis won just 2.6 per cent of votes—yet democracy stayed brittle. Weimar still suffered six coalition changes between 1924 and 1929, proving parliamentary partners struggled to cooperate. Nationalist anger boiled over when conservatives attacked the 1929 Young Plan.</p>
-<p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;">Worse still, voters elected retired Field Marshal Paul von Hindenburg as President in 1925. Though he obeyed the constitution at first, Hindenburg privately longed for the monarchy. Stresemann died on 3 October 1929, three weeks before Wall Street crashed, costing Germany its ablest defender of democracy.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.66; margin-bottom: 8.2px;">Extremist parties polled weakly in 1928—the Nazis won just 2.6 per cent of votes—yet democracy stayed brittle. Weimar still suffered six coalition changes between 1924 and 1929, proving parliamentary partners struggled to cooperate. Nationalist anger boiled over when conservatives attacked the 1929 Young Plan.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.66; margin-bottom: 0px;">Worse still, voters elected retired Field Marshal Paul von Hindenburg as President in 1925. Though he obeyed the constitution at first, Hindenburg privately longed for the monarchy. Stresemann died on 3 October 1929, three weeks before Wall Street crashed, costing Germany its ablest defender of democracy.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>5.</strong> Why did Weimar democracy remain fragile despite fewer extremist votes in 1928?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.1pt;"><strong>5.</strong> Why did Weimar democracy remain fragile despite fewer extremist votes in 1928?</div>
           </div>
       </div>
     </div>
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">GERMANY, 1918–45 · KT1 (1918–1929)</div>
-          <h2 class="hdr-h2">Early Nazi Party, Munich Putsch &amp; Lean Years — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Early Nazi Party, Munich Putsch &amp; Lean Years — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1923–1928</div>
       </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">GERMANY, 1918–45 · KT1 (1918–1929) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2005,7 +2012,7 @@
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
           <ol class="quiz-ol" start="6" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">What German word meant "dictated peace" when referring to Versailles?</li><li style="margin-bottom: 5.9px;">Which Treaty of Versailles clause forced Germany to accept sole war guilt?</li><li style="margin-bottom: 5.9px;">What total sum was set for German reparations in 1921?</li><li style="margin-bottom: 5.9px;">Which share of European territory did Germany lose under Versailles?</li><li style="margin-bottom: 0px;">How many soldiers could Germany keep in its army after 1919?</li>
+            <li style="margin-bottom: 5.9px;">What German word meant “dictated peace” when referring to Versailles?</li><li style="margin-bottom: 5.9px;">Which Treaty of Versailles clause forced Germany to accept sole war guilt?</li><li style="margin-bottom: 5.9px;">What total sum was set for German reparations in 1921?</li><li style="margin-bottom: 5.9px;">Which share of European territory did Germany lose under Versailles?</li><li style="margin-bottom: 0px;">How many soldiers could Germany keep in its army after 1919?</li>
           </ol>
         </div>
 
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">Who originally founded the German Workers’ Party (DAP) in Munich in 1919?</li><li style="margin-bottom: 5.9px;">What did the letters NSDAP stand for?</li><li style="margin-bottom: 5.9px;">When was the Nazi 25-Point Programme published?</li><li style="margin-bottom: 5.9px;">Who led the SA (Brownshirts) in the early 1920s?</li><li style="margin-bottom: 0px;">Which Italian dictator inspired Hitler’s 1923 Munich Putsch?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

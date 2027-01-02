@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Schlieffen Plan, Trenches, Somme, Jutland &amp; U-Boats</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1914–1917</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Explore trench warfare, major Western Front battles, and control of the sea.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1396,7 +1403,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.4pt; line-height: 1.74; margin-bottom: 13.7px;">German generals expected an easy march across Belgium, yet stubborn <strong>Belgian resistance</strong> at Liège delayed the invasion schedule decisively. Heavy siege guns eventually smashed the concrete forts, yet Belgian defenders blew up bridges, blocked railways, and slowed vital supply wagons heading westwards toward France.</p>
+              <p class="prose-p" style="font-size: 14.4pt; line-height: 1.74; margin-bottom: 13.7px;">German generals expected an easy march across Belgium, yet stubborn <strong>Belgian resistance</strong> at Liège delayed the invasion schedule decisively. Heavy siege guns eventually smashed the concrete forts, yet Belgian defenders blew up bridges, blocked railways, and slowed vital supply wagons heading westwards towards France.</p>
 <p class="prose-p" style="font-size: 14.4pt; line-height: 1.74; margin-bottom: 0px;">Violating Belgium also triggered Britain’s treaty pledge, bringing the small yet fiercely trained <strong>British Expeditionary Force</strong>, or BEF, across the Channel. At Mons on 23 August, British riflemen fired accurately so fast that stunned German troops briefly mistook them for machine guns, buying precious extra days for French regrouping.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.4pt;"><strong>2.</strong> How did Belgian resistance and the BEF slow the German advance?</div>
@@ -1421,9 +1428,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE FIRST WORLD WAR, 1905–18 · KT2 (1914–1917)</div>
-          <h2 class="hdr-h2">Schlieffen Plan, Belgian Resistance, Marne &amp; Stalemate — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Schlieffen Plan, Belgian Resistance, Marne &amp; Stalemate — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Sep 1914</div>
+        <div class="hdr-dt" style="background: var(--navy);">Sept–Nov 1914</div>
       </div>
     </div>
 
@@ -1438,7 +1445,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">German planners had counted on Russia needing six slow weeks to gather peasant conscripts across weak railways. Instead, <strong>Russian rapid mobilisation</strong> pushed two huge armies across East Prussia’s border within ten days, spreading panic among landowners fleeing west toward Berlin and shattering German complacency.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">German planners had counted on Russia needing six slow weeks to gather peasant conscripts across weak railways. Instead, <strong>Russian rapid mobilisation</strong> pushed two huge armies across East Prussia’s border within ten days, spreading panic among landowners fleeing west towards Berlin and shattering German complacency.</p>
 <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">Alarmed by East Prussian defeats, commander Helmuth von Moltke nervously pulled 100,000 troops away from Germany’s crucial right wing attacking Paris and rushed them east by train. Ironically, German forces won Tannenberg before those transfers arrived. Weakening the main knockout blow crippled Germany’s advance just as exhaustion struck inside France.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>3.</strong> Why did Russian rapid mobilisation disrupt the German plan?</div>
@@ -1584,9 +1591,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE FIRST WORLD WAR, 1905–18 · KT2 (1914–1917)</div>
-          <h2 class="hdr-h2">Trench Life, Conditions &amp; Industrial Weapons — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Trench Life, Conditions &amp; Industrial Weapons — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1915–1917</div>
+        <div class="hdr-dt" style="background: var(--navy);">1914–1917</div>
       </div>
     </div>
 
@@ -1601,7 +1608,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">Industrial weapons tipped the tactical balance firmly toward defence beating attack. One water-cooled <strong>machine gun</strong> fired 500 bullets each minute, scything down advancing lines faster than infantry could cross open ground. Tangled coils of barbed wire trapped attackers directly inside sweeping crossfire lanes.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">Industrial weapons tipped the tactical balance firmly towards defence beating attack. One water-cooled <strong>machine gun</strong> fired 500 bullets each minute, scything down advancing lines faster than infantry could cross open ground. Tangled coils of barbed wire trapped attackers directly inside sweeping crossfire lanes.</p>
 <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">Meanwhile, <strong>heavy artillery</strong> hurled high-explosive shells miles behind the lines, smashing bunkers and inflicting far more casualties than rifles or bayonets. Yet massive bombardments destroyed drainage, churned fields into muddy craters, and warned defenders precisely where an assault would fall, erasing surprise before troops even climbed ladders.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>3.</strong> Why did defence beat attack in trench warfare?</div>
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE FIRST WORLD WAR, 1905–18 · KT2 (1914–1917)</div>
-          <h2 class="hdr-h2">Attrition Battles: Verdun, the Somme &amp; Passchendaele — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Attrition Battles: Verdun, the Somme &amp; Passchendaele — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1916–1917</div>
       </div>
@@ -1833,7 +1840,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">Feb 1917</div>
+          <div class="flow-kicker">May 1915–May 1917</div>
           <div class="flow-lbl">German U-Boats, Lusitania &amp; Allied Convoy System</div>
         </div>
 
@@ -1872,7 +1879,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 14.25pt; line-height: 1.75; margin-bottom: 13.7px;">Controlling North Sea exits with its superior Grand Fleet, Britain enforced a ruthless <strong>British naval blockade</strong> from August 1914. Royal Navy cruisers intercepted even neutral merchant vessels bound for German ports, seizing wheat, meat, fats, rubber, cotton, and vital fertiliser nitrates across every season.</p>
-<p class="prose-p" style="font-size: 14.25pt; line-height: 1.75; margin-bottom: 0px;">Deprived of essential sea imports, Germany suffered crippling shortages of food, fuel, and raw materials. Grain harvests plunged without fertiliser, city rations slid toward turnips, and army uniforms wore threadbare. Unlike loud trench battles, this silent choke tightened inexorably each month, eroding Germany’s endurance behind the lines.</p>
+<p class="prose-p" style="font-size: 14.25pt; line-height: 1.75; margin-bottom: 0px;">Deprived of essential sea imports, Germany suffered crippling shortages of food, fuel, and raw materials. Grain harvests plunged without fertiliser, city rations slid towards turnips, and army uniforms wore threadbare. Unlike loud trench battles, this silent choke tightened inexorably each month, eroding Germany’s endurance behind the lines.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.25pt;"><strong>1.</strong> How did the British naval blockade slowly strangle Germany?</div>
           </div>
@@ -1910,55 +1917,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE FIRST WORLD WAR, 1905–18 · KT2 (1914–1917)</div>
-          <h2 class="hdr-h2">War at Sea &amp; the Gallipoli Campaign — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">War at Sea &amp; the Gallipoli Campaign — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1917–1916</div>
+        <div class="hdr-dt" style="background: var(--navy);">1915–1917</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.03pt;">German U-Boats, Lusitania &amp; Allied Convoy System</span>
-              <span class="block-date">Feb 1917</span>
+              <span class="block-title" style="font-size: 9.98pt;">German U-Boats, Lusitania &amp; Allied Convoy System</span>
+              <span class="block-date">May 1915–May 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 7.6px;">Stealthy German <strong>U-boats</strong> hunted Allied merchant vessels carrying wheat and shells across the Atlantic. In May 1915, submarine U-20 torpedoed the passenger liner <strong>Lusitania</strong> off Ireland, killing 1,198 civilians including 128 Americans. Outrage in neutral America forced Berlin temporarily to restrict liner attacks.</p>
-<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">Desperate to starve Britain before US troops arrived, Germany launched <strong>unrestricted submarine warfare</strong> in February 1917, sinking over 860,000 tons in April alone and leaving barely six weeks of grain. Urged by Lloyd George, Britain adopted the escorted <strong>convoy system</strong> in May 1917, slashing losses and safely carrying two million American soldiers to France.</p>
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 7.4px;">Stealthy German <strong>U-boats</strong> hunted Allied merchant vessels carrying wheat and shells across the Atlantic. In May 1915, submarine U-20 torpedoed the passenger liner <strong>Lusitania</strong> off Ireland, killing 1,198 civilians including 128 Americans. Outrage in neutral America forced Berlin temporarily to restrict liner attacks.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 0px;">Desperate to starve Britain before US troops arrived, Germany launched <strong>unrestricted submarine warfare</strong> in February 1917, sinking over 860,000 tons in April alone and leaving barely six weeks of grain. Urged by Lloyd George, Britain adopted the escorted <strong>convoy system</strong> in May 1917, slashing losses and safely carrying two million American soldiers to France.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>3.</strong> How did the convoy system defeat Germany’s U-boat campaign?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>3.</strong> How did the convoy system defeat Germany’s U-boat campaign?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.03pt;">Gallipoli &amp; the Anzac Cove Landings</span>
+              <span class="block-title" style="font-size: 9.98pt;">Gallipoli &amp; the Anzac Cove Landings</span>
               <span class="block-date">Mar–Apr 1915</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 7.6px;">Seeking to bypass Western Front deadlock, Winston Churchill launched the 1915 <strong>Gallipoli campaign</strong> against the Ottoman Empire. Allied planners aimed to force the narrow <strong>Dardanelles</strong> strait, knock Ottoman forces out of the war, and reopen vital Black Sea supply routes carrying weapons straight to struggling Russian armies.</p>
-<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">However, hidden sea mines and cliffside forts sank three Allied battleships during March’s failed naval assault. Switching to land invasion on 25 April 1915, Allied and <strong>Anzac</strong> troops stormed steep beaches including <strong>Anzac Cove</strong>. Intense fire pinned them beneath towering Ottoman-held ridges.</p>
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 7.4px;">Seeking to bypass Western Front deadlock, Winston Churchill launched the 1915 <strong>Gallipoli campaign</strong> against the Ottoman Empire. Allied planners aimed to force the narrow <strong>Dardanelles</strong> strait, knock Ottoman forces out of the war, and reopen vital Black Sea supply routes carrying weapons straight to struggling Russian armies.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 0px;">However, hidden sea mines and cliffside forts sank three Allied battleships during March’s failed naval assault. Switching to land invasion on 25 April 1915, Allied and <strong>Anzac</strong> troops stormed steep beaches including <strong>Anzac Cove</strong>. Intense fire pinned them beneath towering Ottoman-held ridges.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>4.</strong> Why did Churchill launch the 1915 Gallipoli campaign against Ottoman forces?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>4.</strong> Why did Churchill launch the 1915 Gallipoli campaign against Ottoman forces?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.03pt;">Suvla Bay &amp; the January 1916 Evacuation</span>
+              <span class="block-title" style="font-size: 9.98pt;">Suvla Bay &amp; the January 1916 Evacuation</span>
               <span class="block-date">Aug 1915–Jan 1916</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 7.6px;">Determined commander <strong>Mustafa Kemal</strong> rallied Ottoman defence along the steep cliffs, ordering soldiers not to retreat a single step. Fresh British landings at <strong>Suvla Bay</strong> in August 1915 stalled rapidly through hesitant leadership, blistering heat, swarming flies, and outbreaks of dysentery, locking both armies inside cramped coastal trenches.</p>
-<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">Unable to climb Ottoman ridges as freezing winter storms lashed dugouts, British commanders quietly staged a skilful <strong>evacuation</strong> completed by January 1916—the cleanest phase of a failed campaign. Over 250,000 Allied and similar Ottoman casualties fell, ending Russia’s hope of easy Mediterranean supplies while forging lasting national pride.</p>
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 7.4px;">Determined commander <strong>Mustafa Kemal</strong> rallied Ottoman defence along the steep cliffs, ordering soldiers not to retreat a single step. Fresh British landings at <strong>Suvla Bay</strong> in August 1915 stalled rapidly through hesitant leadership, blistering heat, swarming flies, and outbreaks of dysentery, locking both armies inside cramped coastal trenches.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 0px;">Unable to climb Ottoman ridges as freezing winter storms lashed dugouts, British commanders quietly staged a skilful <strong>evacuation</strong> completed by January 1916—the cleanest phase of a failed campaign. Over 250,000 Allied and similar Ottoman casualties fell, ending Russia’s hope of easy Mediterranean supplies while forging lasting national pride.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>5.</strong> Why did Suvla Bay stall and force evacuation by January 1916?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>5.</strong> Why did Suvla Bay stall and force evacuation by January 1916?</div>
           </div>
       </div>
     </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">THE FIRST WORLD WAR, 1905–18 · KT2 (1914–1917) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.9px;">What did the British naval blockade stop entering Germany?</li><li style="margin-bottom: 5.9px;">Which farm chemical shortage ruined German harvests?</li><li style="margin-bottom: 5.9px;">When was the Battle of Jutland fought?</li><li style="margin-bottom: 5.9px;">How many British ships were lost at Jutland vs German?</li><li style="margin-bottom: 0px;">Why did Britain win strategically at Jutland?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

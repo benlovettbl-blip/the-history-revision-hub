@@ -283,6 +283,17 @@
       ]
     },
     {
+      "id": "pe_kt2_m0_cambyses_accession",
+      "era": "kt2",
+      "date": "530 BC",
+      "shortDate": "530 BC",
+      "title": "Accession of Cambyses II and Naval Preparations for Egypt",
+      "shortTitle": "Cambyses II’s Accession & Naval Build-Up",
+      "catalyst": "Following Cyrus’ death in 530 BC, Cambyses II inherited the throne and assembled Phoenician and Cypriot fleets alongside Arab desert guides.",
+      "turningPoint": "Cambyses II secured naval supremacy and water-supply routes across the Sinai desert before invading Egypt.",
+      "impact": "Careful logistics enabled the rapid amphibious conquest of Pelusium and Memphis in spring 525 BC."
+    },
+    {
       "num": 7,
       "id": "ocr_persian_empire_ms_7",
       "era": "kt2",
@@ -432,6 +443,17 @@
           "definition": "Supreme wise creator-god of Persian royal religion (\"Wise Lord\"), invoked sixty-plus times at Bisitun as having personally handed kingship to Darius I."
         }
       ]
+    },
+    {
+      "id": "pe_kt2_m5_bisitun_inscription",
+      "era": "kt2",
+      "date": "c. 520 BC",
+      "shortDate": "c. 520 BC",
+      "title": "Darius I Carves the Trilingual Bisitun Cliff Inscription",
+      "shortTitle": "The Trilingual Bisitun Inscription",
+      "catalyst": "Having seized power in 522 BC and crushed nine regional rebellions, Darius I needed permanent public legitimacy across his empire.",
+      "turningPoint": "Darius commissioned a towering relief and inscription in Old Persian, Elamite, and Babylonian high above the Royal Road at Mount Bisitun.",
+      "impact": "Framed Darius’ accession as Ahuramazda’s victory over the \"Lie\" and became our primary Persian royal source for 522–521 BC."
     },
     {
       "num": 11,

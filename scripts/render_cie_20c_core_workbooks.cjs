@@ -287,11 +287,24 @@ function renderLessonSpread(cfg) {
 
   const q1 = cfg.qDesc;
   const q2 = cfg.qThird || cfg.qSecond;
-  const isP2 = q2.marks === 7 || q2.marks === 9;
+  const isP2 = /\bSource[s]?\s+[A-E]\b/i.test(q2.question || '') || q2.marks === 7 || q2.marks === 8 || q2.marks === 9;
   const targetMins = q2.time_minutes || 18;
-  const srcNote = isP2 && cfg.sources[0]
+  const trimCleanCue = (txt, maxLen = 250) => {
+    const clean = String(txt || '').replace(/\s+/g, ' ').trim();
+    if (clean.length <= maxLen) return clean;
+    const cut = clean.slice(0, maxLen);
+    const lastSent = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('! '), cut.lastIndexOf('? '));
+    if (lastSent >= 110) return cut.slice(0, lastSent + 1);
+    const lastSpace = cut.lastIndexOf(' ');
+    return (lastSpace > 80 ? cut.slice(0, lastSpace) : cut).replace(/[,;:\-–—]+$/, '') + '…';
+  };
+  const letterMatch = String(q2.question || '').match(/\bStudy\s+Source\s+([A-E])\b/i);
+  const srcIdx = letterMatch ? (letterMatch[1].toUpperCase().charCodeAt(0) - 65) : 0;
+  const matchedSrc = (cfg.sources && cfg.sources[srcIdx]) || (cfg.sources && cfg.sources[0]);
+  const srcLetter = letterMatch ? `Source ${letterMatch[1].toUpperCase()}` : 'Source A';
+  const srcNote = isP2 && matchedSrc
     ? `<div style="border-bottom:1px solid #000; padding:3px 6px; font-family:'Lora',Georgia,serif; font-size:7.1pt; line-height:1.22; background:#f8fafc;">
-        <strong>Extract Cue (${esc(cfg.sources[0].title)}):</strong> &ldquo;${esc((cfg.sources[0].quote || cfg.sources[0].context || '').slice(0, 210))}&rdquo;
+        <strong>Extract Cue &bull; ${esc(srcLetter)} (${esc(matchedSrc.title)}):</strong> &ldquo;${esc(trimCleanCue(matchedSrc.quote || matchedSrc.context || '', 260))}&rdquo;
       </div>`
     : '';
 
@@ -375,7 +388,7 @@ function renderWorkoutSpread() {
       <table style="width:100%; border-collapse:collapse; font-family:'Inter',sans-serif; font-size:7.2pt; flex:1;">
         <thead><tr style="background:#f4f4f5;"><th style="border:1.1px solid #000; padding:3px; width:14mm;">Order</th><th style="border:1.1px solid #000; padding:3px; width:24mm;">Year</th><th style="border:1.1px solid #000; padding:3px; text-align:left;">Event &amp; One-Line Causal Link to Next Crisis</th></tr></thead>
         <tbody>
-          ${['Treaty of Versailles signed','Ruhr Crisis & hyperinflation','Manchurian Crisis (Lytton)','Abyssinian Crisis & Hoare-Laval','Remilitarisation of Rhineland','Munich Agreement (Sudetenland)','Nazi–Soviet Pact & Poland','Yalta & Potsdam conferences','Berlin Blockade & Airlift','Cuban Missile Crisis (13 days)','Prague Spring & Brezhnev Doctrine','Fall of the Berlin Wall'].map((ev) => `<tr><td style="border:1px solid #000; text-align:center;"></td><td style="border:1px solid #000;"></td><td style="border:1px solid #000; padding:3px 6px;"><strong>${ev}:</strong></td></tr>`).join('')}
+          ${['Berlin Blockade & Airlift','Abyssinian Crisis & Hoare-Laval','Treaty of Versailles signed','Prague Spring & Brezhnev Doctrine','Munich Agreement (Sudetenland)','Ruhr Crisis & hyperinflation','Fall of the Berlin Wall','Remilitarisation of Rhineland','Yalta & Potsdam conferences','Manchurian Crisis (Lytton)','Cuban Missile Crisis (13 days)','Nazi–Soviet Pact & Poland'].map((ev) => `<tr><td style="border:1px solid #000; text-align:center;"></td><td style="border:1px solid #000;"></td><td style="border:1px solid #000; padding:3px 6px;"><strong>${ev}:</strong></td></tr>`).join('')}
         </tbody>
       </table>
       ${renderClassicFooter(28)}
@@ -427,7 +440,7 @@ function renderColdMiniMockSpread() {
       </div>
       <div data-auto-lines data-line-height="8.5" style="flex:1; min-height:0; margin-bottom:4px;"></div>
       <div style="border:1.3px solid #000; border-radius:3px; padding:4px 8px; background:#f4f4f5; margin-bottom:2px;">
-        <div style="font-family:'Inter',sans-serif; font-size:6.8pt; font-weight:900; margin-bottom:2px;">POST-MOCK GREEN-PEN FEEDBACK (DIRT) &bull; Record Total (/20) on Page 32</div>
+        <div style="font-family:'Inter',sans-serif; font-size:6.8pt; font-weight:900; margin-bottom:2px;">POST-MOCK GREEN-PEN FEEDBACK (DIRT) &bull; Total: ______ / 20</div>
         <div style="font-family:'Inter',sans-serif; font-size:6.5pt; font-weight:700;">Strength (WWW): ____________________________________________________________________________</div>
         <div style="font-family:'Inter',sans-serif; font-size:6.5pt; font-weight:700; margin-top:4px;">Target (EBI): _______________________________________________________________________________</div>
       </div>

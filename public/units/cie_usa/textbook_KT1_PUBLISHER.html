@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Laissez-Faire, Model T, Who Missed Out &amp; Jazz Age Society</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1919–1929</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Examine how tariffs, tax cuts, credit, and Ford’s assembly line drove boom alongside struggling farms, coal towns, and changing women’s roles.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1032,7 +1039,7 @@
               <div class="dir-title" style="font-size: 12.5pt;">Roaring Twenties, Popular Culture &amp; Changing Roles of Women</div>
               <div class="dir-eq" style="font-size: 10.9pt;">How far did popular culture and women’s lives change in the 1920s?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1922–1928</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1920–1929</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 10–11</td>
           </tr>
           </tbody>
@@ -1405,7 +1412,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USA, 1919–41 · KT1 (1919–1929)</div>
-          <h2 class="hdr-h2">Causes of the 1920s Economic Boom &amp; Republican Policies — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Causes of the 1920s Economic Boom &amp; Republican Policies — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1921–1929</div>
       </div>
@@ -1568,9 +1575,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USA, 1919–41 · KT1 (1919–1929)</div>
-          <h2 class="hdr-h2">Henry Ford, Assembly Line &amp; Mass Production — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Henry Ford, Assembly Line &amp; Mass Production — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1922–1929</div>
+        <div class="hdr-dt" style="background: var(--navy);">1914–1929</div>
       </div>
     </div>
 
@@ -1731,7 +1738,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USA, 1919–41 · KT1 (1919–1929)</div>
-          <h2 class="hdr-h2">Farmers, Old Industries &amp; Uneven Prosperity — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Farmers, Old Industries &amp; Uneven Prosperity — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1923–1929</div>
       </div>
@@ -1801,7 +1808,7 @@
           <div class="hdr-kt">THE USA, 1919–41 · KT1 (1919–1929)</div>
           <h2 class="hdr-h2">Roaring Twenties, Popular Culture &amp; Changing Roles of Women</h2>
         </div>
-        <div class="hdr-dt">1922–1928</div>
+        <div class="hdr-dt">1920–1929</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1894,9 +1901,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USA, 1919–41 · KT1 (1919–1929)</div>
-          <h2 class="hdr-h2">Roaring Twenties, Popular Culture &amp; Changing Roles of Women — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Roaring Twenties, Popular Culture &amp; Changing Roles of Women — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1920–1928</div>
+        <div class="hdr-dt" style="background: var(--navy);">1920–1929</div>
       </div>
     </div>
 
@@ -1962,7 +1969,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">THE USA, 1919–41 · KT1 (1919–1929) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2012,6 +2019,7 @@
             <li style="margin-bottom: 5.9px;">Who brought vibrant new jazz music north?</li><li style="margin-bottom: 5.9px;">Which blues singer dazzled millions in the 1920s?</li><li style="margin-bottom: 5.9px;">How many US homes owned radios by 1929?</li><li style="margin-bottom: 5.9px;">What dance craze filled 1920s jazz halls?</li><li style="margin-bottom: 0px;">Roughly how many cinema tickets sold weekly?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

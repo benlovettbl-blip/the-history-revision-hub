@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Great Purges, Gulags, Cult of Stalin, Towns &amp; Komsomol</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1924–1941</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Investigate NKVD terror, censorship, communal flats, and Komsomol education.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1002,7 +1009,7 @@
               <div class="dir-title" style="font-size: 12.5pt;">Kirov Murder, Great Purges, Show Trials, NKVD &amp; Gulags</div>
               <div class="dir-eq" style="font-size: 10.9pt;">Why did Stalin unleash the Great Purges and Moscow Show Trials in the 1930s?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1934–1941</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1930–1941</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 4–5</td>
           </tr>
 
@@ -1209,7 +1216,7 @@
             <span class="ms-title" style="font-size: 7.8pt;">Forced Labour Inside the Gulag System</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Victims sentenced to ten or twenty years vanished into the Gulag —a vast network of forced-labour camps sprawling across freezing Siberia, Kolyma,.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Victims sentenced to ten or twenty years vanished into the Gulag—a vast network of forced-labour camps sprawling across freezing Siberia, Kolyma, and the Arctic.</p>
         </div>
       </div>
 
@@ -1241,7 +1248,7 @@
             <span class="ms-title" style="font-size: 7.8pt;">The Cult of Stalin: Building a Secular God</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">The true meaning of the Cult of Stalin lay in turning one dictator into an infallible father figure—hailed as "Great Leader" and "Best Friend of.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">The true meaning of the Cult of Stalin lay in turning one dictator into an infallible father figure—hailed as "Great Leader" and "Best Friend of Soviet Children."</p>
         </div>
       </div>
 
@@ -1328,7 +1335,7 @@
           <div class="hdr-kt">THE USSR, 1924–53 · KT2 (1924–1941)</div>
           <h2 class="hdr-h2">Kirov Murder, Great Purges, Show Trials, NKVD &amp; Gulags</h2>
         </div>
-        <div class="hdr-dt">1934–1941</div>
+        <div class="hdr-dt">1930–1941</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1377,29 +1384,29 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.56pt;">Kirov’s Assassination &amp; the Great Terror Begins</span>
+              <span class="block-title" style="font-size: 10.21pt;">Kirov’s Assassination &amp; the Great Terror Begins</span>
               <span class="block-date">Dec 1934–1936</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.1pt; line-height: 1.79; margin-bottom: 15.7px;">By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party. At the Seventeenth Party Congress, popular Leningrad leader <strong>Sergei Kirov</strong> reportedly received more approval votes than Stalin. On 1 December 1934, a lone gunman shot Kirov dead outside his office.</p>
-<p class="prose-p" style="font-size: 15.1pt; line-height: 1.79; margin-bottom: 0px;">Historians still debate whether Stalin ordered Kirov’s death, yet he exploited it instantly. Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws enabling swift arrests, secret trials, and immediate executions without appeal—turning party paranoia into the sweeping <strong>Great Purges</strong>.</p>
+              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.72; margin-bottom: 13.1px;">By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party. At the Seventeenth Party Congress, popular Leningrad leader <strong>Sergei Kirov</strong> reportedly received more approval votes than Stalin. On 1 December 1934, a lone gunman shot Kirov dead outside his office.</p>
+<p class="prose-p" style="font-size: 14.2pt; line-height: 1.72; margin-bottom: 0px;">Historians still debate whether Stalin ordered Kirov’s death, yet he exploited it instantly. Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws enabling swift arrests, secret trials, and immediate executions without appeal—turning party paranoia into the sweeping <strong>Great Purges</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.1pt;"><strong>1.</strong> How did the murder of Sergei Kirov in 1934 spark the Great Purges?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>1.</strong> How did the murder of Sergei Kirov in 1934 spark the Great Purges?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.56pt;">Moscow Show Trials &amp; Old Bolsheviks</span>
+              <span class="block-title" style="font-size: 10.21pt;">Moscow Show Trials &amp; Old Bolsheviks</span>
               <span class="block-date">1936–1938</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.1pt; line-height: 1.79; margin-bottom: 15.7px;">Stalin staged three <strong>Moscow Show Trials</strong> in 1936, 1937, and 1938. Former Lenin-era comrades (Zinoviev, Kamenev, and Bukharin) faced foreign journalists. They confessed to false plots of treason, sabotage, and spying for Trotsky or Nazi Germany.</p>
-<p class="prose-p" style="font-size: 15.1pt; line-height: 1.79; margin-bottom: 0px;">After sleepless interrogation, beatings, and threats against their wives and children, proud revolutionaries broke down and begged for death. Their <strong>removal</strong> and execution wiped out the <strong>Old Bolsheviks</strong> who remembered Lenin’s party. Stalin blamed economic failures and factory accidents on fictional “wreckers”.</p>
+              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.72; margin-bottom: 13.1px;">Stalin staged three public <strong>Moscow Show Trials</strong> in 1936, 1937, and 1938 before foreign journalists. Former Lenin-era comrades—Zinoviev and Kamenev in 1936, then Radek and Bukharin—stood accused by prosecutor Andrei Vyshinsky. All confessed to absurd plots of treason, sabotage, and spying for Trotsky, Britain, or Nazi Germany.</p>
+<p class="prose-p" style="font-size: 14.2pt; line-height: 1.72; margin-bottom: 0px;">Broken by sleepless interrogation, beatings, and threats against their wives and children, proud revolutionaries pleaded guilty and begged for mercy or death. Their <strong>removal</strong> and execution wiped out the <strong>Old Bolsheviks</strong> who remembered Lenin’s party, letting Stalin blame industrial disasters on fictional “wreckers”.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.1pt;"><strong>2.</strong> Why did Stalin stage public Moscow Show Trials against Old Bolsheviks?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>2.</strong> Why did Stalin stage public Moscow Show Trials against Old Bolsheviks?</div>
           </div>
       </div>
     </div>
@@ -1421,9 +1428,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USSR, 1924–53 · KT2 (1924–1941)</div>
-          <h2 class="hdr-h2">Kirov Murder, Great Purges, Show Trials, NKVD &amp; Gulags — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Kirov Murder, Great Purges, Show Trials, NKVD &amp; Gulags — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1937–1941</div>
+        <div class="hdr-dt" style="background: var(--navy);">1930–1941</div>
       </div>
     </div>
 
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USSR, 1924–53 · KT2 (1924–1941)</div>
-          <h2 class="hdr-h2">Cult of Stalin, Censorship &amp; Rewriting History — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Cult of Stalin, Censorship &amp; Rewriting History — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1924–1953</div>
       </div>
@@ -1703,29 +1710,29 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.52pt;">Living Conditions in Booming Soviet Towns</span>
+              <span class="block-title" style="font-size: 10.48pt;">Living Conditions in Booming Soviet Towns</span>
               <span class="block-date">1924–1953</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15pt; line-height: 1.78; margin-bottom: 15.4px;">Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding <strong>towns</strong>. Yet Gosplan poured concrete into steel mills rather than flats. In Moscow and Leningrad, families squeezed into cramped <strong>kommunalki</strong>—sharing one stove, toilet and corridor between crowded single rooms.</p>
-<p class="prose-p" style="font-size: 15pt; line-height: 1.78; margin-bottom: 0px;">In brand-new steel towns like Magnitogorsk, families endured freezing wooden tents and mud barracks without running water. Food rationing returned from 1929 to 1935. Working mothers spent hours queueing daily for coarse bread or a single pair of boots.</p>
+              <p class="prose-p" style="font-size: 14.9pt; line-height: 1.82; margin-bottom: 16px;">Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding <strong>towns</strong>. Yet Gosplan poured concrete into steel mills rather than flats. In Moscow and Leningrad, families squeezed into cramped <strong>kommunalki</strong>—sharing one stove, toilet and corridor between crowded single rooms.</p>
+<p class="prose-p" style="font-size: 14.9pt; line-height: 1.82; margin-bottom: 0px;">In brand-new steel towns like Magnitogorsk, families endured freezing wooden tents and mud barracks without running water. Food rationing returned from 1929 to 1935. Working mothers spent hours queueing daily for coarse bread or a single pair of boots.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15pt;"><strong>1.</strong> What were housing and living conditions like in Soviet towns?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.9pt;"><strong>1.</strong> What were housing and living conditions like in Soviet towns?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.52pt;">Working Conditions, Discipline &amp; Internal Passports</span>
+              <span class="block-title" style="font-size: 10.48pt;">Working Conditions, Discipline &amp; Internal Passports</span>
               <span class="block-date">1924–1953</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15pt; line-height: 1.78; margin-bottom: 15.4px;">Early <strong>working conditions</strong> mixed full employment with exhausting hours and strict control. High job-hopping alarmed planners, so Moscow imposed mandatory urban <strong>internal passports</strong> in December 1932. From 1938, bosses held every worker’s labour book to prevent quitting without permission.</p>
-<p class="prose-p" style="font-size: 15pt; line-height: 1.78; margin-bottom: 0px;">Workplace penalties grew tougher as European war approached. Unemployment pay ended in 1930, strikes remained banned, and faulty work risked sabotage arrest. By June 1940, decrees imposed eight-hour seven-day shifts and criminal prison terms for arriving over twenty minutes late.</p>
+              <p class="prose-p" style="font-size: 14.9pt; line-height: 1.82; margin-bottom: 16px;">Early <strong>working conditions</strong> mixed full employment with exhausting shifts, harsh quotas, and strict control. High job-hopping alarmed planners, so Moscow imposed urban <strong>internal passports</strong> in December 1932. From 1938, bosses held every worker’s labour book to prevent quitting without permission.</p>
+<p class="prose-p" style="font-size: 14.9pt; line-height: 1.82; margin-bottom: 0px;">Workplace penalties grew far tougher as war approached. Unemployment pay ended in 1930, strikes remained banned, and faulty work risked sabotage arrest. By June 1940, decrees imposed eight-hour seven-day shifts and criminal prison terms for arriving over twenty minutes late.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15pt;"><strong>2.</strong> How did internal passports control Soviet workers?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.9pt;"><strong>2.</strong> How did internal passports control Soviet workers?</div>
           </div>
       </div>
     </div>
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USSR, 1924–53 · KT2 (1924–1941)</div>
-          <h2 class="hdr-h2">Living &amp; Working Conditions: Towns vs Countryside — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Living &amp; Working Conditions: Towns vs Countryside — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1924–1953</div>
       </div>
@@ -1756,46 +1763,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 16.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.4pt;">Living &amp; Working Conditions in the Countryside</span>
+              <span class="block-title" style="font-size: 10.2pt;">Living &amp; Working Conditions in the Countryside</span>
               <span class="block-date">1924–1953</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.72; margin-bottom: 9.6px;">Harsh as towns felt, life in the <strong>countryside</strong> remained far worse, leaving peasants second-class citizens. Collective farmers were denied 1932 internal passports, tying families legally to their <em>kolkhoz</em> unless granted rare manager permits.</p>
-<p class="prose-p" style="font-size: 13.8pt; line-height: 1.72; margin-bottom: 0px;">Villagers received no fixed wages—only leftover grain after state quotas and tractor fees. Most rural districts lacked electricity, paved roads or hospitals even by 1940. Families survived primarily from their tiny half-acre cottage gardens and single milk cow.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Harsh as factory towns felt, life in the <strong>countryside</strong> remained far worse, reducing peasants to second-class citizens. Collective farmers were denied 1932 internal passports, tying families legally to their <em>kolkhoz</em> unless granted rare chairman permits to leave for cities.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Villagers received no fixed cash wages, dividing only leftover grain after heavy state quotas and Machine Tractor Station fees. Most rural districts still lacked electricity, paved roads, or medical clinics even by 1940. Families survived largely on tiny half-acre garden plots and a single family milk cow.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>3.</strong> Why was village life harsh on collective farms?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>3.</strong> Why was village life harsh on collective farms?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 16.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.4pt;">Sharp Inequality Among Soviet Social Groups</span>
+              <span class="block-title" style="font-size: 10.2pt;">Sharp Inequality Among Soviet Social Groups</span>
               <span class="block-date">1924–1953</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.72; margin-bottom: 9.6px;">Despite claiming classlessness in the 1936 Constitution, Stalinism brought starkly differing experiences across <strong>social groups</strong> after Stalin attacked equal pay in 1931. At the bottom lingered powerless collective farmers, Gulag prisoners and powerless former elites.</p>
-<p class="prose-p" style="font-size: 13.8pt; line-height: 1.72; margin-bottom: 0px;">Above average labourers rose a new elite of engineers, army officers and senior Party officials (the <strong>nomenklatura</strong>). Alongside Stakhanovites, top bosses enjoyed chauffeur-driven cars, country <em>dachas</em> and Kremlin clinics. Curtained "closed stores" sold elites butter and silk hidden from street queues.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Although the 1936 Constitution proclaimed a classless society, Stalinism created stark gaps between <strong>social groups</strong> after Stalin attacked equal pay in 1931. At the bottom lingered hungry collective farmers, Gulag prisoners, and suspect former elites stripped of basic rights and decent rations.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Above ordinary labourers rose a privileged new class of engineers, army officers, and senior Party officials known as the <strong>nomenklatura</strong>. Alongside Stakhanovite record-breakers, bosses enjoyed chauffeur-driven cars, country <em>dachas</em>, and Kremlin clinics. Curtained closed stores sold elites butter, meat, and silk invisible to queues outside.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>4.</strong> How did privileges divide party elites from ordinary workers?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>4.</strong> How did privileges divide party elites from ordinary workers?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.4pt;">Genuine Gains: Metro Palaces, Health &amp; Welfare</span>
+              <span class="block-title" style="font-size: 10.2pt;">Genuine Gains: Metro Palaces, Health &amp; Welfare</span>
               <span class="block-date">1924–1953</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.72; margin-bottom: 9.6px;">Balancing harsh shortages, Stalin’s regime delivered genuine public welfare gains in cities. Between 1928 and 1940, Soviet doctor numbers tripled and hospital beds doubled, sharply reducing typhus and cholera. Full employment also wiped out 1920s dole queues.</p>
-<p class="prose-p" style="font-size: 13.8pt; line-height: 1.72; margin-bottom: 0px;">Everyday urban leisure expanded via factory sports halls, cheap cinema and subsidised Crimean health passes. Opened in May 1935, Moscow’s chandelier-lit marble <strong>Moscow Metro</strong> stations offered tired commuters grand "Palaces for the People". Even cramped flat dwellers shared pride in public monuments.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Alongside grim shortages, Stalin’s regime delivered real urban welfare gains during the 1930s. Between 1928 and 1940, Soviet doctor numbers tripled and hospital beds doubled, cutting deadly typhus and cholera sharply. Full industrial employment also ended 1920s dole queues for town workers.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Everyday leisure widened through factory sports halls, cheap cinema tickets, and subsidised Crimean health passes. Opened in May 1935, marble, chandelier-lit <strong>Moscow Metro</strong> stations gave commuters grand “Palaces for the People”. Even cramped communal flat dwellers queued proudly beside daily bread and clothing shortages.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>5.</strong> What everyday shortages frustrated Soviet families in the 1930s?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>5.</strong> What everyday shortages frustrated Soviet families in the 1930s?</div>
           </div>
       </div>
     </div>
@@ -1910,55 +1917,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">THE USSR, 1924–53 · KT2 (1924–1941)</div>
-          <h2 class="hdr-h2">Education, Youth &amp; Rewriting the Past — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Education, Youth &amp; Rewriting the Past — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1924–1953</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 8mm;">
+      <div class="prose-columns" style="column-gap: 8.15mm; padding-top: 0.6px;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.13pt;">Rewriting History &amp; the 1938 Short Course</span>
+              <span class="block-title" style="font-size: 10.03pt;">Rewriting History &amp; the 1938 Short Course</span>
               <span class="block-date">1924–1953</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Once Stalin arrested and shot most of Lenin’s 1917 Politburo, old schoolbooks and archival pictures suddenly looked embarrassing. Librarians received secret instructions to slice out names or pages praising Trotsky, Zinoviev, Bukharin and Marshal Tukhachevsky. Skilled airbrush retouchers erased disgraced officials from historic photos so citizens grew up never knowing who had led the Red Army.</p>
-<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">In 1938, Moscow published Stalin’s personal textbook: <em>History of the Communist Party (Short Course)</em>, selling forty million copies. Treating past events as rigid scripture, the <strong>Short Course</strong> portrayed Lenin and Stalin standing hand in hand in 1917 while turning defeated rivals into foreign spies.</p>
+              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.68; margin-bottom: 8.9px;">Once Stalin arrested and shot most of Lenin’s 1917 Politburo, old schoolbooks and archival pictures suddenly looked embarrassing. Librarians received secret instructions to slice out names or pages praising Trotsky, Zinoviev, Bukharin and Marshal Tukhachevsky. Skilled airbrush retouchers erased disgraced officials from historic photos so citizens grew up never knowing who had led the Red Army.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.68; margin-bottom: 0px;">In 1938, Moscow published Stalin’s personal textbook: <em>History of the Communist Party (Short Course)</em>, selling forty million copies. Treating past events as rigid scripture, the <strong>Short Course</strong> portrayed Lenin and Stalin standing hand in hand in 1917 while turning defeated rivals into foreign spies.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>3.</strong> How did rewritten textbooks change Soviet history?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>3.</strong> How did rewritten textbooks change Soviet history?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.13pt;">Everyday Conformity, Private Doubts &amp; Survival</span>
+              <span class="block-title" style="font-size: 10.03pt;">Everyday Conformity, Private Doubts &amp; Survival</span>
               <span class="block-date">1924–1953</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Beneath roaring rallies, ordinary citizens learned careful self-censorship. Telling a political joke under Stalin risked ten years in the Gulag under Article 58. Families lowered voices behind communal kitchen walls and kept quiet whenever colleagues vanished overnight.</p>
-<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Yet recently opened 1930s diaries reveal mixed mindsets rather than blind loyalty. Enthusiastic student notebooks praised building dams, defeating illiteracy and mourning Kirov. Other secret pages recorded bitter anger over bread shortages and innocent arrests, proving propaganda never completely silenced thought.</p>
+              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.68; margin-bottom: 8.9px;">Beneath roaring rallies, ordinary Soviet citizens practised strict self-censorship to stay safe. Telling a single political joke risked ten brutal years in the Gulag under Article 58, bringing constant fear. Families lowered voices inside communal kitchens and kept quiet whenever neighbours or colleagues vanished overnight.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.68; margin-bottom: 0px;">Yet recently opened 1930s diaries reveal mixed mindsets rather than blind loyalty. Enthusiastic youths praised building dams, defeating illiteracy, and mourning Kirov. Other secret pages recorded bitter anger over bread shortages and innocent arrests. Propaganda clearly never completely silenced private thought.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>4.</strong> Why did ordinary people mix fear with loyalty during the 1930s?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>4.</strong> Why did ordinary people mix fear with loyalty during the 1930s?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.13pt;">Synthesis: How Stalin’s Dictatorship Held Together</span>
+              <span class="block-title" style="font-size: 10.03pt;">Synthesis: How Stalin’s Dictatorship Held Together</span>
               <span class="block-date">1924–1953</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">By 1941, Stalin’s <strong>dictatorship</strong> stood unchallenged because fear, illusion and opportunity reinforced each other. Critics faced the <strong>NKVD</strong> police state and <strong>Gulag</strong>. Meanwhile, censorship, socialist realism and the Short Course ensured younger citizens knew no alternative story of Russia’s past.</p>
-<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">At the same time, Moscow offered loyal workers rapid upward mobility through literacy, technical colleges and vacated purged posts. The democratic mask of the 1936 Constitution blended with the unifying Cult of Stalin. Together they forged a disciplined superpower on the eve of 1941.</p>
+              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.68; margin-bottom: 8.9px;">By 1941, Stalin’s <strong>dictatorship</strong> stood unchallenged because fear, illusion and opportunity reinforced each other. Critics faced the <strong>NKVD</strong> police state and <strong>Gulag</strong>. Meanwhile, censorship, socialist realism and the Short Course ensured younger citizens knew no alternative story of Russia’s past.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.68; margin-bottom: 0px;">At the same time, Moscow offered loyal workers rapid upward mobility through literacy, technical colleges and vacated purged posts. The democratic mask of the 1936 Constitution blended with the unifying Cult of Stalin. Together they forged a disciplined superpower on the eve of 1941.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>5.</strong> What bound Soviet society together under Stalin by 1941?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>5.</strong> What bound Soviet society together under Stalin by 1941?</div>
           </div>
       </div>
     </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">THE USSR, 1924–53 · KT2 (1924–1941) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2025,9 +2032,10 @@
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
           <ol class="quiz-ol" start="16" style="font-size: 11.6pt; line-height: 1.5;">
-            <li style="margin-bottom: 5.3px;">How did Stalin’s 1931–35 school reforms reverse 1920s progressive classrooms?</li><li style="margin-bottom: 5.3px;">How did Stalin's 1930s schooling and youth clubs serve both industrial and political goals?</li><li style="margin-bottom: 5.3px;">What slogan hung visibly across Soviet schoolrooms during the 1930s?</li><li style="margin-bottom: 5.3px;">What language rule did Moscow impose on all non-Russian Soviet schools in 1938?</li><li style="margin-bottom: 0px;">Roughly how many youths belonged to the Komsomol (Young Communist League) by 1940?</li>
+            <li style="margin-bottom: 5.3px;">How did Stalin’s 1931–35 school reforms reverse 1920s progressive classrooms?</li><li style="margin-bottom: 5.3px;">How did Stalin’s 1930s schooling and youth clubs serve both industrial and political goals?</li><li style="margin-bottom: 5.3px;">What slogan hung visibly across Soviet schoolrooms during the 1930s?</li><li style="margin-bottom: 5.3px;">What language rule did Moscow impose on all non-Russian Soviet schools in 1938?</li><li style="margin-bottom: 0px;">Roughly how many youths belonged to the Komsomol (Young Communist League) by 1940?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

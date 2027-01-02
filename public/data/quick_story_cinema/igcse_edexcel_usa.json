@@ -3743,8 +3743,8 @@
           "date": "1933–1939",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Job Gains vs 1937 Recession & Slow Farms",
-            "sub": "Why did the 1937 recession and slow farm recovery limit job gains?",
+            "title": "Second New Deal: WPA, Wagner Act & Sit-Down Strikes",
+            "sub": "How did the 1935 Second New Deal, WPA, and Wagner Act reshape labour?",
             "tone": "red"
           },
           "connector": "→",
@@ -3834,7 +3834,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Job Gains vs 1937 Recession & Slow Farms",
+              "title": "Second New Deal: WPA, Wagner Act & Sit-Down Strikes",
               "sub": "Social groups experienced equally mixed gains across the 1930s.",
               "tone": "blue"
             },
@@ -3876,7 +3876,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Job Gains vs 1937 Recession & Slow Farms",
+          "label": "2. Second New Deal: WPA, Wagner Act & Sit-Down Strikes",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",

@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Gallipoli, Imperial Troops, Jutland, Convoys, DORA &amp; Turnip Winter</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1914–1918</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Examine global campaigns, colonial contributions, naval blockades, British women’s war work, and Germany’s Turnip Winter.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1405,9 +1412,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">FIRST WORLD WAR, 1914–18 · KT2 (1914–1918)</div>
-          <h2 class="hdr-h2">Gallipoli, Middle East, Colonies &amp; Imperial Troops — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Gallipoli, Middle East, Colonies &amp; Imperial Troops — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1916–1918</div>
+        <div class="hdr-dt" style="background: var(--navy);">1914–1918</div>
       </div>
     </div>
 
@@ -1450,7 +1457,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.67; margin-bottom: 8.5px;">Britain could never have sustained the global war without empire support. From September 1914 at Marseilles onward, over 1.3 million <strong>Indian</strong> soldiers served across France, East Africa, and the Middle East, winning eleven Victoria Crosses. Meanwhile, <strong>African</strong> units fought across colonial fronts, while <strong>Canadian</strong> and <strong>ANZAC</strong> corps led attacks at Vimy Ridge, Passchendaele, and Amiens.</p>
+              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.67; margin-bottom: 8.5px;">Britain could never have sustained the global war without empire support. From September 1914 at Marseilles onwards, over 1.3 million <strong>Indian</strong> soldiers served across France, East Africa, and the Middle East, winning eleven Victoria Crosses. Meanwhile, <strong>African</strong> units fought across colonial fronts, while <strong>Canadian</strong> and <strong>ANZAC</strong> corps led attacks at Vimy Ridge, Passchendaele, and Amiens.</p>
 <p class="prose-p" style="font-size: 13.05pt; line-height: 1.67; margin-bottom: 0px;">Around 15,000 <strong>Caribbean</strong> volunteers and nearly 100,000 Chinese Labour Corps workers dug trenches, moved shells, and kept supply tracks open behind front lines. Their vital contribution powered Allied victory across harsh climates, yet many faced unequal pay and broken promises afterwards.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>5.</strong> How vital were imperial troops and workers to the Allied victory?</div>
@@ -1568,7 +1575,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">FIRST WORLD WAR, 1914–18 · KT2 (1914–1918)</div>
-          <h2 class="hdr-h2">War at Sea: Jutland, Blockade &amp; U-Boat Campaign — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">War at Sea: Jutland, Blockade &amp; U-Boat Campaign — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1915–1918</div>
       </div>
@@ -1731,7 +1738,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">FIRST WORLD WAR, 1914–18 · KT2 (1914–1918)</div>
-          <h2 class="hdr-h2">British Home Front: DORA, Conscription &amp; Women’s Work — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">British Home Front: DORA, Conscription &amp; Women’s Work — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1914–1918</div>
       </div>
@@ -1779,7 +1786,7 @@
               <p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 7.6px;">Across Britain, women ran buses and trams in <strong>transport</strong>, ploughed fields with the Women’s Land Army for vital <strong>farming</strong>, and saved lives through front-line <strong>nursing</strong>. Though paid far less than men and often pressured home after peace, wartime work shattered old Victorian myths about women’s abilities.</p>
 <p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">Honouring that wartime service, Parliament passed the Representation of the People Act on 6 February 1918. This <strong>1918 vote</strong> enfranchised over eight million women aged thirty and over who met property rules, alongside all men aged twenty-one. Younger working-class women waited until 1928 for equal voting rights.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>5.</strong> How did women’s war work lead toward the 1918 vote?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>5.</strong> How did women’s war work lead towards the 1918 vote?</div>
           </div>
       </div>
     </div>
@@ -1894,7 +1901,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">FIRST WORLD WAR, 1914–18 · KT2 (1914–1918)</div>
-          <h2 class="hdr-h2">German Home Front: Blockade, Turnip Winter &amp; Hardship — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">German Home Front: Blockade, Turnip Winter &amp; Hardship — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1916–1918</div>
       </div>
@@ -1928,7 +1935,7 @@
               <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 7.4px;">Rising fury at hunger, black markets, and endless bloodshed exploded into huge <strong>wartime strikes</strong>. In January 1918, roughly one million German metal and munitions workers stopped work across Berlin and major industrial cities. Strikers demanded bread, fair voting rights, and immediate peace without seizing foreign land. Output plunged sharply before soldiers crushed the walkouts, jailed strike leaders, and sent many workers straight to the front line.</p>
 <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 0px;">Then in summer 1918, the lethal <strong>Spanish flu</strong> swept across Europe. Crowded workshops and half-starved civilians caught deadly fevers fast, draining tired troops and killing thousands more within days.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>4.</strong> How did wartime strikes and Spanish flu push Germany toward collapse?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>4.</strong> How did wartime strikes and Spanish flu push Germany towards collapse?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1962,7 +1969,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">FIRST WORLD WAR, 1914–18 · KT2 (1914–1918) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2012,6 +2019,7 @@
             <li style="margin-bottom: 5.9px;">What share of food did Germany import before 1914?</li><li style="margin-bottom: 5.9px;">Which winter forced Germans to survive on cattle turnips?</li><li style="margin-bottom: 5.9px;">What word described fake wartime substitute foods?</li><li style="margin-bottom: 5.9px;">What did German urban rations fall near by 1916–17?</li><li style="margin-bottom: 0px;">What caused freezing unheated flats and closed schools?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

@@ -48,19 +48,19 @@
         },
         {
           "step": 3,
-          "title": "Joseph Lister & Carbolic Acid Antiseptics",
+          "title": "The Black Period of Surgery",
           "question": "Why did pain-free surgery trigger the deadly Black Period of Surgery?",
           "digest": "Strangely, solving pain triggered the deadly Black Period of Surgery between 1847 and 1865. With unconscious patients lying still, surgeons attempted longer operations inside the abdomen and chest. They used bare,…"
         },
         {
           "step": 4,
-          "title": "Opposition to Joseph Lister’s Methods",
+          "title": "Early Victorian Barriers to Medical Progress",
           "question": "Which barriers slowed early Victorian medicine?",
           "digest": "Early Victorian medicine struggled against stubborn barriers to progress . Most physicians still blamed sickness on miasma (foul smells rising from rotting waste) rather than unseen germs, while weak microscopes…"
         },
         {
           "step": 5,
-          "title": "Aseptic Operating Theatres & Women Doctors",
+          "title": "Elizabeth Garrett Anderson & Women Doctors",
           "question": "How did Elizabeth Garrett Anderson and Sophia Jex-Blake open medicine to women?",
           "digest": "Despite expanding hospitals, Victorian society largely shut women out of formal medical degrees. Pioneer Elizabeth Garrett Anderson bypassed reluctant universities by earning the Society of Apothecaries licence in 1865.…"
         }
@@ -128,7 +128,7 @@
     {
       "id": "lesson_2",
       "index": 1,
-      "title": "KT 1.2: Florence Nightingale, Nursing & Chadwick’s Early Reforms (1848–1860s)",
+      "title": "KT 1.2: Florence Nightingale, Nursing & Hospital Reform (1848–1890s)",
       "enquiry": "How did Florence Nightingale and Edwin Chadwick begin transforming hospitals and public health?",
       "vivaPolicy": "standard",
       "targetPrompts": [
@@ -634,13 +634,13 @@
       "stages": [
         {
           "step": 1,
-          "title": "Louis Pasteur’s Germ Theory (1861)",
+          "title": "Pasteur’s Vaccines & Almroth Wright’s Typhoid Shield",
           "question": "How did Pasteur and Almroth Wright turn weak microbes into vaccines?",
           "digest": "Once Pasteur’s Germ Theory and Koch’s bacteriology revealed specific microbes, rival French and German teams raced to stop disease before infection struck. In 1879, Pasteur’s assistant Charles Chamberland accidentally…"
         },
         {
           "step": 2,
-          "title": "Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)",
+          "title": "Röntgen’s X-Rays & Landsteiner’s ABO Blood Groups",
           "question": "How did Röntgen’s X-rays and Landsteiner’s blood groups transform surgery?",
           "digest": "Physics and laboratory biology solved two more barriers beside germs. In 1895, German physicist Wilhelm Röntgen discovered mysterious rays capable of photographing human bones inside living flesh without cutting skin.…"
         },
@@ -768,7 +768,7 @@
           "step": 3,
           "title": "Germ Theory & the 1867 Reform Act",
           "question": "How did Germ Theory and the 1867 Reform Act transform public health politics?",
-          "digest": "Even as Bazalgette transformed London, most northern industrial towns lacked compulsory hygiene rules. Two major forces broke the deadlock in the 1860s. First, Louis Pasteur’s Germ Theory (1861) proved sewage carried…"
+          "digest": "Even as Bazalgette transformed London, most northern industrial towns lacked compulsory hygiene rules. Two major forces broke the deadlock in the 1860s. First, Pasteur’s Vaccines & Almroth Wright’s Typhoid Shield proved sewage carried…"
         },
         {
           "step": 4,
@@ -1352,7 +1352,7 @@
       "stages": [
         {
           "step": 1,
-          "title": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
+          "title": "WWII Surgery, Archibald McIndoe & Freeze-Dried Plasma",
           "question": "How did Archibald McIndoe and freeze-dried plasma transform WWII surgery?",
           "digest": "Second World War surgery jumped sharply beyond First World War limits. Building on Harold Gillies’s work, New Zealand surgeon Archibald McIndoe treated badly burned RAF pilots at East Grinstead. Replacing harsh tannic…"
         },

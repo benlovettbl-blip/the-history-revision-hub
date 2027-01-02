@@ -101,8 +101,8 @@
       "era": "kt1",
       "date": "343–337 BC",
       "shortDate": "338–337 BC",
-      "shortTitle": "Bucephalas, Chaeronea & Brawl",
-      "title": "Mieza, Chaeronea Victory & the 337 BC Attalus Wedding Quarrel",
+      "shortTitle": "Chaeronea & Attalus Wedding Quarrel",
+      "title": "Victory at Chaeronea and the Attalus Wedding Quarrel",
       "specTag": "KT 1.1 • Relationship With Philip II",
       "enquiryQuestion": "Why did father-son pride fracture violently in 337 BC?",
       "lessonIndex": 0,
@@ -177,10 +177,10 @@
       "num": 4,
       "id": "ocr_alexander_ms_4",
       "era": "kt1",
-      "date": "335–Spring 334 BC",
-      "shortDate": "Spring 334 BC",
-      "shortTitle": "Razing Thebes & Hellespont",
-      "title": "Destroying Thebes, Leaving Antipater & Crossing the Hellespont",
+      "date": "Autumn 335 BC",
+      "shortDate": "Autumn 335 BC",
+      "shortTitle": "Destroying Thebes & Greek Hegemony",
+      "title": "Destroying Thebes and Leaving Antipater in Macedon",
       "specTag": "KT 1.2 • Expedition Against Persia & Antipater",
       "enquiryQuestion": "Why did Alexander invade Persia in spring 334 BC?",
       "lessonIndex": 1,
@@ -208,6 +208,44 @@
         {
           "term": "Antipater",
           "definition": "Trusted veteran general who backed Alexander’s accession in 336 BC and governed Macedonia and Greece as regent from 334 BC."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "id": "ocr_alexander_ms_6",
+      "era": "kt1",
+      "date": "Spring 334 BC",
+      "shortDate": "Spring 334 BC",
+      "shortTitle": "Crossing the Hellespont & Army System",
+      "title": "Crossing the Hellespont with the Combined-Arms Macedonian Army",
+      "specTag": "KT 1.3 • Macedonian Army & Weapons",
+      "enquiryQuestion": "How did Macedonian units combine as hammer and anvil?",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/alex_boeotian_helmet.jpg",
+      "imageCaption": "Fourth-century BC bronze Boeotian cavalry helmet worn by Alexander’s Companion horsemen.",
+      "catalyst": "Inherited from **Philip II**, Macedon’s army fused heavy pikes, shock horsemen, and fast light skirmishers in light **linothorax** armour.",
+      "turningPoint": "Sixteen-deep **Foot Companions** pinned foes with 18-foot ***sarissa*** pikes while **hypaspists** and **Agrianes** screened **Alexander’s** right-wing **Companion cavalry** ***xyston*** wedge.",
+      "impact": "Seamless coordination between infantry anvil, cavalry hammer, and torsion catapults conquered rivers, plains, and cliffs alike.",
+      "bridgeToNext": "Days after leaving Troy in May 334 BC, Persian satraps tested that machine at the steep River Granicus.",
+      "keyAgents": [
+        "Alexander III",
+        "Parmenio",
+        "Diades"
+      ],
+      "keyTerms": [
+        {
+          "term": "Companion Cavalry",
+          "definition": "Elite noble Macedonian heavy shock horsemen (hetairoi) led personally by Alexander on the right wing in wedge formation."
+        },
+        {
+          "term": "Xyston",
+          "definition": "Nine-to-twelve-foot double-ended cornel-wood thrusting lance carried without a shield by Alexander’s Companion cavalry."
+        },
+        {
+          "term": "Hypaspists",
+          "definition": "Three thousand elite royal \"shield-bearers\" linking the heavy sarissa phalanx to the fast Companion cavalry and leading storming attacks."
         }
       ]
     },
@@ -246,44 +284,6 @@
         {
           "term": "Sarissa",
           "definition": "Eighteen-foot two-handed cornel-wood pike tipped with iron, wielded by the Macedonian phalanx to create a bristling wall of points."
-        }
-      ]
-    },
-    {
-      "num": 6,
-      "id": "ocr_alexander_ms_6",
-      "era": "kt1",
-      "date": "336–323 BC",
-      "shortDate": "Army System",
-      "shortTitle": "Sarissa Anvil & Cavalry Wedge",
-      "title": "Combined-Arms Mastery: Phalanx, Companions, Hypaspists & Agrianes",
-      "specTag": "KT 1.3 • Macedonian Army & Weapons",
-      "enquiryQuestion": "How did Macedonian units combine as hammer and anvil?",
-      "lessonIndex": 2,
-      "stageNum": 4,
-      "imageUrl": "/images/ocr_ancient/alex_boeotian_helmet.jpg",
-      "imageCaption": "Fourth-century BC bronze Boeotian cavalry helmet worn by Alexander’s Companion horsemen.",
-      "catalyst": "Inherited from **Philip II**, Macedon’s army fused heavy pikes, shock horsemen, and fast light skirmishers in light **linothorax** armour.",
-      "turningPoint": "Sixteen-deep **Foot Companions** pinned foes with 18-foot ***sarissa*** pikes while **hypaspists** and **Agrianes** screened **Alexander’s** right-wing **Companion cavalry** ***xyston*** wedge.",
-      "impact": "Seamless coordination between infantry anvil, cavalry hammer, and torsion catapults conquered rivers, plains, and cliffs alike.",
-      "bridgeToNext": "Days after leaving Troy in May 334 BC, Persian satraps tested that machine at the steep River Granicus.",
-      "keyAgents": [
-        "Alexander III",
-        "Parmenio",
-        "Diades"
-      ],
-      "keyTerms": [
-        {
-          "term": "Companion Cavalry",
-          "definition": "Elite noble Macedonian heavy shock horsemen (hetairoi) led personally by Alexander on the right wing in wedge formation."
-        },
-        {
-          "term": "Xyston",
-          "definition": "Nine-to-twelve-foot double-ended cornel-wood thrusting lance carried without a shield by Alexander’s Companion cavalry."
-        },
-        {
-          "term": "Hypaspists",
-          "definition": "Three thousand elite royal \"shield-bearers\" linking the heavy sarissa phalanx to the fast Companion cavalry and leading storming attacks."
         }
       ]
     },
@@ -557,6 +557,45 @@
       ]
     },
     {
+      "num": 15,
+      "id": "ocr_alexander_ms_15",
+      "era": "kt3",
+      "date": "330 BC",
+      "shortDate": "330 BC",
+      "shortTitle": "Persian Royal Dress & Court Ceremony",
+      "title": "Adoption of Persian Royal Dress and Court Ceremony",
+      "specTag": "KT 3.2 • Persian Dress & Changing Views",
+      "enquiryQuestion": "Why did Alexander integrate Persian dress and nobles?",
+      "lessonIndex": 7,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/persia_persepolis_hundred_columns.jpg",
+      "imageCaption": "Royal audience relief at Persepolis reflecting Achaemenid court ceremonial.",
+      "catalyst": "Needing Iranian partnership to hold a vast empire permanently, Alexander appointed satraps like **Mazaeus** and trained 30,000 Asian ***epigoni***.",
+      "turningPoint": "Adopting a selective **Persian** diadem, white-striped tunic, and belt (without trousers), Alexander married **Oxyartes’** Bactrian daughter **Roxane** in 327 BC.",
+      "impact": "Sharing bread won Sogdian noble loyalty rapidly, though Macedonian veterans resented \"barbarian\" court ways.",
+      "bridgeToNext": "At Bactra in spring 327 BC, trying to unify court greeting customs triggered open intellectual defiance.",
+      "keyAgents": [
+        "Alexander III",
+        "Roxane",
+        "Oxyartes",
+        "Mazaeus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Orientalism",
+          "definition": "Modern historians’ term for Alexander’s adoption of Persian royal dress, court ceremony, and Asian nobles to govern his eastern empire."
+        },
+        {
+          "term": "Epigoni",
+          "definition": "Thirty thousand young Persian and Asian nobles selected by Alexander in 327 BC to learn Greek and fight with Macedonian sarissa pikes."
+        },
+        {
+          "term": "Roxane",
+          "definition": "Bactrian-Sogdian daughter of nobleman Oxyartes whom Alexander married in 327 BC to reconcile Central Asia’s frontier aristocracy."
+        }
+      ]
+    },
+    {
       "num": 14,
       "id": "ocr_alexander_ms_14",
       "era": "kt3",
@@ -592,45 +631,6 @@
         {
           "term": "Maracanda",
           "definition": "Royal summer capital of Sogdiana (modern Samarkand) where drunken Alexander fatally speared Cleitus the Black in autumn 328 BC."
-        }
-      ]
-    },
-    {
-      "num": 15,
-      "id": "ocr_alexander_ms_15",
-      "era": "kt3",
-      "date": "330–327 BC",
-      "shortDate": "330–327 BC",
-      "shortTitle": "Persian Dress, Roxane & Epigoni",
-      "title": "Hybrid Persian Royal Dress, Wedding Roxane & Recruiting 30,000 Epigoni",
-      "specTag": "KT 3.2 • Persian Dress & Changing Views",
-      "enquiryQuestion": "Why did Alexander integrate Persian dress and nobles?",
-      "lessonIndex": 7,
-      "stageNum": 2,
-      "imageUrl": "/images/ocr_ancient/persia_persepolis_hundred_columns.jpg",
-      "imageCaption": "Royal audience relief at Persepolis reflecting Achaemenid court ceremonial.",
-      "catalyst": "Needing Iranian partnership to hold a vast empire permanently, Alexander appointed satraps like **Mazaeus** and trained 30,000 Asian ***epigoni***.",
-      "turningPoint": "Adopting a selective **Persian** diadem, white-striped tunic, and belt (without trousers), Alexander married **Oxyartes’** Bactrian daughter **Roxane** in 327 BC.",
-      "impact": "Sharing bread won Sogdian noble loyalty rapidly, though Macedonian veterans resented \"barbarian\" court ways.",
-      "bridgeToNext": "At Bactra in spring 327 BC, trying to unify court greeting customs triggered open intellectual defiance.",
-      "keyAgents": [
-        "Alexander III",
-        "Roxane",
-        "Oxyartes",
-        "Mazaeus"
-      ],
-      "keyTerms": [
-        {
-          "term": "Orientalism",
-          "definition": "Modern historians’ term for Alexander’s adoption of Persian royal dress, court ceremony, and Asian nobles to govern his eastern empire."
-        },
-        {
-          "term": "Epigoni",
-          "definition": "Thirty thousand young Persian and Asian nobles selected by Alexander in 327 BC to learn Greek and fight with Macedonian sarissa pikes."
-        },
-        {
-          "term": "Roxane",
-          "definition": "Bactrian-Sogdian daughter of nobleman Oxyartes whom Alexander married in 327 BC to reconcile Central Asia’s frontier aristocracy."
         }
       ]
     },

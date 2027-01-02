@@ -1,0 +1,34 @@
+# International & Ancient Print Vision Proofread — OCR Ancient History The Persian Empire 559–465 BC Master Textbook
+
+- **Slug:** `ocr_persian_empire_textbook`
+- **Board / Option:** OCR GCSE Ancient History J198/01 (Period Study)
+- **Kind:** `textbook`
+- **Wave:** `ocr-all`
+- **Pages Audited:** 28 pp.
+- **Totals:** **1 HIGH** · **7 MED** · **9 LOW** (17 total)
+- **Tokens:** In `43,011` · Out `2,461` · Thoughts `36,991`
+
+## Summary
+High-accuracy narrative and OCR J198/01 alignment across pages 1–8, with minor US spelling slips, awkward header/date wraps, and recurring bracketed stage-pill/template labels on the narrative spreads. Cleanly typeset slice with one major historical anachronism on page 22 (Khababash misdated by ~150 years), one minor casualty-count phrasing error on page 21, and one US spelling on page 19. High-quality, historically accurate, and cleanly laid out 4-page slice with only two minor UK house-style and typographic consistency defects. High-quality, cleanly typeset narrative slice with one Herodotus source misreading on page 12 and two minor copy/formatting slips on pages 14–15.
+
+## Findings (17)
+
+| Sev | Page | Category | Finding | Suggested Fix |
+| :--- | :--- | :--- | :--- | :--- |
+| **HIGH** | 22 | `historical_fact_error` | Section [10.2] states that in 485 BC 'Xerxes swiftly crushed Egypt’s rebellion, linked to rebel pharaoh Khababash.' Khababash was an Egyptian rebel pharaoh c. 338–336 BC (under Artaxerxes III/Darius III), ~150 years after Xerxes I; Herodotus (7.1, 7.7) does not name the 486–485 BC rebel leader (sometimes tentatively linked by modern scholars to Psamtik IV). | Remove the reference to Khababash (e.g. 'Xerxes swiftly crushed Egypt’s rebellion' or note that Herodotus does not name the rebel leader). |
+| **MED** | 1 | `house_style_or_typo` | US spelling 'toward' appears in the Historical Overview box ('Expansion toward the Aegean'), inconsistent with UK 'towards' used elsewhere (e.g. p. 7). | Change 'toward' to 'towards'. |
+| **MED** | 2 | `layout_overflow` | All three running-header columns wrap awkwardly onto a second line with single-word/character orphans ('SERIES', 'A', '2'). | Reduce header font size slightly or tighten column widths/wording so the running header fits cleanly on a single line. |
+| **MED** | 3 | `house_style_or_typo` | US spelling 'ADVANCE ORGANIZER' appears in the page subtitle. | Change 'ADVANCE ORGANIZER' to UK spelling 'ADVANCE ORGANISER'. |
+| **MED** | 3 | `layout_overflow` | All three running-header columns wrap onto a second line with single-word/character orphans ('SERIES', 'A', '3'). | Adjust header font size or column proportions so the running header sits on a single line. |
+| **MED** | 4 | `house_style_or_typo` | Bracketed stage-code pill badges ('[1.1]', '[1.2]') appear above narrative subheadings (recurring as '[1.3]'–'[3.2]' across pp. 5–8), leaking structured template numbering into the pure-narrative master textbook. | Remove the bracketed '[X.Y]' pill badges across pp. 4–8 and display clean dates/subheadings only. |
+| **MED** | 12 | `historical_fact_error` | Section [5.1] claims 'Even Herodotus doubted that detail, knowing Persians worshipped pure fire and never burned dead bodies' regarding Cambyses burning Amasis II's mummy. In Herodotus (3.16), Herodotus does not doubt the burning; he cites Persian fire-worship to condemn Cambyses' act as sacrilegious and explicitly rejects the Egyptian claim that a substitute body was burned. | Revise to state that Herodotus cited Persian fire-worship to emphasise how impious and mad Cambyses' order was (or note that modern historians doubt the story because Persians revered fire). |
+| **MED** | 21 | `historical_fact_error` | Section [9.4] states 'They killed 6,400 Persians for just 192 Athenians (plus Callimachus)', implying 193 Athenian dead, whereas Herodotus (6.114, 6.117) gives 192 as the total Athenian death toll including War Archon Callimachus. | Change '(plus Callimachus)' to '(including Callimachus)'. |
+| **LOW** | 1 | `layout_overflow` | In the Historical Overview header, the date range breaks awkwardly across lines ('HISTORICAL OVERVIEW • 559–' / '465 BC') beside the two-line right-aligned subheading. | Use a non-breaking hyphen/en-dash in '559–465 BC' or widen the left header span so the date range stays on one line. |
+| **LOW** | 1 | `house_style_or_typo` | Missing space after 'c.' in '559–c.546 BC' (KT 1.1 card; also repeated on pp. 2, 4, and 5), inconsistent with 'c. 546–530 BC' and 'c. 500 BC' elsewhere. | Standardise to '559–c. 546 BC' with a space after 'c.' across pp. 1, 2, 4, and 5. |
+| **LOW** | 5 | `house_style_or_typo` | Internal template stage label 'KT 1.1 PART II: CONTINUED (STAGES 3–5)' appears in the spread subheader (and 'KT 1.2 PART II: CONTINUED (STAGES 3–5)' on p. 7). | Remove '(STAGES 3–5)' from Part II spread subheaders on pp. 5 and 7. |
+| **LOW** | 6 | `layout_overflow` | In the right-hand column ('[2.2]'), full justification around bold proper nouns ('contemporary   Nabonidus' / 'Chronicle   recorded   Ugbaru') creates overly wide word-spacing gaps. | Enable discretionary hyphenation or slightly adjust tracking/phrasing in that paragraph to eliminate loose justified lines. |
+| **LOW** | 14 | `house_style_or_typo` | Section [6.2] states that the Bisitun text 'sums up the king's end in four eerie words: "Cambyses died his own death"', but the quoted phrase contains five words. | Change 'four eerie words' to 'five eerie words'. |
+| **LOW** | 15 | `house_style_or_typo` | In section [6.3], the heading 'OVERTHROWING SMERDIS/GAUMATA' is set inline on the same line as the '[6.3]' pill and '29 Sept 522 BC' date, inconsistent with the stacked two-line heading layout used on all other sections ([3.3]–[7.2]). | Insert a line break after '29 Sept 522 BC' so 'OVERTHROWING SMERDIS/GAUMATA' sits on the second line above the rule, matching sections [6.4] and [6.5]. |
+| **LOW** | 19 | `house_style_or_typo` | Section [8.4] uses the US spelling 'toward' in 'Furious, Darius shot an arrow toward heaven'. | Change 'toward' to UK spelling 'towards'. |
+| **LOW** | 26 | `house_style_or_typo` | US spelling 'toward' in section [12.1] paragraph 2 ('Marching toward the Isthmus, she argued...'), inconsistent with UK English house style and 'Towards' used on page 28 (Q22). | Change 'toward' to 'towards'. |
+| **LOW** | 28 | `house_style_or_typo` | Inconsistent punctuation in the Master Knowledge Retrieval Quiz: Q32 uses a hyphen in '522-521 BC' directly below Q31's en-dash ('522–521 BC'), and Q21, Q32, Q33, Q52, Q54, and Q60 use straight apostrophes (') instead of the curly apostrophes (’) used elsewhere on the page. | Replace '522-521 BC' with '522–521 BC' in Q32 and convert all straight apostrophes in Q21, Q32, Q33, Q52, Q54, and Q60 to curly apostrophes. |

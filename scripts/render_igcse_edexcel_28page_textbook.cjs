@@ -146,9 +146,13 @@ function extractTemplateParts() {
     .inside-spec-row { padding: 3px 7px !important; }
     .inside-kt-group { margin-bottom: 3px !important; flex: 1 !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; }
     .isr-blurb { font-size: 7.7pt !important; line-height: 1.25 !important; }
-    .spine-timeline-list { flex: 1 !important; display: flex !important; flex-direction: column !important; gap: 5px !important; justify-content: flex-start !important; }
-    .spine-item { flex: 1 !important; display: flex !important; align-items: stretch !important; }
-    .spine-card { flex: 1 !important; display: flex !important; flex-direction: column !important; justify-content: center !important; padding: 4px 10px !important; }
+    .spine-timeline-list { position: relative !important; flex: 1 !important; display: flex !important; flex-direction: column !important; gap: 4.5px !important; justify-content: space-between !important; padding-left: 14px !important; }
+    .spine-timeline-list::before { content: ''; position: absolute; left: 4.5px; top: 8px; bottom: 8px; width: 2px; background: ${CFG.accent}; border-radius: 2px; }
+    .spine-item { position: relative !important; flex: 1 !important; display: flex !important; align-items: stretch !important; }
+    .spine-dot { position: absolute !important; left: -13.5px !important; top: 50% !important; transform: translateY(-50%) !important; width: 8px !important; height: 8px !important; border-radius: 50% !important; border: 2px solid ${CFG.accent} !important; background: ${CFG.gold} !important; z-index: 2 !important; }
+    .spine-card { flex: 1 !important; display: flex !important; flex-direction: column !important; justify-content: center !important; padding: 3.5px 10px !important; }
+    .spine-card-head { display: flex !important; align-items: baseline !important; gap: 7px !important; flex-wrap: nowrap !important; }
+    .spine-date { margin-right: 0 !important; flex-shrink: 0 !important; padding: 1px 6px !important; border-radius: 3px !important; }
     .spine-title { font-size: 8.6pt !important; }
     .spine-desc { font-size: 7.8pt !important; line-height: 1.28 !important; }
     .spread-stage-q { break-inside: avoid; break-before: avoid; background: #f8fafc; border-left: 2.5px solid ${CFG.accent}; padding: 3px 6.5px; margin: 4px 0 0 0; border-radius: 0 3px 3px 0; display: flex; align-items: baseline; gap: 5px; line-height: 1.24; }
