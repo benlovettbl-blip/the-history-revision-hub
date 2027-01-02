@@ -14,14 +14,18 @@ import { isKs2ActiveContext, isKs2PortalSession, isKs2UnitId } from '../utils/ks
 import { getShortUnitTitle } from '../data/unit_titles.js';
 import { openKs1MuseumObject, renderKs1MuseumView } from './ks1_museum_view.js';
 import {
-  MUSEUM_V2_ERAS,
-  MUSEUM_V2_WINGS,
   getAllMuseumV2UnitIds,
   getMuseumV2ExhibitById,
   getMuseumV2Exhibits,
   getMuseumV2UnitMeta,
   loadMuseumV2AudioCloseLook,
+  MUSEUM_V2_ERAS,
+  MUSEUM_V2_WINGS,
 } from '../data/museum_v2/pilot_curated.js';
+import {
+  getUkVenuesForUnit,
+  renderSeeItRealSection,
+} from './see_it_real_hub.js';
 
 const MUSEUM_TOUR_SPEED_KEY = 'hh_museum_tour_speed';
 const MUSEUM_TOUR_CC_KEY = 'hh_museum_tour_cc';
@@ -56,10 +60,12 @@ function saveMuseumCc(on) {
 
 const state = {
   unitScope: 'ALL', // 'ALL' or specific unitId
-  view: 'galleries', // 'galleries' | 'timeline'
+  view: 'galleries', // 'galleries' | 'timeline' | 'uk'
   wing: 'all',
   era: 'all',
   keyStage: 'all',
+  ukFreeOnly: false,
+  initialVenueId: '',
   pilotOnly: false,
   activeExhibitId: null,
   hideLabelMode: false,
@@ -157,6 +163,7 @@ function getActiveItems() {
   if (state.unitScope !== 'ALL') return pool;
   return pool.filter((ex) => {
     if (state.pilotOnly && !ex.isCuratedV2) return false;
+    if (state.ukFreeOnly && !(ex.isUkFreeMuseum && ex.isVisitableUkMuseum)) return false;
     if (state.wing !== 'all' && ex.wing !== state.wing) return false;
     if (state.era !== 'all' && ex.era !== state.era) return false;
     if (!ks2Only && state.keyStage !== 'all' && ex.keyStage !== state.keyStage) return false;
@@ -608,6 +615,17 @@ function renderLeftStage(ex) {
               }
               <button type="button" class="mv2-ghost-btn mv2-end-btn" id="mv2-end-next">Next Object &rarr;</button>
             </div>
+            ${
+              !isSolemn && ex.isVisitableUkMuseum && ex.institutionId
+                ? `<div class="mv2-end-visit-row">
+                    <span>&#127963; See it for real: <strong>${escapeHtml(ex.institutionName)}</strong>${ex.institutionLocation ? ` (${escapeHtml(ex.institutionLocation)})` : ''}</span>
+                    <div class="mv2-end-visit-actions">
+                      ${ex.visitUrl ? `<a class="mv2-ghost-btn mv2-end-btn" href="${escapeHtml(ex.visitUrl)}" target="_blank" rel="noopener noreferrer">Plan a Visit &#8599;</a>` : ''}
+                      <button type="button" class="mv2-ghost-btn mv2-end-btn" id="mv2-end-see-real">More Here &amp; Trail &rarr;</button>
+                    </div>
+                  </div>`
+                : ''
+            }
           </div>
         </div>
 
@@ -829,6 +847,11 @@ function renderLeftStage(ex) {
       const idx = items.findIndex((x) => x.id === state.activeExhibitId);
       openMuseumV2Exhibit(items[(idx + 1) % items.length].id);
     });
+    document.getElementById('mv2-end-see-real')?.addEventListener('click', () => {
+      const dlg = document.getElementById('hh-museum-v2-dialog');
+      if (dlg?.open) dlg.close();
+      openSeeItRealView({ venueId: ex.institutionId, unitId: state.unitScope });
+    });
 
     updateTourPlayUi(ex);
     return;
@@ -957,13 +980,27 @@ function renderLightboxContent(ex, options = {}) {
     ? `<a class="mv2-archive-link" href="${escapeHtml(ex.archiveUrl)}" target="_blank" rel="noopener noreferrer">${archiveLabel} <span aria-hidden="true">&#8599;</span></a>`
     : `<span class="mv2-archive-text">${archiveLabel}</span>`;
 
+  const visitCardHtml =
+    ex.isVisitableUkMuseum && ex.institutionId
+      ? `<div class="mv2-visit-card">
+          <div class="mv2-visit-kicker">&#127963; See It In Real Life${ex.isUkFreeMuseum ? ' &middot; Free Entry' : ''}</div>
+          <div class="mv2-visit-name">${escapeHtml(ex.institutionName || ex.archiveName)}</div>
+          ${ex.institutionLocation ? `<div class="mv2-visit-loc">${escapeHtml(ex.institutionLocation)}</div>` : ''}
+          <div class="mv2-visit-actions">
+            ${ex.visitUrl ? `<a class="mv2-visit-btn is-primary" href="${escapeHtml(ex.visitUrl)}" target="_blank" rel="noopener noreferrer">Plan a Visit &#8599;</a>` : ''}
+            ${ex.archiveUrl && ex.archiveUrl !== ex.visitUrl ? `<a class="mv2-visit-btn" href="${escapeHtml(ex.archiveUrl)}" target="_blank" rel="noopener noreferrer">Collection &#8599;</a>` : ''}
+            ${!isSolemn ? `<button type="button" class="mv2-visit-btn" id="mv2-notes-see-real">More Here &amp; Spotter Trail</button>` : ''}
+          </div>
+        </div>`
+      : `<div class="mv2-meta-archive">${archiveEl}</div>`;
+
   const provenanceHeader = `
     <div>
       <div class="mv2-dlg-eyebrow">${escapeHtml(formatExhibitShortUnit(ex))} &bull; ${escapeHtml(ex.wing)} &bull; ${escapeHtml(ex.eraLabel)}</div>
       <h1 id="mv2-dlg-title" class="mv2-dlg-title">${escapeHtml(ex.title)}</h1>
       <div class="mv2-meta-block">
         ${detailParts.length ? `<div class="mv2-meta-line">${detailParts.join(' <span class="mv2-meta-sep" aria-hidden="true">&middot;</span> ')}</div>` : ''}
-        <div class="mv2-meta-archive">${archiveEl}</div>
+        ${visitCardHtml}
       </div>
     </div>`;
 
@@ -1088,6 +1125,12 @@ function renderLightboxContent(ex, options = {}) {
     setNotesDrawerOpen(false, ex);
   });
 
+  document.getElementById('mv2-notes-see-real')?.addEventListener('click', () => {
+    const dlg = document.getElementById('hh-museum-v2-dialog');
+    if (dlg?.open) dlg.close();
+    openSeeItRealView({ venueId: ex.institutionId, unitId: state.unitScope });
+  });
+
   stackEl.querySelectorAll('[data-jump-obj]').forEach((btn) => {
     btn.addEventListener('click', () => openMuseumV2Exhibit(btn.getAttribute('data-jump-obj')));
   });
@@ -1176,6 +1219,20 @@ async function renderStageBody() {
   const stageEl = document.getElementById('mv2-stage-body');
   if (!stageEl) return;
 
+  if (state.view === 'uk') {
+    const ks2Only = isKs2Scope(state.unitScope === 'ALL' ? '' : state.unitScope);
+    const vId = state.initialVenueId || '';
+    state.initialVenueId = '';
+    renderSeeItRealSection(stageEl, {
+      ks1Only: false,
+      ks2Only,
+      initialVenueId: vId,
+      initialUnitId: state.unitScope !== 'ALL' ? state.unitScope : 'ALL',
+      onOpenExhibit: (exId, uId) => openMuseumV2Exhibit(exId, uId ? { unitId: uId } : {}),
+    });
+    return;
+  }
+
   const items = getActiveItems();
 
   if (!items.length) {
@@ -1188,6 +1245,7 @@ async function renderStageBody() {
       state.wing = 'all';
       state.era = 'all';
       state.keyStage = 'all';
+      state.ukFreeOnly = false;
       state.pilotOnly = false;
       renderMuseumV2View(state.unitScope, { preserveKs2AllScope: true });
     });
@@ -1212,7 +1270,10 @@ async function renderStageBody() {
                 ${formatLocationBadge(ex) ? `<div class="mv2-card-loc">${escapeHtml(formatLocationBadge(ex))}</div>` : ''}
                 <p class="mv2-card-hook">${escapeHtml(ex.hook)}</p>
                 <div class="mv2-card-meta">
-                  <span>${escapeHtml(ex.archiveName)}</span>
+                  <span class="mv2-card-archive-wrap">
+                    <span>${escapeHtml(ex.archiveName)}</span>
+                    ${ex.isUkFreeMuseum && ex.isVisitableUkMuseum ? `<span class="mv2-free-pill">UK Free Entry</span>` : ''}
+                  </span>
                   <span class="mv2-card-cta">${ex.hasStoryTour || ex.storyTour ? '&#127911; Audio Close-Look &rarr;' : 'Inspect &rarr;'}</span>
                 </div>
               </div>
@@ -1292,16 +1353,49 @@ export function renderMuseumV2View(unitId = 'ALL', options = {}) {
   const unitMeta = cleanUnit !== 'ALL' ? getMuseumV2UnitMeta(cleanUnit) : null;
   state.unitScope = cleanUnit !== 'ALL' && unitMeta ? cleanUnit : 'ALL';
   state.pilotOnly = false;
+  if (options?.initialView && ['galleries', 'timeline', 'uk'].includes(options.initialView)) {
+    state.view = options.initialView;
+  } else if (options?.resetViewToGalleries) {
+    state.view = 'galleries';
+  }
+  if (options?.initialVenueId) {
+    state.initialVenueId = String(options.initialVenueId).trim();
+  }
   if (state.unitScope !== 'ALL') {
     state.wing = 'all';
     state.era = 'all';
     state.keyStage = 'all';
+    state.ukFreeOnly = false;
   }
 
   const unitCol = state.unitScope !== 'ALL' ? getMuseumV2UnitMeta(state.unitScope) : null;
   const scopedUnits = getAllMuseumV2UnitIds({ ks2Only });
   const isShoahUnit = state.unitScope === 'the_shoah';
   const unitLocked = isUnitLockedMode();
+  const unitUkVenues =
+    unitCol && !isShoahUnit ? getUkVenuesForUnit(state.unitScope, { ks2Only }) : [];
+  const ukFreeCountAll =
+    state.unitScope === 'ALL'
+      ? getMuseumV2Exhibits({ unitId: 'ALL', ks2Only }).filter(
+          (x) => x.isUkFreeMuseum && x.isVisitableUkMuseum,
+        ).length
+      : 0;
+  const unitUkBannerHtml =
+    unitUkVenues.length > 0
+      ? `<div class="mv2-unit-uk-banner">
+          <div class="mv2-unit-uk-text">
+            &#127963; <strong>See this topic in real UK museums:</strong>
+            ${unitUkVenues
+              .slice(0, 3)
+              .map(
+                (v) =>
+                  `${escapeHtml(v.name)}${v.isFree ? ' <span class="mv2-free-pill">Free entry</span>' : ''}`,
+              )
+              .join(' &middot; ')}${unitUkVenues.length > 3 ? ` &amp; ${unitUkVenues.length - 3} more` : ''}
+          </div>
+          <button type="button" class="mv2-unit-uk-btn" id="mv2-btn-unit-uk">UK Map &amp; Spotter Trail &rarr;</button>
+        </div>`
+      : '';
 
   const pageHeading = unitCol
     ? isShoahUnit
@@ -1339,14 +1433,21 @@ export function renderMuseumV2View(unitId = 'ALL', options = {}) {
             <div class="mv2-mode-switch" role="group" aria-label="Museum View Mode">
               <button type="button" class="mv2-mode-btn" data-mv2-view="galleries" aria-pressed="${state.view === 'galleries'}">Galleries</button>
               <button type="button" class="mv2-mode-btn" data-mv2-view="timeline" aria-pressed="${state.view === 'timeline'}">Timeline</button>
+              ${
+                !isShoahUnit
+                  ? `<button type="button" class="mv2-mode-btn" data-mv2-view="uk" aria-pressed="${state.view === 'uk'}">See It Real (UK)</button>`
+                  : ''
+              }
             </div>
           </div>
         </header>
 
         ${
           unitCol
-            ? `<div style="height:18px;"></div>`
-            : `
+            ? `<div style="height:14px;"></div>${state.view !== 'uk' ? unitUkBannerHtml : ''}`
+            : state.view === 'uk'
+              ? `<div style="height:18px;"></div>`
+              : `
           <section class="mv2-filters" aria-label="Filter museum exhibits">
             <div class="mv2-wing-pills" role="group" aria-label="Filter by Wing">
               <span class="mv2-filter-label">Wing</span>
@@ -1355,6 +1456,7 @@ export function renderMuseumV2View(unitId = 'ALL', options = {}) {
                 (w) =>
                   `<button type="button" class="mv2-pill" data-mv2-wing="${escapeHtml(w)}" aria-pressed="${state.wing === w}">${escapeHtml(w)}</button>`,
               ).join('')}
+              <button type="button" class="mv2-pill mv2-pill-free" id="mv2-ukfree-toggle" aria-pressed="${state.ukFreeOnly ? 'true' : 'false'}">UK Free Entry (${ukFreeCountAll})</button>
             </div>
 
             <div class="mv2-select-row">
@@ -1404,13 +1506,25 @@ export function renderMuseumV2View(unitId = 'ALL', options = {}) {
     }
   });
 
+  document.getElementById('mv2-btn-unit-uk')?.addEventListener('click', () => {
+    state.view = 'uk';
+    renderMuseumV2View(state.unitScope, { preserveKs2AllScope: true, initialView: 'uk' });
+  });
+
+  document.getElementById('mv2-ukfree-toggle')?.addEventListener('click', () => {
+    state.ukFreeOnly = !state.ukFreeOnly;
+    document
+      .getElementById('mv2-ukfree-toggle')
+      ?.setAttribute('aria-pressed', String(state.ukFreeOnly));
+    renderStageBody();
+  });
+
   mainContent.querySelectorAll('[data-mv2-view]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      state.view = btn.getAttribute('data-mv2-view');
-      mainContent.querySelectorAll('[data-mv2-view]').forEach((b) => {
-        b.setAttribute('aria-pressed', String(b.getAttribute('data-mv2-view') === state.view));
-      });
-      renderStageBody();
+      const nextMode = btn.getAttribute('data-mv2-view');
+      if (nextMode === state.view) return;
+      state.view = nextMode;
+      renderMuseumV2View(state.unitScope, { preserveKs2AllScope: true, initialView: nextMode });
     });
   });
 
@@ -1450,8 +1564,25 @@ export function renderMuseumV2View(unitId = 'ALL', options = {}) {
 }
 
 export function setMuseumV2ViewMode(mode) {
-  if (['galleries', 'timeline'].includes(mode)) {
+  if (['galleries', 'timeline', 'uk'].includes(mode)) {
     state.view = mode;
-    renderMuseumV2View(state.unitScope, { preserveKs2AllScope: true });
+    renderMuseumV2View(state.unitScope, { preserveKs2AllScope: true, initialView: mode });
   }
+}
+
+export function openSeeItRealView({ venueId = '', unitId = 'ALL' } = {}) {
+  const targetUnit = String(unitId || 'ALL').trim() || 'ALL';
+  if (typeof window !== 'undefined' && typeof window.history?.replaceState === 'function') {
+    const cleanUrl = new URL(window.location.href);
+    cleanUrl.searchParams.set('view', 'museum');
+    cleanUrl.searchParams.set('tab', 'uk');
+    if (venueId) cleanUrl.searchParams.set('venue', venueId);
+    else cleanUrl.searchParams.delete('venue');
+    window.history.replaceState(window.history.state || {}, '', cleanUrl.toString());
+  }
+  return renderMuseumV2View(targetUnit, {
+    preserveKs2AllScope: targetUnit === 'ALL' && state.activeKs2AllScope,
+    initialView: 'uk',
+    initialVenueId: venueId,
+  });
 }

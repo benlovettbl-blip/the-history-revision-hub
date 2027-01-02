@@ -8,9 +8,7 @@
     "OCR",
     "iGCSE"
   ],
-  "voiceLabel": "2-Voice Studio British — Zero Music",
-  "lessonCount": 12,
-  "totalDurationSec": 914.5,
+  "designNotes": "Board-neutral 2-Pass 1-Min Recaps (Facts -> Box-by-Box Judgement) for Early Elizabethan England, 1558–88 (12 lessons across 3 Key Topics). Pure British Studio voices (Orus 1.06x Facts, Kore 1.04x Verdict), zero music, zero exam boards/paper numbers/mark tariffs/Pass-1/Pass-2 strings inside spoken or printed copy.",
   "lessons": [
     {
       "id": "lesson_1_1",
@@ -19,9 +17,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Was Elizabeth’s Position Weak in 1558?",
-      "audioPath": "/audio/rapid_recap/eee/rapid_map_lesson_1_1.mp3",
-      "totalAudioDuration": 74.95,
-      "avgWpm": 137.7,
+      "hookSpoken": "Why was Elizabeth's position so weak at home and abroad when she became queen in 1558?",
       "nodes": [
         {
           "tag": "LEGITIMACY & GENDER",
@@ -32,7 +28,9 @@
             "No husband or heir"
           ],
           "color": "#38BDF8",
+          "spoken": "First, Catholics cited the 1536 Succession Act over Anne Boleyn's marriage. Men doubted female rule, testing the Virgin Queen's legitimacy, gender, and character with no husband or heir.",
           "judgementLine": "Made rival Catholic claims look lawful",
+          "judgementSpoken": "Most decisively, point one, disputed legitimacy gave Catholic rivals a direct excuse to reject Elizabeth's throne.",
           "boost": [
             "1536 Succession Act",
             "John Knox (1558)",
@@ -65,7 +63,9 @@
             "19-man Privy Council"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, financial weaknesses left a £300,000 Crown debt and 14% Antwerp loans, while religious divisions strained society, Parliament, and government through her 19-man Privy Council.",
           "judgementLine": "Limited cash and forced royal compromise",
+          "judgementSpoken": "On point two, debt and divisions restricted royal freedom until Elizabeth won parliamentary taxes.",
           "boost": [
             "£286,000 yearly income",
             "Privy Council & Cecil",
@@ -98,7 +98,9 @@
             "Mary wed Dauphin"
           ],
           "color": "#FB7185",
+          "spoken": "Third, the French threat grew after losing Calais in January 1558, with French troops in Scotland to the north backing Mary, Queen of Scots, who wed the Dauphin.",
           "judgementLine": "Turned home doubts into invasion danger",
+          "judgementSpoken": "On point three, foreign threats along the northern border multiplied every weakness inside England.",
           "boost": [
             "Calais lost (1558)",
             "Auld Alliance troops",
@@ -128,73 +130,9 @@
         "winningNodeIndex": 0,
         "headline": "Legitimacy Doubts Shook Everything",
         "sub": "Debts weakened power — disputed birth invited rivals",
+        "introSpoken": "Verdict: legitimacy doubts shook everything. Let's weigh all three.",
         "counter": "France held Calais and garrisoned Scotland under the Auld Alliance, turning domestic doubts into an immediate invasion threat in 1558."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.026,
-          "voiceEnd": 5.542,
-          "spoken": "Why was Elizabeth's position so weak at home and abroad when she became queen in 1558?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.026,
-          "dur": 12.6,
-          "voiceEnd": 12.18,
-          "spoken": "First, Catholics cited the 1536 Succession Act over Anne Boleyn's marriage. Men doubted female rule, testing the Virgin Queen's legitimacy, gender, and character with no husband or heir."
-        },
-        {
-          "stageIdx": 2,
-          "start": 18.626,
-          "dur": 12.185,
-          "voiceEnd": 11.766,
-          "spoken": "Second, financial weaknesses left a £300,000 Crown debt and 14% Antwerp loans, while religious divisions strained society, Parliament, and government through her 19-man Privy Council."
-        },
-        {
-          "stageIdx": 3,
-          "start": 30.811,
-          "dur": 10.739,
-          "voiceEnd": 9.946,
-          "spoken": "Third, the French threat grew after losing Calais in January 1558, with French troops in Scotland to the north backing Mary, Queen of Scots, who wed the Dauphin."
-        },
-        {
-          "stageIdx": 4,
-          "start": 41.55,
-          "dur": 4.5,
-          "voiceEnd": 4.12,
-          "spoken": "Verdict: legitimacy doubts shook everything. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 46.05,
-          "dur": 7.38,
-          "voiceEnd": 7,
-          "spoken": "Most decisively, point one, disputed legitimacy gave Catholic rivals a direct excuse to reject Elizabeth's throne."
-        },
-        {
-          "stageIdx": 6,
-          "start": 53.43,
-          "dur": 6.09,
-          "voiceEnd": 5.71,
-          "spoken": "On point two, debt and divisions restricted royal freedom until Elizabeth won parliamentary taxes."
-        },
-        {
-          "stageIdx": 7,
-          "start": 59.52,
-          "dur": 6.02,
-          "voiceEnd": 5.52,
-          "spoken": "On point three, foreign threats along the northern border multiplied every weakness inside England."
-        },
-        {
-          "stageIdx": 8,
-          "start": 65.54,
-          "dur": 9.41,
-          "voiceEnd": 8.66,
-          "spoken": "Or argue: France held Calais and garrisoned Scotland under the Auld Alliance, turning domestic doubts into an immediate invasion threat in 1558."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_1_2",
@@ -203,9 +141,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Elizabeth Build a Middle Way in 1559?",
-      "audioPath": "/audio/rapid_recap/eee/rapid_map_lesson_1_2.mp3",
-      "totalAudioDuration": 74.21,
-      "avgWpm": 135.8,
+      "hookSpoken": "Why did Elizabeth design her 1559 religious settlement as a cautious middle way?",
       "nodes": [
         {
           "tag": "PROTESTANT LAW",
@@ -216,7 +152,9 @@
             "Oath of Supremacy"
           ],
           "color": "#38BDF8",
+          "spoken": "First, May 1559's Act of Supremacy broke with Rome, giving Elizabeth the Supreme Governor title to calm Catholics and requiring officials to swear the Oath of Supremacy.",
           "judgementLine": "Ended papal rule without provoking revolt",
+          "judgementSpoken": "On point one, careful legal wording cut Rome out while calming moderate Catholics.",
           "boost": [
             "25 years of swings",
             "Supreme Governor title",
@@ -249,7 +187,9 @@
             "57 Royal Injunctions"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, the 1559 Act of Uniformity blended communion wording with a one shilling weekly recusant fine, while fifty-seven Royal Injunctions balanced English Bibles with traditional robes.",
           "judgementLine": "Shared church without forcing harsh clash",
+          "judgementSpoken": "Most decisively, point two, blended worship and familiar robes let moderates and traditionalists share one church.",
           "boost": [
             "1559 Prayer Book",
             "Ornaments Rubric kept",
@@ -282,7 +222,9 @@
             "Church courts policed"
           ],
           "color": "#FB7185",
+          "spoken": "Third, 125 commissioners ran royal visitations while roughly 8,000 priests kept their parishes, confirming the Church of England's role in society as sermons and church courts policed villages.",
           "judgementLine": "Kept familiar order across village life",
+          "judgementSpoken": "On point three, familiar village vicars and church courts anchored royal obedience across every shire.",
           "boost": [
             "Only 400 clergy left",
             "125 commissioners",
@@ -312,73 +254,9 @@
         "winningNodeIndex": 1,
         "headline": "Moderation Held England Together",
         "sub": "Royal law changed rule — blended worship kept peace",
+        "introSpoken": "Verdict: moderation held England together. Let's weigh all three.",
         "counter": "Keeping roughly 8,000 familiar parish priests under active 1559 visitations mattered equally in calming villages wary of sudden reform."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 5.47,
-          "voiceEnd": 4.97,
-          "spoken": "Why did Elizabeth design her 1559 religious settlement as a cautious middle way?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 5.47,
-          "dur": 10.88,
-          "voiceEnd": 10.46,
-          "spoken": "First, May 1559's Act of Supremacy broke with Rome, giving Elizabeth the Supreme Governor title to calm Catholics and requiring officials to swear the Oath of Supremacy."
-        },
-        {
-          "stageIdx": 2,
-          "start": 16.35,
-          "dur": 11.33,
-          "voiceEnd": 10.91,
-          "spoken": "Second, the 1559 Act of Uniformity blended communion wording with a one shilling weekly recusant fine, while fifty-seven Royal Injunctions balanced English Bibles with traditional robes."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.68,
-          "dur": 13.67,
-          "voiceEnd": 12.87,
-          "spoken": "Third, 125 commissioners ran royal visitations while roughly 8,000 priests kept their parishes, confirming the Church of England's role in society as sermons and church courts policed villages."
-        },
-        {
-          "stageIdx": 4,
-          "start": 41.35,
-          "dur": 4.42,
-          "voiceEnd": 4.04,
-          "spoken": "Verdict: moderation held England together. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 45.77,
-          "dur": 5.144,
-          "voiceEnd": 4.774,
-          "spoken": "On point one, careful legal wording cut Rome out while calming moderate Catholics."
-        },
-        {
-          "stageIdx": 6,
-          "start": 50.914,
-          "dur": 7.14,
-          "voiceEnd": 6.76,
-          "spoken": "Most decisively, point two, blended worship and familiar robes let moderates and traditionalists share one church."
-        },
-        {
-          "stageIdx": 7,
-          "start": 58.054,
-          "dur": 6.34,
-          "voiceEnd": 5.84,
-          "spoken": "On point three, familiar village vicars and church courts anchored royal obedience across every shire."
-        },
-        {
-          "stageIdx": 8,
-          "start": 64.394,
-          "dur": 9.82,
-          "voiceEnd": 9.07,
-          "spoken": "Or argue: Keeping roughly 8,000 familiar parish priests under active 1559 visitations mattered equally in calming villages wary of sudden reform."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_1_3",
@@ -387,9 +265,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Both Sides Test the Middle Way?",
-      "audioPath": "/audio/rapid_recap/eee/rapid_map_lesson_1_3.mp3",
-      "totalAudioDuration": 75.46,
-      "avgWpm": 134.4,
+      "hookSpoken": "Why did both Puritans and Catholics test Elizabeth's religious settlement during the 1560s?",
       "nodes": [
         {
           "tag": "PURITAN CHALLENGE",
@@ -400,7 +276,9 @@
             "37 London clergy cut"
           ],
           "color": "#38BDF8",
+          "spoken": "First, the Puritan challenge saw returning Geneva exiles oppose crucifixes and spark the 1566 vestments dispute until Archbishop Matthew Parker suspended thirty-seven London clergy, limiting its impact.",
           "judgementLine": "Vocal at court, weak outside towns",
+          "judgementSpoken": "On point one, Puritans lacked a rival claimant and backed down under strict uniform dress.",
           "boost": [
             "Royal Chapel crucifix",
             "Vestments rulebook",
@@ -433,7 +311,9 @@
             "Northern Catholic lords"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, the domestic Catholic challenge stayed quiet as Church papists complied, yet northern Catholic nobility ignored fines, kept secret Masses, and built hidden priest holes.",
           "judgementLine": "Quietly endured inside shires and manors",
+          "judgementSpoken": "On point two, lenient enforcement kept early English Catholics calm, yet northern lords stayed loyal to Rome.",
           "boost": [
             "Church papists & holes",
             "Council of Trent (1562)",
@@ -466,7 +346,9 @@
             "£85,000 loan seized"
           ],
           "color": "#FB7185",
+          "spoken": "Third, after the 1562–64 French war, the Papacy and foreign powers loomed as the Duke of Alba led 10,000 Spanish troops before Elizabeth seized the £85,000 Genoese loan.",
           "judgementLine": "Turned private faith into security threat",
+          "judgementSpoken": "Most decisively, point three, foreign armies across the Channel made English Catholic dissent deeply perilous.",
           "boost": [
             "France war (1562–64)",
             "Duke of Alba (1567)",
@@ -496,73 +378,9 @@
         "winningNodeIndex": 2,
         "headline": "Foreign Powers Raised the Threat",
         "sub": "Home dissent simmered — foreign armies lit the fuse",
+        "introSpoken": "Verdict: foreign powers raised the threat. Let's weigh all three.",
         "counter": "Northern Catholic nobility remained deeply stubborn inside England, giving foreign monarchs ready-made allies whenever rebellion seemed likely."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 5.89,
-          "voiceEnd": 5.39,
-          "spoken": "Why did both Puritans and Catholics test Elizabeth's religious settlement during the 1560s?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 5.89,
-          "dur": 12.18,
-          "voiceEnd": 11.76,
-          "spoken": "First, the Puritan challenge saw returning Geneva exiles oppose crucifixes and spark the 1566 vestments dispute until Archbishop Matthew Parker suspended thirty-seven London clergy, limiting its impact."
-        },
-        {
-          "stageIdx": 2,
-          "start": 18.07,
-          "dur": 10.77,
-          "voiceEnd": 10.35,
-          "spoken": "Second, the domestic Catholic challenge stayed quiet as Church papists complied, yet northern Catholic nobility ignored fines, kept secret Masses, and built hidden priest holes."
-        },
-        {
-          "stageIdx": 3,
-          "start": 28.84,
-          "dur": 12.73,
-          "voiceEnd": 11.93,
-          "spoken": "Third, after the 1562–64 French war, the Papacy and foreign powers loomed as the Duke of Alba led 10,000 Spanish troops before Elizabeth seized the £85,000 Genoese loan."
-        },
-        {
-          "stageIdx": 4,
-          "start": 41.57,
-          "dur": 4.62,
-          "voiceEnd": 4.24,
-          "spoken": "Verdict: foreign powers raised the threat. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 46.19,
-          "dur": 5.92,
-          "voiceEnd": 5.556,
-          "spoken": "On point one, Puritans lacked a rival claimant and backed down under strict uniform dress."
-        },
-        {
-          "stageIdx": 6,
-          "start": 52.109,
-          "dur": 6.9,
-          "voiceEnd": 6.52,
-          "spoken": "On point two, lenient enforcement kept early English Catholics calm, yet northern lords stayed loyal to Rome."
-        },
-        {
-          "stageIdx": 7,
-          "start": 59.009,
-          "dur": 7.22,
-          "voiceEnd": 6.72,
-          "spoken": "Most decisively, point three, foreign armies across the Channel made English Catholic dissent deeply perilous."
-        },
-        {
-          "stageIdx": 8,
-          "start": 66.23,
-          "dur": 9.23,
-          "voiceEnd": 8.48,
-          "spoken": "Or argue: Northern Catholic nobility remained deeply stubborn inside England, giving foreign monarchs ready-made allies whenever rebellion seemed likely."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_1_4",
@@ -571,9 +389,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Was Mary Stuart Such a Danger in 1568?",
-      "audioPath": "/audio/rapid_recap/eee/rapid_map_lesson_1_4.mp3",
-      "totalAudioDuration": 74.43,
-      "avgWpm": 141.1,
+      "hookSpoken": "Why was Mary, Queen of Scots such a dangerous problem for Elizabeth between 1568 and 1569?",
       "nodes": [
         {
           "tag": "ROYAL CLAIM",
@@ -584,7 +400,9 @@
             "Son James born (1566)"
           ],
           "color": "#38BDF8",
+          "spoken": "First, Mary, Queen of Scots carried Margaret Tudor's bloodline, bore her son James in 1566, and looked legitimate to Catholics backing her claim to the English throne.",
           "judgementLine": "Gave Catholic critics an instant replacement",
+          "judgementSpoken": "Most decisively, point one, Mary's royal blood and son gave Catholics a ready alternative queen.",
           "boost": [
             "Landed Cumbria (1568)",
             "Catholic rightful heir",
@@ -617,7 +435,9 @@
             "No verdict (Jan 1569)"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, after Darnley's 1567 murder and Langside defeat, the 1568–69 York and Westminster inquiry saw the Casket Letters shown yet reached no verdict in January 1569.",
           "judgementLine": "Trapped relations in an endless stalemate",
+          "judgementSpoken": "On point two, every option carried fatal risk, forcing Elizabeth to keep Mary under house arrest.",
           "boost": [
             "Bothwell & Lochleven",
             "York inquiry (1568–69)",
@@ -650,7 +470,9 @@
             "Dudley confessed (1569)"
           ],
           "color": "#FB7185",
+          "spoken": "Third, held under house arrest in English castles, Mary drew secret court plots to marry the Duke of Norfolk until Robert Dudley confessed the match in 1569.",
           "judgementLine": "Turned English councillors into plotters",
+          "judgementSpoken": "On point three, court plots pulled England's highest duke and northern earls straight towards open rebellion.",
           "boost": [
             "Castles drew plots",
             "Duke of Norfolk plan",
@@ -680,73 +502,9 @@
         "winningNodeIndex": 0,
         "headline": "Mary’s Claim Fuelled Every Plot",
         "sub": "Court plots sparked — her Tudor claim made them lethal",
+        "introSpoken": "Verdict: Mary's claim fuelled every plot. Let's weigh all three.",
         "counter": "Keeping Mary indefinitely inside English castles turned that paper claim into a living magnet for Norfolk and rebellious northern earls."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.99,
-          "voiceEnd": 6.49,
-          "spoken": "Why was Mary, Queen of Scots such a dangerous problem for Elizabeth between 1568 and 1569?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.99,
-          "dur": 10.5,
-          "voiceEnd": 10.08,
-          "spoken": "First, Mary, Queen of Scots carried Margaret Tudor's bloodline, bore her son James in 1566, and looked legitimate to Catholics backing her claim to the English throne."
-        },
-        {
-          "stageIdx": 2,
-          "start": 17.49,
-          "dur": 13.07,
-          "voiceEnd": 12.65,
-          "spoken": "Second, after Darnley's 1567 murder and Langside defeat, the 1568–69 York and Westminster inquiry saw the Casket Letters shown yet reached no verdict in January 1569."
-        },
-        {
-          "stageIdx": 3,
-          "start": 30.56,
-          "dur": 10.49,
-          "voiceEnd": 9.699,
-          "spoken": "Third, held under house arrest in English castles, Mary drew secret court plots to marry the Duke of Norfolk until Robert Dudley confessed the match in 1569."
-        },
-        {
-          "stageIdx": 4,
-          "start": 41.05,
-          "dur": 4.82,
-          "voiceEnd": 4.44,
-          "spoken": "Verdict: Mary's claim fuelled every plot. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 45.87,
-          "dur": 6.62,
-          "voiceEnd": 6.24,
-          "spoken": "Most decisively, point one, Mary's royal blood and son gave Catholics a ready alternative queen."
-        },
-        {
-          "stageIdx": 6,
-          "start": 52.49,
-          "dur": 6.294,
-          "voiceEnd": 5.926,
-          "spoken": "On point two, every option carried fatal risk, forcing Elizabeth to keep Mary under house arrest."
-        },
-        {
-          "stageIdx": 7,
-          "start": 58.784,
-          "dur": 6.338,
-          "voiceEnd": 5.849,
-          "spoken": "On point three, court plots pulled England's highest duke and northern earls straight towards open rebellion."
-        },
-        {
-          "stageIdx": 8,
-          "start": 65.121,
-          "dur": 9.31,
-          "voiceEnd": 8.56,
-          "spoken": "Or argue: Keeping Mary indefinitely inside English castles turned that paper claim into a living magnet for Norfolk and rebellious northern earls."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_2_1",
@@ -755,9 +513,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Elizabeth Execute Mary in 1587?",
-      "audioPath": "/audio/rapid_recap/eee/rapid_map_lesson_2_1.mp3",
-      "totalAudioDuration": 80.05,
-      "avgWpm": 134.2,
+      "hookSpoken": "Why did Catholic revolts and plots finally persuade Elizabeth to execute Mary, Queen of Scots in 1587?",
       "nodes": [
         {
           "tag": "NORTHERN REVOLT",
@@ -768,7 +524,9 @@
             "450 rebels executed"
           ],
           "color": "#38BDF8",
+          "spoken": "First, the 1569–70 Revolt of the Northern Earls put 4,600 rebels in Durham Cathedral for Mass to free Mary, yet no Spanish troops came and 450 were executed.",
           "judgementLine": "Proved Mary drew armed rebellion inside England",
+          "judgementSpoken": "On point one, the northern rising showed Mary would keep inspiring armed revolt inside England.",
           "boost": [
             "Northumberland & Earl",
             "Hartlepool seized",
@@ -801,7 +559,9 @@
             "Walsingham spy network"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, Pope Pius's February 1570 Papal Bull, the Ridolfi and Throckmorton plots, and Walsingham's network of spies proved foreign powers backed Mary to kill Elizabeth.",
           "judgementLine": "Turned every Catholic into a suspected plotter",
+          "judgementSpoken": "On point two, repeated foreign plots convinced Parliament only tough laws and spies kept Elizabeth alive.",
           "boost": [
             "1571 Treasons Act",
             "£20 fines & Jesuits",
@@ -834,7 +594,9 @@
             "Beheaded 8 Feb 1587"
           ],
           "color": "#FB7185",
+          "spoken": "Third, in the 1586 Babington Plot, Thomas Phelippes cracked the code inside Mary's beer-barrel letters, sealing her Fotheringhay execution when she was beheaded on 8 February 1587.",
           "judgementLine": "Delivered direct proof Mary backed murder",
+          "judgementSpoken": "Most decisively, point three, Mary's written approval of murder left Elizabeth unable to stop her execution.",
           "boost": [
             "6 killers, 60,000 men",
             "Act for Queen's Safety",
@@ -864,73 +626,9 @@
         "winningNodeIndex": 2,
         "headline": "Babington Proof Sealed Mary’s Fate",
         "sub": "Earlier plots built fear — written proof forced death",
+        "introSpoken": "Verdict: the Babington proof sealed Mary's fate. Let's weigh all three.",
         "counter": "Earlier plots from 1569 to 1583 and the 1570 Papal Bull already convinced Parliament to pass the Bond of Association before 1586."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.79,
-          "voiceEnd": 6.29,
-          "spoken": "Why did Catholic revolts and plots finally persuade Elizabeth to execute Mary, Queen of Scots in 1587?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.79,
-          "dur": 12.77,
-          "voiceEnd": 12.35,
-          "spoken": "First, the 1569–70 Revolt of the Northern Earls put 4,600 rebels in Durham Cathedral for Mass to free Mary, yet no Spanish troops came and 450 were executed."
-        },
-        {
-          "stageIdx": 2,
-          "start": 19.56,
-          "dur": 10.57,
-          "voiceEnd": 10.15,
-          "spoken": "Second, Pope Pius's February 1570 Papal Bull, the Ridolfi and Throckmorton plots, and Walsingham's network of spies proved foreign powers backed Mary to kill Elizabeth."
-        },
-        {
-          "stageIdx": 3,
-          "start": 30.13,
-          "dur": 13.4,
-          "voiceEnd": 12.6,
-          "spoken": "Third, in the 1586 Babington Plot, Thomas Phelippes cracked the code inside Mary's beer-barrel letters, sealing her Fotheringhay execution when she was beheaded on 8 February 1587."
-        },
-        {
-          "stageIdx": 4,
-          "start": 43.53,
-          "dur": 5.31,
-          "voiceEnd": 4.93,
-          "spoken": "Verdict: the Babington proof sealed Mary's fate. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 48.84,
-          "dur": 5.927,
-          "voiceEnd": 5.556,
-          "spoken": "On point one, the northern rising showed Mary would keep inspiring armed revolt inside England."
-        },
-        {
-          "stageIdx": 6,
-          "start": 54.767,
-          "dur": 6.36,
-          "voiceEnd": 5.98,
-          "spoken": "On point two, repeated foreign plots convinced Parliament only tough laws and spies kept Elizabeth alive."
-        },
-        {
-          "stageIdx": 7,
-          "start": 61.127,
-          "dur": 7.38,
-          "voiceEnd": 6.88,
-          "spoken": "Most decisively, point three, Mary's written approval of murder left Elizabeth unable to stop her execution."
-        },
-        {
-          "stageIdx": 8,
-          "start": 68.507,
-          "dur": 11.54,
-          "voiceEnd": 10.79,
-          "spoken": "Or argue: Earlier plots from 1569 to 1583 and the 1570 Papal Bull already convinced Parliament to pass the Bond of Association before 1586."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_2_2",
@@ -939,9 +637,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Anglo-Spanish Rivalry Turn Bitter?",
-      "audioPath": "/audio/rapid_recap/eee/rapid_map_lesson_2_2.mp3",
-      "totalAudioDuration": 79.09,
-      "avgWpm": 132.8,
+      "hookSpoken": "Why did political, religious, and commercial rivalry between England and Spain turn bitter from 1569 to 1585?",
       "nodes": [
         {
           "tag": "POLITICS & FAITH",
@@ -952,7 +648,9 @@
             "Sea Beggars (1572)"
           ],
           "color": "#38BDF8",
+          "spoken": "First, political and religious rivalry pitted Protestants against Catholics as Philip ruled Antwerp and the Netherlands, where England backed Dutch rebels and expelled Sea Beggars in 1572.",
           "judgementLine": "Made opposite shores strategic flashpoints",
+          "judgementSpoken": "On point one, neither ruler felt safe while rivals backed religious enemies across the Channel.",
           "boost": [
             "Spanish Netherlands",
             "Quiet loans to rebels",
@@ -985,7 +683,9 @@
             "Drake knighted (1581)"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, commercial rivalry drove privateering and the activities of Drake after San Juan de Ulúa in 1568, yielding £400,000 Golden Hind plunder before his 1581 knighthood.",
           "judgementLine": "Turned trade rows into personal royal insult",
+          "judgementSpoken": "Most decisively, point two, knighting Drake after silver raids convinced King Philip that Elizabeth backed theft.",
           "boost": [
             "Trade licence banned",
             "Panama mule ambushes",
@@ -1018,7 +718,9 @@
             "Antwerp fell (1585)"
           ],
           "color": "#FB7185",
+          "spoken": "Third, indirect diplomacy collapsed as King Philip seized Portugal in 1580, Dutch leader William of Orange was killed in 1584, and Antwerp fell to Spain in 1585.",
           "judgementLine": "Ended any safe way to avoid war",
+          "judgementSpoken": "On point three, losing Dutch allies forced Elizabeth to abandon Protestants or fight Spain openly.",
           "boost": [
             "Lisbon ocean warships",
             "Duke of Parma advance",
@@ -1048,73 +750,9 @@
         "winningNodeIndex": 1,
         "headline": "Drake’s Raids Made Rivalry Personal",
         "sub": "Politics drove mistrust — knighting Drake sparked fury",
+        "introSpoken": "Verdict: Drake's raids made rivalry personal. Let's weigh all three.",
         "counter": "Philip II seizing Portugal in 1580 and Antwerp falling in 1585 forced open military intervention even without Drake's Pacific plunder."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 8.08,
-          "voiceEnd": 7.58,
-          "spoken": "Why did political, religious, and commercial rivalry between England and Spain turn bitter from 1569 to 1585?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 8.08,
-          "dur": 11.26,
-          "voiceEnd": 10.84,
-          "spoken": "First, political and religious rivalry pitted Protestants against Catholics as Philip ruled Antwerp and the Netherlands, where England backed Dutch rebels and expelled Sea Beggars in 1572."
-        },
-        {
-          "stageIdx": 2,
-          "start": 19.34,
-          "dur": 13.1,
-          "voiceEnd": 12.68,
-          "spoken": "Second, commercial rivalry drove privateering and the activities of Drake after San Juan de Ulúa in 1568, yielding £400,000 Golden Hind plunder before his 1581 knighthood."
-        },
-        {
-          "stageIdx": 3,
-          "start": 32.44,
-          "dur": 11.56,
-          "voiceEnd": 10.76,
-          "spoken": "Third, indirect diplomacy collapsed as King Philip seized Portugal in 1580, Dutch leader William of Orange was killed in 1584, and Antwerp fell to Spain in 1585."
-        },
-        {
-          "stageIdx": 4,
-          "start": 44,
-          "dur": 4.3,
-          "voiceEnd": 3.92,
-          "spoken": "Verdict: Drake's raids made rivalry personal. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 48.3,
-          "dur": 5.831,
-          "voiceEnd": 5.462,
-          "spoken": "On point one, neither ruler felt safe while rivals backed religious enemies across the Channel."
-        },
-        {
-          "stageIdx": 6,
-          "start": 54.131,
-          "dur": 7.06,
-          "voiceEnd": 6.68,
-          "spoken": "Most decisively, point two, knighting Drake after silver raids convinced King Philip that Elizabeth backed theft."
-        },
-        {
-          "stageIdx": 7,
-          "start": 61.191,
-          "dur": 6.57,
-          "voiceEnd": 6.07,
-          "spoken": "On point three, losing Dutch allies forced Elizabeth to abandon Protestants or fight Spain openly."
-        },
-        {
-          "stageIdx": 8,
-          "start": 67.761,
-          "dur": 11.33,
-          "voiceEnd": 10.58,
-          "spoken": "Or argue: Philip II seizing Portugal in 1580 and Antwerp falling in 1585 forced open military intervention even without Drake's Pacific plunder."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_2_3",
@@ -1123,9 +761,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Open War Break Out by 1588?",
-      "audioPath": "/audio/rapid_recap/eee/rapid_map_lesson_2_3.mp3",
-      "totalAudioDuration": 76.64,
-      "avgWpm": 140.9,
+      "hookSpoken": "Why did tensions with Spain erupt into open war and the Armada between 1585 and 1588?",
       "nodes": [
         {
           "tag": "NETHERLANDS TREATY",
@@ -1136,7 +772,9 @@
             "Ships seized in Spain"
           ],
           "color": "#38BDF8",
+          "spoken": "First, August 1585's Treaty of Nonsuch brought direct English involvement in the Netherlands with 7,400 soldiers, so Philip seized merchant ships in Spain, treating it as open war.",
           "judgementLine": "Swapped quiet loans for direct army clash",
+          "judgementSpoken": "Most decisively, point one, sending English troops against Spain ended years of shadow conflict instantly.",
           "boost": [
             "Treaty of Nonsuch",
             "Robert Dudley sent out",
@@ -1169,7 +807,9 @@
             "Held port of Ostend"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, the actions of Robert Dudley deepened mistrust as Governor-General in 1586, yet his troops, short of funds, still held the deep-water port of Ostend against Spain.",
           "judgementLine": "Worsened rift while slowing Parma's advance",
+          "judgementSpoken": "On point two, Dudley angered both monarchs, yet holding Ostend still denied Spain an invasion port.",
           "boost": [
             "Elizabeth wanted peace",
             "Anglo-Dutch rows",
@@ -1202,7 +842,9 @@
             "Armada delayed 1 year"
           ],
           "color": "#FB7185",
+          "spoken": "Third, Drake and the 1587 raid on Cadiz, singeing the King of Spain's beard, sank thirty Spanish ships, destroyed barrel wood, and delayed the Armada by one year.",
           "judgementLine": "Humiliated Spain and bought vital time",
+          "judgementSpoken": "On point three, burning ships inside Cadiz bought Elizabeth twelve precious months to prepare England's navy.",
           "boost": [
             "3-day Cadiz strike",
             "American ships seized",
@@ -1232,73 +874,9 @@
         "winningNodeIndex": 0,
         "headline": "Nonsuch Triggered Open War",
         "sub": "Cadiz delayed Spain — Nonsuch started open conflict",
+        "introSpoken": "Verdict: the Treaty of Nonsuch triggered open war. Let's weigh all three.",
         "counter": "Drake's 1587 Cadiz raid humiliated Philip personally and ensured Spain sailed in 1588 with hurried repairs and rotting food barrels."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.49,
-          "voiceEnd": 5.99,
-          "spoken": "Why did tensions with Spain erupt into open war and the Armada between 1585 and 1588?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.49,
-          "dur": 12.46,
-          "voiceEnd": 12.04,
-          "spoken": "First, August 1585's Treaty of Nonsuch brought direct English involvement in the Netherlands with 7,400 soldiers, so Philip seized merchant ships in Spain, treating it as open war."
-        },
-        {
-          "stageIdx": 2,
-          "start": 18.95,
-          "dur": 11.9,
-          "voiceEnd": 11.48,
-          "spoken": "Second, the actions of Robert Dudley deepened mistrust as Governor-General in 1586, yet his troops, short of funds, still held the deep-water port of Ostend against Spain."
-        },
-        {
-          "stageIdx": 3,
-          "start": 30.85,
-          "dur": 11.05,
-          "voiceEnd": 10.25,
-          "spoken": "Third, Drake and the 1587 raid on Cadiz, singeing the King of Spain's beard, sank thirty Spanish ships, destroyed barrel wood, and delayed the Armada by one year."
-        },
-        {
-          "stageIdx": 4,
-          "start": 41.9,
-          "dur": 4.74,
-          "voiceEnd": 4.36,
-          "spoken": "Verdict: the Treaty of Nonsuch triggered open war. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 46.64,
-          "dur": 6.54,
-          "voiceEnd": 6.16,
-          "spoken": "Most decisively, point one, sending English troops against Spain ended years of shadow conflict instantly."
-        },
-        {
-          "stageIdx": 6,
-          "start": 53.18,
-          "dur": 6.46,
-          "voiceEnd": 6.08,
-          "spoken": "On point two, Dudley angered both monarchs, yet holding Ostend still denied Spain an invasion port."
-        },
-        {
-          "stageIdx": 7,
-          "start": 59.64,
-          "dur": 6.78,
-          "voiceEnd": 6.28,
-          "spoken": "On point three, burning ships inside Cadiz bought Elizabeth twelve precious months to prepare England's navy."
-        },
-        {
-          "stageIdx": 8,
-          "start": 66.42,
-          "dur": 10.22,
-          "voiceEnd": 9.47,
-          "spoken": "Or argue: Drake's 1587 Cadiz raid humiliated Philip personally and ensured Spain sailed in 1588 with hurried repairs and rotting food barrels."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_2_4",
@@ -1307,9 +885,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did the Spanish Armada Fail in 1588?",
-      "audioPath": "/audio/rapid_recap/eee/rapid_map_lesson_2_4.mp3",
-      "totalAudioDuration": 70.1,
-      "avgWpm": 143.8,
+      "hookSpoken": "Why did Philip the Second's Spanish Armada fail to invade England in 1588?",
       "nodes": [
         {
           "tag": "FLAWED SPANISH PLAN",
@@ -1320,7 +896,9 @@
             "Crescent formation"
           ],
           "color": "#38BDF8",
+          "spoken": "First, Philip's invasion plan sent 130 ships and 30,000 men in crescent formation under Medina Sidonia, yet Parma held no deep-water port in Flanders for Spanish galleons.",
           "judgementLine": "Left link-up dependent on calm seas",
+          "judgementSpoken": "On point one, lacking a Flanders harbour left Spain's fleet and army link-up dangerously fragile.",
           "boost": [
             "Parma's 27,000 troops",
             "No naval experience",
@@ -1350,10 +928,12 @@
           "chips": [
             "8 Calais fireships",
             "Race-built warships",
-            "4-wheeled gun carts"
+            "4-wheeled gun carriages"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, eight blazing Calais fireships scattered Spain's crescent, then sleek race-built warships firing bronze culverins on four-wheeled gun carriages battered the Armada at Gravelines.",
           "judgementLine": "Broke Spain's link-up before storms",
+          "judgementSpoken": "Most decisively, point two, fireships and fast guns broke Spain's crescent before storms even began.",
           "boost": [
             "7 Aug fireships drift",
             "8 Aug Gravelines battle",
@@ -1386,7 +966,9 @@
             "67 ships limped home"
           ],
           "color": "#FB7185",
+          "spoken": "Third, fierce gales dubbed the Protestant Wind pushed Spain around Scotland and the Irish coast, wrecking over twenty-five galleons until only sixty-seven ships limped home.",
           "judgementLine": "Turned defeat into catastrophic loss",
+          "judgementSpoken": "On point three, Atlantic gales finished the fleet, yet English guns had already secured victory.",
           "boost": [
             "No spare iron anchors",
             "25+ Irish shipwrecks",
@@ -1416,73 +998,9 @@
         "winningNodeIndex": 1,
         "headline": "English Tactics Broke the Fleet",
         "sub": "Fireships and fast guns won victory before storms",
+        "introSpoken": "Verdict: English tactics broke the fleet. Let's weigh all three.",
         "counter": "Without a deep-water port in Flanders, Medina Sidonia's invasion plan was flawed before battle, and Irish storms sealed the scale of loss."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 5.388,
-          "voiceEnd": 4.895,
-          "spoken": "Why did Philip the Second's Spanish Armada fail to invade England in 1588?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 5.388,
-          "dur": 11.38,
-          "voiceEnd": 10.96,
-          "spoken": "First, Philip's invasion plan sent 130 ships and 30,000 men in crescent formation under Medina Sidonia, yet Parma held no deep-water port in Flanders for Spanish galleons."
-        },
-        {
-          "stageIdx": 2,
-          "start": 16.768,
-          "dur": 10.61,
-          "voiceEnd": 10.19,
-          "spoken": "Second, eight blazing Calais fireships scattered Spain's crescent, then sleek race-built warships firing bronze culverins on four-wheeled gun carts battered the Armada at Gravelines."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.378,
-          "dur": 10.32,
-          "voiceEnd": 9.52,
-          "spoken": "Third, fierce gales dubbed the Protestant Wind pushed Spain around Scotland and the Irish coast, wrecking over twenty-five galleons until only sixty-seven ships limped home."
-        },
-        {
-          "stageIdx": 4,
-          "start": 37.698,
-          "dur": 4.26,
-          "voiceEnd": 3.88,
-          "spoken": "Verdict: English tactics broke the fleet. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 41.958,
-          "dur": 5.82,
-          "voiceEnd": 5.44,
-          "spoken": "On point one, lacking a Flanders harbour left Spain's fleet and army link-up dangerously fragile."
-        },
-        {
-          "stageIdx": 6,
-          "start": 47.778,
-          "dur": 6.54,
-          "voiceEnd": 6.16,
-          "spoken": "Most decisively, point two, fireships and fast guns broke Spain's crescent before storms even began."
-        },
-        {
-          "stageIdx": 7,
-          "start": 54.318,
-          "dur": 6.045,
-          "voiceEnd": 5.556,
-          "spoken": "On point three, Atlantic gales finished the fleet, yet English guns had already secured victory."
-        },
-        {
-          "stageIdx": 8,
-          "start": 60.363,
-          "dur": 9.74,
-          "voiceEnd": 8.99,
-          "spoken": "Or argue: Without a deep-water port in Flanders, Medina Sidonia's invasion plan was flawed before battle, and Irish storms sealed the scale of loss."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_3_1",
@@ -1491,9 +1009,7 @@
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "Education & Leisure: Change or Continuity?",
-      "audioPath": "/audio/rapid_recap/eee/rapid_map_lesson_3_1.mp3",
-      "totalAudioDuration": 76.06,
-      "avgWpm": 138.8,
+      "hookSpoken": "How far did Elizabethan education and leisure bring change, and how far did old social divisions stay the same?",
       "nodes": [
         {
           "tag": "CHANGE • SCHOOLS",
@@ -1504,7 +1020,9 @@
             "Emmanuel College 1584"
           ],
           "color": "#38BDF8",
+          "spoken": "First, over seventy grammar schools opened in the 1560s and 1570s, alongside petty and dame schools plus Protestant university colleges like Cambridge's Emmanuel College in 1584.",
           "judgementLine": "Expanded schooling for town boys mostly",
+          "judgementSpoken": "On point one, new schools grew fast, yet schooling still prepared boys for fixed social ranks.",
           "boost": [
             "Wooden hornbooks used",
             "6am to 5pm Latin days",
@@ -1537,7 +1055,9 @@
             "1p yard groundlings"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, 1572 actor licences pushed troupes into permanent playhouses, starting with James Burbage's The Theatre in 1576, drawing two thousand Londoners including one-penny yard groundlings.",
           "judgementLine": "Built England's first commercial stage boom",
+          "judgementSpoken": "On point two, London playhouses built a vibrant commercial stage, yet ticket prices still matched rank.",
           "boost": [
             "Curtain & Rose stages",
             "2,000 mixed audience",
@@ -1570,7 +1090,9 @@
             "Class-divided sports"
           ],
           "color": "#FB7185",
+          "spoken": "Third, rank stayed rigid as barely thirty per cent of men and ten per cent of women could read, nobles hired home tutors, and class-divided sports mirrored wealth.",
           "judgementLine": "Kept wealth and gender gaps firmly locked",
+          "judgementSpoken": "Most decisively, point three, low rural literacy, noble tutors, and class-divided sports kept Tudor hierarchy unchanged.",
           "boost": [
             "Field work from age six",
             "Roger Ascham tutoring",
@@ -1600,73 +1122,9 @@
         "winningNodeIndex": 2,
         "headline": "Continuity Ruled Everyday Life",
         "sub": "More schools and theatres still served Tudor rank",
+        "introSpoken": "Verdict: continuity ruled everyday life. Let's weigh all three.",
         "counter": "Over seventy new grammar schools and London playhouses seating 2,000 marked real urban change for town merchants and workers."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 7.135,
-          "voiceEnd": 6.639,
-          "spoken": "How far did Elizabethan education and leisure bring change, and how far did old social divisions stay the same?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 7.135,
-          "dur": 11.44,
-          "voiceEnd": 11.02,
-          "spoken": "First, over seventy grammar schools opened in the 1560s and 1570s, alongside petty and dame schools plus Protestant university colleges like Cambridge's Emmanuel College in 1584."
-        },
-        {
-          "stageIdx": 2,
-          "start": 18.575,
-          "dur": 12.33,
-          "voiceEnd": 11.91,
-          "spoken": "Second, 1572 actor licences pushed troupes into permanent playhouses, starting with James Burbage's The Theatre in 1576, drawing two thousand Londoners including one-penny yard groundlings."
-        },
-        {
-          "stageIdx": 3,
-          "start": 30.905,
-          "dur": 10.988,
-          "voiceEnd": 10.204,
-          "spoken": "Third, rank stayed rigid as barely thirty per cent of men and ten per cent of women could read, nobles hired home tutors, and class-divided sports mirrored wealth."
-        },
-        {
-          "stageIdx": 4,
-          "start": 41.893,
-          "dur": 4.85,
-          "voiceEnd": 4.47,
-          "spoken": "Verdict: continuity ruled everyday life. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 46.743,
-          "dur": 6.298,
-          "voiceEnd": 5.926,
-          "spoken": "On point one, new schools grew fast, yet schooling still prepared boys for fixed social ranks."
-        },
-        {
-          "stageIdx": 6,
-          "start": 53.041,
-          "dur": 6.42,
-          "voiceEnd": 6.04,
-          "spoken": "On point two, London playhouses built a vibrant commercial stage, yet ticket prices still matched rank."
-        },
-        {
-          "stageIdx": 7,
-          "start": 59.461,
-          "dur": 8.26,
-          "voiceEnd": 7.76,
-          "spoken": "Most decisively, point three, low rural literacy, noble tutors, and class-divided sports kept Tudor hierarchy unchanged."
-        },
-        {
-          "stageIdx": 8,
-          "start": 67.721,
-          "dur": 8.34,
-          "voiceEnd": 7.59,
-          "spoken": "Or argue: Over seventy new grammar schools and London playhouses seating 2,000 marked real urban change for town merchants and workers."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_3_2",
@@ -1675,9 +1133,7 @@
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "Poor Laws 1558–88: Change or Continuity?",
-      "audioPath": "/audio/rapid_recap/eee/rapid_map_lesson_3_2.mp3",
-      "totalAudioDuration": 74.49,
-      "avgWpm": 140.2,
+      "hookSpoken": "How far did Elizabethan attitudes and policies towards the poor change between 1558 and 1588?",
       "nodes": [
         {
           "tag": "BEFORE • RISING NEED",
@@ -1688,7 +1144,9 @@
             "Rack-renting squeezed"
           ],
           "color": "#38BDF8",
+          "spoken": "First, poverty and vagabondage rose as population grew from three to four million, bad harvests hiked prices, rack-renting squeezed tenants, and enclosure turned fields over to sheep.",
           "judgementLine": "Overwhelmed old charity across every parish",
+          "judgementSpoken": "On point one, rising population and lost farm jobs overwhelmed traditional village charity.",
           "boost": [
             "Debasement & harvests",
             "80% woollen cloth trade",
@@ -1721,7 +1179,9 @@
             "Second offence: death"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, dividing idle from impotent poor amid vagabondage panics, the 1572 Vagabonds Act had fit beggars whipped and burned through the ear, with death for a second offence.",
           "judgementLine": "Still treated roaming poverty as dangerous crime",
+          "judgementSpoken": "On point two, lacking a police force, fearful magistrates kept brutal punishments for roving beggars.",
           "boost": [
             "Impotent vs idle poor",
             "No local police & fear",
@@ -1754,7 +1214,9 @@
             "Houses of Correction"
           ],
           "color": "#FB7185",
+          "spoken": "Third, changing attitudes and policies brought a compulsory 1572 weekly poor rate, while 1576 recognised unemployment by funding raw wool for parish work and county Houses of Correction.",
           "judgementLine": "Turned poverty relief into national legal duty",
+          "judgementSpoken": "Most decisively, point three, compulsory parish relief and paid work acknowledged willing workers could lack jobs.",
           "boost": [
             "JP parish poor register",
             "Hemp, flax & iron paid",
@@ -1784,73 +1246,9 @@
         "winningNodeIndex": 2,
         "headline": "Relief Became a Legal State Duty",
         "sub": "Punishments lingered — 1572 and 1576 built national care",
+        "introSpoken": "Verdict: poor relief became a legal state duty. Let's weigh all three.",
         "counter": "Fear of vagabondage kept brutal whipping, ear-burning, and execution threats inside the 1572 law for fit unlicensed beggars."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.72,
-          "voiceEnd": 6.22,
-          "spoken": "How far did Elizabethan attitudes and policies towards the poor change between 1558 and 1588?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.72,
-          "dur": 11.01,
-          "voiceEnd": 10.59,
-          "spoken": "First, poverty and vagabondage rose as population grew from three to four million, bad harvests hiked prices, rack-renting squeezed tenants, and enclosure turned fields over to sheep."
-        },
-        {
-          "stageIdx": 2,
-          "start": 17.73,
-          "dur": 11.17,
-          "voiceEnd": 10.75,
-          "spoken": "Second, dividing idle from impotent poor amid vagabondage panics, the 1572 Vagabonds Act had fit beggars whipped and burned through the ear, with death for a second offence."
-        },
-        {
-          "stageIdx": 3,
-          "start": 28.9,
-          "dur": 12.64,
-          "voiceEnd": 11.84,
-          "spoken": "Third, changing attitudes and policies brought a compulsory 1572 weekly poor rate, while 1576 recognised unemployment by funding raw wool for parish work and county Houses of Correction."
-        },
-        {
-          "stageIdx": 4,
-          "start": 41.54,
-          "dur": 4.9,
-          "voiceEnd": 4.52,
-          "spoken": "Verdict: poor relief became a legal state duty. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 46.44,
-          "dur": 5.98,
-          "voiceEnd": 5.6,
-          "spoken": "On point one, rising population and lost farm jobs overwhelmed traditional village charity."
-        },
-        {
-          "stageIdx": 6,
-          "start": 52.42,
-          "dur": 6.3,
-          "voiceEnd": 5.92,
-          "spoken": "On point two, lacking a police force, fearful magistrates kept brutal punishments for roving beggars."
-        },
-        {
-          "stageIdx": 7,
-          "start": 58.72,
-          "dur": 6.38,
-          "voiceEnd": 5.88,
-          "spoken": "Most decisively, point three, compulsory parish relief and paid work acknowledged willing workers could lack jobs."
-        },
-        {
-          "stageIdx": 8,
-          "start": 65.1,
-          "dur": 9.39,
-          "voiceEnd": 8.64,
-          "spoken": "Or argue: Fear of vagabondage kept brutal whipping, ear-burning, and execution threats inside the 1572 law for fit unlicensed beggars."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_3_3",
@@ -1859,9 +1257,7 @@
       "lens": "importance",
       "lensLabel": "3 SHIFTS + VERDICT",
       "hookQuestion": "Why Did Elizabethan Voyages Matter So Much?",
-      "audioPath": "/audio/rapid_recap/eee/rapid_map_lesson_3_3.mp3",
-      "totalAudioDuration": 77.28,
-      "avgWpm": 131.2,
+      "hookSpoken": "Why did Elizabethan exploration and voyages of discovery matter so much between 1558 and 1588?",
       "nodes": [
         {
           "tag": "TECH & SHIPS",
@@ -1872,7 +1268,9 @@
             "Race-built galleons"
           ],
           "color": "#38BDF8",
+          "spoken": "First, new sailing technology like brass astrolabes, marine quadrants, Mercator's 1569 map, and John Hawkins's sleek race-built galleons let English captains cross open oceans safely.",
           "judgementLine": "Made distant ocean crossings realistic",
+          "judgementSpoken": "On point one, better charts and ship designs turned coastal traders into ocean explorers.",
           "boost": [
             "Art of Navigation (1561)",
             "Log-and-line speed rope",
@@ -1905,7 +1303,9 @@
             "Hawkins slave voyages"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, shutting the Antwerp cloth market drove merchants into joint-stock firms to expand Asian trade, while John Hawkins began England's brutal transatlantic slave voyages in the 1560s.",
           "judgementLine": "Pushed merchants beyond Europe for profit",
+          "judgementSpoken": "On point two, blocked wool markets pushed investors worldwide into trade companies and brutal slaving.",
           "boost": [
             "Clashes shut Antwerp",
             "Shared voyage risk",
@@ -1938,7 +1338,9 @@
             "4,700% backer return"
           ],
           "color": "#FB7185",
+          "spoken": "Third, Drake sailed the Golden Hind around the globe, seizing the silver galleon Cacafuego in 1579 for £400,000 in plunder and a 4,700% return for backers.",
           "judgementLine": "Cleared debt and proved England's global reach",
+          "judgementSpoken": "Most decisively, point three, Drake's circumnavigation cleared royal debts, mapped global winds, and pushed Spain towards war.",
           "boost": [
             "Magellan Strait (1578)",
             "Nova Albion (June 1579)",
@@ -1968,73 +1370,9 @@
         "winningNodeIndex": 2,
         "headline": "Drake Turned England Oceanic",
         "sub": "Tech enabled voyages — Drake proved global reach",
+        "introSpoken": "Verdict: Drake's circumnavigation turned England oceanic. Let's weigh all three.",
         "counter": "Mercator charts and Hawkins's race-built galleons made long Atlantic crossings possible before Drake ever sailed past South America."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 7.53,
-          "voiceEnd": 7.03,
-          "spoken": "Why did Elizabethan exploration and voyages of discovery matter so much between 1558 and 1588?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 7.53,
-          "dur": 12.46,
-          "voiceEnd": 12.04,
-          "spoken": "First, new sailing technology like brass astrolabes, marine quadrants, Mercator's 1569 map, and John Hawkins's sleek race-built galleons let English captains cross open oceans safely."
-        },
-        {
-          "stageIdx": 2,
-          "start": 19.99,
-          "dur": 11.64,
-          "voiceEnd": 11.22,
-          "spoken": "Second, shutting the Antwerp cloth market drove merchants into joint-stock firms to expand Asian trade, while John Hawkins began England's brutal transatlantic slave voyages in the 1560s."
-        },
-        {
-          "stageIdx": 3,
-          "start": 31.63,
-          "dur": 12.52,
-          "voiceEnd": 11.72,
-          "spoken": "Third, Drake sailed the Golden Hind around the globe, seizing the silver galleon Cacafuego in 1579 for £400,000 in plunder and a 4,700% return for backers."
-        },
-        {
-          "stageIdx": 4,
-          "start": 44.15,
-          "dur": 5.54,
-          "voiceEnd": 5.16,
-          "spoken": "Verdict: Drake's circumnavigation turned England oceanic. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 49.69,
-          "dur": 5.518,
-          "voiceEnd": 5.151,
-          "spoken": "On point one, better charts and ship designs turned coastal traders into ocean explorers."
-        },
-        {
-          "stageIdx": 6,
-          "start": 55.208,
-          "dur": 5.82,
-          "voiceEnd": 5.44,
-          "spoken": "On point two, blocked wool markets pushed investors worldwide into trade companies and brutal slaving."
-        },
-        {
-          "stageIdx": 7,
-          "start": 61.028,
-          "dur": 7.78,
-          "voiceEnd": 7.28,
-          "spoken": "Most decisively, point three, Drake's circumnavigation cleared royal debts, mapped global winds, and pushed Spain towards war."
-        },
-        {
-          "stageIdx": 8,
-          "start": 68.808,
-          "dur": 8.47,
-          "voiceEnd": 7.72,
-          "spoken": "Or argue: Mercator charts and Hawkins's race-built galleons made long Atlantic crossings possible before Drake ever sailed past South America."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_3_4",
@@ -2043,9 +1381,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Raleigh’s Virginia Colonies Fail?",
-      "audioPath": "/audio/rapid_recap/eee/rapid_map_lesson_3_4.mp3",
-      "totalAudioDuration": 81.72,
-      "avgWpm": 132.2,
+      "hookSpoken": "Why did Sir Walter Raleigh's attempted colonisation of Virginia fail between 1585 and 1588?",
       "nodes": [
         {
           "tag": "MOTIVES & RECRUITS",
@@ -2056,7 +1392,9 @@
             "Grenville vs Lane feud"
           ],
           "color": "#38BDF8",
+          "spoken": "First, Raleigh won a 1584 patent for the colonisation of Virginia seeking gold and raiding bases, yet sent 108 men with few farmers while Grenville and Lane feuded.",
           "judgementLine": "Left the first settlement unable to feed itself",
+          "judgementSpoken": "On point one, sending soldiers instead of skilled farmers left Roanoke unable to feed itself.",
           "boost": [
             "Raleigh 1584 patent",
             "Manteo & Wanchese",
@@ -2089,7 +1427,9 @@
             "Wingina killed (1586)"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, The Tiger spoiled seed corn, Grenville burned Aquascogoc village in 1585 over a silver cup, and Lane killed Chief Wingina in 1586 before Drake rescued starving survivors.",
           "judgementLine": "Cut off the only food keeping Roanoke alive",
+          "judgementSpoken": "Most decisively, point two, spoiled seed and violent raids destroyed Secotan trust, forcing starving settlers away.",
           "boost": [
             "Missed spring sowing",
             "Drought & new diseases",
@@ -2122,7 +1462,9 @@
             "CROATOAN left (1590)"
           ],
           "color": "#FB7185",
+          "spoken": "Third, John White's 115 settlers of 1587 saw Virginia Dare born, yet the 1588 Spanish Armada halted supply ships, leaving only CROATOAN carved when he returned in 1590.",
           "judgementLine": "Trapped the second colony without relief ships",
+          "judgementSpoken": "On point three, war with Spain kept rescue ships home, sealing the second colony's loss.",
           "boost": [
             "Artist John White led",
             "18 Aug 1587 birth",
@@ -2152,73 +1494,9 @@
         "winningNodeIndex": 1,
         "headline": "Lost Food & Trust Doomed 1585",
         "sub": "Poor recruits weakened it — spoiled seed and violence ended it",
+        "introSpoken": "Verdict: lost food and trust doomed the 1585 settlement. Let's weigh all three.",
         "counter": "Wrong recruitment of 108 soldiers without farmers caused reliance on maize from day one, while the 1588 Armada trapped 1587 families."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.37,
-          "voiceEnd": 5.87,
-          "spoken": "Why did Sir Walter Raleigh's attempted colonisation of Virginia fail between 1585 and 1588?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.37,
-          "dur": 11.15,
-          "voiceEnd": 10.73,
-          "spoken": "First, Raleigh won a 1584 patent for the colonisation of Virginia seeking gold and raiding bases, yet sent 108 men with few farmers while Grenville and Lane feuded."
-        },
-        {
-          "stageIdx": 2,
-          "start": 17.52,
-          "dur": 13.5,
-          "voiceEnd": 13.08,
-          "spoken": "Second, The Tiger spoiled seed corn, Grenville burned Aquascogoc village in 1585 over a silver cup, and Lane killed Chief Wingina in 1586 before Drake rescued starving survivors."
-        },
-        {
-          "stageIdx": 3,
-          "start": 31.02,
-          "dur": 13.33,
-          "voiceEnd": 12.53,
-          "spoken": "Third, John White's 115 settlers of 1587 saw Virginia Dare born, yet the 1588 Spanish Armada halted supply ships, leaving only CROATOAN carved when he returned in 1590."
-        },
-        {
-          "stageIdx": 4,
-          "start": 44.35,
-          "dur": 6.38,
-          "voiceEnd": 6,
-          "spoken": "Verdict: lost food and trust doomed the 1585 settlement. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 50.73,
-          "dur": 5.918,
-          "voiceEnd": 5.556,
-          "spoken": "On point one, sending soldiers instead of skilled farmers left Roanoke unable to feed itself."
-        },
-        {
-          "stageIdx": 6,
-          "start": 56.648,
-          "dur": 7.78,
-          "voiceEnd": 7.4,
-          "spoken": "Most decisively, point two, spoiled seed and violent raids destroyed Secotan trust, forcing starving settlers away."
-        },
-        {
-          "stageIdx": 7,
-          "start": 64.428,
-          "dur": 6.033,
-          "voiceEnd": 5.556,
-          "spoken": "On point three, war with Spain kept rescue ships home, sealing the second colony's loss."
-        },
-        {
-          "stageIdx": 8,
-          "start": 70.461,
-          "dur": 11.26,
-          "voiceEnd": 10.51,
-          "spoken": "Or argue: Wrong recruitment of 108 soldiers without farmers caused reliance on maize from day one, while the 1588 Armada trapped 1587 families."
-        }
-      ]
+      }
     }
   ]
 }

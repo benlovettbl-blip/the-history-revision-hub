@@ -63,6 +63,14 @@ async function main() {
     if (/wikimedia\.org|wikipedia\.org/i.test(inst.url || '')) {
       schemaErrors.push(`Forbidden Wikimedia/Wikipedia url for ${inst.id}: ${inst.url}`);
     }
+    if (inst.visitUrl) {
+      if (!/^https:\/\/[a-z0-9.-]+/i.test(inst.visitUrl)) {
+        schemaErrors.push(`Invalid HTTPS visitUrl for ${inst.id}: ${inst.visitUrl}`);
+      }
+      if (/wikimedia\.org|wikipedia\.org/i.test(inst.visitUrl)) {
+        schemaErrors.push(`Forbidden Wikimedia/Wikipedia visitUrl for ${inst.id}: ${inst.visitUrl}`);
+      }
+    }
     if (!Array.isArray(inst.patterns) || inst.patterns.length === 0) {
       schemaErrors.push(`Missing regex patterns for ${inst.id}`);
     }
@@ -111,16 +119,23 @@ async function main() {
     return;
   }
 
-  // 3. Live HTTP verification
-  console.log(`\n🌐 Checking ${MUSEUM_INSTITUTIONS.length} live museum URLs...`);
+  // 3. Live HTTP verification (url + distinct visitUrl)
+  const urlsToCheck = [];
+  for (const inst of MUSEUM_INSTITUTIONS) {
+    urlsToCheck.push({ inst, field: 'url', targetUrl: inst.url });
+    if (inst.visitUrl && inst.visitUrl !== inst.url) {
+      urlsToCheck.push({ inst, field: 'visitUrl', targetUrl: inst.visitUrl });
+    }
+  }
+  console.log(`\n🌐 Checking ${urlsToCheck.length} live museum URLs (incl. visitUrl)...`);
   const results = [];
   // Run in batches of 6 to be polite and fast
-  for (let i = 0; i < MUSEUM_INSTITUTIONS.length; i += 6) {
-    const batch = MUSEUM_INSTITUTIONS.slice(i, i + 6);
+  for (let i = 0; i < urlsToCheck.length; i += 6) {
+    const batch = urlsToCheck.slice(i, i + 6);
     const batchRes = await Promise.all(
-      batch.map(async (inst) => {
-        const res = await checkUrl(inst.url);
-        return { inst, ...res };
+      batch.map(async (entry) => {
+        const res = await checkUrl(entry.targetUrl);
+        return { ...entry, ...res };
       })
     );
     results.push(...batchRes);
@@ -134,13 +149,13 @@ async function main() {
   if (wafList.length > 0) {
     console.log(`🛡️ WAF/Bot-challenged (HTTP 401/403/429, domain live): ${wafList.length}`);
     for (const r of wafList) {
-      console.log(`   - [${r.status}] ${r.inst.id}: ${r.inst.url} -> ${r.finalUrl || ''}`);
+      console.log(`   - [${r.status}] ${r.inst.id}.${r.field}: ${r.targetUrl} -> ${r.finalUrl || ''}`);
     }
   }
   if (deadList.length > 0) {
     console.error(`❌ Broken / unreachable URLs (${deadList.length}):`);
     for (const r of deadList) {
-      console.error(`   - [${r.status || 'ERR'}] ${r.inst.id}: ${r.inst.url} (${r.error || r.finalUrl || ''})`);
+      console.error(`   - [${r.status || 'ERR'}] ${r.inst.id}.${r.field}: ${r.targetUrl} (${r.error || r.finalUrl || ''})`);
     }
     process.exit(1);
   }

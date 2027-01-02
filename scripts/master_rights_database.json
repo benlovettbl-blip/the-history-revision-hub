@@ -20446,11 +20446,63 @@
           "asset_path": "/images/eee/ki_james_pilkington.jpg",
           "photo_type": "2d_scan",
           "commercial_kdp_eligible": true
+        },
+        {
+          "asset_path": "/images/eee/maps/kdp_eee_map1_threats_1558_rotated.svg",
+          "artifact_title": "Foreign Threats in 1558–60: France, Scotland & Catholic Europe (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: 1558–1560)",
+          "accession_id": "HRH-GIS-EEE-KDP-M1",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m Public Domain GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)",
+          "commercial_use_permitted": true,
+          "photo_type": "vector_ip",
+          "commercial_kdp_eligible": true
+        },
+        {
+          "asset_path": "/images/eee/maps/kdp_eee_map2_catholic_mary_rotated.svg",
+          "artifact_title": "Catholic Strongholds & Mary’s Captivity Transfers (1568–87) (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: 1568–1587)",
+          "accession_id": "HRH-GIS-EEE-KDP-M2",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m Public Domain GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)",
+          "commercial_use_permitted": true,
+          "photo_type": "vector_ip",
+          "commercial_kdp_eligible": true
+        },
+        {
+          "asset_path": "/images/eee/maps/kdp_eee_map5_armada_1588_rotated.svg",
+          "artifact_title": "Defeat of the Spanish Armada: Campaign & Retreat (1588) (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: 1588)",
+          "accession_id": "HRH-GIS-EEE-KDP-M5",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m Public Domain GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)",
+          "commercial_use_permitted": true,
+          "photo_type": "vector_ip",
+          "commercial_kdp_eligible": true
+        },
+        {
+          "asset_path": "/images/eee/maps/kdp_eee_map6_drake_1580_rotated.svg",
+          "artifact_title": "Francis Drake’s Circumnavigation of the Globe (1577–80) (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: 1577–1580)",
+          "accession_id": "HRH-GIS-EEE-KDP-M6",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m Public Domain GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)",
+          "commercial_use_permitted": true,
+          "photo_type": "vector_ip",
+          "commercial_kdp_eligible": true
         }
       ],
-      "total_registered": 82,
+      "total_registered": 220,
       "last_synchronized": "2026-10-26T08:47:06.554Z",
-      "total_sources": 216,
+      "total_sources": 220,
       "unit_id": "eee"
     },
     "usa": {
@@ -41959,7 +42011,7 @@
       "key_stage": "GCSE (Years 10–11)",
       "exam_board": "Pearson Edexcel GCSE (9–1) History (Option P4 • 1HI0/P4)",
       "total_lessons": 12,
-      "total_sources": 241,
+      "total_sources": 247,
       "sources": [
         {
           "lesson_num": 0,
@@ -45872,6 +45924,84 @@
           "source_url": "https://catalog.archives.gov/id/198588",
           "asset_path": "scripts/assets/kdp/cover_gcse_cold_war_inf_1987.jpg",
           "photo_type": "2d_scan",
+          "commercial_kdp_eligible": true
+        },
+        {
+          "asset_path": "/images/gcse_cold_war/maps/kdp_cw_map1_germany_1945_rotated.svg",
+          "artifact_title": "Allied Division of Germany & Four-Sector Berlin (1945) (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: 1945)",
+          "accession_id": "HRH-GIS-CW-KDP-M1",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m Public Domain GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)",
+          "commercial_use_permitted": true,
+          "photo_type": "vector_ip",
+          "commercial_kdp_eligible": true
+        },
+        {
+          "asset_path": "/images/gcse_cold_war/maps/kdp_cw_map2_iron_curtain_1948_rotated.svg",
+          "artifact_title": "The Iron Curtain, Truman Doctrine & Marshall Plan (1946–49) (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: 1946–1949)",
+          "accession_id": "HRH-GIS-CW-KDP-M2",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m Public Domain GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)",
+          "commercial_use_permitted": true,
+          "photo_type": "vector_ip",
+          "commercial_kdp_eligible": true
+        },
+        {
+          "asset_path": "/images/gcse_cold_war/maps/kdp_cw_map4_berlin_wall_1961_rotated.svg",
+          "artifact_title": "Divided Berlin & 155 km Berlin Wall Ring (1961) (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: 1961)",
+          "accession_id": "HRH-GIS-CW-KDP-M4",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m Public Domain GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)",
+          "commercial_use_permitted": true,
+          "photo_type": "vector_ip",
+          "commercial_kdp_eligible": true
+        },
+        {
+          "asset_path": "/images/gcse_cold_war/maps/kdp_cw_map5_cuba_1962_rotated.svg",
+          "artifact_title": "Cuban Missile Crisis: Strike Ranges & Quarantine (Oct 1962) (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: Oct 1962)",
+          "accession_id": "HRH-GIS-CW-KDP-M5",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m Public Domain GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)",
+          "commercial_use_permitted": true,
+          "photo_type": "vector_ip",
+          "commercial_kdp_eligible": true
+        },
+        {
+          "asset_path": "/images/gcse_cold_war/maps/kdp_cw_map7_afghanistan_1979_rotated.svg",
+          "artifact_title": "Soviet Invasion of Afghanistan & Carter Doctrine (1979–80) (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: 1979–1980)",
+          "accession_id": "HRH-GIS-CW-KDP-M7",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m Public Domain GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)",
+          "commercial_use_permitted": true,
+          "photo_type": "vector_ip",
+          "commercial_kdp_eligible": true
+        },
+        {
+          "asset_path": "/images/gcse_cold_war/maps/kdp_cw_map8_collapse_1991_rotated.svg",
+          "artifact_title": "Collapse of the Eastern Bloc & USSR Dissolution (1989–91) (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: 1989–1991)",
+          "accession_id": "HRH-GIS-CW-KDP-M8",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m Public Domain GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)",
+          "commercial_use_permitted": true,
+          "photo_type": "vector_ip",
           "commercial_kdp_eligible": true
         }
       ]
@@ -163396,7 +163526,7 @@
   "total_lessons": 805,
   "total_registered_sources": 9970,
   "last_audit": "2026-12-24",
-  "total_verified_assets": 9726,
+  "total_verified_assets": 9736,
   "total_sources_documented": 9970,
-  "last_updated": "2027-01-01"
+  "last_updated": "2027-01-02"
 }

@@ -127,31 +127,36 @@ const UNIT_REGISTRY = {
   cme_new: {
     cfg: CME_COLOUR_CONFIG,
     meta: CME_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_86p_v14'),
+    fixItCode: 'cme',
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_90p_v15'),
     buildQuiz: () => buildCmeQuizSections(ROOT, selectLessonRetrievalQuestions),
   },
   gcse_cold_war: {
     cfg: COLD_WAR_COLOUR_CONFIG,
     meta: COLD_WAR_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cold_war_colour_86p_v7'),
+    fixItCode: 'cw',
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cold_war_colour_90p_v8'),
     buildQuiz: () => buildColdWarQuizSections(ROOT, selectLessonRetrievalQuestions),
   },
   edexcel_medicine: {
     cfg: MEDICINE_COLOUR_CONFIG,
     meta: { unitId: 'edexcel_medicine', specCode: '1HI0/11', examPaper: 'Paper 1' },
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'medicine_colour_128p_v10'),
+    fixItCode: 'med',
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'medicine_colour_132p_v11'),
     buildQuiz: () => MEDICINE_COLOUR_CONFIG.buildQuizSections(),
   },
   weimar_nazi_germany: {
     cfg: WEIMAR_COLOUR_CONFIG,
     meta: WEIMAR_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'weimar_colour_v3'),
+    fixItCode: 'wng',
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'weimar_colour_96p_v4'),
     buildQuiz: () => buildWeimarQuizSections(ROOT, selectLessonRetrievalQuestions, () => '').slice(0, 4),
   },
   eee: {
     cfg: EEE_COLOUR_CONFIG,
     meta: EEE_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'eee_colour_v1'),
+    fixItCode: 'eee',
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'eee_colour_90p_v2'),
     buildQuiz: () => buildEeeQuizSections(ROOT, selectLessonRetrievalQuestions, () => '').slice(0, 4),
   },
 };
@@ -323,10 +328,14 @@ const REF_SLOTS = [];
     REF_SLOTS.push({ kind: 'whos-who', pIdx: 1, pgNo: curPg++ });
   }
 
+  const HAS_PART_DIVIDERS = CFG.partDividers !== false;
+  const part2DivStart = HAS_PART_DIVIDERS ? curPg : null;
+  if (HAS_PART_DIVIDERS) curPg += 2;
   const part2Start = curPg;
   if (part2Start % 2 !== 0) throw new Error(`Part 2 Active Recall MUST start on an even (Verso) page; got p.${part2Start}`);
   const part2End = part2Start + EXAMINED_TOPICS.length * 2 - 1;
-  const quizStart = part2End + 1;
+  const part3DivStart = HAS_PART_DIVIDERS ? part2End + 1 : null;
+  const quizStart = HAS_PART_DIVIDERS ? part2End + 3 : part2End + 1;
   const quizEnd = quizStart + QUIZ_PAGE_COUNT - 1;
   const ansStart = quizEnd + 1;
   const ansEnd = ansStart + ANS_PAGE_COUNT - 1;
@@ -347,7 +356,7 @@ const REF_SLOTS = [];
   if (backPg !== TOTAL_PAGES) {
     throw new Error(`Page budget mismatch: computed backPg=${backPg} !== TOTAL_PAGES=${TOTAL_PAGES}`);
   }
-  globalThis.__HS_LAYOUT__ = { part2Start, part2End, quizStart, quizEnd, ansStart, ansEnd, examQuickMapPg, examPracticePg, examEnd, examPageCount, orgStart, orgEnd, orgCount, postOrgStart, postOrgEnd, postOrgCount: postOrgSpecs.length, provPg, hubPg, backPg };
+  globalThis.__HS_LAYOUT__ = { HAS_PART_DIVIDERS, part2DivStart, part2Start, part2End, part3DivStart, quizStart, quizEnd, ansStart, ansEnd, examQuickMapPg, examPracticePg, examEnd, examPageCount, orgStart, orgEnd, orgCount, postOrgStart, postOrgEnd, postOrgCount: postOrgSpecs.length, provPg, hubPg, backPg };
 }
 const L = globalThis.__HS_LAYOUT__;
 const TOPIC_REV_PG = new Map(PART1_SLOTS.filter((s) => s.topic).map((s) => [s.topic.id, s.pgNo]));
@@ -363,13 +372,18 @@ const mockPresetsAll = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'kdp_b
 
 // Optional Source Tour Audio Registry (public/data/source_tours/<unitId>.json)
 const SOURCE_TOURS_BY_BASENAME = new Map();
+let UNIT_OVERTURE_TOUR_ID = null;
 {
   const stPath = path.join(PUBLIC, 'data', 'source_tours', `${CFG.unitId}.json`);
   if (fs.existsSync(stPath)) {
     const stJson = JSON.parse(fs.readFileSync(stPath, 'utf8'));
     const prio = { source_tour: 3, banner_intro: 2, portrait_audio: 1 };
     for (const [tourId, t] of Object.entries(stJson.tours || {})) {
-      if (!t || !t.audio || !t.image) continue;
+      if (!t) continue;
+      if (t.isOverture || t.mode === 'unit_cover_intro' || /_unit_cover$/i.test(tourId)) {
+        if (!UNIT_OVERTURE_TOUR_ID && t.audio) UNIT_OVERTURE_TOUR_ID = tourId;
+      }
+      if (!t.audio || !t.image) continue;
       if (['unit_cover_intro', 'archived_cameo', 'written_utility_note'].includes(t.mode)) continue;
       const base = path.basename(String(t.image)).toLowerCase();
       const prev = SOURCE_TOURS_BY_BASENAME.get(base);
@@ -377,6 +391,19 @@ const SOURCE_TOURS_BY_BASENAME = new Map();
       if (!prev || rank > prev.rank) {
         SOURCE_TOURS_BY_BASENAME.set(base, { tourId, mode: t.mode, title: t.title || tourId, audio: t.audio, rank });
       }
+    }
+  }
+}
+
+// Optional Cinema Quick Story Registry (public/data/quick_story_cinema/<unitId>.json)
+const CINEMA_LESSON_IDS = new Set();
+{
+  const qsPath = path.join(PUBLIC, 'data', 'quick_story_cinema', `${CFG.unitId}.json`);
+  if (fs.existsSync(qsPath)) {
+    const qsJson = JSON.parse(fs.readFileSync(qsPath, 'utf8'));
+    const list = Array.isArray(qsJson.lessons) ? qsJson.lessons : [];
+    for (const l of list) {
+      if (l && l.lessonId) CINEMA_LESSON_IDS.add(String(l.lessonId).trim());
     }
   }
 }
@@ -599,6 +626,14 @@ async function makeLessonQrHtml(topicId, opts = {}) {
   const url = `https://historystep.co.uk/?unit=${encodeURIComponent(CFG.unitId)}${lessonQS}`;
   const qr = await makeQrSvg(url, P.navy, `vh-${opts.idSuffix || webLessonId || 'unit'}`);
   return `<div class="vh-qr"><div class="vh-qr-svg">${qr}</div><span>${esc(opts.label || 'OPEN LESSON')}</span></div>`;
+}
+
+async function makeQuickStoryQrHtml(topicId, opts = {}) {
+  const webLessonId = topicId ? String(topicId).replace(/([0-9])[a-z]$/i, '$1') : '';
+  if (!webLessonId || !CINEMA_LESSON_IDS.has(webLessonId)) return '';
+  const url = `https://historystep.co.uk/?unit=${encodeURIComponent(CFG.unitId)}&lesson=${encodeURIComponent(webLessonId)}&story=1`;
+  const qr = await makeQrSvg(url, P.navy, `qs-${opts.idSuffix || webLessonId}`);
+  return `<div class="vh-qr vh-qr-story"><div class="vh-qr-svg">${qr}</div><span>${esc(opts.label || 'QUICK STORY')}</span></div>`;
 }
 
 function figureInitials(rawName) {
@@ -1074,7 +1109,25 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
   overflow: hidden;
   background: #FFFFFF;
 }
-.rot-box img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.rot-box.rot-has-meta { display: flex; flex-direction: column; }
+.rot-img-wrap { flex: 1 1 auto; min-height: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; background: #FFFFFF; }
+.rot-img-wrap img, .rot-box > img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.rot-key {
+  flex: 0 0 auto; display: grid; gap: 5px 12px;
+  background: #F8FAFC; border-top: 1.2px solid #CBD5E1;
+  padding: 5.5px 12px;
+}
+.rot-key-item { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.rot-key-sw { flex: 0 0 auto; display: flex; align-items: center; }
+.rot-key-tx { min-width: 0; line-height: 1.18; }
+.rot-key-tx b { display: block; font-size: 8.8px; font-weight: 800; color: #0F172A; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rot-key-tx span { display: block; font-size: 7.7px; color: #475569; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rot-take {
+  flex: 0 0 auto; background: #14233C; color: #F1F5F9;
+  padding: 5px 12px; font-size: 8.9px; line-height: 1.28;
+  border-top: 1.5px solid #C9932F;
+}
+.rot-take b { color: #F6CF78; font-weight: 800; letter-spacing: 0.03em; text-transform: uppercase; font-size: 8.2px; margin-right: 4px; }
 .rot-foot {
   position: absolute; bottom: 34px;
   display: flex; justify-content: space-between; align-items: center;
@@ -2193,7 +2246,7 @@ mark.hl-g { background: #DCFCE7; }
 
 /* ---- Inside Back Cover (engine hs-ibc + Weimar wng-ibc) ---- */
 .hs-ibc-inner, .wng-ibc-inner { gap: 12px !important; }
-.hs-ibc-rems, .wng-ibc-rems { flex: 1 1 auto; display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 0 !important; align-items: start; background: linear-gradient(125deg, #14233C 0%, #0D1B30 100%); border-left: 5px solid #E5B246; border-radius: 0 12px 12px 0; padding: 16px 16px; }
+.hs-ibc-rems, .wng-ibc-rems { flex: 0 0 auto; display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 0 !important; align-items: start; background: linear-gradient(125deg, #14233C 0%, #0D1B30 100%); border-left: 5px solid #E5B246; border-radius: 0 12px 12px 0; padding: 20px 18px; }
 .hs-ibc-rem, .wng-ibc-rem { background: transparent !important; border: none !important; border-left: 1px solid rgba(255,255,255,0.18) !important; border-radius: 0 !important; padding: 2px 14px !important; }
 .hs-ibc-rem:first-child, .wng-ibc-rem:first-child { border-left: none !important; padding-left: 2px !important; }
 .hs-ibc-rem b, .wng-ibc-rem b { color: #F6CF78 !important; font-size: 17px !important; line-height: 1.22; margin-bottom: 6px !important; }
@@ -2213,6 +2266,153 @@ mark.hl-g { background: #DCFCE7; }
 .cf-page .bk-stat-tile { background: linear-gradient(140deg, var(--c) 0%, color-mix(in srgb, var(--c) 70%, #0F172A) 100%) !important; border: none !important; border-radius: 10px !important; padding: 15px 8px !important; box-shadow: 0 1px 3px rgba(15,23,42,0.15); }
 .cf-page .bk-stat-tile b { color: #FFFFFF !important; font-size: 31px !important; }
 .cf-page .bk-stat-tile span { color: #FDE68A !important; font-weight: 700 !important; font-size: 9px !important; }
+
+/* ---- PAIRED PART 1 HEADER QRs (OPEN LESSON + QUICK STORY), p.5 TRAILER & QUIZ MARK & FIX ---- */
+body.theme-c .vr-page .vh { column-gap: 10px; }
+body.theme-c .vr-page .vh h1 { font-size: 19.6px; }
+body.theme-c .vr-page .vh-hub { gap: 5px; }
+body.theme-c .vr-page .vh-num-pill { min-width: 58px; padding: 4px 7px; }
+body.theme-c .vr-page .vh-num-pill b { font-size: 20px; }
+body.theme-c .vr-page .vh-num-pill span { font-size: 6.9px; }
+body.theme-c .vr-page .vh-qr { width: 56px; padding: 3px 3px 2px; }
+body.theme-c .vr-page .vh-qr-svg svg { width: 44px; height: 44px; }
+body.theme-c .vr-page .vh-qr span { font-size: 5.7px; letter-spacing: 0.015em; }
+body.theme-c .vr-page .vh-qr-story { border: 1.2px solid #F6CF78; }
+body.theme-c .qx-page .vh-hub { gap: 7px; }
+body.theme-c .qx-page .vh-qr { width: 62px; padding: 3px 3.5px 2px; border: 1.2px solid #F6CF78; }
+body.theme-c .qx-page .vh-qr-svg svg { width: 48px; height: 48px; }
+body.theme-c .qx-page .vh-qr span { font-size: 6.1px; letter-spacing: 0.02em; }
+body.theme-c .page[data-page="5"] .vh-hub { gap: 7px; }
+body.theme-c .page[data-page="5"] .vh-qr { width: 66px; padding: 3.5px 4px 2.5px; border: 1.2px solid #F6CF78; }
+body.theme-c .page[data-page="5"] .vh-qr-svg svg { width: 50px; height: 50px; }
+body.theme-c .page[data-page="5"] .vh-qr span { font-size: 5.7px; letter-spacing: 0.015em; }
+
+/* ---- PART 2 & PART 3 FULL-COLOUR DIVIDER SPREADS (+4p) ---- */
+.pd-page { padding: 0 !important; }
+.pd-hero {
+  position: relative;
+  background: linear-gradient(132deg, #0D1B30 0%, var(--navy) 46%, var(--c, var(--kt1)) 100%);
+  color: #FFFFFF;
+  border-bottom: 3.5px solid #C9932F;
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+.page.verso .pd-hero { padding: 52px 54px 38px 52px; }
+.page.recto .pd-hero { padding: 52px 52px 38px 54px; }
+.pd-hero-wm {
+  position: absolute; right: 48px; top: 38px;
+  font-family: 'Cinzel', serif; font-size: 128px; font-weight: 800;
+  color: rgba(246,207,120,0.10); line-height: 0.9; pointer-events: none;
+}
+.pd-hero-grid { position: relative; z-index: 2; display: grid; grid-template-columns: 1fr auto; gap: 22px; align-items: center; }
+.pd-kicker {
+  display: inline-block; font-size: 9.2px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;
+  color: #F6CF78; border: 1px solid rgba(246,207,120,0.48); background: rgba(246,207,120,0.10);
+  border-radius: 999px; padding: 3.5px 11px; margin-bottom: 12px;
+}
+.pd-hero h1 { font-family: 'Cinzel', serif; font-size: 35px; font-weight: 800; letter-spacing: 0.02em; line-height: 1.04; color: #FFFFFF; margin-bottom: 8px; }
+.pd-hero h1 span { display: block; font-family: 'Lora', serif; font-size: 18px; font-weight: 600; letter-spacing: 0; color: #FDE68A; margin-top: 5px; }
+.pd-hero-sub { font-family: 'Lora', serif; font-style: italic; font-size: 12.6px; line-height: 1.46; color: #E2E8F0; max-width: 465px; }
+.pd-hero-stats { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
+.pd-stat-pill { background: rgba(255,255,255,0.11); border: 1px solid rgba(255,255,255,0.22); border-radius: 7px; padding: 5px 11px; font-size: 10px; font-weight: 700; color: #FFFFFF; }
+.pd-stat-pill b { color: #F6CF78; }
+
+.pd-body { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 26px; }
+.page.verso .pd-body { padding: 26px 54px 36px 52px; }
+.page.recto .pd-body { padding: 14px 52px 36px 54px; gap: 13px; }
+.pd-sec-hdr { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1.5px solid #CBD5E1; padding-bottom: 5px; margin-bottom: 10px; }
+.pd-sec-hdr h2 { font-size: 10px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy); }
+.pd-sec-hdr span { font-size: 9.6px; font-weight: 600; color: #64748B; }
+
+.pd-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.pd-steps.cols-3 { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.pd-step {
+  background: #FAF8F4; border: 1.2px solid #D9D2C5; border-top: 3.5px solid var(--sc, var(--kt1));
+  border-radius: 8px; padding: 18px 13px 20px; display: flex; flex-direction: column; gap: 9px;
+}
+.pd-step-top { display: flex; align-items: center; justify-content: space-between; }
+.pd-step-num { width: 22px; height: 22px; border-radius: 50%; background: var(--sc, var(--kt1)); color: #FFFFFF; font-size: 10.6px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; }
+.pd-step-time { font-size: 8.6px; font-weight: 800; color: var(--sc, var(--kt1)); background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 999px; padding: 2px 7px; }
+.pd-step h3 { font-size: 11px; font-weight: 800; color: var(--navy); line-height: 1.2; }
+.pd-step p { font-size: 10.2px; line-height: 1.4; color: #334155; }
+
+.pd-kt-grid { display: flex; flex-direction: column; gap: 14px; }
+.pd-kt-grid.dense-4 { gap: 12px; }
+.pd-kt-grid.dense-5 { gap: 7px; }
+.pd-kt-card {
+  display: grid; grid-template-columns: 94px 1fr auto; align-items: center; gap: 13px;
+  background: var(--kw); border: 1.2px solid var(--kb); border-left: 5px solid var(--km);
+  border-radius: 8px; padding: 22px 16px;
+}
+.pd-kt-grid.dense-4 .pd-kt-card { padding: 14px 15px; }
+.pd-kt-grid.dense-5 .pd-kt-card { padding: 8px 13px; grid-template-columns: 84px 1fr auto; gap: 10px; }
+.pd-kt-badge { background: var(--km); color: #FFFFFF; border-radius: 6px; padding: 5px 7px; text-align: center; }
+.pd-kt-badge b { display: block; font-size: 10.8px; letter-spacing: 0.05em; }
+.pd-kt-badge span { display: block; font-size: 8.2px; color: #FDE68A; font-weight: 700; margin-top: 1px; }
+.pd-kt-info h3 { font-family: 'Lora', serif; font-size: 13px; font-weight: 700; color: #0F172A; margin-bottom: 2px; }
+.pd-kt-grid.dense-5 .pd-kt-info h3 { font-size: 11.2px; margin-bottom: 1px; }
+.pd-kt-info p { font-size: 10.1px; color: #334155; line-height: 1.34; }
+.pd-kt-grid.dense-5 .pd-kt-info p { font-size: 9.0px; line-height: 1.24; }
+.pd-kt-pg { background: #FFFFFF; border: 1.2px solid var(--kb); border-radius: 999px; padding: 4px 10px; font-size: 9.8px; font-weight: 800; color: var(--km); white-space: nowrap; }
+
+.pd-rule-band {
+  background: linear-gradient(125deg, var(--navy) 0%, #1E3A5F 100%);
+  border-radius: 10px; border: 1.5px solid #C9932F;
+  padding: 15px 18px; color: #FFFFFF;
+  display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: center;
+}
+.pd-rule-tag { background: #C9932F; color: #0F172A; font-size: 8.8px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 9px; border-radius: 6px; text-align: center; line-height: 1.24; }
+.pd-rule-band p { font-size: 10.8px; line-height: 1.44; color: #F1F5F9; }
+.pd-rule-band p b { color: #FDE68A; }
+
+/* Divider Right-Page Trackers */
+.tr-legend { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #FAF8F4; border: 1px solid #DDD6C7; border-radius: 7px; padding: 6.5px 11px; font-size: 9.8px; color: #334155; flex: 0 0 auto; }
+.tr-rag-key { display: flex; gap: 12px; align-items: center; font-weight: 700; white-space: nowrap; }
+.tr-rag-dot { display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px; border-radius: 50%; font-size: 8.2px; font-weight: 800; margin-right: 3px; }
+.tr-r { background: #FEE2E2; color: #B91C1C; border: 1.2px solid #EF4444; }
+.tr-a { background: #FEF3C7; color: #B45309; border: 1.2px solid #F59E0B; }
+.tr-g { background: #DCFCE7; color: #15803D; border: 1.2px solid #22C55E; }
+
+.tr-table { width: 100%; border-collapse: separate; border-spacing: 0; border: 1.2px solid #CBD5E1; border-radius: 8px; overflow: hidden; font-size: 10.1px; }
+.tr-table thead th { background: var(--navy); color: #FFFFFF; font-size: 8.2px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; padding: 7.5px 7px; text-align: left; border-bottom: 2px solid #C9932F; }
+.tr-table thead th.c { text-align: center; }
+.tr-table tbody tr td { padding: 14.5px 7px; border-bottom: 1px solid #E2E8F0; vertical-align: middle; }
+.tr-table.rows-16 tbody tr td { padding: 8.6px 7px; }
+.tr-table.rows-15 tbody tr td { padding: 9.8px 7px; }
+.tr-table.rows-quiz tbody tr td { padding: 13.4px 7px; }
+.tr-table.rows-exam tbody tr td { padding: 11.6px 7px; }
+.tr-table tbody tr:last-child td { border-bottom: none; }
+.tr-table tbody tr.kt-sep td { border-top: 2px solid #CBD5E1; }
+.tr-code { display: inline-block; min-width: 28px; text-align: center; font-size: 8.7px; font-weight: 800; color: #FFFFFF; border-radius: 4px; padding: 2px 5px; margin-right: 5px; }
+.tr-title { font-weight: 700; color: #0F172A; }
+.tr-pp { font-size: 9.2px; font-weight: 700; color: #475569; text-align: center; white-space: nowrap; }
+.tr-rag-cell { text-align: center; white-space: nowrap; }
+.tr-rag-c { display: inline-flex; align-items: center; justify-content: center; width: 17px; height: 17px; border-radius: 50%; font-size: 8px; font-weight: 800; margin: 0 1.5px; }
+.tr-date-line { display: inline-block; width: 54px; border-bottom: 1px dotted #94A3B8; margin-right: 6px; vertical-align: middle; height: 12px; }
+.tr-score-line { display: inline-block; width: 22px; border-bottom: 1.15px solid #64748B; margin-right: 3px; vertical-align: middle; height: 12px; }
+.tr-chk { display: inline-block; width: 16px; height: 16px; border-radius: 4px; border: 1.4px solid #64748B; background: #FFFFFF; vertical-align: middle; }
+.tr-pill-blank { display: inline-block; width: 28px; border-bottom: 1.8px solid #FDE68A; margin-right: 4px; transform: translateY(-2px); }
+
+/* 2-col Medicine 27-topic tracker */
+.tr-split-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; flex: 1 1 auto; min-height: 0; align-content: start; }
+.tr-table.compact { font-size: 8.6px; }
+.tr-table.compact thead th { padding: 6px 4.5px; font-size: 7.3px; }
+.tr-table.compact tbody tr td { padding: 11.6px 4.5px; }
+.tr-table.compact .tr-code { min-width: 24px; font-size: 7.6px; padding: 1.5px 3.5px; margin-right: 4px; }
+.tr-table.compact .tr-pp { font-size: 7.8px; }
+.tr-table.compact .tr-rag-c { width: 13.5px; height: 13.5px; font-size: 6.9px; margin: 0 1px; }
+.tr-table.compact .tr-chk { width: 13.5px; height: 13.5px; }
+
+.tr-gaps { background: #FAF8F4; border: 1.3px solid #D9C9A3; border-radius: 9px; overflow: hidden; flex: 0 0 auto; }
+.tr-gaps-hdr { background: linear-gradient(90deg, #92400E 0%, #B45309 100%); color: #FFFFFF; padding: 6.5px 13px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.tr-gaps-hdr b { font-size: 9.4px; letter-spacing: 0.07em; text-transform: uppercase; }
+.tr-gaps-hdr span { font-size: 8.8px; color: #FDE68A; font-style: italic; font-family: 'Lora', serif; }
+.tr-gaps-body { padding: 11px 14px 14px; display: flex; flex-direction: column; gap: 12px; }
+.tr-gap-row { display: grid; grid-template-columns: 20px 1fr 84px; align-items: end; gap: 10px; height: 34px; }
+.tr-gap-num { width: 19px; height: 19px; border-radius: 50%; background: #92400E; color: #FFFFFF; font-size: 9.4px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; }
+.tr-gap-line { border-bottom: 1.1px solid #94A3B8; height: 100%; }
+.tr-gap-pg { border: 1px solid #CBD5E1; background: #FFFFFF; border-radius: 4px; font-size: 8.2px; font-weight: 700; color: #64748B; padding: 3px 6px; }
+.pd-page .run-foot { margin-top: auto; }
 `;
 
 // =========================================================================
@@ -2403,7 +2603,7 @@ function renderPage2CopyrightMethod() {
     `Part 3 — ${EXPECTED_QUIZ_QS} Quiz Questions & Exam Practice (Pages ${L.quizStart}–${L.orgEnd})`,
   ];
   const defaultBullets = [
-    [`<b>${EXAMINED_TOPICS.length}</b> colour topic pages + Key Terms`, 'Full-page maps beside the notes', 'QR codes for lessons &amp; source audio', 'Laws, treaties &amp; Who&rsquo;s Who portraits'],
+    [`<b>${EXAMINED_TOPICS.length}</b> colour topic pages + Key Terms`, 'Full-page maps beside the notes', 'QR codes for lessons &amp; quick story audio', 'Laws, treaties &amp; Who&rsquo;s Who portraits'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
     [`<b>${EXPECTED_QUIZ_QS}</b> quiz questions + Answer Key`, 'A full mock exam paper', 'Colour-annotated Grade 8–9 models', 'A fillable timeline to finish the course'],
   ];
@@ -2576,7 +2776,7 @@ function renderPage3Contents() {
   const refStart = REF_SLOTS[0]?.pgNo;
   const refEnd = REF_SLOTS[REF_SLOTS.length - 1]?.pgNo;
   const mapBarRight = sc.mapBarRight
-    || `Part 2 Recall pp.&nbsp;${L.part2Start}–${L.part2End} &middot; Quizzes pp.&nbsp;${L.quizStart}–${L.ansEnd} &middot; Exam pp.&nbsp;${L.examQuickMapPg}–${L.examPracticePg} &middot; Timeline pp.&nbsp;${L.orgStart}–${L.orgEnd} &middot; Reference pp.&nbsp;${refStart}–${refEnd} &middot; Back pp.&nbsp;${L.provPg}–${L.backPg}`;
+    || `Part 2 Recall pp.&nbsp;${L.part2DivStart ?? L.part2Start}–${L.part2End} &middot; Quizzes pp.&nbsp;${L.part3DivStart ?? L.quizStart}–${L.ansEnd} &middot; Exam pp.&nbsp;${L.examQuickMapPg}–${L.examPracticePg} &middot; Timeline pp.&nbsp;${L.orgStart}–${L.orgEnd} &middot; Reference pp.&nbsp;${refStart}–${refEnd} &middot; Back pp.&nbsp;${L.provPg}–${L.backPg}`;
 
   return `
   <section class="page recto cf-page${densityCls}" data-page="3" data-kind="contents" style="--c:${COVER_ACCENT};">
@@ -2929,7 +3129,7 @@ function buildFiveEraMindMapSvg(mm, P) {
   </svg>`;
 }
 
-function renderPage5Roadmap() {
+async function renderPage5Roadmap() {
   const ktNums = [...new Set(EXAMINED_TOPICS.map((t) => t.ktNum))].sort((a, b) => a - b);
   const isDense = ktNums.length > 3;
   const hasStoryRoute = Boolean(CFG.p5StoryRoute);
@@ -2937,6 +3137,9 @@ function renderPage5Roadmap() {
   const hasMindMap = Boolean(CFG.p5MindMap);
   const hdrAccent = hasMindMap ? COVER_ACCENT : (hasStoryRoute4 ? COVER_ACCENT : P.navy);
   const c = runningChrome(5, '<b>Big Picture &amp; Quiz Scoreboard</b>', (hasStoryRoute || hasStoryRoute4) ? '12 Key Stops' : (hasMindMap ? '5 Eras · 1 Map' : `${ktNums.length} ${isDense ? 'Eras' : 'Key Topics'}`), hdrAccent);
+  const trailerQrHtml = UNIT_OVERTURE_TOUR_ID
+    ? `<div class="vh-qr"><div class="vh-qr-svg">${await makeQrSvg(`https://historystep.co.uk/?unit=${encodeURIComponent(CFG.unitId)}&tour=${encodeURIComponent(UNIT_OVERTURE_TOUR_ID)}`, P.navy, 'p5-unit-trailer')}</div><span>${esc(CFG.unitId === 'weimar_nazi_germany' ? 'UNIT OVERVIEW' : 'UNIT TRAILER')}</span></div>`
+    : '';
 
   let stageHtml = '';
   let kickerTxt = 'Big-Picture Overview · Turning Points, Continuity & Score Tracker';
@@ -3018,6 +3221,7 @@ function renderPage5Roadmap() {
       </div>
       <div class="vh-hub">
         <div class="vh-num-pill"><b>${pillBig}</b><span>${esc(pillSub)}</span></div>
+        ${trailerQrHtml}
       </div>
     </header>
     <div class="c-body-wrap">
@@ -3132,7 +3336,9 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
   }
 
   if (IS_THEME_C) {
-    const lessonQrHtml = await makeLessonQrHtml(Object.prototype.hasOwnProperty.call(t, 'webLessonId') ? t.webLessonId : t.id, { idSuffix: t.id, label: t.webLessonId === '' ? 'UNIT HUB' : undefined });
+    const resolvedWebId = Object.prototype.hasOwnProperty.call(t, 'webLessonId') ? t.webLessonId : t.id;
+    const lessonQrHtml = await makeLessonQrHtml(resolvedWebId, { idSuffix: t.id, label: t.webLessonId === '' ? 'UNIT HUB' : undefined });
+    const quickStoryQrHtml = isCtx ? '' : await makeQuickStoryQrHtml(resolvedWebId, { idSuffix: t.id });
     const useWarmStep3 = t.ktNum > 2 || /^#(?:1[dDeE]4|1[eE]3)/i.test(String(k.main || ''));
     const stepThemes = [
       { cap: '#64748B', capTxt: '#FFFFFF', bg: '#F8FAFC', bdr: '#CBD5E1' },
@@ -3201,7 +3407,7 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
         </div>
         <div class="vh-hub">
           <div class="vh-num-pill"><b>${isCtx ? 'CTX' : esc(t.ktCode.replace(/^KT\s*/i, ''))}</b><span>${esc(t.dates)}</span></div>
-          ${lessonQrHtml}
+          ${lessonQrHtml}${quickStoryQrHtml}
         </div>
       </header>
       <div class="c-body-wrap">
@@ -3258,6 +3464,9 @@ async function renderAtlasMapPage(m, pgNo) {
   const isFacing = pgNo % 2 === 1 && backPg === pgNo - 1;
   if (m.rotatedFullPage) {
     const sideCls = sideClsOf(pgNo);
+    const hasLeg = Array.isArray(m.htmlLegend) && m.htmlLegend.length > 0;
+    const hasTake = Boolean(m.takeaway && m.rotatedShowMeta !== false && (hasLeg || m.rotatedShowMeta === true));
+    const hasMeta = hasLeg || hasTake;
     const { uri } = await loadImageUri(m.src, {
       maxWidth: 2200,
       maxHeight: 1500,
@@ -3265,10 +3474,18 @@ async function renderAtlasMapPage(m, pgNo) {
       pageNo: pgNo,
       role: `Atlas Map ${m.num}: ${m.title}`,
     });
+    const cols = hasLeg ? Math.min(4, m.htmlLegend.length <= 3 ? m.htmlLegend.length : (m.htmlLegend.length === 4 ? 4 : 3)) : 0;
+    const legHtml = hasLeg
+      ? `<div class="rot-key" style="grid-template-columns:repeat(${cols}, 1fr);">${m.htmlLegend.map(([sw, title, sub]) => `<div class="rot-key-item"><div class="rot-key-sw">${sw}</div><div class="rot-key-tx"><b>${esc(title)}</b><span>${esc(sub)}</span></div></div>`).join('')}</div>`
+      : '';
+    const takeHtml = hasTake ? `<div class="rot-take"><b>Exam Key Takeaway:</b> ${esc(m.takeaway)}</div>` : '';
+    const inner = hasMeta
+      ? `<div class="rot-img-wrap"><img src="${uri}" alt="${esc(m.title)}"></div>${legHtml}${takeHtml}`
+      : `<img src="${uri}" alt="${esc(m.title)}">`;
     return `
     <section class="page ${sideCls} rot-map-page" data-page="${pgNo}" data-kind="atlas-map" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
       ${edgeStripHtml()}
-      <div class="rot-stage"><div class="rot-box"><img src="${uri}" alt="${esc(m.title)}"></div></div>
+      <div class="rot-stage"><div class="rot-box${hasMeta ? ' rot-has-meta' : ''}">${inner}</div></div>
       <div class="rot-foot">
         <span><b>↻ Turn book 90° clockwise</b> to read full-page ${esc(m.shortLabel || m.title)} &nbsp;&middot;&nbsp; &larr; Notes: ${esc(backLbl)}</span>
         <span class="rf-pg">Page ${pgNo} of ${TOTAL_PAGES}</span>
@@ -3376,8 +3593,9 @@ function renderTreatiesPage(pgNo) {
   const c = runningChrome(pgNo, `<b>${esc(CFG.treatiesRunTitle || 'Key Treaties & Resolutions')}</b>`, esc(CFG.treatiesRunSub || '1917–1995 Reference'));
   const legend = CFG.p4Legend || ['KT 1 · 1945–63', 'KT 2 · 1964–73', 'KT 3 · 1974–95'];
   const usedKts = [...new Set(CFG.treaties.map((t) => t[4]))].sort((a, b) => a - b);
+  const ctxStyle = { main: '#475569', wash: '#F1F5F9', border: '#CBD5E1' };
   const cards = CFG.treaties.map(([a, d, what, res, ktNum]) => {
-    const k = P.kt[ktNum];
+    const k = ktNum === 0 ? ctxStyle : P.kt[ktNum];
     return `<div class="trx-card" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
       <div class="trx-top"><span class="trx-date">${esc(d)}</span><span class="trx-name">${esc(a)}</span></div>
       <div class="trx-row"><b>Decided</b><span>${esc(what)}</span></div>
@@ -3399,7 +3617,7 @@ function renderTreatiesPage(pgNo) {
     <div class="c-body-wrap">
       ${edgeStripHtml(P.navy)}
       <div class="c-inner trx-inner">
-        <div class="trx-legend">${usedKts.map((n) => `<span style="--c:var(--kt${n});"><i></i>${esc(legend[n - 1] || `KT ${n}`)}</span>`).join('')}</div>
+        <div class="trx-legend">${usedKts.map((n) => `<span style="--c:${n === 0 ? ctxStyle.main : `var(--kt${n})`};"><i></i>${esc(n === 0 ? 'Context · 1915–39' : (legend[n - 1] || `KT ${n}`))}</span>`).join('')}</div>
         <div class="trx-grid">${cards}</div>
         <div class="trx-hook">
           ${CFG.treatiesHook || '<b>EXAM MEMORY HOOK — DON&rsquo;T MIX THESE UP:</b> <b>UN Resolution 181 (1947)</b> = Partition plan (56% / 43%). &nbsp;&middot;&nbsp; <b>UN Resolution 194 (1948)</b> = Refugee return / compensation. &nbsp;&middot;&nbsp; <b>UN Resolution 242 (1967)</b> = &ldquo;Land for peace&rdquo; (omits &ldquo;the&rdquo;). &nbsp;&middot;&nbsp; <b>UN Resolution 338 (1973)</b> = Yom Kippur ceasefire &amp; implement 242.'}
@@ -3482,7 +3700,395 @@ function lensPromptFor(lens, topicId) {
   if (topicId && CFG.customLensPick?.[topicId]) return { colR: 'IMPACT → WHY IT MATTERED', pick: CFG.customLensPick[topicId] };
   if (lens === 'narrative') return { colR: 'LINK → WHAT IT LED TO', pick: 'Key turning point' };
   if (lens === 'consequence') return { colR: 'IMPACT → WHY IT MATTERED', pick: 'Biggest impact' };
-  return { colR: 'WHY IT MATTERED / DIFFERENCE MADE', pick: 'Biggest shift' };
+  return { colR: 'WHY IT MATTERED / DIFFERENCE MADE', pick: 'Main factor' };
+}
+
+function miniRecallSpreadSvg(accentHex, navyHex) {
+  return `<svg viewBox="0 0 210 132" xmlns="http://www.w3.org/2000/svg" style="width:186px;height:auto;display:block;">
+    <rect x="6" y="8" width="198" height="114" rx="7" fill="#0D1B30" stroke="#F6CF78" stroke-width="1.3"/>
+    <rect x="12" y="13" width="91" height="104" rx="3" fill="#FFFFFF"/>
+    <rect x="12" y="13" width="91" height="18" rx="2" fill="${accentHex}"/>
+    <text x="57" y="25" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.6" font-weight="800" fill="#FDE68A" letter-spacing="0.06em">LEFT &middot; RECALL KEY</text>
+    <rect x="18" y="37" width="79" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+    <line x1="24" y1="44" x2="88" y2="44" stroke="${accentHex}" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="24" y1="49" x2="76" y2="49" stroke="#64748B" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="18" y="59" width="79" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+    <line x1="24" y1="66" x2="85" y2="66" stroke="${accentHex}" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="24" y1="71" x2="72" y2="71" stroke="#64748B" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="18" y="81" width="79" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+    <line x1="24" y1="88" x2="82" y2="88" stroke="${accentHex}" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="24" y1="93" x2="74" y2="93" stroke="#64748B" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="26" y="102" width="63" height="11" rx="5.5" fill="${navyHex}"/>
+    <text x="57.5" y="109.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.0" font-weight="800" fill="#FDE68A">COVER FIRST</text>
+    <line x1="105" y1="12" x2="105" y2="118" stroke="#94A3B8" stroke-width="1.4"/>
+    <rect x="107" y="13" width="91" height="104" rx="3" fill="#FFFFFF"/>
+    <rect x="107" y="13" width="91" height="18" rx="2" fill="${accentHex}"/>
+    <text x="152" y="25" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.6" font-weight="800" fill="#FFFFFF" letter-spacing="0.06em">RIGHT &middot; WRITE IN</text>
+    <line x1="115" y1="42" x2="190" y2="42" stroke="#CBD5E1" stroke-width="1.1"/>
+    <line x1="115" y1="51" x2="190" y2="51" stroke="#CBD5E1" stroke-width="1.1"/>
+    <line x1="115" y1="62" x2="190" y2="62" stroke="#CBD5E1" stroke-width="1.1"/>
+    <line x1="115" y1="71" x2="190" y2="71" stroke="#CBD5E1" stroke-width="1.1"/>
+    <line x1="115" y1="82" x2="190" y2="82" stroke="#CBD5E1" stroke-width="1.1"/>
+    <line x1="115" y1="91" x2="190" y2="91" stroke="#CBD5E1" stroke-width="1.1"/>
+    <circle cx="136" cy="107" r="4.2" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+    <circle cx="152" cy="107" r="4.2" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+    <circle cx="168" cy="107" r="4.2" fill="#DCFCE7" stroke="#16A34A" stroke-width="1"/>
+  </svg>`;
+}
+
+function miniPart3Svg(accentHex, navyHex) {
+  return `<svg viewBox="0 0 210 132" xmlns="http://www.w3.org/2000/svg" style="width:186px;height:auto;display:block;">
+    <rect x="6" y="8" width="198" height="114" rx="7" fill="#0D1B30" stroke="#F6CF78" stroke-width="1.3"/>
+    <rect x="14" y="16" width="84" height="98" rx="4" fill="#FFFFFF"/>
+    <rect x="14" y="16" width="84" height="18" rx="3" fill="${accentHex}"/>
+    <text x="56" y="28" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.4" font-weight="800" fill="#FFFFFF">80-Q RAPID QUIZ</text>
+    <circle cx="26" cy="48" r="5" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.1"/>
+    <path d="M23.6 48 l1.8 1.8 l3.2 -3.4" fill="none" stroke="#15803D" stroke-width="1.3" stroke-linecap="round"/>
+    <line x1="36" y1="48" x2="88" y2="48" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="26" cy="65" r="5" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.1"/>
+    <path d="M23.6 65 l1.8 1.8 l3.2 -3.4" fill="none" stroke="#15803D" stroke-width="1.3" stroke-linecap="round"/>
+    <line x1="36" y1="65" x2="82" y2="65" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="26" cy="82" r="5" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.1"/>
+    <path d="M24 80 l4 4 M28 80 l-4 4" fill="none" stroke="#B91C1C" stroke-width="1.3" stroke-linecap="round"/>
+    <line x1="36" y1="82" x2="85" y2="82" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+    <rect x="24" y="95" width="64" height="12" rx="6" fill="${navyHex}"/>
+    <text x="56" y="103" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.0" font-weight="800" fill="#FDE68A">SCAN MARK &amp; FIX</text>
+    <rect x="110" y="16" width="86" height="45" rx="4" fill="#FAF8F4" stroke="#F6CF78" stroke-width="1.2"/>
+    <text x="153" y="33" text-anchor="middle" font-family="Lora,serif" font-size="13" font-weight="700" fill="${navyHex}">MOCK</text>
+    <text x="153" y="46" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.4" font-weight="700" fill="#475569">+ GRADE 8–9 MODELS</text>
+    <rect x="110" y="69" width="86" height="45" rx="4" fill="#EFF4FA" stroke="#B6CCE4" stroke-width="1.2"/>
+    <text x="153" y="86" text-anchor="middle" font-family="Lora,serif" font-size="11.5" font-weight="700" fill="${navyHex}">TIMELINE</text>
+    <text x="153" y="99" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.4" font-weight="700" fill="#475569">+ EXAM CLOCK</text>
+  </svg>`;
+}
+
+function renderPart2DividerSpread() {
+  if (!L.HAS_PART_DIVIDERS) return [];
+  const leftPg = L.part2DivStart;
+  const rightPg = leftPg + 1;
+  const topicCount = EXAMINED_TOPICS.length;
+  const ktNums = [...new Set(EXAMINED_TOPICS.map((t) => t.ktNum))].sort((a, b) => a - b);
+  const densityCls = ktNums.length >= 5 ? ' dense-5' : ktNums.length === 4 ? ' dense-4' : '';
+  const ktCardsHtml = ktNums.map((n) => {
+    const k = P.kt[n];
+    const group = EXAMINED_TOPICS.filter((t) => t.ktNum === n);
+    const idxs = group.map((t) => EXAMINED_TOPICS.indexOf(t));
+    const pgL = L.part2Start + Math.min(...idxs) * 2;
+    const pgR = L.part2Start + Math.max(...idxs) * 2 + 1;
+    const badgeShort = group[0]?.ktCode ? group[0].ktCode.replace(/\.\d+$/, '') : `KT ${n}`;
+    const yrMatch = String(k.title || '').match(/\(([^)]+)\)/) || String(k.title || '').match(/(c?\d{4}\s*[–-]\s*(?:\d{2,4}|present))/i);
+    const yrs = yrMatch ? yrMatch[1] : '';
+    const titleClean = String(k.title || `Key Topic ${n}`).replace(/^.*?[:·]\s*/, '').replace(/\s*\([^)]+\)\s*$/, '');
+    const listTxt = group.map((t) => `${t.ktCode.replace(/^KT\s*/i, '')} ${t.title.replace(/\s*\([^)]+\)$/, '')}`).join(' · ');
+    return `<div class="pd-kt-card" style="--km:${k.main};--kw:${k.wash};--kb:${k.border};">
+      <div class="pd-kt-badge"><b>${esc(badgeShort)}</b><span>${esc(CFG.unitId === 'edexcel_medicine' ? (n === 5 ? '1914–18' : 'Core Unit') : (yrs || 'Core Unit'))}</span></div>
+      <div class="pd-kt-info"><h3>${esc(titleClean)}</h3><p>${esc(listTxt)}</p></div>
+      <div class="pd-kt-pg">pp. ${pgL}–${pgR}</div>
+    </div>`;
+  }).join('');
+
+  const cL = runningChrome(leftPg, '<b>Part Two · Active Recall</b>', 'Section Opener', P.kt[1].main);
+  const leftHtml = `
+  <section class="page ${cL.sideCls} pd-page" data-page="${leftPg}" data-kind="part-divider" style="--c:${P.kt[1].main};">
+    <div class="c-edge-strip" style="background:${P.navy};"></div>
+    <header class="pd-hero" style="--c:${P.kt[1].main};">
+      <div class="pd-hero-wm">02</div>
+      <div class="pd-hero-grid">
+        <div>
+          <div class="pd-kicker">Part Two &middot; Pages ${L.part2Start}–${L.part2End} &middot; Active Recall</div>
+          <h1>Active Recall<span>${topicCount} Facing Key &amp; Write-In Spreads</span></h1>
+          <p class="pd-hero-sub">Close Part 1. Every spread pairs a complete 1-Minute Recall Key on the left with spacious 8.5 mm write-in lines on the right — turning reading into exam-ready memory.</p>
+          <div class="pd-hero-stats">
+            <div class="pd-stat-pill"><b>${topicCount}</b> Facing Spreads</div>
+            <div class="pd-stat-pill"><b>${topicCount}</b> Green-Pen Keys</div>
+            <div class="pd-stat-pill"><b>8.5 mm</b> Ruled Lines</div>
+          </div>
+        </div>
+        <div>${miniRecallSpreadSvg(P.kt[1].main, P.navy)}</div>
+      </div>
+    </header>
+    <div class="pd-body">
+      <div>
+        <div class="pd-sec-hdr"><h2>The 10-Minute Active Recall Loop</h2><span>Repeat once per topic, twice a week</span></div>
+        <div class="pd-steps">
+          <div class="pd-step" style="--sc:${P.kt[1].main};"><div class="pd-step-top"><span class="pd-step-num">1</span><span class="pd-step-time">2 mins</span></div><h3>Read &amp; Prime</h3><p>Read the Left-Hand Recall Key once carefully to prime all three pillars &mdash; or play the Part 1 Quick Story QR first.</p></div>
+          <div class="pd-step" style="--sc:${P.kt[2].main};"><div class="pd-step-top"><span class="pd-step-num">2</span><span class="pd-step-time">5 mins</span></div><h3>Cover &amp; Write</h3><p>Cover the left page completely. Write 3 exact dates, names, or links per pillar from memory.</p></div>
+          <div class="pd-step" style="--sc:${P.kt[3].main};"><div class="pd-step-top"><span class="pd-step-num">3</span><span class="pd-step-time">2 mins</span></div><h3>Green-Pen Fix</h3><p>Uncover the Key. Tick what stuck and add every missing fact or date in a different colour pen.</p></div>
+          <div class="pd-step" style="--sc:${P.navy};"><div class="pd-step-top"><span class="pd-step-num">4</span><span class="pd-step-time">1 min</span></div><h3>Log &amp; Re-Test</h3><p>Colour your R&middot;A&middot;G confidence strip and record it on the facing tracker. Re-test 3 days later.</p></div>
+        </div>
+      </div>
+      <div>
+        <div class="pd-sec-hdr"><h2>What’s Inside Part 2</h2><span>Colour-coded to match Part 1</span></div>
+        <div class="pd-kt-grid${densityCls}">${ktCardsHtml}</div>
+      </div>
+      <div class="pd-rule-band">
+        <div class="pd-rule-tag">Top-Band<br/>Habit</div>
+        <p><b>Struggling to recall is the whole point.</b> Every time you pause, search your memory, and fix a gap in green pen, that exact date, ${CFG.unitId === 'gcse_cold_war' ? 'treaty' : 'law'}, or turning point sticks far better than re-highlighting Part 1. Keep Part 1 clean — do all your testing here.</p>
+      </div>
+      ${cL.ftr}
+    </div>
+  </section>`;
+
+  const rowCls = topicCount >= 16 ? ' rows-16' : topicCount >= 15 ? ' rows-15' : '';
+  const buildRow = (t, i, compact = false) => {
+    const k = P.kt[t.ktNum];
+    const spL = L.part2Start + i * 2;
+    const spR = spL + 1;
+    const sep = i > 0 && EXAMINED_TOPICS[i - 1].ktNum !== t.ktNum && !compact ? ' class="kt-sep"' : '';
+    const shortTitle = compact ? t.title.replace(/\s*\([^)]+\)$/, '').replace(/^Case Study:\s*/i, '') : t.title;
+    const rag3 = '<span class="tr-rag-c tr-r">R</span><span class="tr-rag-c tr-a">A</span><span class="tr-rag-c tr-g">G</span>';
+    if (compact) {
+      return `<tr style="background:${i % 2 === 1 ? '#F8FAFC' : '#FFFFFF'};">
+        <td><span class="tr-code" style="background:${k.main};">${esc(t.ktCode.replace(/^KT\s*/i, ''))}</span><span class="tr-title">${esc(shortTitle)}</span></td>
+        <td class="tr-pp">${spL}–${spR}</td>
+        <td class="tr-rag-cell">${rag3}</td>
+        <td class="tr-rag-cell"><span class="tr-chk"></span></td>
+      </tr>`;
+    }
+    return `<tr${sep} style="background:${i % 2 === 1 ? '#F8FAFC' : '#FFFFFF'};">
+      <td><span class="tr-code" style="background:${k.main};">${esc(t.ktCode.replace(/^KT\s*/i, ''))}</span><span class="tr-title">${esc(t.title)}</span></td>
+      <td class="tr-pp">pp. ${spL}–${spR}</td>
+      <td class="tr-rag-cell"><span class="tr-date-line"></span>${rag3}</td>
+      <td class="tr-rag-cell">${rag3}</td>
+      <td class="tr-rag-cell"><span class="tr-chk"></span></td>
+    </tr>`;
+  };
+
+  let trackerHtml = '';
+  let gapRows = 4;
+  if (topicCount > 18) {
+    gapRows = 3;
+    const mid = Math.ceil(topicCount / 2);
+    const tbl = (slice, offset) => `<table class="tr-table compact">
+      <thead><tr><th style="width:55%;">Topic</th><th class="c" style="width:15%;">Pages</th><th class="c" style="width:20%;">R/A/G</th><th class="c" style="width:10%;">Lock</th></tr></thead>
+      <tbody>${slice.map((t, j) => buildRow(t, offset + j, true)).join('')}</tbody>
+    </table>`;
+    trackerHtml = `<div class="tr-split-grid">${tbl(EXAMINED_TOPICS.slice(0, mid), 0)}${tbl(EXAMINED_TOPICS.slice(mid), mid)}</div>`;
+  } else {
+    trackerHtml = `<table class="tr-table${rowCls}">
+      <thead><tr><th style="width:42%;">Examined Topic</th><th class="c" style="width:11%;">Spread</th><th class="c" style="width:25%;">1st Try (Date &middot; R/A/G)</th><th class="c" style="width:13%;">3-Day Re-Test</th><th class="c" style="width:9%;">Locked</th></tr></thead>
+      <tbody>${EXAMINED_TOPICS.map((t, i) => buildRow(t, i, false)).join('')}</tbody>
+    </table>`;
+  }
+
+  const gapItems = Array.from({ length: gapRows }, (_, gi) => `<div class="tr-gap-row"><span class="tr-gap-num">${gi + 1}</span><div class="tr-gap-line"></div><div class="tr-gap-pg">Topic p. ___</div></div>`).join('');
+  const cR = runningChrome(rightPg, '<b>Part 2 · Active Recall Tracker</b>', 'Spaced Practice Log', P.kt[1].main);
+  const rightHtml = `
+  <section class="page ${cR.sideCls} cf-page pd-page" data-page="${rightPg}" data-kind="part-divider" style="--c:${P.kt[1].main};">
+    <header class="vh" style="--c:${P.kt[1].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Part 2 &middot; Spaced Practice &amp; Confidence Log</div>
+        <h1>My ${topicCount}-Topic Active Recall Tracker</h1>
+        <div class="vh-q">Colour R, A, or G after each spread &mdash; aim for ${topicCount} Green locks before ${esc(PAPER_PRESET.label)}.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b><em class="tr-pill-blank"></em>/${topicCount}</b><span>TOPICS LOCKED</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      <div class="c-edge-strip" style="background:${P.navy};"></div>
+      <div class="pd-body" >
+        <div class="tr-legend">
+          <span><b>How to score yourself:</b> Colour one circle after each timed attempt.</span>
+          <div class="tr-rag-key">
+            <span><span class="tr-rag-dot tr-r">R</span>0–4 facts</span>
+            <span><span class="tr-rag-dot tr-a">A</span>5–7 facts</span>
+            <span><span class="tr-rag-dot tr-g">G</span>8–9+ exact facts</span>
+          </div>
+        </div>
+        ${trackerHtml}
+        <div class="tr-gaps">
+          <div class="tr-gaps-hdr">
+            <b>My Top ${gapRows} Stubborn Gaps to Re-Test Before ${esc(PAPER_PRESET.label)}</b>
+            <span>Write any dates, ${CFG.unitId === 'gcse_cold_war' ? 'treaties' : 'laws'}, or names you keep mixing up</span>
+          </div>
+          <div class="tr-gaps-body">${gapItems}</div>
+        </div>
+        <footer class="run-foot">
+          <span>Part 2 Active Recall Tracker &middot; Start Spread 1 on pp. ${L.part2Start}–${L.part2Start + 1} &rarr;</span>
+          <span class="rf-pg">Page ${rightPg} of ${TOTAL_PAGES}</span>
+        </footer>
+      </div>
+    </div>
+  </section>`;
+
+  return [leftHtml, rightHtml];
+}
+
+function renderPart3DividerSpread(quizSections4) {
+  if (!L.HAS_PART_DIVIDERS) return [];
+  const leftPg = L.part3DivStart;
+  const rightPg = leftPg + 1;
+  const p3Accent = P.kt[3]?.main || P.navy;
+  const ktColorForBadge = (b) => {
+    if (CFG.quizBadgeColors && CFG.quizBadgeColors[b]) return CFG.quizBadgeColors[b];
+    if (b === 'KT 1') return P.kt[1];
+    if (b === 'KT 2') return P.kt[2];
+    if (b === 'KT 3') return P.kt[3];
+    return { main: P.navy, wash: P.ivory, border: '#cbd5e1' };
+  };
+
+  const cL = runningChrome(leftPg, '<b>Part Three · Quiz &amp; Exam Practice</b>', 'Section Opener', p3Accent);
+  const leftHtml = `
+  <section class="page ${cL.sideCls} pd-page" data-page="${leftPg}" data-kind="part-divider" style="--c:${p3Accent};">
+    <div class="c-edge-strip" style="background:${P.navy};"></div>
+    <header class="pd-hero" style="--c:${p3Accent};">
+      <div class="pd-hero-wm">03</div>
+      <div class="pd-hero-grid">
+        <div>
+          <div class="pd-kicker">Part Three &middot; Pages ${L.quizStart}–${L.orgEnd} &middot; Test &amp; Exam Masterclass</div>
+          <h1>Test &amp; Exam<span>Quiz, Mock Paper, Models &amp; Timeline</span></h1>
+          <p class="pd-hero-sub">Now prove it under pressure. Score all ${EXPECTED_QUIZ_QS} rapid questions, scan the new Fix-It QR for your personal revision plan, then practise real ${esc(PAPER_PRESET.label)} questions.</p>
+          <div class="pd-hero-stats">
+            <div class="pd-stat-pill"><b>${EXPECTED_QUIZ_QS}</b> Quiz Questions</div>
+            <div class="pd-stat-pill"><b>8</b> Fix-It QR Pages</div>
+            <div class="pd-stat-pill"><b>${L.orgCount}p</b> Fillable Timeline</div>
+          </div>
+        </div>
+        <div>${miniPart3Svg(p3Accent, P.navy)}</div>
+      </div>
+    </header>
+    <div class="pd-body">
+      <div>
+        <div class="pd-sec-hdr"><h2>How to Turn Quiz Scores Into Exam Marks</h2><span>Work through Part 3 in order</span></div>
+        <div class="pd-steps cols-3">
+          <div class="pd-step" style="--sc:${P.kt[1].main};"><div class="pd-step-top"><span class="pd-step-num">1</span><span class="pd-step-time">pp. ${L.quizStart}–${L.ansEnd}</span></div><h3>Quiz + Mark &amp; Fix QR</h3><p>Complete 10 questions from memory, then scan the top-right <b>MARK &amp; FIX</b> QR (or check pp. ${L.ansStart}–${L.ansEnd}) to pinpoint missed topics.</p></div>
+          <div class="pd-step" style="--sc:${P.kt[2].main};"><div class="pd-step-top"><span class="pd-step-num">2</span><span class="pd-step-time">pp. ${L.examQuickMapPg}–${L.examEnd}</span></div><h3>Mock &amp; Grade 8–9 Models</h3><p>Read the Exam Quick-Map, write the timed mock on lined paper, and compare every paragraph against the colour-annotated models.</p></div>
+          <div class="pd-step" style="--sc:${p3Accent};"><div class="pd-step-top"><span class="pd-step-num">3</span><span class="pd-step-time">pp. ${L.orgStart}–${L.orgEnd}</span></div><h3>Timeline &amp; Exam Clock</h3><p>Build the full-course causal spine in the fillable organiser using the Word Banks, then lock your final ${esc(PAPER_PRESET.label)} timings.</p></div>
+        </div>
+      </div>
+      <div>
+        <div class="pd-sec-hdr"><h2>What’s Inside Part 3</h2><span>Every page from rapid recall to exam hall</span></div>
+        <div class="pd-kt-grid dense-4">
+          <div class="pd-kt-card" style="--km:${P.kt[1].main};--kw:${P.kt[1].wash};--kb:${P.kt[1].border};">
+            <div class="pd-kt-badge"><b>QUIZ</b><span>${EXPECTED_QUIZ_QS} Questions</span></div>
+            <div class="pd-kt-info"><h3>80-Question Quick-Fire Quiz</h3><p>8 timed rounds of 10 short-answer questions — zero multiple-choice guessing. Each page carries a free <b>MARK &amp; FIX</b> QR code.</p></div>
+            <div class="pd-kt-pg">pp. ${L.quizStart}–${L.quizEnd}</div>
+          </div>
+          <div class="pd-kt-card" style="--km:${P.navy};--kw:#F1F5F9;--kb:#CBD5E1;">
+            <div class="pd-kt-badge"><b>KEY</b><span>Bold Facts</span></div>
+            <div class="pd-kt-info"><h3>Compact 2-Page Answer Key</h3><p>40 mark-earning answers per page with key facts bolded for rapid green-pen checking — zero scrolling required.</p></div>
+            <div class="pd-kt-pg">pp. ${L.ansStart}–${L.ansEnd}</div>
+          </div>
+          <div class="pd-kt-card" style="--km:${P.kt[2].main};--kw:${P.kt[2].wash};--kb:${P.kt[2].border};">
+            <div class="pd-kt-badge"><b>MOCK</b><span>${esc(PAPER_PRESET.label)}</span></div>
+            <div class="pd-kt-info"><h3>Exam Masterclass, Mock Paper &amp; Annotated Models</h3><p>Command-word formulas, a clean timed mock paper, colour-annotated Grade 8–9 answers, and an Examiner Upgrade Clinic.</p></div>
+            <div class="pd-kt-pg">pp. ${L.examQuickMapPg}–${L.examEnd}</div>
+          </div>
+          <div class="pd-kt-card" style="--km:${p3Accent};--kw:${P.kt[3]?.wash || '#EFF4FA'};--kb:${P.kt[3]?.border || '#B6CCE4'};">
+            <div class="pd-kt-badge"><b>SPINE</b><span>${L.orgCount} Pages</span></div>
+            <div class="pd-kt-info"><h3>Fillable Visual Timeline &amp; Exam Clock</h3><p>Arrow-linked whole-course knowledge organiser with tick-off Word Banks and exact minute-by-minute exam pacing.</p></div>
+            <div class="pd-kt-pg">pp. ${L.orgStart}–${L.orgEnd}</div>
+          </div>
+        </div>
+      </div>
+      <div class="pd-rule-band">
+        <div class="pd-rule-tag">New &middot; Free<br/>Fix-It QR</div>
+        <p><b>Scan “MARK &amp; FIX” on any quiz page</b> with a phone camera (no login, no app, zero tracking). Tap answers one at a time, mark <b>Got it</b> or <b>Missed it</b>, and instantly get a personal list of the exact <b>Part 1 &amp; Part 2 pages</b> and audio recaps to fix.</p>
+      </div>
+      ${cL.ftr}
+    </div>
+  </section>`;
+
+  const quizRowsHtml = [];
+  for (let sIdx = 0; sIdx < quizSections4.length; sIdx++) {
+    const sec = quizSections4[sIdx];
+    const k = ktColorForBadge(sec.badge);
+    const displayBadge = (Array.isArray(CFG.quizDisplayBadges) && CFG.quizDisplayBadges[sIdx]) || (sIdx === 3 ? 'MIXED' : sec.badge);
+    for (let h = 0; h < 2; h++) {
+      const pgNo = L.quizStart + sIdx * 2 + h;
+      const chunk = sec.questions.slice(h * 10, h * 10 + 10);
+      const qS = chunk[0]?.num ?? (sIdx * 20 + h * 10 + 1);
+      const qE = chunk[chunk.length - 1]?.num ?? qS + 9;
+      quizRowsHtml.push(`<tr style="background:${(sIdx * 2 + h) % 2 === 1 ? '#F8FAFC' : '#FFFFFF'};">
+        <td><span class="tr-code" style="background:${k.main};">${esc(displayBadge)}</span><span class="tr-title">Questions ${qS}–${qE}</span></td>
+        <td class="tr-pp">p. ${pgNo}</td>
+        <td class="tr-rag-cell"><span class="tr-score-line"></span><b>/ 10</b></td>
+        <td class="tr-rag-cell"><span class="tr-chk"></span></td>
+        <td class="tr-rag-cell"><span class="tr-score-line"></span><b>/ 10</b></td>
+      </tr>`);
+    }
+  }
+
+  const mockIs2p = CFG.unitId === 'edexcel_medicine' || CFG.unitId === 'weimar_nazi_germany';
+  const modelStartPg = mockIs2p ? L.examPracticePg + 2 : L.examPracticePg + 1;
+  const modelEndPg = CFG.unitId === 'eee' ? L.examEnd - 2 : (CFG.unitId === 'edexcel_medicine' || CFG.unitId === 'weimar_nazi_germany' ? L.examEnd : L.examEnd - 1);
+  const examChecklist = CFG.unitId === 'edexcel_medicine'
+    ? [
+        ['Quick-Map &amp; Formulas', `p. ${L.examQuickMapPg}`, 'Read every command word &amp; trap'],
+        ['Timed Mock Exam Paper', `pp. ${L.examPracticePg}–${L.examPracticePg + 1}`, 'Write blind under exam clock timing'],
+        ['Grade 8–9 Annotated Models', `pp. ${modelStartPg}–${modelEndPg}`, 'Highlight where links earn top band'],
+        ['Fillable Timeline &amp; Exam Clock', `pp. ${L.orgStart}–${L.orgEnd}`, 'Complete links &amp; tick every Word Bank'],
+        ['Q2(b) Archive Bank &amp; 7 Factors', `p. ${L.postOrgStart}`, 'Memorise real archives for 4/4 marks'],
+      ]
+    : (CFG.unitId === 'weimar_nazi_germany'
+      ? [
+          ['Quick-Map &amp; Formulas', `p. ${L.examQuickMapPg}`, 'Read every command word &amp; trap'],
+          ['Timed Mock Exam Paper', `pp. ${L.examPracticePg}–${L.examPracticePg + 1}`, 'Write blind under exam clock timing'],
+          ['Grade 8–9 Models (Q1–Q3c)', `pp. ${modelStartPg}–${modelEndPg - 2}`, 'Highlight inference, cause &amp; utility'],
+          ['Q3(d) 16+4 SPaG Essay Model', `pp. ${modelEndPg - 1}–${modelEndPg}`, 'Both views, HOW tone &amp; verdict'],
+          ['Fillable Timeline &amp; Exam Clock', `pp. ${L.orgStart}–${L.orgEnd}`, 'Complete links &amp; tick every Word Bank'],
+        ]
+      : [
+          ['Quick-Map &amp; Formulas', `p. ${L.examQuickMapPg}`, 'Read every command word &amp; trap'],
+          ['Timed Mock Exam Paper', `p. ${L.examPracticePg}`, 'Write blind under exam clock timing'],
+          ['Grade 8–9 Annotated Models', `pp. ${modelStartPg}–${modelEndPg}`, 'Highlight where links earn top band'],
+          CFG.unitId === 'eee'
+            ? ['Upgrade Clinic &amp; Bonus Stems', `pp. ${L.examEnd - 1}–${L.examEnd}`, 'Lift Grade 5 to 8–9 &amp; drill 6 stems']
+            : ['Examiner Upgrade Clinic', `p. ${L.examEnd}`, 'Turn Grade 5 answers into Grade 8–9'],
+          ['Fillable Timeline &amp; Exam Clock', `pp. ${L.orgStart}–${L.orgEnd}`, 'Complete links &amp; tick every Word Bank'],
+        ]);
+
+  const cR = runningChrome(rightPg, '<b>Part 3 · Quiz &amp; Exam Readiness Log</b>', 'Score &amp; Timing Tracker', p3Accent);
+  const rightHtml = `
+  <section class="page ${cR.sideCls} cf-page pd-page" data-page="${rightPg}" data-kind="part-divider" style="--c:${p3Accent};">
+    <header class="vh" style="--c:${p3Accent};">
+      <div class="vh-main">
+        <div class="vh-kt">Part 3 &middot; Scores, Fix-It Progress &amp; Mock Prep</div>
+        <h1>My Quiz, Mock &amp; Exam Readiness Log</h1>
+        <div class="vh-q">Track all 8 quiz pages, tick off each Fix-It review, and copy your final total onto p. 5.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b><em class="tr-pill-blank"></em>/${EXPECTED_QUIZ_QS}</b><span>QUIZ TOTAL</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      <div class="c-edge-strip" style="background:${P.navy};"></div>
+      <div class="pd-body" >
+        <div>
+          <div class="pd-sec-hdr"><h2>Quick-Fire Quiz Score &amp; Fix-It Tracker</h2><span>Target: 8/10+ on every round before the exam</span></div>
+          <table class="tr-table rows-quiz">
+            <thead><tr><th style="width:43%;">Quiz Round</th><th class="c" style="width:10%;">Page</th><th class="c" style="width:16%;">1st Score</th><th class="c" style="width:14%;">Fix-It Done</th><th class="c" style="width:17%;">Re-Test</th></tr></thead>
+            <tbody>${quizRowsHtml.join('')}</tbody>
+          </table>
+        </div>
+        <div>
+          <div class="pd-sec-hdr"><h2>Exam Masterclass &amp; Timeline Checklist</h2><span>Tick each milestone as you complete it</span></div>
+          <table class="tr-table rows-exam">
+            <thead><tr><th style="width:39%;">Section</th><th class="c" style="width:17%;">Pages</th><th style="width:27%;">Goal</th><th class="c" style="width:9%;">Date</th><th class="c" style="width:8%;">Done</th></tr></thead>
+            <tbody>${examChecklist.map(([t, pp, goal], i) => `<tr style="background:${i % 2 === 1 ? '#F8FAFC' : '#FFFFFF'};"><td><b>${t}</b></td><td class="tr-pp">${pp}</td><td style="font-size:9.1px;color:#475569;">${goal}</td><td class="tr-rag-cell"><span class="tr-date-line" style="width:30px;margin:0;"></span></td><td class="tr-rag-cell"><span class="tr-chk"></span></td></tr>`).join('')}</tbody>
+          </table>
+        </div>
+        <div class="tr-gaps">
+          <div class="tr-gaps-hdr">
+            <b>My Top 3 Exam-Day Priority Fixes</b>
+            <span>Write the 3 weakest facts, skills, or timings to check the night before ${esc(PAPER_PRESET.label)}</span>
+          </div>
+          <div class="tr-gaps-body">
+            <div class="tr-gap-row"><span class="tr-gap-num">1</span><div class="tr-gap-line"></div><div class="tr-gap-pg">Book p. ___</div></div>
+            <div class="tr-gap-row"><span class="tr-gap-num">2</span><div class="tr-gap-line"></div><div class="tr-gap-pg">Book p. ___</div></div>
+            <div class="tr-gap-row"><span class="tr-gap-num">3</span><div class="tr-gap-line"></div><div class="tr-gap-pg">Book p. ___</div></div>
+          </div>
+        </div>
+        <footer class="run-foot">
+          <span>Part 3 Readiness Log &middot; Start Quiz Page 1 on p. ${L.quizStart} &rarr;</span>
+          <span class="rf-pg">Page ${rightPg} of ${TOTAL_PAGES}</span>
+        </footer>
+      </div>
+    </div>
+  </section>`;
+
+  return [leftHtml, rightHtml];
 }
 
 // pp. 32–61 — 15 FACING SPREADS: Left = 1-Min Recall Key (V) ↔ Right = 1-Min Blurt Sheet (R)
@@ -3691,7 +4297,7 @@ async function renderPart2FacingSpreads() {
           <div class="bl-ptitle">QUICK EXAM-LINK RECALL</div>
           <div class="bl-link-grid">
             <div>
-              <div class="bl-col-lbl">${esc(CFG.recallDatesLabelByTopic?.[t.id] || CFG.recallDatesLabel || '3 MUST-KNOW DATES / NAMES FROM THIS TOPIC')}</div>
+              <div class="bl-col-lbl">${esc(CFG.recallDatesLabelByTopic?.[t.id] || CFG.recallDatesLabel || '3 MUST-KNOW FIGURES & FACTS')}</div>
               <div class="bline"><span class="ln-n">1.</span></div>
               <div class="bline"><span class="ln-n">2.</span></div>
               <div class="bline"><span class="ln-n">3.</span></div>
@@ -3717,7 +4323,7 @@ async function renderPart2FacingSpreads() {
 }
 
 // pp. 62–69 (80 Quiz Qs = KT 1, KT 2, KT 3, MIXED) + pp. 70–71 (Compact 2-Page Answer Key: 40/page!)
-function renderQuizAndCompactKeys(quizSections4) {
+async function renderQuizAndCompactKeys(quizSections4) {
   const quizPages = [];
   const ktColorForBadge = (b) => {
     if (CFG.quizBadgeColors && CFG.quizBadgeColors[b]) return CFG.quizBadgeColors[b];
@@ -3729,7 +4335,8 @@ function renderQuizAndCompactKeys(quizSections4) {
   const totalQuizPages = quizSections4.length * 2;
   const segColors = quizSections4.flatMap((s) => { const kk = ktColorForBadge(s.badge); return [kk.main, kk.main]; });
 
-  quizSections4.forEach((sec, sIdx) => {
+  for (let sIdx = 0; sIdx < quizSections4.length; sIdx++) {
+    const sec = quizSections4[sIdx];
     const k = ktColorForBadge(sec.badge);
     const ansPg = sIdx < 2 ? L.ansStart : L.ansStart + 1;
     const qs = sec.questions;
@@ -3756,6 +4363,7 @@ function renderQuizAndCompactKeys(quizSections4) {
         : (typeof CFG.quizScoreHalfRight === 'function'
           ? CFG.quizScoreHalfRight({ displayBadge, qStartNum, qEndNum, h })
           : `Q${Math.max(1, qStartNum - 10)}–${qEndNum} · Score ___/20`);
+      const fixItQrSvg = await makeQrSvg(`https://historystep.co.uk/q/?b=${UNIT.fixItCode}&p=${pageIdx + 1}`, P.navy, `quiz-fixit-p${pageIdx + 1}`);
 
       quizPages.push(`
       <section class="page ${c.sideCls} cf-page qx-page" data-page="${pgNo}" data-kind="quiz" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
@@ -3767,6 +4375,7 @@ function renderQuizAndCompactKeys(quizSections4) {
           </div>
           <div class="vh-hub">
             <div class="vh-num-pill qx-score"><b><em class="qx-blank"></em>/10</b><span>MY SCORE</span></div>
+            <div class="vh-qr"><div class="vh-qr-svg">${fixItQrSvg}</div><span>MARK &amp; FIX</span></div>
           </div>
         </header>
         <div class="c-body-wrap">
@@ -3787,7 +4396,7 @@ function renderQuizAndCompactKeys(quizSections4) {
         </div>
       </section>`);
     }
-  });
+  }
 
   // Compact 2-Page Answer Key: 40 answers per page (no repeated question text!)
   const renderKeyCol = (sec, label, pgRange) => {
@@ -4345,7 +4954,7 @@ function renderPage80BackGuide(assetCount) {
           <p><b>Free Audio &amp; Revision Hub:</b> historystep.co.uk/?unit=${esc(CFG.unitId)} (scan the QR code on <b>p. ${L.hubPg}</b>)</p>
           <p><b>Edition:</b> ${esc(CFG.editionId)} (First Full-Colour Edition, 2027) &middot; ${TOTAL_PAGES} pages &middot; 8.5 &times; 11 in (215.9 &times; 279.4 mm) Standard Colour, white paper, matte finish.</p>
           <p><b>Typography:</b> Set in <i>Lora</i> (headings &amp; editorial reading notes), <i>Inter</i> (tables, labels, and quiz keys), and <i>Cinzel</i> (display accents).</p>
-          <p style="margin-top:6px;">${CFG.p80Disclaimer || '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 2, Option P5 (1HI0/P5), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.'}</p>
+          <p style="margin-top:6px;">${CFG.p80Disclaimer || '<b>Board Disclaimer:</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 2, Option P5 (1HI0/P5), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.'}</p>
           <p style="margin-top:4px;">${typeof CFG.p80RightsNote === 'function' ? CFG.p80RightsNote(assetCount, L.provPg) : (CFG.p80RightsNote || `<b>Impartiality &amp; Rights:</b> Education Act 1996 ss.406–407 compliant. Zero AI-generated artwork; zero external raster maps; ${assetCount} verified archive assets listed on p.&nbsp;${L.provPg}.`)}</p>
         </div>
         ${c.ftr}
@@ -4407,7 +5016,7 @@ function renderPage80BackGuide(assetCount) {
           <p><b>Free Audio &amp; Revision Hub:</b> historystep.co.uk/?unit=${esc(CFG.unitId)} (scan the QR code on <b>p. ${L.hubPg}</b>)</p>
           <p><b>Edition:</b> ${esc(CFG.editionId)} (First Full-Colour Edition, 2027) &middot; ${TOTAL_PAGES} pages &middot; 8.5 &times; 11 in (215.9 &times; 279.4 mm) Standard Colour, white paper, matte finish.</p>
           <p><b>Typography:</b> Set in <i>Lora</i> (headings &amp; editorial reading notes), <i>Inter</i> (tables, labels, and quiz keys), and <i>Cinzel</i> (display accents).</p>
-          <p style="margin-top:6px;">${CFG.p80Disclaimer || '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 2, Option P5 (1HI0/P5), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.'}</p>
+          <p style="margin-top:6px;">${CFG.p80Disclaimer || '<b>Board Disclaimer:</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 2, Option P5 (1HI0/P5), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.'}</p>
           <p style="margin-top:4px;">${typeof CFG.p80RightsNote === 'function' ? CFG.p80RightsNote(assetCount, L.provPg) : (CFG.p80RightsNote || `<b>Impartiality &amp; Rights:</b> Education Act 1996 ss.406–407 compliant. Zero AI-generated artwork; zero external raster maps; ${assetCount} verified archive assets listed on p.&nbsp;${L.provPg}.`)}</p>
         </div>
         ${c.ftr}
@@ -4524,7 +5133,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
 .has-sub { font-weight: 800; letter-spacing: 0.08em; white-space: nowrap; }
 
 /* ZERO-JARGON BACK COVER */
-.bk-top { background: #112038; color: #fff; padding: ${BLEED_IN + 0.22}in 0.45in 0.18in 0.48in; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid ${P.goldBright}; }
+.bk-top { background: #112038; color: #fff; padding: ${BLEED_IN + 0.19}in 0.45in 0.15in 0.48in; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid ${P.goldBright}; }
 .bk-top b { font-family: 'Cinzel', serif; font-size: 13.5pt; letter-spacing: 0.13em; color: #FFFFFF; }
 .bk-top b em { font-style: normal; color: #F6CF78; }
 .bk-top > span { font-size: 7.7pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #E2E8F0; }
@@ -4916,11 +5525,13 @@ async function main() {
   const p2 = renderPage2CopyrightMethod();
   const p3 = renderPage3Contents();
   const p4 = renderPage4Timeline();
-  const p5 = renderPage5Roadmap();
+  const p5 = await renderPage5Roadmap();
   const part1Pages = await renderInterleavedPart1();
   const refPages = await renderRefSectionPages();
+  const part2DivPages = renderPart2DividerSpread();
   const part2Pages = await renderPart2FacingSpreads();
-  const { quizPages, answerPages } = renderQuizAndCompactKeys(quizSections4);
+  const part3DivPages = renderPart3DividerSpread(quizSections4);
+  const { quizPages, answerPages } = await renderQuizAndCompactKeys(quizSections4);
   const examPages = await renderPages72And73Exam();
   const orgPages = renderFillableTimelineOrganiserPages();
   const postOrgPages = [];
@@ -4969,7 +5580,9 @@ async function main() {
     p1, p2, p3, p4, p5,
     ...part1Pages,
     ...refPages,
+    ...part2DivPages,
     ...part2Pages,
+    ...part3DivPages,
     ...quizPages,
     ...answerPages,
     ...examPages,
@@ -5399,7 +6012,7 @@ async function main() {
             const val = (node.nodeValue || '').trim();
             if (!val) continue;
             const par = node.parentElement;
-            if (!par || par.closest('.c-edge-strip')) continue;
+            if (!par || par.closest('.c-edge-strip') || par.closest('.pd-hero-wm')) continue;
             if (getComputedStyle(par).display === 'none' || getComputedStyle(par).visibility === 'hidden') continue;
             const rng = document.createRange();
             rng.selectNodeContents(node);

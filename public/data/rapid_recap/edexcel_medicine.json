@@ -8,9 +8,7 @@
     "OCR",
     "iGCSE"
   ],
-  "voiceLabel": "2-Voice Studio British — Zero Music",
-  "lessonCount": 27,
-  "totalDurationSec": 2030.8,
+  "designNotes": "Board-neutral 2-Pass 1-Min Recaps (Facts -> Box-by-Box Judgement) for Medicine Through Time & the Western Front (20 Thematic KT1–KT4 + 6 Western Front KT5 + 1 dedicated KT5.7 Archival Sources & Follow-Up Enquiries = 27 cards). Pure British Studio voices (Orus 1.06x Facts, Kore 1.04x Verdict), zero music, zero exam boards/paper numbers/mark tariffs/Pass-1/Pass-2 strings inside spoken or printed copy.",
   "lessons": [
     {
       "id": "lesson_1_1",
@@ -19,9 +17,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did the Church Control Disease Beliefs?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_1_1.mp3",
-      "totalAudioDuration": 70.99,
-      "avgWpm": 139.5,
+      "hookSpoken": "Why did the medieval Catholic Church hold such tight control over supernatural and religious explanations of disease?",
       "nodes": [
         {
           "tag": "GOD & SIN",
@@ -32,7 +28,9 @@
             "Saints, relics & tombs"
           ],
           "color": "#38BDF8",
+          "spoken": "First, priests blamed illness on God's wrath and original sin, banishing leprosy sufferers to Lazar houses while pilgrims prayed beside saints' relics and tombs.",
           "judgementLine": "Made prayer come before earthly medicine",
+          "judgementSpoken": "On point one, tying sickness to sin made prayer for God's mercy outweigh earthly remedies.",
           "boost": [
             "Purgatory & patient pain",
             "Grey cloaks & clappers",
@@ -65,7 +63,9 @@
             "1345 planet alignment"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, translated Arabic star books promoted astrology, so doctors checked Zodiac Man charts before bloodletting and blamed the 1345 planet alignment for plague.",
           "judgementLine": "Tied body care to lucky star signs",
+          "judgementSpoken": "On point two, astrology looked scholarly, yet kept healers studying skies instead of human bodies.",
           "boost": [
             "Star signs & surgery",
             "Mars, Saturn & Jupiter",
@@ -98,7 +98,9 @@
             "Roger Bacon jailed"
           ],
           "color": "#FB7185",
+          "spoken": "Third, monks hand-copied Latin books in scriptoria, while the Church backed Galen as God's design and jailed critics like Roger Bacon around 1277.",
           "judgementLine": "Blocked new testing across universities",
+          "judgementSpoken": "Most decisively, point three, making Galen sacred truth frightened university scholars away from testing medicine.",
           "boost": [
             "Opus Majus (c1267)",
             "Heresy court threat",
@@ -128,73 +130,9 @@
         "winningNodeIndex": 2,
         "headline": "Church Censorship Locked Ideas",
         "sub": "Faith shaped fear — censorship blocked alternatives",
+        "introSpoken": "Verdict: Church censorship locked medieval ideas in place. Let's weigh all three.",
         "counter": "Parish teachings on original sin and divine punishment ensured ordinary Christians feared God's anger even without reading Latin books."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.72,
-          "voiceEnd": 6.22,
-          "spoken": "Why did the medieval Catholic Church hold such tight control over supernatural and religious explanations of disease?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.72,
-          "dur": 9.8,
-          "voiceEnd": 9.38,
-          "spoken": "First, priests blamed illness on God's wrath and original sin, banishing leprosy sufferers to Lazar houses while pilgrims prayed beside saints' relics and tombs."
-        },
-        {
-          "stageIdx": 2,
-          "start": 16.52,
-          "dur": 10.7,
-          "voiceEnd": 10.28,
-          "spoken": "Second, translated Arabic star books promoted astrology, so doctors checked Zodiac Man charts before bloodletting and blamed the 1345 planet alignment for plague."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.22,
-          "dur": 10.4,
-          "voiceEnd": 9.6,
-          "spoken": "Third, monks hand-copied Latin books in scriptoria, while the Church backed Galen as God's design and jailed critics like Roger Bacon around 1277."
-        },
-        {
-          "stageIdx": 4,
-          "start": 37.62,
-          "dur": 5.9,
-          "voiceEnd": 5.52,
-          "spoken": "Verdict: Church censorship locked medieval ideas in place. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 43.52,
-          "dur": 5.75,
-          "voiceEnd": 5.37,
-          "spoken": "On point one, tying sickness to sin made prayer for God's mercy outweigh earthly remedies."
-        },
-        {
-          "stageIdx": 6,
-          "start": 49.27,
-          "dur": 5.872,
-          "voiceEnd": 5.505,
-          "spoken": "On point two, astrology looked scholarly, yet kept healers studying skies instead of human bodies."
-        },
-        {
-          "stageIdx": 7,
-          "start": 55.142,
-          "dur": 6.9,
-          "voiceEnd": 6.4,
-          "spoken": "Most decisively, point three, making Galen sacred truth frightened university scholars away from testing medicine."
-        },
-        {
-          "stageIdx": 8,
-          "start": 62.042,
-          "dur": 8.95,
-          "voiceEnd": 8.2,
-          "spoken": "Or argue: Parish teachings on original sin and divine punishment ensured ordinary Christians feared God's anger even without reading Latin books."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_1_2",
@@ -203,9 +141,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Ancient Theories Dominate Until 1500?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_1_2.mp3",
-      "totalAudioDuration": 69.35,
-      "avgWpm": 144.5,
+      "hookSpoken": "Why did ancient ideas like Galen's Four Humours and miasma dominate rational medical thinking in medieval England?",
       "nodes": [
         {
           "tag": "FOUR HUMOURS",
@@ -216,7 +152,9 @@
             "Animal dissection errors"
           ],
           "color": "#38BDF8",
+          "spoken": "First, medieval universities taught Galen's Theory of the Four Humours, four body fluids balanced by Opposites, repeating over three hundred animal dissection errors.",
           "judgementLine": "Seemed to fit fevers and vomit",
+          "judgementSpoken": "Most decisively, point one, everyday nosebleeds and winter mucus made balanced body fluids look convincing.",
           "boost": [
             "Blood, phlegm, two biles",
             "Cucumber & hot pepper",
@@ -249,7 +187,9 @@
             "Tar barrels burned"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, miasma theory claimed bad air from swamps, open drains, cesspits, and rotting waste poisoned the heart, pushing councils to burn tar barrels.",
           "judgementLine": "Explained why whole towns fell ill",
+          "judgementSpoken": "On point two, miasma's foul lane smells seemed to prove poisoned air sickened entire towns.",
           "boost": [
             "Rotting butcher scraps",
             "1371 Assize of Nuisance",
@@ -282,7 +222,9 @@
             "Steep fees & status"
           ],
           "color": "#FB7185",
+          "spoken": "Third, university doctors used glass matula flasks and twenty-colour urine charts, protecting their high status and steep fees without touching patients or testing bodies.",
           "judgementLine": "Status protected doctors from challenge",
+          "judgementSpoken": "On point three, steep fees and scholarly prestige gave physicians little reason to challenge Latin texts.",
           "boost": [
             "Tasting patient urine",
             "No human dissections",
@@ -312,73 +254,9 @@
         "winningNodeIndex": 0,
         "headline": "Humours Seemed Proven Every Day",
         "sub": "Visible fluids and Galen's errors held medieval trust",
+        "introSpoken": "Verdict: Galen's Four Humours seemed proven every day. Let's weigh all three.",
         "counter": "Miasma theory lasted equally long because foul street cesspits and rotting waste made bad air feel unmistakably deadly until 1854."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.91,
-          "voiceEnd": 6.41,
-          "spoken": "Why did ancient ideas like Galen's Four Humours and miasma dominate rational medical thinking in medieval England?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.91,
-          "dur": 9.4,
-          "voiceEnd": 8.98,
-          "spoken": "First, medieval universities taught Galen's Theory of the Four Humours, four body fluids balanced by Opposites, repeating over three hundred animal dissection errors."
-        },
-        {
-          "stageIdx": 2,
-          "start": 16.31,
-          "dur": 9.18,
-          "voiceEnd": 8.76,
-          "spoken": "Second, miasma theory claimed bad air from swamps, open drains, cesspits, and rotting waste poisoned the heart, pushing councils to burn tar barrels."
-        },
-        {
-          "stageIdx": 3,
-          "start": 25.49,
-          "dur": 9.8,
-          "voiceEnd": 9,
-          "spoken": "Third, university doctors used glass matula flasks and twenty-colour urine charts, protecting their high status and steep fees without touching patients or testing bodies."
-        },
-        {
-          "stageIdx": 4,
-          "start": 35.29,
-          "dur": 5.16,
-          "voiceEnd": 4.78,
-          "spoken": "Verdict: Galen's Four Humours seemed proven every day. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 40.45,
-          "dur": 6.58,
-          "voiceEnd": 6.2,
-          "spoken": "Most decisively, point one, everyday nosebleeds and winter mucus made balanced body fluids look convincing."
-        },
-        {
-          "stageIdx": 6,
-          "start": 47.03,
-          "dur": 6.04,
-          "voiceEnd": 5.66,
-          "spoken": "On point two, miasma's foul lane smells seemed to prove poisoned air sickened entire towns."
-        },
-        {
-          "stageIdx": 7,
-          "start": 53.07,
-          "dur": 6.66,
-          "voiceEnd": 6.16,
-          "spoken": "On point three, steep fees and scholarly prestige gave physicians little reason to challenge Latin texts."
-        },
-        {
-          "stageIdx": 8,
-          "start": 59.73,
-          "dur": 9.62,
-          "voiceEnd": 8.87,
-          "spoken": "Or argue: Miasma theory lasted equally long because foul street cesspits and rotting waste made bad air feel unmistakably deadly until 1854."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_1_3",
@@ -387,9 +265,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Medieval Treatments Harm Sick Patients?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_1_3.mp3",
-      "totalAudioDuration": 72.2,
-      "avgWpm": 138.8,
+      "hookSpoken": "Why did standard medieval approaches to prevention and treatment so often harm the patients they were meant to cure?",
       "nodes": [
         {
           "tag": "RELIGIOUS ACTIONS",
@@ -400,7 +276,9 @@
             "Regimen Sanitatis rules"
           ],
           "color": "#38BDF8",
+          "spoken": "First, religious actions led care through prayer, masses, fasting, and 1348 flagellants, while nobles followed Regimen Sanitatis rules to keep humours steady.",
           "judgementLine": "Offered comfort, zero physical cure",
+          "judgementSpoken": "On point one, spiritual rituals eased fear of God's wrath, yet never halted real infection.",
           "boost": [
             "Six Salerno habits",
             "Barefoot market marches",
@@ -433,7 +311,9 @@
             "Clysters flushed bowels"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, doctors tried balancing humours through bloodletting with fleams, leeches, or wet cupping, and purging with emetics to force vomiting and clysters flushing bowels.",
           "judgementLine": "Weakened bodies already fighting illness",
+          "judgementSpoken": "Most decisively, point two, draining blood and violent purging actively weakened patients already fighting illness.",
           "boost": [
             "Routine spring bleeding",
             "Oiled pig-bladder pipe",
@@ -466,7 +346,9 @@
             "Purifying the air"
           ],
           "color": "#FB7185",
+          "spoken": "Third, families brewed garden herbal remedies and nobles bought seventy-item Great Theriac, while purifying the air relied on sweet pomanders and burning tar.",
           "judgementLine": "Eased mild pain, missed real germs",
+          "judgementSpoken": "On point three, willow bark and opium eased mild pain, yet herbal remedies never killed germs.",
           "boost": [
             "Dioscorides plant guide",
             "Opium & willow bark",
@@ -496,73 +378,9 @@
         "winningNodeIndex": 1,
         "headline": "Humoral Purges Actively Harmed",
         "sub": "Wrong theory turned care into dangerous depletion",
+        "introSpoken": "Verdict: humoral purges actively harmed sick patients. Let's weigh all three.",
         "counter": "Herbal remedies using willow bark and opium genuinely eased mild pain, yet ignorance of germs kept purifying the air powerless."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.499,
-          "voiceEnd": 6.005,
-          "spoken": "Why did standard medieval approaches to prevention and treatment so often harm the patients they were meant to cure?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.499,
-          "dur": 10.72,
-          "voiceEnd": 10.3,
-          "spoken": "First, religious actions led care through prayer, masses, fasting, and 1348 flagellants, while nobles followed Regimen Sanitatis rules to keep humours steady."
-        },
-        {
-          "stageIdx": 2,
-          "start": 17.219,
-          "dur": 10.49,
-          "voiceEnd": 10.07,
-          "spoken": "Second, doctors tried balancing humours through bloodletting with fleams, leeches, or wet cupping, and purging with emetics to force vomiting and clysters flushing bowels."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.709,
-          "dur": 10.19,
-          "voiceEnd": 9.39,
-          "spoken": "Third, families brewed garden herbal remedies and nobles bought seventy-item Great Theriac, while purifying the air relied on sweet pomanders and burning tar."
-        },
-        {
-          "stageIdx": 4,
-          "start": 37.899,
-          "dur": 5.71,
-          "voiceEnd": 5.33,
-          "spoken": "Verdict: humoral purges actively harmed sick patients. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 43.609,
-          "dur": 5.532,
-          "voiceEnd": 5.161,
-          "spoken": "On point one, spiritual rituals eased fear of God's wrath, yet never halted real infection."
-        },
-        {
-          "stageIdx": 6,
-          "start": 49.14,
-          "dur": 6.58,
-          "voiceEnd": 6.2,
-          "spoken": "Most decisively, point two, draining blood and violent purging actively weakened patients already fighting illness."
-        },
-        {
-          "stageIdx": 7,
-          "start": 55.72,
-          "dur": 6.58,
-          "voiceEnd": 6.08,
-          "spoken": "On point three, willow bark and opium eased mild pain, yet herbal remedies never killed germs."
-        },
-        {
-          "stageIdx": 8,
-          "start": 62.3,
-          "dur": 9.9,
-          "voiceEnd": 9.15,
-          "spoken": "Or argue: Herbal remedies using willow bark and opium genuinely eased mild pain, yet ignorance of germs kept purifying the air powerless."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_1_4",
@@ -571,9 +389,7 @@
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "Who Provided Medieval Care — Change or Continuity?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_1_4.mp3",
-      "totalAudioDuration": 71.51,
-      "avgWpm": 138.4,
+      "hookSpoken": "How far did medical providers and monastic hospitals change care in medieval England, and what stayed firmly the same?",
       "nodes": [
         {
           "tag": "CHANGE • URBAN ACCESS",
@@ -584,7 +400,9 @@
             "Over 1,100 hospitals"
           ],
           "color": "#38BDF8",
+          "spoken": "First, guild apothecary shops, barber surgeons with razors, and over eleven hundred monastic hospitals by 1500 widened practical care beyond wealthy noble courts.",
           "judgementLine": "Wider town access, zero new science",
+          "judgementSpoken": "On point one, guild shops and new hospitals reached more townspeople without improving medical science.",
           "boost": [
             "Cheap spices & balms",
             "Teeth, boils & saws",
@@ -617,7 +435,9 @@
             "No bloody handwork"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, under one hundred university physicians served England by 1300, each physician completing ten years of Latin training on Galen without bloody handwork.",
           "judgementLine": "Locked top care behind steep wealth",
+          "judgementSpoken": "On point two, steep fees and Latin training kept elite university physicians unchanged for centuries.",
           "boost": [
             "Oxford, Cambridge, Bologna",
             "Kings & bishops only",
@@ -650,7 +470,9 @@
             "Village wise women"
           ],
           "color": "#FB7185",
+          "spoken": "Third, monastic hospitals offered prayers and care not cure, barring plague victims, while village wise women gave care within the community and at home.",
           "judgementLine": "Nursing and faith outpaced treatment",
+          "judgementSpoken": "Most decisively, point three, soul-focused hospital rest and free home nursing stayed medieval medicine's backbone.",
           "boost": [
             "Beds facing altar Mass",
             "Handwritten leechbooks",
@@ -680,73 +502,9 @@
         "winningNodeIndex": 2,
         "headline": "Continuity Dominated Daily Care",
         "sub": "More hospitals opened — care stayed faith-led",
+        "introSpoken": "Verdict: continuity dominated daily medieval care. Let's weigh all three.",
         "counter": "Growth to over 1,100 monastic hospitals plus guild apothecaries and barber surgeons genuinely broadened town access for ordinary families."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 7.249,
-          "voiceEnd": 6.757,
-          "spoken": "How far did medical providers and monastic hospitals change care in medieval England, and what stayed firmly the same?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 7.249,
-          "dur": 10.23,
-          "voiceEnd": 9.81,
-          "spoken": "First, guild apothecary shops, barber surgeons with razors, and over eleven hundred monastic hospitals by 1500 widened practical care beyond wealthy noble courts."
-        },
-        {
-          "stageIdx": 2,
-          "start": 17.479,
-          "dur": 10.2,
-          "voiceEnd": 9.78,
-          "spoken": "Second, under one hundred university physicians served England by 1300, each physician completing ten years of Latin training on Galen without bloody handwork."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.679,
-          "dur": 9.532,
-          "voiceEnd": 8.742,
-          "spoken": "Third, monastic hospitals offered prayers and care not cure, barring plague victims, while village wise women gave care within the community and at home."
-        },
-        {
-          "stageIdx": 4,
-          "start": 37.211,
-          "dur": 5.38,
-          "voiceEnd": 5,
-          "spoken": "Verdict: continuity dominated daily medieval care. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 42.591,
-          "dur": 5.86,
-          "voiceEnd": 5.48,
-          "spoken": "On point one, guild shops and new hospitals reached more townspeople without improving medical science."
-        },
-        {
-          "stageIdx": 6,
-          "start": 48.451,
-          "dur": 6.41,
-          "voiceEnd": 6.03,
-          "spoken": "On point two, steep fees and Latin training kept elite university physicians unchanged for centuries."
-        },
-        {
-          "stageIdx": 7,
-          "start": 54.861,
-          "dur": 7.14,
-          "voiceEnd": 6.64,
-          "spoken": "Most decisively, point three, soul-focused hospital rest and free home nursing stayed medieval medicine's backbone."
-        },
-        {
-          "stageIdx": 8,
-          "start": 62.001,
-          "dur": 9.51,
-          "voiceEnd": 8.76,
-          "spoken": "Or argue: Growth to over 1,100 monastic hospitals plus guild apothecaries and barber surgeons genuinely broadened town access for ordinary families."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_1_5",
@@ -755,9 +513,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Couldn't England Stop the 1348 Black Death?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_1_5.mp3",
-      "totalAudioDuration": 73.32,
-      "avgWpm": 139.1,
+      "hookSpoken": "Why were medieval doctors, communities, and King Edward the Third powerless to treat or prevent the Black Death in 1348?",
       "nodes": [
         {
           "tag": "SPREAD & BIOLOGY",
@@ -768,7 +524,9 @@
             "Pneumonic lung spread"
           ],
           "color": "#38BDF8",
+          "spoken": "First, Gascon ships brought the Black Death to Melcombe Regis in 1348, spreading bubonic flea bites and deadly airborne pneumonic plague through the lungs.",
           "judgementLine": "Moved faster than medieval warning",
+          "judgementSpoken": "Most decisively, point one, unseen bacteria hit docks and spread by coughing before towns reacted.",
           "boost": [
             "Yersinia pestis bacteria",
             "Bristol & London autumn",
@@ -801,7 +559,9 @@
             "Flagellant processions"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, blaming God and miasma led to live hens, dried toads on buboes, bloodletting, crushed jewels, and flagellant processions, weakening bodies without stopping bacteria.",
           "judgementLine": "Every cure attacked the wrong cause",
+          "judgementSpoken": "On point two, failed treatments attacked wrong causes, and dirty knives even caused blood poisoning.",
           "boost": [
             "Dirty knives & sepsis",
             "Theriac in vinegar",
@@ -834,7 +594,9 @@
             "East Smithfield pits"
           ],
           "color": "#FB7185",
+          "spoken": "Third, to prevent its spread, towns tried quarantine house lockdowns and Edward the Third banned street dung, yet plague filled East Smithfield mass pits.",
           "judgementLine": "Shutting families inside trapped rats",
+          "judgementSpoken": "On point three, house lockdowns trapped healthy families inside straw-floored homes alongside infected rats.",
           "boost": [
             "Gloucester lockdowns",
             "Thames butcher waste",
@@ -864,73 +626,9 @@
         "winningNodeIndex": 0,
         "headline": "Unseen Spread Beat Blind Medicine",
         "sub": "Rats and coughing outpaced blind medieval prevention",
+        "introSpoken": "Verdict: unseen spread beat blind medieval responses. Let's weigh all three.",
         "counter": "Similar miasma fires and house lockdowns returned in the 1665 Great Plague; only Snow's 1854 Cholera study finally challenged bad-air thinking."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 7.678,
-          "voiceEnd": 7.188,
-          "spoken": "Why were medieval doctors, communities, and King Edward the Third powerless to treat or prevent the Black Death in 1348?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 7.678,
-          "dur": 9.49,
-          "voiceEnd": 9.07,
-          "spoken": "First, Gascon ships brought the Black Death to Melcombe Regis in 1348, spreading bubonic flea bites and deadly airborne pneumonic plague through the lungs."
-        },
-        {
-          "stageIdx": 2,
-          "start": 17.168,
-          "dur": 10.29,
-          "voiceEnd": 9.87,
-          "spoken": "Second, blaming God and miasma led to live hens, dried toads on buboes, bloodletting, crushed jewels, and flagellant processions, weakening bodies without stopping bacteria."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.458,
-          "dur": 9.64,
-          "voiceEnd": 8.84,
-          "spoken": "Third, to prevent its spread, towns tried quarantine house lockdowns and Edward the Third banned street dung, yet plague filled East Smithfield mass pits."
-        },
-        {
-          "stageIdx": 4,
-          "start": 37.098,
-          "dur": 5.55,
-          "voiceEnd": 5.17,
-          "spoken": "Verdict: unseen spread beat blind medieval responses. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 42.648,
-          "dur": 6.58,
-          "voiceEnd": 6.2,
-          "spoken": "Most decisively, point one, unseen bacteria hit docks and spread by coughing before towns reacted."
-        },
-        {
-          "stageIdx": 6,
-          "start": 49.228,
-          "dur": 6.61,
-          "voiceEnd": 6.23,
-          "spoken": "On point two, failed treatments attacked wrong causes, and dirty knives even caused blood poisoning."
-        },
-        {
-          "stageIdx": 7,
-          "start": 55.838,
-          "dur": 6.3,
-          "voiceEnd": 5.8,
-          "spoken": "On point three, house lockdowns trapped healthy families inside straw-floored homes alongside infected rats."
-        },
-        {
-          "stageIdx": 8,
-          "start": 62.138,
-          "dur": 11.18,
-          "voiceEnd": 10.43,
-          "spoken": "Or argue: Similar miasma fires and house lockdowns returned in the 1665 Great Plague; only Snow's 1854 Cholera study finally challenged bad-air thinking."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_2_1",
@@ -939,9 +637,7 @@
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Did Print & Science Challenge Galen?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_2_1.mp3",
-      "totalAudioDuration": 79.16,
-      "avgWpm": 128.1,
+      "hookSpoken": "How did the printing press, Humanism, and the Royal Society challenge fifteen hundred years of medical belief?",
       "nodes": [
         {
           "tag": "PRINT & HUMANISM",
@@ -952,7 +648,9 @@
             "Greek scrolls (1453)"
           ],
           "color": "#38BDF8",
+          "spoken": "First, Gutenberg's printing press around 1440, Caxton's 1476 shop, and 1453 Greek scrolls let Renaissance Humanists spread identical medical pages and expose Latin copying mistakes.",
           "judgementLine": "Broke Church grip on medical books",
+          "judgementSpoken": "On point one, cheap printing ended monk copying and gave scholars identical texts to question Galen.",
           "boost": [
             "Broke Church book control",
             "Clear woodcut drawings",
@@ -985,7 +683,9 @@
             "1665 science journal"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, under its 1662 Royal Charter, the Royal Society's scientific approach, Nullius in Verba motto, and 1665 science journal sped the transmission of ideas.",
           "judgementLine": "Turned doubt into repeatable science",
+          "judgementSpoken": "Most decisively, point two, royal backing and peer-checked journals let scientists verify repeatable tests openly.",
           "boost": [
             "Wren, Boyle & Wilkins",
             "Nullius in Verba motto",
@@ -1018,7 +718,9 @@
             "Humours still ruled care"
           ],
           "color": "#FB7185",
+          "spoken": "Third, Hooke's Micrographia showed cells and Leeuwenhoek saw tiny animalcules, yet blurred lenses left strong continuity as miasma and humours still ruled bedside care.",
           "judgementLine": "New ideas raced ahead of cures",
+          "judgementSpoken": "On point three, early microscopes revealed hidden specks, yet nobody linked them to human illness.",
           "boost": [
             "Cork units named cells",
             "Blurred colour-ring lenses",
@@ -1048,73 +750,9 @@
         "winningNodeIndex": 1,
         "headline": "Royal Society Built Scientific Proof",
         "sub": "Ideas changed fast — everyday cures lagged behind",
+        "introSpoken": "Verdict: the Royal Society built lasting scientific proof. Let's weigh all three.",
         "counter": "Gutenberg's c1440 printing press and Caxton's 1476 shop first broke Church control over texts, making Royal Society debate possible."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.424,
-          "voiceEnd": 5.94,
-          "spoken": "How did the printing press, Humanism, and the Royal Society challenge fifteen hundred years of medical belief?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.424,
-          "dur": 12.476,
-          "voiceEnd": 12.047,
-          "spoken": "First, Gutenberg's printing press around 1440, Caxton's 1476 shop, and 1453 Greek scrolls let Renaissance Humanists spread identical medical pages and expose Latin copying mistakes."
-        },
-        {
-          "stageIdx": 2,
-          "start": 18.899,
-          "dur": 12.05,
-          "voiceEnd": 11.63,
-          "spoken": "Second, under its 1662 Royal Charter, the Royal Society's scientific approach, Nullius in Verba motto, and 1665 science journal sped the transmission of ideas."
-        },
-        {
-          "stageIdx": 3,
-          "start": 30.949,
-          "dur": 11.83,
-          "voiceEnd": 11.03,
-          "spoken": "Third, Hooke's Micrographia showed cells and Leeuwenhoek saw tiny animalcules, yet blurred lenses left strong continuity as miasma and humours still ruled bedside care."
-        },
-        {
-          "stageIdx": 4,
-          "start": 42.779,
-          "dur": 5.83,
-          "voiceEnd": 5.45,
-          "spoken": "Verdict: the Royal Society built lasting scientific proof. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 48.609,
-          "dur": 6.36,
-          "voiceEnd": 5.98,
-          "spoken": "On point one, cheap printing ended monk copying and gave scholars identical texts to question Galen."
-        },
-        {
-          "stageIdx": 6,
-          "start": 54.969,
-          "dur": 7.38,
-          "voiceEnd": 7,
-          "spoken": "Most decisively, point two, royal backing and peer-checked journals let scientists verify repeatable tests openly."
-        },
-        {
-          "stageIdx": 7,
-          "start": 62.349,
-          "dur": 6.043,
-          "voiceEnd": 5.556,
-          "spoken": "On point three, early microscopes revealed hidden specks, yet nobody linked them to human illness."
-        },
-        {
-          "stageIdx": 8,
-          "start": 68.392,
-          "dur": 10.77,
-          "voiceEnd": 10.019,
-          "spoken": "Or argue: Gutenberg's c1440 printing press and Caxton's 1476 shop first broke Church control over texts, making Royal Society debate possible."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_2_2",
@@ -1123,9 +761,7 @@
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Far Did Sydenham Change Diagnosis?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_2_2.mp3",
-      "totalAudioDuration": 71.39,
-      "avgWpm": 137,
+      "hookSpoken": "How far did Thomas Sydenham's bedside observation bring real change to diagnosis and everyday treatment?",
       "nodes": [
         {
           "tag": "BEDSIDE DIAGNOSIS",
@@ -1136,7 +772,9 @@
             "Measles vs scarlet fever"
           ],
           "color": "#38BDF8",
+          "spoken": "First, Thomas Sydenham pioneered a scientific approach in London, keeping daily bedside notes and publishing his 1676 disease handbook separating measles from scarlet fever.",
           "judgementLine": "Grouped illnesses by real signs",
+          "judgementSpoken": "Most decisively, point one, Sydenham proved diseases had fixed signs rather than unique humoral mixes.",
           "boost": [
             "No star charts or Galen",
             "Grouped illness families",
@@ -1169,7 +807,9 @@
             "Cool therapy: smallpox"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, Sydenham trusted sickroom results, prescribing cinchona bark for ague, mixing laudanum for pain, and using cool therapy to help smallpox patients.",
           "judgementLine": "Real results beat sweating rules",
+          "judgementSpoken": "On point two, fresh air and cinchona bark worked in sickrooms despite breaking Galen's rules.",
           "boost": [
             "Quinine bark from Peru",
             "Laudanum for pain",
@@ -1202,7 +842,9 @@
             "Kept purging some ills"
           ],
           "color": "#FB7185",
+          "spoken": "Third, continuity remained as London's physicians blocked Sydenham's top fellowship, universities kept Galen, and without microbe proof he still blamed bad air and kept purging.",
           "judgementLine": "Old theory kept bleeding alive",
+          "judgementSpoken": "On point three, without germ proof or university backing, bleeding and purging lasted another century.",
           "boost": [
             "Oxbridge taught Galen",
             "Still believed bad air",
@@ -1232,73 +874,9 @@
         "winningNodeIndex": 0,
         "headline": "Bedside Notes Transformed Diagnosis",
         "sub": "Better diagnosis lasted — purging showed continuity",
+        "introSpoken": "Verdict: bedside notes transformed diagnosis. Let's weigh all three.",
         "counter": "Cinchona bark and cool therapy saved smallpox and ague patients immediately, yet Royal College resistance kept purging alive for a century."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.16,
-          "voiceEnd": 5.66,
-          "spoken": "How far did Thomas Sydenham's bedside observation bring real change to diagnosis and everyday treatment?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.16,
-          "dur": 11.08,
-          "voiceEnd": 10.66,
-          "spoken": "First, Thomas Sydenham pioneered a scientific approach in London, keeping daily bedside notes and publishing his 1676 disease handbook separating measles from scarlet fever."
-        },
-        {
-          "stageIdx": 2,
-          "start": 17.24,
-          "dur": 10.05,
-          "voiceEnd": 9.63,
-          "spoken": "Second, Sydenham trusted sickroom results, prescribing cinchona bark for ague, mixing laudanum for pain, and using cool therapy to help smallpox patients."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.29,
-          "dur": 10.39,
-          "voiceEnd": 9.59,
-          "spoken": "Third, continuity remained as London's physicians blocked Sydenham's top fellowship, universities kept Galen, and without microbe proof he still blamed bad air and kept purging."
-        },
-        {
-          "stageIdx": 4,
-          "start": 37.68,
-          "dur": 5,
-          "voiceEnd": 4.62,
-          "spoken": "Verdict: bedside notes transformed diagnosis. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 42.68,
-          "dur": 6.58,
-          "voiceEnd": 6.2,
-          "spoken": "Most decisively, point one, Sydenham proved diseases had fixed signs rather than unique humoral mixes."
-        },
-        {
-          "stageIdx": 6,
-          "start": 49.26,
-          "dur": 5.98,
-          "voiceEnd": 5.6,
-          "spoken": "On point two, fresh air and cinchona bark worked in sickrooms despite breaking Galen's rules."
-        },
-        {
-          "stageIdx": 7,
-          "start": 55.24,
-          "dur": 6.26,
-          "voiceEnd": 5.76,
-          "spoken": "On point three, without germ proof or university backing, bleeding and purging lasted another century."
-        },
-        {
-          "stageIdx": 8,
-          "start": 61.5,
-          "dur": 9.89,
-          "voiceEnd": 9.14,
-          "spoken": "Or argue: Cinchona bark and cool therapy saved smallpox and ague patients immediately, yet Royal College resistance kept purging alive for a century."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_2_3",
@@ -1307,9 +885,7 @@
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Did Vesalius Overturn Galen's Anatomy?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_2_3.mp3",
-      "totalAudioDuration": 75,
-      "avgWpm": 134.4,
+      "hookSpoken": "How did Andreas Vesalius overturn fourteen hundred years of Galen's anatomy, and where did change stall?",
       "nodes": [
         {
           "tag": "PADUA DISSECTION",
@@ -1320,7 +896,9 @@
             "Solid jaw & septum"
           ],
           "color": "#38BDF8",
+          "spoken": "First, at Padua in 1537, Vesalius cut human corpses himself and exposed around three hundred Galen errors, including the solid jawbone and heart septum.",
           "judgementLine": "Exposed Galen's animal dissection",
+          "judgementSpoken": "On point one, direct human dissection proved Galen studied apes, dogs, and pigs, not people.",
           "boost": [
             "Venetian court corpses",
             "Sternum has three parts",
@@ -1353,7 +931,9 @@
             "Udall English text 1553"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, printing his 1543 Fabrica in Basel let Thomas Geminus copy plates in 1545 and Nicholas Udall publish 1553 English text for England's barber-surgeon training.",
           "judgementLine": "Print spread true anatomy widely",
+          "judgementSpoken": "Most decisively, point two, affordable plates and English text brought Vesalius's anatomy to London surgeons.",
           "boost": [
             "Over 200 Titian woodcuts",
             "Geminus copperplates 1545",
@@ -1386,7 +966,9 @@
             "No overnight fever cure"
           ],
           "color": "#FB7185",
+          "spoken": "Third, Galenist critic Sylvius mocked Vesalius until he quit Padua in 1544, and accurate anatomy still offered zero overnight cures for deadly fevers.",
           "judgementLine": "Anatomy changed faster than cures",
+          "judgementSpoken": "On point three, fierce backlash slowed acceptance, and mapping bones alone could not cure infections.",
           "boost": [
             "Claimed bodies had shrunk",
             "Burned unpublished notes",
@@ -1416,73 +998,9 @@
         "winningNodeIndex": 1,
         "headline": "Print Spread True Anatomy to England",
         "sub": "Dissection found errors — print reshaped training",
+        "introSpoken": "Verdict: print spread Vesalius's true anatomy straight to England. Let's weigh all three.",
         "counter": "Vesalius's hands-on Padua dissections first proved around 300 Galen errors—including the solid septum—without which print had nothing new to share."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.49,
-          "voiceEnd": 5.99,
-          "spoken": "How did Andreas Vesalius overturn fourteen hundred years of Galen's anatomy, and where did change stall?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.49,
-          "dur": 10.35,
-          "voiceEnd": 9.93,
-          "spoken": "First, at Padua in 1537, Vesalius cut human corpses himself and exposed around three hundred Galen errors, including the solid jawbone and heart septum."
-        },
-        {
-          "stageIdx": 2,
-          "start": 16.84,
-          "dur": 12.23,
-          "voiceEnd": 11.81,
-          "spoken": "Second, printing his 1543 Fabrica in Basel let Thomas Geminus copy plates in 1545 and Nicholas Udall publish 1553 English text for England's barber-surgeon training."
-        },
-        {
-          "stageIdx": 3,
-          "start": 29.07,
-          "dur": 10.26,
-          "voiceEnd": 9.46,
-          "spoken": "Third, Galenist critic Sylvius mocked Vesalius until he quit Padua in 1544, and accurate anatomy still offered zero overnight cures for deadly fevers."
-        },
-        {
-          "stageIdx": 4,
-          "start": 39.33,
-          "dur": 5.73,
-          "voiceEnd": 5.35,
-          "spoken": "Verdict: print spread Vesalius's true anatomy straight to England. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 45.06,
-          "dur": 6.26,
-          "voiceEnd": 5.88,
-          "spoken": "On point one, direct human dissection proved Galen studied apes, dogs, and pigs, not people."
-        },
-        {
-          "stageIdx": 6,
-          "start": 51.32,
-          "dur": 6.9,
-          "voiceEnd": 6.52,
-          "spoken": "Most decisively, point two, affordable plates and English text brought Vesalius's anatomy to London surgeons."
-        },
-        {
-          "stageIdx": 7,
-          "start": 58.22,
-          "dur": 6.45,
-          "voiceEnd": 5.95,
-          "spoken": "On point three, fierce backlash slowed acceptance, and mapping bones alone could not cure infections."
-        },
-        {
-          "stageIdx": 8,
-          "start": 64.67,
-          "dur": 10.33,
-          "voiceEnd": 9.58,
-          "spoken": "Or argue: Vesalius's hands-on Padua dissections first proved around 300 Galen errors—including the solid septum—without which print had nothing new to share."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_2_4",
@@ -1491,9 +1009,7 @@
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Did Harvey Prove Blood Circulation?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_2_4.mp3",
-      "totalAudioDuration": 75.11,
-      "avgWpm": 139.8,
+      "hookSpoken": "How did William Harvey prove the circulation of the blood, and why did doctors resist it for decades?",
       "nodes": [
         {
           "tag": "TESTS & MATHS",
@@ -1504,7 +1020,9 @@
             "One-way vein valves"
           ],
           "color": "#38BDF8",
+          "spoken": "First, William Harvey dissected live frogs, traced one-way vein valves, and calculated over five hundred pints hourly to prove the circulation of the blood.",
           "judgementLine": "Maths shattered Galen's liver theory",
+          "judgementSpoken": "Most decisively, point one, measuring heart output proved food could never make endless fresh blood.",
           "boost": [
             "Heart a muscular pump",
             "500 pints an hour proof",
@@ -1537,7 +1055,9 @@
             "Malpighi found links"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, Harvey's 1628 book De Motu Cordis detailed the arm tourniquet test, before Marcello Malpighi used stronger lenses in 1661 to spot tiny linking capillaries.",
           "judgementLine": "Missing capillary link finally closed",
+          "judgementSpoken": "On point two, Malpighi's microscope proved arteries met veins directly, completing Harvey's unbroken blood loop.",
           "boost": [
             "Printed in Frankfurt 1628",
             "Swollen vein finger test",
@@ -1570,7 +1090,9 @@
             "Kept bleeding patients"
           ],
           "color": "#FB7185",
+          "spoken": "Third, critics mocked Harvey as a circulator quack, universities took nearly fifty years to teach circulation, and doctors kept bleeding patients without germ or blood-group knowledge.",
           "judgementLine": "Breakthrough left cures unchanged",
+          "judgementSpoken": "On point three, defying Galen hurt Harvey's income and delayed practical sickbed change for decades.",
           "boost": [
             "Lost rich London patients",
             "50 years to enter degrees",
@@ -1600,73 +1122,9 @@
         "winningNodeIndex": 0,
         "headline": "Maths & Valves Shattered Galen",
         "sub": "Science proved circulation — treatments stayed old",
+        "introSpoken": "Verdict: Harvey's maths and valve tests shattered Galen. Let's weigh all three.",
         "counter": "Malpighi's 1661 microscope finally revealed capillaries linking arteries to veins, yet Paris and London schools still delayed teaching circulation for nearly fifty years."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.301,
-          "voiceEnd": 5.811,
-          "spoken": "How did William Harvey prove the circulation of the blood, and why did doctors resist it for decades?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.301,
-          "dur": 9.14,
-          "voiceEnd": 8.72,
-          "spoken": "First, William Harvey dissected live frogs, traced one-way vein valves, and calculated over five hundred pints hourly to prove the circulation of the blood."
-        },
-        {
-          "stageIdx": 2,
-          "start": 15.441,
-          "dur": 11.69,
-          "voiceEnd": 11.27,
-          "spoken": "Second, Harvey's 1628 book De Motu Cordis detailed the arm tourniquet test, before Marcello Malpighi used stronger lenses in 1661 to spot tiny linking capillaries."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.131,
-          "dur": 10.78,
-          "voiceEnd": 9.98,
-          "spoken": "Third, critics mocked Harvey as a circulator quack, universities took nearly fifty years to teach circulation, and doctors kept bleeding patients without germ or blood-group knowledge."
-        },
-        {
-          "stageIdx": 4,
-          "start": 37.911,
-          "dur": 5.18,
-          "voiceEnd": 4.8,
-          "spoken": "Verdict: Harvey's maths and valve tests shattered Galen. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 43.091,
-          "dur": 6.62,
-          "voiceEnd": 6.24,
-          "spoken": "Most decisively, point one, measuring heart output proved food could never make endless fresh blood."
-        },
-        {
-          "stageIdx": 6,
-          "start": 49.711,
-          "dur": 7.06,
-          "voiceEnd": 6.68,
-          "spoken": "On point two, Malpighi's microscope proved arteries met veins directly, completing Harvey's unbroken blood loop."
-        },
-        {
-          "stageIdx": 7,
-          "start": 56.771,
-          "dur": 6.39,
-          "voiceEnd": 5.89,
-          "spoken": "On point three, defying Galen hurt Harvey's income and delayed practical sickbed change for decades."
-        },
-        {
-          "stageIdx": 8,
-          "start": 63.161,
-          "dur": 11.95,
-          "voiceEnd": 11.2,
-          "spoken": "Or argue: Malpighi's 1661 microscope finally revealed capillaries linking arteries to veins, yet Paris and London schools still delayed teaching circulation for nearly fifty years."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_2_5",
@@ -1675,9 +1133,7 @@
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "Did 1665 Plague Care Beat 1348 Responses?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_2_5.mp3",
-      "totalAudioDuration": 76.52,
-      "avgWpm": 140.3,
+      "hookSpoken": "During the 1665 Great Plague in London, did change outweigh continuity in prevention, care, and attempts to prevent its spread?",
       "nodes": [
         {
           "tag": "CAUSES & CURES",
@@ -1688,7 +1144,9 @@
             "Beaked masks & pigeons"
           ],
           "color": "#38BDF8",
+          "spoken": "First, Londoners still blamed God's anger, comets, and miasma, while hospitals and care in the community had no cure beyond beaked herbal masks and live pigeons.",
           "judgementLine": "Explanations matched 1348 closely",
+          "judgementSpoken": "Most decisively, point one, despite Harvey and Vesalius, nobody knew fleas carried plague, leaving cures powerless.",
           "boost": [
             "St Giles slums hit first",
             "Comets & bad air blamed",
@@ -1721,7 +1179,9 @@
             "Wooden pest houses built"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, civic Plague Orders brought real change, using forty-day house lockdowns, red crosses, armed watchmen, and wooden pest houses to prevent its spread.",
           "judgementLine": "Far stricter town rules than 1348",
+          "judgementSpoken": "On point two, London's Lord Mayor enforced far stricter city-wide quarantine rules than medieval councils.",
           "boost": [
             "40-day house lockdowns",
             "Female Searchers logged dead",
@@ -1754,7 +1214,9 @@
             "100,000+ London deaths"
           ],
           "color": "#FB7185",
+          "spoken": "Third, miasma panic killed two hundred thousand dogs and cats, using coal and tobacco smoke, yet over one hundred thousand Londoners died before winter frost.",
           "judgementLine": "Frost stopped plague, not medicine",
+          "judgementSpoken": "On point three, culling pets let plague rats multiply until freezing December frost halted deaths.",
           "boost": [
             "200,000 dogs & cats killed",
             "Coal, pitch & tobacco smoke",
@@ -1784,73 +1246,9 @@
         "winningNodeIndex": 0,
         "headline": "Continuity Dominated Plague Care",
         "sub": "Tighter lockdowns — yet cures echoed 1348",
+        "introSpoken": "Verdict: continuity still dominated 1665 plague care. Let's weigh all three.",
         "counter": "Strict Plague Orders marked clear civic change from the 1348 Black Death toward the state tracking later seen in 1854 cholera, even though miasma wrecked prevention."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 8.72,
-          "voiceEnd": 8.22,
-          "spoken": "During the 1665 Great Plague in London, did change outweigh continuity in prevention, care, and attempts to prevent its spread?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 8.72,
-          "dur": 10.038,
-          "voiceEnd": 9.63,
-          "spoken": "First, Londoners still blamed God's anger, comets, and miasma, while hospitals and care in the community had no cure beyond beaked herbal masks and live pigeons."
-        },
-        {
-          "stageIdx": 2,
-          "start": 18.758,
-          "dur": 9.49,
-          "voiceEnd": 9.07,
-          "spoken": "Second, civic Plague Orders brought real change, using forty-day house lockdowns, red crosses, armed watchmen, and wooden pest houses to prevent its spread."
-        },
-        {
-          "stageIdx": 3,
-          "start": 28.248,
-          "dur": 10.09,
-          "voiceEnd": 9.29,
-          "spoken": "Third, miasma panic killed two hundred thousand dogs and cats, using coal and tobacco smoke, yet over one hundred thousand Londoners died before winter frost."
-        },
-        {
-          "stageIdx": 4,
-          "start": 38.338,
-          "dur": 6.226,
-          "voiceEnd": 5.841,
-          "spoken": "Verdict: continuity still dominated 1665 plague care. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 44.564,
-          "dur": 7.7,
-          "voiceEnd": 7.32,
-          "spoken": "Most decisively, point one, despite Harvey and Vesalius, nobody knew fleas carried plague, leaving cures powerless."
-        },
-        {
-          "stageIdx": 6,
-          "start": 52.264,
-          "dur": 6.3,
-          "voiceEnd": 5.92,
-          "spoken": "On point two, London's Lord Mayor enforced far stricter city-wide quarantine rules than medieval councils."
-        },
-        {
-          "stageIdx": 7,
-          "start": 58.564,
-          "dur": 6.12,
-          "voiceEnd": 5.62,
-          "spoken": "On point three, culling pets let plague rats multiply until freezing December frost halted deaths."
-        },
-        {
-          "stageIdx": 8,
-          "start": 64.684,
-          "dur": 11.84,
-          "voiceEnd": 11.09,
-          "spoken": "Or argue: Strict Plague Orders marked clear civic change from the 1348 Black Death toward the state tracking later seen in 1854 cholera, even though miasma wrecked prevention."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_3_1",
@@ -1859,9 +1257,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "How Did Pasteur & Koch Prove Germ Theory?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_3_1.mp3",
-      "totalAudioDuration": 78.27,
-      "avgWpm": 129.5,
+      "hookSpoken": "How did Louis Pasteur's Germ Theory and Robert Koch's microbes finally prove how disease spread by 1882?",
       "nodes": [
         {
           "tag": "OLD BELIEFS & DOUBT",
@@ -1872,7 +1268,9 @@
             "Chemists not doctors"
           ],
           "color": "#38BDF8",
+          "spoken": "First, British doctors backed spontaneous generation and miasma's bad air, dismissing Louis Pasteur as a French chemist studying sour wine rather than human illness.",
           "judgementLine": "Stubborn orthodoxy blocked new ideas early",
+          "judgementSpoken": "On point one, senior physicians defended bad-air beliefs for over a decade rather than admit error.",
           "boost": [
             "Charlton Bastian (1875)",
             "Limewash street flushing",
@@ -1905,7 +1303,9 @@
             "Pasteurisation (heating)"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, in 1861 Pasteur studied sour Lille beetroot drink, using heating called pasteurisation and curved swan-neck flasks to prove airborne germs caused decay.",
           "judgementLine": "Proved rot germs — not human disease",
+          "judgementSpoken": "On point two, Pasteur's Germ Theory shattered decay myths yet still lacked human disease proof.",
           "boost": [
             "Sorbonne lecture (1864)",
             "Tyndall's light beams",
@@ -1938,7 +1338,9 @@
             "TB (1882) & cholera"
           ],
           "color": "#FB7185",
+          "spoken": "Third, Robert Koch stained specific microbes on solid agar jelly with violet dye, isolating anthrax in mice during 1876, tuberculosis in 1882, and cholera in 1883.",
           "judgementLine": "Visual proof silenced British doubters",
+          "judgementSpoken": "Most decisively, point three, microscope photos of human microbes forced British doctors to accept Germ Theory.",
           "boost": [
             "Methyl violet stain",
             "Berlin TB address (1882)",
@@ -1968,73 +1370,9 @@
         "winningNodeIndex": 2,
         "headline": "Koch's Microbe Proof Ended Doubt",
         "sub": "Pasteur sparked Germ Theory — Koch proved human killers",
+        "introSpoken": "Verdict: Koch's microbe proof finally ended doubt. Let's weigh all three.",
         "counter": "Pasteur's 1861 swan-neck flasks and Tyndall's 1876 dust beams broke spontaneous generation first, laying the foundation for Koch's microbes."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.98,
-          "voiceEnd": 6.48,
-          "spoken": "How did Louis Pasteur's Germ Theory and Robert Koch's microbes finally prove how disease spread by 1882?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.98,
-          "dur": 11.06,
-          "voiceEnd": 10.64,
-          "spoken": "First, British doctors backed spontaneous generation and miasma's bad air, dismissing Louis Pasteur as a French chemist studying sour wine rather than human illness."
-        },
-        {
-          "stageIdx": 2,
-          "start": 18.04,
-          "dur": 11.27,
-          "voiceEnd": 10.85,
-          "spoken": "Second, in 1861 Pasteur studied sour Lille beetroot drink, using heating called pasteurisation and curved swan-neck flasks to prove airborne germs caused decay."
-        },
-        {
-          "stageIdx": 3,
-          "start": 29.31,
-          "dur": 13.074,
-          "voiceEnd": 12.271,
-          "spoken": "Third, Robert Koch stained specific microbes on solid agar jelly with violet dye, isolating anthrax in mice during 1876, tuberculosis in 1882, and cholera in 1883."
-        },
-        {
-          "stageIdx": 4,
-          "start": 42.384,
-          "dur": 5.16,
-          "voiceEnd": 4.78,
-          "spoken": "Verdict: Koch's microbe proof finally ended doubt. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 47.544,
-          "dur": 6.3,
-          "voiceEnd": 5.92,
-          "spoken": "On point one, senior physicians defended bad-air beliefs for over a decade rather than admit error."
-        },
-        {
-          "stageIdx": 6,
-          "start": 53.844,
-          "dur": 5.94,
-          "voiceEnd": 5.56,
-          "spoken": "On point two, Pasteur's Germ Theory shattered decay myths yet still lacked human disease proof."
-        },
-        {
-          "stageIdx": 7,
-          "start": 59.784,
-          "dur": 7.7,
-          "voiceEnd": 7.2,
-          "spoken": "Most decisively, point three, microscope photos of human microbes forced British doctors to accept Germ Theory."
-        },
-        {
-          "stageIdx": 8,
-          "start": 67.484,
-          "dur": 10.79,
-          "voiceEnd": 10.037,
-          "spoken": "Or argue: Pasteur's 1861 swan-neck flasks and Tyndall's 1876 dust beams broke spontaneous generation first, laying the foundation for Koch's microbes."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_3_2",
@@ -2043,9 +1381,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Jenner's Vaccine Face Fierce Opposition?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_3_2.mp3",
-      "totalAudioDuration": 76.12,
-      "avgWpm": 129.3,
+      "hookSpoken": "Why did Edward Jenner's smallpox vaccination face ferocious opposition despite proving scientifically successful?",
       "nodes": [
         {
           "tag": "PRE-1796 RISK",
@@ -2056,7 +1392,9 @@
             "2–3% died of variolation"
           ],
           "color": "#38BDF8",
+          "spoken": "First, smallpox killed forty thousand Britons yearly, while Lady Montagu's 1721 live inoculation cost too much and variolation still killed two to three percent.",
           "judgementLine": "Desperate need — yet sparked fresh outbreaks",
+          "judgementSpoken": "On point one, risky live inoculation could spread smallpox, proving Britain urgently needed safer protection.",
           "boost": [
             "Scarring & blindness",
             "Private fee shut-in care",
@@ -2089,7 +1427,9 @@
             "23 tests & 'vacca' name"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, in May 1796 Edward Jenner used Sarah Nelmes's cowpox to protect James Phipps, ran twenty-three more tests, and named vaccination from Latin vacca.",
           "judgementLine": "Worked in practice — lacked germ proof",
+          "judgementSpoken": "On point two, Jenner's vaccination worked repeatedly, yet he could not explain why without Germ Theory.",
           "boost": [
             "Six-week smallpox test",
             "£30,000 grants (1802–07)",
@@ -2122,7 +1462,9 @@
             "1840 & 1853 Acts passed"
           ],
           "color": "#FB7185",
+          "spoken": "Third, the Royal Society refused Jenner's paper and Gillray's 1802 cartoon mocked cowpox, until Parliament passed free 1840 and compulsory 1853 vaccination Acts.",
           "judgementLine": "Law beat fear — anger flared on streets",
+          "judgementSpoken": "Most decisively, point three, fear and ignorance fuelled opposition until compulsory Acts cut smallpox deaths.",
           "boost": [
             "Dirty needles & errors",
             "Anti-Vaccination League",
@@ -2152,73 +1494,9 @@
         "winningNodeIndex": 2,
         "headline": "Fear & Ignorance Stalled Jenner",
         "sub": "Jenner proved protection — opposition delayed trust",
+        "introSpoken": "Verdict: fear and missing germ science stalled Jenner. Let's weigh all three.",
         "counter": "Parliament's £30,000 grants and the 1840 and 1853 Vaccination Acts overcame backlash long before Germ Theory explained how cowpox worked."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.46,
-          "voiceEnd": 5.96,
-          "spoken": "Why did Edward Jenner's smallpox vaccination face ferocious opposition despite proving scientifically successful?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.46,
-          "dur": 10.35,
-          "voiceEnd": 9.93,
-          "spoken": "First, smallpox killed forty thousand Britons yearly, while Lady Montagu's 1721 live inoculation cost too much and variolation still killed two to three percent."
-        },
-        {
-          "stageIdx": 2,
-          "start": 16.81,
-          "dur": 10.73,
-          "voiceEnd": 10.31,
-          "spoken": "Second, in May 1796 Edward Jenner used Sarah Nelmes's cowpox to protect James Phipps, ran twenty-three more tests, and named vaccination from Latin vacca."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.54,
-          "dur": 12.05,
-          "voiceEnd": 11.25,
-          "spoken": "Third, the Royal Society refused Jenner's paper and Gillray's 1802 cartoon mocked cowpox, until Parliament passed free 1840 and compulsory 1853 vaccination Acts."
-        },
-        {
-          "stageIdx": 4,
-          "start": 39.59,
-          "dur": 5.17,
-          "voiceEnd": 4.79,
-          "spoken": "Verdict: fear and missing germ science stalled Jenner. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 44.76,
-          "dur": 6.74,
-          "voiceEnd": 6.36,
-          "spoken": "On point one, risky live inoculation could spread smallpox, proving Britain urgently needed safer protection."
-        },
-        {
-          "stageIdx": 6,
-          "start": 51.5,
-          "dur": 6.134,
-          "voiceEnd": 5.763,
-          "spoken": "On point two, Jenner's vaccination worked repeatedly, yet he could not explain why without Germ Theory."
-        },
-        {
-          "stageIdx": 7,
-          "start": 57.634,
-          "dur": 7.14,
-          "voiceEnd": 6.64,
-          "spoken": "Most decisively, point three, fear and ignorance fuelled opposition until compulsory Acts cut smallpox deaths."
-        },
-        {
-          "stageIdx": 8,
-          "start": 64.774,
-          "dur": 11.35,
-          "voiceEnd": 10.6,
-          "spoken": "Or argue: Parliament's £30,000 grants and the 1840 and 1853 Vaccination Acts overcame backlash long before Germ Theory explained how cowpox worked."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_3_3",
@@ -2227,9 +1505,7 @@
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Much Did Nightingale Transform Hospitals?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_3_3.mp3",
-      "totalAudioDuration": 72.79,
-      "avgWpm": 139.3,
+      "hookSpoken": "How did Florence Nightingale and sanitary reform transform nineteenth-century hospital care and nursing?",
       "nodes": [
         {
           "tag": "BEFORE 1854",
@@ -2240,7 +1516,9 @@
             "Betsy Prig stereotype"
           ],
           "color": "#38BDF8",
+          "spoken": "First, early hospitals packed fever patients onto dirty shared beds, while untrained nurses mocked as Betsy Prig and surgeons in blood-stiff coats made wards deadly.",
           "judgementLine": "Hospitals spread fever — public feared entry",
+          "judgementSpoken": "On point one, absent hygiene and training turned early hospitals into deadly fever traps.",
           "boost": [
             "Poorhouse ward cleaners",
             "Dickens's drunken nurse",
@@ -2273,7 +1551,9 @@
             "1858 coxcomb charts"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, Nightingale led thirty-eight nurses at Scutari, cutting deaths from 42 percent to 2 percent, then used 1858 coxcomb charts to convince leaders.",
           "judgementLine": "Proof won funding — hygiene beat bad smells",
+          "judgementSpoken": "On point two, Scutari proof and data charts forced Queen Victoria and ministers to fund reform.",
           "boost": [
             "Sidney Herbert sent her",
             "Notes on Nursing (1859)",
@@ -2306,7 +1586,9 @@
             "£44,000 Nightingale Fund"
           ],
           "color": "#FB7185",
+          "spoken": "Third, her pavilion plan separated fever wards, while the forty-four thousand pound Nightingale Fund backed her 1860 St Thomas' School, transforming nursing and hospitals in Britain.",
           "judgementLine": "Lasting shift — yet miasma views lingered",
+          "judgementSpoken": "Most decisively, point three, pavilion wards and trained matrons reshaped treatment and care despite lingering miasma.",
           "boost": [
             "Notes on Hospitals 1859",
             "Tiled walls & carbolic",
@@ -2336,73 +1618,9 @@
         "winningNodeIndex": 2,
         "headline": "Training & Design Built Lasting Change",
         "sub": "Scutari proved hygiene — St Thomas' made it permanent",
+        "introSpoken": "Verdict: training and hospital design built lasting change. Let's weigh all three.",
         "counter": "Nightingale's reforms still grew from miasma beliefs about bad smells, so full hospital safety also needed Pasteur's Germ Theory and clean surgery."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 5.9,
-          "voiceEnd": 5.4,
-          "spoken": "How did Florence Nightingale and sanitary reform transform nineteenth-century hospital care and nursing?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 5.9,
-          "dur": 9.89,
-          "voiceEnd": 9.47,
-          "spoken": "First, early hospitals packed fever patients onto dirty shared beds, while untrained nurses mocked as Betsy Prig and surgeons in blood-stiff coats made wards deadly."
-        },
-        {
-          "stageIdx": 2,
-          "start": 15.79,
-          "dur": 9.93,
-          "voiceEnd": 9.51,
-          "spoken": "Second, Nightingale led thirty-eight nurses at Scutari, cutting deaths from 42 percent to 2 percent, then used 1858 coxcomb charts to convince leaders."
-        },
-        {
-          "stageIdx": 3,
-          "start": 25.72,
-          "dur": 10.98,
-          "voiceEnd": 10.18,
-          "spoken": "Third, her pavilion plan separated fever wards, while the forty-four thousand pound Nightingale Fund backed her 1860 St Thomas' School, transforming nursing and hospitals in Britain."
-        },
-        {
-          "stageIdx": 4,
-          "start": 36.7,
-          "dur": 6.04,
-          "voiceEnd": 5.66,
-          "spoken": "Verdict: training and hospital design built lasting change. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 42.74,
-          "dur": 5.82,
-          "voiceEnd": 5.44,
-          "spoken": "On point one, absent hygiene and training turned early hospitals into deadly fever traps."
-        },
-        {
-          "stageIdx": 6,
-          "start": 48.56,
-          "dur": 6.295,
-          "voiceEnd": 5.926,
-          "spoken": "On point two, Scutari proof and data charts forced Queen Victoria and ministers to fund reform."
-        },
-        {
-          "stageIdx": 7,
-          "start": 54.855,
-          "dur": 7.74,
-          "voiceEnd": 7.24,
-          "spoken": "Most decisively, point three, pavilion wards and trained matrons reshaped treatment and care despite lingering miasma."
-        },
-        {
-          "stageIdx": 8,
-          "start": 62.595,
-          "dur": 10.2,
-          "voiceEnd": 9.45,
-          "spoken": "Or argue: Nightingale's reforms still grew from miasma beliefs about bad smells, so full hospital safety also needed Pasteur's Germ Theory and clean surgery."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_3_4",
@@ -2411,9 +1629,7 @@
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Did Surgery Beat Both Pain and Infection?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_3_4.mp3",
-      "totalAudioDuration": 79.05,
-      "avgWpm": 126,
+      "hookSpoken": "How did nineteenth-century surgeons overcome the twin killers of pain and infection in surgery?",
       "nodes": [
         {
           "tag": "BEATING PAIN",
@@ -2424,7 +1640,9 @@
             "Chloroform in Nov 1847"
           ],
           "color": "#38BDF8",
+          "spoken": "First, replacing thirty-second amputations, Robert Liston used ether in December 1846 and James Simpson discovered chloroform in November 1847, ending agony and surgical shock.",
           "judgementLine": "Solved pain — sparked heart & religious fears",
+          "judgementSpoken": "On point one, anaesthetics ended agonising speed, yet overdoses and religious doubts delayed trust until 1853.",
           "boost": [
             "Ether burned & exploded",
             "Hannah Greener (1848)",
@@ -2457,7 +1675,9 @@
             "Up to half died (1847+)"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, pain-free surgery triggered a Black Period after 1847 as longer operations with unwashed tools and coats fuelled hospital gangrene, killing up to half.",
           "judgementLine": "Beat pain — yet infection grew far worse",
+          "judgementSpoken": "On point two, without Germ Theory, anaesthetics worsened deaths from hospital gangrene and blood poisoning.",
           "boost": [
             "Deeper inside the body",
             "Stiff blood-caked coats",
@@ -2490,7 +1710,9 @@
             "140°C steam & gloves"
           ],
           "color": "#FB7185",
+          "spoken": "Third, Joseph Lister's 1865 carbolic dressings and spray cut deaths from 46 to 15 percent, inspiring aseptic 140-degree steam sterilisers and rubber gloves by 1890.",
           "judgementLine": "Paired with pain relief, transformed surgery",
+          "judgementSpoken": "Most decisively, point three, antiseptics and aseptic theatres stopped wound germs, finally making surgery safe.",
           "boost": [
             "Jamie Greenlees (1865)",
             "Spray stung & cracked",
@@ -2520,73 +1742,9 @@
         "winningNodeIndex": 2,
         "headline": "Antiseptics Unlocked Safe Surgery",
         "sub": "Anaesthetics stopped pain — clean theatres saved lives",
+        "introSpoken": "Verdict: antiseptics and aseptic care unlocked safe surgery. Let's weigh all three.",
         "counter": "Anaesthetics came first in 1846–47, letting surgeons slow down and attempt internal work once Lister solved infection in 1865."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 5.495,
-          "voiceEnd": 5.005,
-          "spoken": "How did nineteenth-century surgeons overcome the twin killers of pain and infection in surgery?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 5.495,
-          "dur": 12.03,
-          "voiceEnd": 11.61,
-          "spoken": "First, replacing thirty-second amputations, Robert Liston used ether in December 1846 and James Simpson discovered chloroform in November 1847, ending agony and surgical shock."
-        },
-        {
-          "stageIdx": 2,
-          "start": 17.524,
-          "dur": 9.68,
-          "voiceEnd": 9.26,
-          "spoken": "Second, pain-free surgery triggered a Black Period after 1847 as longer operations with unwashed tools and coats fuelled hospital gangrene, killing up to half."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.204,
-          "dur": 12.66,
-          "voiceEnd": 11.86,
-          "spoken": "Third, Joseph Lister's 1865 carbolic dressings and spray cut deaths from 46 to 15 percent, inspiring aseptic 140-degree steam sterilisers and rubber gloves by 1890."
-        },
-        {
-          "stageIdx": 4,
-          "start": 39.864,
-          "dur": 6.073,
-          "voiceEnd": 5.682,
-          "spoken": "Verdict: antiseptics and aseptic care unlocked safe surgery. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 45.938,
-          "dur": 8.23,
-          "voiceEnd": 7.85,
-          "spoken": "On point one, anaesthetics ended agonising speed, yet overdoses and religious doubts delayed trust until 1853."
-        },
-        {
-          "stageIdx": 6,
-          "start": 54.168,
-          "dur": 6.62,
-          "voiceEnd": 6.24,
-          "spoken": "On point two, without Germ Theory, anaesthetics worsened deaths from hospital gangrene and blood poisoning."
-        },
-        {
-          "stageIdx": 7,
-          "start": 60.788,
-          "dur": 7.3,
-          "voiceEnd": 6.8,
-          "spoken": "Most decisively, point three, antiseptics and aseptic theatres stopped wound germs, finally making surgery safe."
-        },
-        {
-          "stageIdx": 8,
-          "start": 68.088,
-          "dur": 10.96,
-          "voiceEnd": 10.21,
-          "spoken": "Or argue: Anaesthetics came first in 1846–47, letting surgeons slow down and attempt internal work once Lister solved infection in 1865."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_3_5",
@@ -2595,9 +1753,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Britain End Laissez-Faire by 1875?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_3_5.mp3",
-      "totalAudioDuration": 71.72,
-      "avgWpm": 134.7,
+      "hookSpoken": "Why did Britain finally abandon laissez-faire and pass the compulsory 1875 Public Health Act?",
       "nodes": [
         {
           "tag": "SCIENCE & EVIDENCE",
@@ -2608,7 +1764,9 @@
             "Water firms: 8x deaths"
           ],
           "color": "#38BDF8",
+          "spoken": "First, John Snow spot-mapped 1854 Soho cholera, removed the Broad Street pump handle, and compared water firms, proving dirty water caused eight times more deaths.",
           "judgementLine": "Proved water link — ignored for decades",
+          "judgementSpoken": "On point one, Snow proved water spread cholera, yet stubborn doctors still clung to bad air.",
           "boost": [
             "8 Sep 1854 handle off",
             "Southwark vs Lambeth",
@@ -2641,7 +1799,9 @@
             "82 miles of sewers"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, the optional 1848 Act failed until the 1858 Great Stink choked Parliament and pushed MPs to fund 82 miles of London sewers.",
           "judgementLine": "Miasma fear forced London action first",
+          "judgementSpoken": "On point two, miasma fear, not Snow's proof, made MPs fund sewers in eighteen days.",
           "boost": [
             "Chadwick report (1842)",
             "Chloride of lime curtains",
@@ -2674,7 +1834,9 @@
             "Clean water now law"
           ],
           "color": "#FB7185",
+          "spoken": "Third, the 1867 Reform Act gave working-class men the vote, helping drive Disraeli's compulsory 1875 Public Health Act to make clean water law.",
           "judgementLine": "Votes made clean towns compulsory",
+          "judgementSpoken": "Most decisively, point three, working-class voters forced politicians to make clean water compulsory nationwide.",
           "boost": [
             "Medical officers hired",
             "Food inspectors required",
@@ -2704,73 +1866,9 @@
         "winningNodeIndex": 2,
         "headline": "New Votes Forced Compulsory Law",
         "sub": "Snow found proof — politics forced councils to act",
+        "introSpoken": "Verdict: new working-class votes forced compulsory law. Let's weigh all three.",
         "counter": "Snow's 1854 Broad Street proof and Pasteur's Germ Theory made clean-water laws scientifically unanswerable, turning crisis into reform."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 5.85,
-          "voiceEnd": 5.35,
-          "spoken": "Why did Britain finally abandon laissez-faire and pass the compulsory 1875 Public Health Act?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 5.85,
-          "dur": 10.68,
-          "voiceEnd": 10.26,
-          "spoken": "First, John Snow spot-mapped 1854 Soho cholera, removed the Broad Street pump handle, and compared water firms, proving dirty water caused eight times more deaths."
-        },
-        {
-          "stageIdx": 2,
-          "start": 16.53,
-          "dur": 9.74,
-          "voiceEnd": 9.32,
-          "spoken": "Second, the optional 1848 Act failed until the 1858 Great Stink choked Parliament and pushed MPs to fund 82 miles of London sewers."
-        },
-        {
-          "stageIdx": 3,
-          "start": 26.27,
-          "dur": 10.24,
-          "voiceEnd": 9.44,
-          "spoken": "Third, the 1867 Reform Act gave working-class men the vote, helping drive Disraeli's compulsory 1875 Public Health Act to make clean water law."
-        },
-        {
-          "stageIdx": 4,
-          "start": 36.51,
-          "dur": 5.02,
-          "voiceEnd": 4.64,
-          "spoken": "Verdict: new working-class votes forced compulsory law. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 41.53,
-          "dur": 6.297,
-          "voiceEnd": 5.926,
-          "spoken": "On point one, Snow proved water spread cholera, yet stubborn doctors still clung to bad air."
-        },
-        {
-          "stageIdx": 6,
-          "start": 47.827,
-          "dur": 6.13,
-          "voiceEnd": 5.75,
-          "spoken": "On point two, miasma fear, not Snow's proof, made MPs fund sewers in eighteen days."
-        },
-        {
-          "stageIdx": 7,
-          "start": 53.957,
-          "dur": 7.3,
-          "voiceEnd": 6.8,
-          "spoken": "Most decisively, point three, working-class voters forced politicians to make clean water compulsory nationwide."
-        },
-        {
-          "stageIdx": 8,
-          "start": 61.257,
-          "dur": 10.467,
-          "voiceEnd": 9.72,
-          "spoken": "Or argue: Snow's 1854 Broad Street proof and Pasteur's Germ Theory made clean-water laws scientifically unanswerable, turning crisis into reform."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_4_1",
@@ -2779,9 +1877,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "What Unlocked Genetic Causes of Disease?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_4_1.mp3",
-      "totalAudioDuration": 76.41,
-      "avgWpm": 138.2,
+      "hookSpoken": "What advances unlocked genetic causes of illness beyond germs, and why does a treatment gap still remain?",
       "nodes": [
         {
           "tag": "TEAMWORK & IMAGING",
@@ -2792,7 +1888,9 @@
             "Double helix (1953)"
           ],
           "color": "#38BDF8",
+          "spoken": "First, building on Mendel's 1866 pea ratios, Franklin's 1952 Photograph 51 gave Watson and Crick X-ray measurements for the 1953 double helix model of DNA.",
           "judgementLine": "Revealed life's code beyond germ theory",
+          "judgementSpoken": "On point one, cracking DNA proved faulty genes, not just germs, caused inherited illnesses.",
           "boost": [
             "Proteins wrongly blamed",
             "Wilkins shared Photo 51",
@@ -2825,7 +1923,9 @@
             "4,000+ faulty genes"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, six nations shared data in the Human Genome Project, mapping three billion base pairs and over four thousand faulty genes with fast computers by April 2003.",
           "judgementLine": "Turned DNA structure into searchable data",
+          "judgementSpoken": "Most decisively, point two, mapping the genome pinpointed over four thousand genetic faults behind inherited disease.",
           "boost": [
             "Wellcome Trust UK lead",
             "Posted free nightly",
@@ -2858,7 +1958,9 @@
             "Hard to fix living cells"
           ],
           "color": "#FB7185",
+          "spoken": "Third, cheap BRCA1/2 swabs spot cancer risks for early preventive surgery, yet fixing broken genes inside billions of living cells remains far harder.",
           "judgementLine": "Fast screening outpaced safe gene cures",
+          "judgementSpoken": "On point three, gene swabs read risk quickly, yet curing faulty living cells still lags behind.",
           "boost": [
             "Cystic fibrosis & BRCA",
             "Spit swabs spot risk",
@@ -2888,73 +1990,9 @@
         "winningNodeIndex": 1,
         "headline": "Genome Mapping Turned Code Into Proof",
         "sub": "Double helix broke ground — computing mapped genetic faults",
+        "introSpoken": "Verdict: genome mapping turned DNA's code into usable genetic proof. Let's weigh all three.",
         "counter": "Franklin, Watson, and Crick's 1953 double helix was the essential first leap that made every later genome scan and gene test possible."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.73,
-          "voiceEnd": 6.23,
-          "spoken": "What advances unlocked genetic causes of illness beyond germs, and why does a treatment gap still remain?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.73,
-          "dur": 12.141,
-          "voiceEnd": 11.719,
-          "spoken": "First, building on Mendel's 1866 pea ratios, Franklin's 1952 Photograph 51 gave Watson and Crick X-ray measurements for the 1953 double helix model of DNA."
-        },
-        {
-          "stageIdx": 2,
-          "start": 18.871,
-          "dur": 10.56,
-          "voiceEnd": 10.14,
-          "spoken": "Second, six nations shared data in the Human Genome Project, mapping three billion base pairs and over four thousand faulty genes with fast computers by April 2003."
-        },
-        {
-          "stageIdx": 3,
-          "start": 29.431,
-          "dur": 10.66,
-          "voiceEnd": 9.86,
-          "spoken": "Third, cheap BRCA1/2 swabs spot cancer risks for early preventive surgery, yet fixing broken genes inside billions of living cells remains far harder."
-        },
-        {
-          "stageIdx": 4,
-          "start": 40.091,
-          "dur": 7.07,
-          "voiceEnd": 6.69,
-          "spoken": "Verdict: genome mapping turned DNA's code into usable genetic proof. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 47.161,
-          "dur": 6.3,
-          "voiceEnd": 5.92,
-          "spoken": "On point one, cracking DNA proved faulty genes, not just germs, caused inherited illnesses."
-        },
-        {
-          "stageIdx": 6,
-          "start": 53.461,
-          "dur": 6.96,
-          "voiceEnd": 6.58,
-          "spoken": "Most decisively, point two, mapping the genome pinpointed over four thousand genetic faults behind inherited disease."
-        },
-        {
-          "stageIdx": 7,
-          "start": 60.421,
-          "dur": 6.42,
-          "voiceEnd": 5.92,
-          "spoken": "On point three, gene swabs read risk quickly, yet curing faulty living cells still lags behind."
-        },
-        {
-          "stageIdx": 8,
-          "start": 66.841,
-          "dur": 9.57,
-          "voiceEnd": 8.82,
-          "spoken": "Or argue: Franklin, Watson, and Crick's 1953 double helix was the essential first leap that made every later genome scan and gene test possible."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_4_2",
@@ -2963,9 +2001,7 @@
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Did Diagnosis & Disease Risks Shift?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_4_2.mp3",
-      "totalAudioDuration": 80.13,
-      "avgWpm": 127.3,
+      "hookSpoken": "How did the availability of blood tests, scans, monitors, and lifestyle factors transform modern British diagnosis and prevention?",
       "nodes": [
         {
           "tag": "LABS & OPTICS",
@@ -2976,7 +2012,9 @@
             "Flexible endoscopes"
           ],
           "color": "#38BDF8",
+          "spoken": "First, Röntgen's 1895 X-rays, routine 1950s blood tests, and flexible camera endoscopes let hospital doctors spot wounds, diabetes, and cancer without blind surgery.",
           "judgementLine": "Replaced guesswork with lab evidence",
+          "judgementSpoken": "On point one, blood tests and endoscopes replaced much risky exploratory cutting inside hospital wards.",
           "boost": [
             "Glasgow X-ray room (1896)",
             "1950s blood & biopsies",
@@ -2984,7 +2022,7 @@
           ],
           "boostDetails": [
             {
-              "title": "Röntgen, Glasgow & WWI Mobile Vans (1895–1918)",
+              "title": "Röntgen, Glasgow & WW1 Mobile Vans (1895–1918)",
               "detail": "Wilhelm Röntgen discovered X-rays in November 1895. Scottish doctor John Macintyre opened the world's first hospital X-ray room in Glasgow in 1896. During the First World War, six British Army mobile X-ray vans located bullets and splinters before surgery. Early glass tubes, however, overheated fast.",
               "link": "Shadow imaging ended blind metal probing inside shattered limbs and opened modern visual diagnosis."
             },
@@ -3009,7 +2047,9 @@
             "24/7 bedside monitors"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, Hounsfield's 1971 EMI CT scanner, 1980s MRI scans, and bedside heart and oxygen monitors tracked soft organs and vital signs round the clock.",
           "judgementLine": "3D scans exposed hidden soft tissue",
+          "judgementSpoken": "Most decisively, point two, CT and MRI scans exposed brains, spines, and hidden tumours safely.",
           "boost": [
             "Hounsfield 3D X-rays",
             "Magnets & radio waves",
@@ -3042,7 +2082,9 @@
             "2007 smoking ban"
           ],
           "color": "#FB7185",
+          "spoken": "Third, vaccines and antibiotics pushed lifespans past seventy-five, shifting deaths to heart disease and stroke and driving NHS lifestyle campaigns like the 2007 smoking ban.",
           "judgementLine": "New habits kept chronic sickness rising",
+          "judgementSpoken": "On point three, lifestyle risks like smoking and poor diet still kept NHS wards crowded.",
           "boost": [
             "Lifespans past age 75",
             "1976 DHSS lifestyle report",
@@ -3072,73 +2114,9 @@
         "winningNodeIndex": 1,
         "headline": "Scans Transformed Modern Diagnosis",
         "sub": "High-tech scanners saw inside — lifestyle risks stayed stubborn",
+        "introSpoken": "Verdict: scans and monitors transformed modern diagnosis. Let's weigh all three.",
         "counter": "State lifestyle campaigns like the 2007 smoking ban and 1983 seatbelt law stopped far more deaths than late hospital scanning ever could."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 7.9,
-          "voiceEnd": 7.4,
-          "spoken": "How did the availability of blood tests, scans, monitors, and lifestyle factors transform modern British diagnosis and prevention?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 7.9,
-          "dur": 11.53,
-          "voiceEnd": 11.11,
-          "spoken": "First, Röntgen's 1895 X-rays, routine 1950s blood tests, and flexible camera endoscopes let hospital doctors spot wounds, diabetes, and cancer without blind surgery."
-        },
-        {
-          "stageIdx": 2,
-          "start": 19.43,
-          "dur": 12.1,
-          "voiceEnd": 11.68,
-          "spoken": "Second, Hounsfield's 1971 EMI CT scanner, 1980s MRI scans, and bedside heart and oxygen monitors tracked soft organs and vital signs round the clock."
-        },
-        {
-          "stageIdx": 3,
-          "start": 31.53,
-          "dur": 11.25,
-          "voiceEnd": 10.45,
-          "spoken": "Third, vaccines and antibiotics pushed lifespans past seventy-five, shifting deaths to heart disease and stroke and driving NHS lifestyle campaigns like the 2007 smoking ban."
-        },
-        {
-          "stageIdx": 4,
-          "start": 42.78,
-          "dur": 5.604,
-          "voiceEnd": 5.224,
-          "spoken": "Verdict: scans and monitors transformed modern diagnosis. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 48.384,
-          "dur": 6.98,
-          "voiceEnd": 6.6,
-          "spoken": "On point one, blood tests and endoscopes replaced much risky exploratory cutting inside hospital wards."
-        },
-        {
-          "stageIdx": 6,
-          "start": 55.364,
-          "dur": 7.21,
-          "voiceEnd": 6.83,
-          "spoken": "Most decisively, point two, CT and MRI scans exposed brains, spines, and hidden tumours safely."
-        },
-        {
-          "stageIdx": 7,
-          "start": 62.574,
-          "dur": 6.38,
-          "voiceEnd": 5.88,
-          "spoken": "On point three, lifestyle risks like smoking and poor diet still kept NHS wards crowded."
-        },
-        {
-          "stageIdx": 8,
-          "start": 68.954,
-          "dur": 11.18,
-          "voiceEnd": 10.43,
-          "spoken": "Or argue: State lifestyle campaigns like the 2007 smoking ban and 1983 seatbelt law stopped far more deaths than late hospital scanning ever could."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_4_3",
@@ -3147,9 +2125,7 @@
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Did Drugs & the NHS Transform Care?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_4_3.mp3",
-      "totalAudioDuration": 79.89,
-      "avgWpm": 127.7,
+      "hookSpoken": "How did magic bullets, science and technology, high-tech medical and surgical treatment, and the 1948 NHS transform care in Britain?",
       "nodes": [
         {
           "tag": "SYNTHETIC DRUGS",
@@ -3160,7 +2136,9 @@
             "Sulphonamide pills"
           ],
           "color": "#38BDF8",
+          "spoken": "First, Ehrlich and Hata's 1909 Salvarsan 606, Domagk's 1932 Prontosil dye, and sulphonamide pills launched synthetic magic bullets killing germs inside human blood safely.",
           "judgementLine": "First cures targeting single microbes",
+          "judgementSpoken": "On point one, chemical magic bullets finally cured syphilis, childbed fever, and deadly blood poisoning.",
           "boost": [
             "Ehrlich & Sahachiro Hata",
             "Domagk saved daughter",
@@ -3193,7 +2171,9 @@
             "NHS free (5 Jul 1948)"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, after the 1911 Act left family gaps, the 1942 Beveridge Report led to Bevan's free NHS on 5 July 1948 and post-war mass vaccinations.",
           "judgementLine": "Dismantled fee barriers overnight",
+          "judgementSpoken": "Most decisively, point two, the free NHS opened hospitals, doctors, and antibiotics to every citizen.",
           "boost": [
             "1911 Insurance gaps",
             "Wartime EMS & Beveridge",
@@ -3212,7 +2192,7 @@
             },
             {
               "title": "Bevan, BMA Compromise & 5 July 1948",
-              "detail": "Over ninety per cent of doctors initially opposed Health Minister Aneurin Bevan's plans through the British Medical Association, fearing lost freedom. Bevan won them over with GP fees per patient and consultant private pay beds inside hospitals. This launched the free NHS and mass vaccinations on 5 July 1948.",
+              "detail": "Over ninety per cent of doctors initially opposed Health Minister Aneurin Bevan's plans through the British Medical Association, fearing lost freedom. Bevan won them over with GP fees per patient and consultant private pay beds inside hospitals. This launched the free NHS on 5 July 1948 and post-war mass vaccinations.",
               "link": "Pragmatic political compromise turned universal healthcare into a permanent pillar of British life."
             }
           ]
@@ -3226,7 +2206,9 @@
             "Ageing population costs"
           ],
           "color": "#FB7185",
+          "spoken": "Third, NHS hospitals added Charnley's 1962 hip replacements, kidney dialysis, transplants, and keyhole surgery, yet ageing population costs strained tight public budgets.",
           "judgementLine": "Better survival created rising demand",
+          "judgementSpoken": "On point three, high-tech surgery saved older lives, yet pricey medicines kept NHS costs rising.",
           "boost": [
             "John Charnley (1962)",
             "Organ transplant surgery",
@@ -3256,73 +2238,9 @@
         "winningNodeIndex": 1,
         "headline": "The NHS Made Modern Care Universal",
         "sub": "Drugs cured microbes — the NHS put them in reach",
+        "introSpoken": "Verdict: the NHS made modern care universal across Britain. Let's weigh all three.",
         "counter": "Synthetic magic bullets like Salvarsan 606 and sulphonamides were the real scientific break, freeing hospitals from centuries of herbal guesswork."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 8.72,
-          "voiceEnd": 8.22,
-          "spoken": "How did magic bullets, science and technology, high-tech medical and surgical treatment, and the 1948 NHS transform care in Britain?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 8.72,
-          "dur": 12.03,
-          "voiceEnd": 11.61,
-          "spoken": "First, Ehrlich and Hata's 1909 Salvarsan 606, Domagk's 1932 Prontosil dye, and sulphonamide pills launched synthetic magic bullets killing germs inside human blood safely."
-        },
-        {
-          "stageIdx": 2,
-          "start": 20.75,
-          "dur": 10.93,
-          "voiceEnd": 10.51,
-          "spoken": "Second, after the 1911 Act left family gaps, the 1942 Beveridge Report led to Bevan's free NHS and mass vaccinations on 5 July 1948."
-        },
-        {
-          "stageIdx": 3,
-          "start": 31.68,
-          "dur": 11.219,
-          "voiceEnd": 10.411,
-          "spoken": "Third, NHS hospitals added Charnley's 1962 hip replacements, kidney dialysis, transplants, and keyhole surgery, yet ageing population costs strained tight public budgets."
-        },
-        {
-          "stageIdx": 4,
-          "start": 42.899,
-          "dur": 6.26,
-          "voiceEnd": 5.88,
-          "spoken": "Verdict: the NHS made modern care universal across Britain. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 49.159,
-          "dur": 6.84,
-          "voiceEnd": 6.46,
-          "spoken": "On point one, chemical magic bullets finally cured syphilis, childbed fever, and deadly blood poisoning."
-        },
-        {
-          "stageIdx": 6,
-          "start": 55.999,
-          "dur": 7.02,
-          "voiceEnd": 6.64,
-          "spoken": "Most decisively, point two, the free NHS opened hospitals, doctors, and antibiotics to every citizen."
-        },
-        {
-          "stageIdx": 7,
-          "start": 63.019,
-          "dur": 6.93,
-          "voiceEnd": 6.43,
-          "spoken": "On point three, high-tech surgery saved older lives, yet pricey medicines kept NHS costs rising."
-        },
-        {
-          "stageIdx": 8,
-          "start": 69.949,
-          "dur": 9.94,
-          "voiceEnd": 9.19,
-          "spoken": "Or argue: Synthetic magic bullets like Salvarsan 606 and sulphonamides were the real scientific break, freeing hospitals from centuries of herbal guesswork."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_4_4",
@@ -3331,9 +2249,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "What Turned Penicillin Into a Wonder Drug?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_4_4.mp3",
-      "totalAudioDuration": 78.89,
-      "avgWpm": 130.1,
+      "hookSpoken": "What turned Alexander Fleming's stray mould into a mass-produced antibiotic saving millions by 1945?",
       "nodes": [
         {
           "tag": "CHANCE & DISCOVERY",
@@ -3344,15 +2260,17 @@
             "Could not purify juice"
           ],
           "color": "#38BDF8",
+          "spoken": "First, in September 1928 Alexander Fleming saw mould killing germs on a St Mary's plate, named it penicillin, yet could not purify the juice.",
           "judgementLine": "Spotted mould — lacked chemistry skills",
+          "judgementSpoken": "On point one, chance spotted penicillin, yet crude mould juice stalled Fleming for a decade.",
           "boost": [
-            "WWI carbolic acid flaw",
+            "WW1 carbolic acid flaw",
             "June 1929 published note",
             "Weak crude liquid only"
           ],
           "boostDetails": [
             {
-              "title": "WWI Wounds & Carbolic Acid Failure",
+              "title": "WW1 Wounds & Carbolic Acid Failure",
               "detail": "Treating wounded soldiers in the First World War taught Scottish doctor Alexander Fleming how badly harsh antiseptics failed inside deep cuts. Strong carbolic acid destroyed helpful white blood cells without reaching buried germs, convincing him a gentler agent was badly needed.",
               "link": "Wartime battlefield experience primed Fleming to recognise a selective germ-killer when he finally saw one."
             },
@@ -3377,7 +2295,9 @@
             "Albert Alexander (1941)"
           ],
           "color": "#F59E0B",
-          "judgementLine": "Chemistry proved penicillin cured humans",
+          "spoken": "Second, from 1938 Oxford's Florey, Chain, and Heatley purified penicillin in milk churns, curing all four treated mice in 1940 before testing Albert Alexander in 1941.",
+          "judgementLine": "Chemistry proved penicillin worked in humans",
+          "judgementSpoken": "On point two, Oxford teamwork purified penicillin powder, yet wartime shortages halted human recovery.",
           "boost": [
             "Milk churns & bedpans",
             "May 1940 8-mouse trial",
@@ -3410,7 +2330,9 @@
             "Resistant germ warning"
           ],
           "color": "#FB7185",
+          "spoken": "Third, US government funding built giant fermentation plants delivering 2.3 million D-Day antibiotic doses by June 1944, though Fleming warned in 1945 about resistant germs.",
           "judgementLine": "Cash and war scaled discovery worldwide",
+          "judgementSpoken": "Most decisively, point three, US wartime factories solved mass production, though Fleming warned of resistant germs.",
           "boost": [
             "Illinois melon 200x rise",
             "Deep tanks & D-Day (1944)",
@@ -3440,73 +2362,9 @@
         "winningNodeIndex": 2,
         "headline": "US Wartime Funding Scaled Penicillin",
         "sub": "Fleming found it, Oxford purified it — war built it",
+        "introSpoken": "Verdict: US wartime funding scaled penicillin into mass medicine. Let's weigh all three.",
         "counter": "Without Florey, Chain, and Heatley's Oxford chemistry and mouse trials in 1940, US factories would have had no proven antibiotic to brew."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.83,
-          "voiceEnd": 6.33,
-          "spoken": "What turned Alexander Fleming's stray mould into a mass-produced antibiotic saving millions by 1945?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.83,
-          "dur": 9.71,
-          "voiceEnd": 9.29,
-          "spoken": "First, in September 1928 Alexander Fleming saw mould killing germs on a St Mary's plate, named it penicillin, yet could not purify the juice."
-        },
-        {
-          "stageIdx": 2,
-          "start": 16.54,
-          "dur": 12.05,
-          "voiceEnd": 11.63,
-          "spoken": "Second, from 1938 Oxford's Florey, Chain, and Heatley purified penicillin in milk churns, curing all four treated mice in 1940 before testing Albert Alexander in 1941."
-        },
-        {
-          "stageIdx": 3,
-          "start": 28.59,
-          "dur": 12.521,
-          "voiceEnd": 11.719,
-          "spoken": "Third, US government funding built giant fermentation plants delivering 2.3 million D-Day antibiotic doses by June 1944, though Fleming warned in 1945 about resistant germs."
-        },
-        {
-          "stageIdx": 4,
-          "start": 41.111,
-          "dur": 6.478,
-          "voiceEnd": 6.094,
-          "spoken": "Verdict: US wartime funding scaled penicillin into mass medicine. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 47.589,
-          "dur": 5.928,
-          "voiceEnd": 5.556,
-          "spoken": "On point one, chance spotted penicillin, yet crude mould juice stalled Fleming for a decade."
-        },
-        {
-          "stageIdx": 6,
-          "start": 53.517,
-          "dur": 7.26,
-          "voiceEnd": 6.88,
-          "spoken": "On point two, Oxford teamwork purified penicillin powder, yet wartime shortages halted human recovery."
-        },
-        {
-          "stageIdx": 7,
-          "start": 60.777,
-          "dur": 7.93,
-          "voiceEnd": 7.43,
-          "spoken": "Most decisively, point three, US wartime factories solved mass production, though Fleming warned of resistant germs."
-        },
-        {
-          "stageIdx": 8,
-          "start": 68.707,
-          "dur": 10.18,
-          "voiceEnd": 9.43,
-          "spoken": "Or argue: Without Florey, Chain, and Heatley's Oxford chemistry and mouse trials in 1940, US factories would have had no proven antibiotic to brew."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_4_5",
@@ -3515,9 +2373,7 @@
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "Can Tech Beat Lung Cancer Without Laws?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_4_5.mp3",
-      "totalAudioDuration": 72.29,
-      "avgWpm": 136.9,
+      "hookSpoken": "How have science and technology and government action combined in the twenty-first century fight against lung cancer?",
       "nodes": [
         {
           "tag": "TECH DIAGNOSIS",
@@ -3528,7 +2384,9 @@
             "Bronchoscopy camera"
           ],
           "color": "#38BDF8",
+          "spoken": "First, because spongy lungs hold few pain nerves, doctors pair 3D CT and PET-CT scans with bronchoscopy cameras to spot silent tumours early.",
           "judgementLine": "Earlier scans beat late Stage 3–4 checks",
+          "judgementSpoken": "On point one, sharp 3D scans catch silent lung lumps far earlier than chest X-rays.",
           "boost": [
             "Late cough & Stage 3/4",
             "Glowing sugar PET tracer",
@@ -3561,7 +2419,9 @@
             "Gene & immune drips"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, keyhole lung surgery, robotic CyberKnife radiation beams, targeted genetic pills, and immunotherapy drips now treat lung cancer while sparing healthy tissue.",
           "judgementLine": "Targeted care spared healthy lung tissue",
+          "judgementSpoken": "On point two, precision surgery and DNA pills replaced harsh operations and blunt side effects.",
           "boost": [
             "Keyhole rib surgery",
             "CyberKnife tracks breath",
@@ -3594,7 +2454,9 @@
             "Car smoking ban"
           ],
           "color": "#FB7185",
+          "spoken": "Third, firm government action brought England's 2007 smoking ban, the 2016 plain packs law, car smoking bans with children, and smoke-free generation plans.",
           "judgementLine": "Prevention saved more than late cures",
+          "judgementSpoken": "Most decisively, point three, stopping young people smoking prevents lung cancer before hospital care starts.",
           "boost": [
             "2007 enclosed smoking ban",
             "Grim pack health warnings",
@@ -3624,73 +2486,9 @@
         "winningNodeIndex": 2,
         "headline": "Government Laws Prevent More Deaths",
         "sub": "Scans and drugs improved survival — laws stop smoking",
+        "introSpoken": "Verdict: government smoking laws prevent more lung cancer deaths. Let's weigh all three.",
         "counter": "CT scans, CyberKnife, and targeted genetic drugs still transform survival for patients whose lung cancer develops decades after earlier smoking."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.418,
-          "voiceEnd": 5.929,
-          "spoken": "How have science and technology and government action combined in the twenty-first century fight against lung cancer?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.418,
-          "dur": 9.22,
-          "voiceEnd": 8.8,
-          "spoken": "First, because spongy lungs hold few pain nerves, doctors pair 3D CT and PET-CT scans with bronchoscopy cameras to spot silent tumours early."
-        },
-        {
-          "stageIdx": 2,
-          "start": 15.638,
-          "dur": 10.5,
-          "voiceEnd": 10.08,
-          "spoken": "Second, keyhole lung surgery, robotic CyberKnife radiation beams, targeted genetic pills, and immunotherapy drips now treat lung cancer while sparing healthy tissue."
-        },
-        {
-          "stageIdx": 3,
-          "start": 26.138,
-          "dur": 11.34,
-          "voiceEnd": 10.54,
-          "spoken": "Third, firm government action brought England's 2007 smoking ban, the 2016 plain packs law, car smoking bans with children, and smoke-free generation plans."
-        },
-        {
-          "stageIdx": 4,
-          "start": 37.478,
-          "dur": 5.79,
-          "voiceEnd": 5.41,
-          "spoken": "Verdict: government smoking laws prevent more lung cancer deaths. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 43.268,
-          "dur": 5.923,
-          "voiceEnd": 5.556,
-          "spoken": "On point one, sharp 3D scans catch silent lung lumps far earlier than chest X-rays."
-        },
-        {
-          "stageIdx": 6,
-          "start": 49.19,
-          "dur": 5.78,
-          "voiceEnd": 5.4,
-          "spoken": "On point two, precision surgery and DNA pills replaced harsh operations and blunt side effects."
-        },
-        {
-          "stageIdx": 7,
-          "start": 54.97,
-          "dur": 7.14,
-          "voiceEnd": 6.64,
-          "spoken": "Most decisively, point three, stopping young people smoking prevents lung cancer before hospital care starts."
-        },
-        {
-          "stageIdx": 8,
-          "start": 62.11,
-          "dur": 10.18,
-          "voiceEnd": 9.43,
-          "spoken": "Or argue: CT scans, CyberKnife, and targeted genetic drugs still transform survival for patients whose lung cancer develops decades after earlier smoking."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_5_1",
@@ -3699,9 +2497,7 @@
       "lens": "features",
       "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
       "hookQuestion": "How Did Terrain & Trenches Shape Care?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_5_1.mp3",
-      "totalAudioDuration": 75.56,
-      "avgWpm": 138.2,
+      "hookSpoken": "How did the theatre of war in Flanders and northern France, trench organisation, and terrain shape medical treatment on the Western Front?",
       "nodes": [
         {
           "tag": "TERRAIN & SALIENT",
@@ -3712,7 +2508,9 @@
             "Flooded shell craters"
           ],
           "color": "#38BDF8",
+          "spoken": "First, in Flanders, the Ypres salient exposed British trenches to three-sided shellfire, while smashed drains turned clay soil into liquid mud filling flooded shell craters.",
           "judgementLine": "Mud drowned men and trapped rescue teams",
+          "judgementSpoken": "Most challenging, point one, Flanders liquid mud turned every stretcher carry into a fight for survival.",
           "boost": [
             "Passchendaele Ridge fire",
             "Waist-deep mire carries",
@@ -3745,7 +2543,9 @@
             "Broken roads & rails"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, frontline, support, and reserve trenches linked by tight zig-zag ditches met broken roads and railways, wrecking vital transport and communications infrastructure.",
           "judgementLine": "Tight bends doubled evacuation delays",
+          "judgementSpoken": "On point two, tight zig-zag trenches and shelled roads stretched short carries to six hours.",
           "boost": [
             "Three parallel trench lines",
             "6-foot stretcher bends",
@@ -3778,7 +2578,9 @@
             "Cambrai: 400+ tanks"
           ],
           "color": "#FB7185",
+          "spoken": "Third, Arras chalk housed a seven-hundred-bed underground hospital, while 57,470 day-one Somme casualties and over four hundred tanks at Cambrai reshaped frontline medicine.",
           "judgementLine": "Chalk sheltered care; battles swamped it",
+          "judgementSpoken": "On point three, Arras chalk sheltered surgeons, yet massive Somme and Cambrai offensives swamped hospitals.",
           "boost": [
             "Thompson's Cave (800 yd)",
             "Electric lights & water",
@@ -3808,73 +2610,9 @@
         "winningNodeIndex": 0,
         "headline": "Mud & Three-Sided Fire Trapped Rescue",
         "sub": "Arras offered shelter — Flanders mud stalled everything",
+        "introSpoken": "Verdict: Flanders mud and three-sided fire trapped rescue most severely. Let's weigh all three.",
         "counter": "Shattered roads and mass surges like 57,470 Somme casualties on 1 July 1916 overwhelmed systems even where firmer chalk existed."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 8.079,
-          "voiceEnd": 7.585,
-          "spoken": "How did the theatre of war in Flanders and northern France, trench organisation, and terrain shape medical treatment on the Western Front?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 8.079,
-          "dur": 9.669,
-          "voiceEnd": 9.259,
-          "spoken": "First, in Flanders, the Ypres salient exposed British trenches to three-sided shellfire, while smashed drains turned clay soil into liquid mud filling flooded shell craters."
-        },
-        {
-          "stageIdx": 2,
-          "start": 17.748,
-          "dur": 10.28,
-          "voiceEnd": 9.86,
-          "spoken": "Second, frontline, support, and reserve trenches linked by tight zig-zag ditches met broken roads and railways, wrecking vital transport and communications infrastructure."
-        },
-        {
-          "stageIdx": 3,
-          "start": 28.028,
-          "dur": 11.589,
-          "voiceEnd": 10.781,
-          "spoken": "Third, Arras chalk housed a seven-hundred-bed underground hospital, while 57,470 day-one Somme casualties and over four hundred tanks at Cambrai reshaped frontline medicine."
-        },
-        {
-          "stageIdx": 4,
-          "start": 39.617,
-          "dur": 6.07,
-          "voiceEnd": 5.69,
-          "spoken": "Verdict: Flanders mud and three-sided fire trapped rescue most severely. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 45.687,
-          "dur": 6.18,
-          "voiceEnd": 5.8,
-          "spoken": "Most challenging, point one, Flanders liquid mud turned every stretcher carry into a fight for survival."
-        },
-        {
-          "stageIdx": 6,
-          "start": 51.867,
-          "dur": 5.79,
-          "voiceEnd": 5.41,
-          "spoken": "On point two, tight zig-zag trenches and shelled roads stretched short carries to six hours."
-        },
-        {
-          "stageIdx": 7,
-          "start": 57.657,
-          "dur": 6.42,
-          "voiceEnd": 5.92,
-          "spoken": "On point three, Arras chalk sheltered surgeons, yet massive Somme and Cambrai offensives swamped hospitals."
-        },
-        {
-          "stageIdx": 8,
-          "start": 64.077,
-          "dur": 11.48,
-          "voiceEnd": 10.73,
-          "spoken": "Or argue: Shattered roads and mass surges like 57,470 Somme casualties on 1 July 1916 overwhelmed systems even where firmer chalk existed."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_5_2",
@@ -3883,9 +2621,7 @@
       "lens": "features",
       "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
       "hookQuestion": "How Did Trench Conditions Cause Ill Health?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_5_2.mp3",
-      "totalAudioDuration": 73.79,
-      "avgWpm": 135.8,
+      "hookSpoken": "How did the horrific trench environment create non-combat conditions requiring medical treatment?",
       "nodes": [
         {
           "tag": "COLD & WATER",
@@ -3896,7 +2632,9 @@
             "Buddy system checks"
           ],
           "color": "#38BDF8",
+          "spoken": "First, waterlogged trenches gave over twenty thousand men trench foot in winter 1914 to 1915 until whale oil, dry socks, and buddy checks slashed cases.",
           "judgementLine": "Strict daily drills cut trench foot fast",
+          "judgementSpoken": "On point one, whale oil and twice-daily foot checks largely curbed winter amputations by 1917.",
           "boost": [
             "Boots & puttees cut flow",
             "10 gal oil per battalion",
@@ -3929,7 +2667,9 @@
             "Chlorination & lime pits"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, body lice gave fifteen percent of troops trench fever, bringing 1918 steam delousing, while fly-borne dysentery drove water chlorination and lime latrine pits.",
           "judgementLine": "Hidden vermin drained whole battalions",
+          "judgementSpoken": "Most challenging, point two, lice and flies spread fever relentlessly through crowded dugouts and rations.",
           "boost": [
             "8-week shin pain fevers",
             "1918 lice proof & steam",
@@ -3962,7 +2702,9 @@
             "Craiglockhart care"
           ],
           "color": "#FB7185",
+          "spoken": "Third, nonstop shelling triggered over eighty thousand shell-shock cases, marked NYDN, Not Yet Diagnosed Nervous, before care slowly shifted to rest centres and Craiglockhart.",
           "judgementLine": "Invisible wounds challenged army trust",
+          "judgementSpoken": "On point three, shell shock left no visible wound, so commanders struggled to accept it.",
           "boost": [
             "Shaking & lost speech",
             "Early cowardice blame",
@@ -3992,73 +2734,9 @@
         "winningNodeIndex": 1,
         "headline": "Lice & Filth Bled Frontline Strength",
         "sub": "Whale oil tamed trench foot — vermin stayed relentless",
+        "introSpoken": "Verdict: lice and trench filth bled frontline strength most relentlessly. Let's weigh all three.",
         "counter": "Shell shock struck over eighty thousand men with invisible trauma, while winter trench foot crippled twenty thousand in 1914 to 1915."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 5.73,
-          "voiceEnd": 5.23,
-          "spoken": "How did the horrific trench environment create non-combat conditions requiring medical treatment?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 5.73,
-          "dur": 11.08,
-          "voiceEnd": 10.66,
-          "spoken": "First, waterlogged trenches gave over twenty thousand men trench foot in winter 1914 to 1915 until whale oil, dry socks, and buddy checks slashed cases."
-        },
-        {
-          "stageIdx": 2,
-          "start": 16.81,
-          "dur": 10.56,
-          "voiceEnd": 10.14,
-          "spoken": "Second, body lice gave fifteen percent of troops trench fever, bringing 1918 steam delousing, while fly-borne dysentery drove water chlorination and lime latrine pits."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.37,
-          "dur": 11.05,
-          "voiceEnd": 10.25,
-          "spoken": "Third, nonstop shelling triggered over eighty thousand shell-shock cases, marked NYDN, Not Yet Diagnosed Nervous, before care slowly shifted to rest centres and Craiglockhart."
-        },
-        {
-          "stageIdx": 4,
-          "start": 38.42,
-          "dur": 6.54,
-          "voiceEnd": 6.16,
-          "spoken": "Verdict: lice and trench filth bled frontline strength most relentlessly. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 44.96,
-          "dur": 6.81,
-          "voiceEnd": 6.43,
-          "spoken": "On point one, whale oil and twice-daily foot checks largely curbed winter amputations by 1917."
-        },
-        {
-          "stageIdx": 6,
-          "start": 51.77,
-          "dur": 6.22,
-          "voiceEnd": 5.84,
-          "spoken": "Most challenging, point two, lice and flies spread fever relentlessly through crowded dugouts and rations."
-        },
-        {
-          "stageIdx": 7,
-          "start": 57.99,
-          "dur": 6.041,
-          "voiceEnd": 5.556,
-          "spoken": "On point three, shell shock left no visible wound, so commanders struggled to accept it."
-        },
-        {
-          "stageIdx": 8,
-          "start": 64.031,
-          "dur": 9.76,
-          "voiceEnd": 9.01,
-          "spoken": "Or argue: Shell shock struck over eighty thousand men with invisible trauma, while winter trench foot crippled twenty thousand in 1914 to 1915."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_5_3",
@@ -4067,9 +2745,7 @@
       "lens": "features",
       "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
       "hookQuestion": "How Did Western Front Wounds Turn Deadly?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_5_3.mp3",
-      "totalAudioDuration": 73.51,
-      "avgWpm": 139.6,
+      "hookSpoken": "How did wounds from rifles and explosives, shrapnel, and manured soil create terrifying new forms of trauma and infection?",
       "nodes": [
         {
           "tag": "WEAPONS & HEADS",
@@ -4080,7 +2756,9 @@
             "Brodie cut deaths 80%"
           ],
           "color": "#38BDF8",
+          "spoken": "First, artillery caused fifty-eight percent of wounds with jagged shrapnel, until swapping 1914 cloth caps for steel Brodie helmets cut fatal head injuries eighty percent.",
           "judgementLine": "Steel helmets solved falling shrapnel",
+          "judgementSpoken": "On point one, pressed-steel Brodie helmets deflected falling splinters and slashed fatal head injuries.",
           "boost": [
             "Rifles & MG: 39% wounds",
             "1914 soft cloth caps",
@@ -4113,7 +2791,9 @@
             "Tetanus & amputations"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, shrapnel dragged manured Flanders clay and wool into torn muscle, sparking tetanus and gas gangrene within forty-eight hours that forced urgent amputations.",
           "judgementLine": "Soil bacteria defeated surface washes",
+          "judgementSpoken": "Most challenging, point two, manured Flanders earth turned small shrapnel cuts into lethal infections.",
           "boost": [
             "Manure-rich trench soil",
             "Bubbles rotted flesh",
@@ -4146,7 +2826,9 @@
             "PH hood & Box Respirator"
           ],
           "color": "#FB7185",
+          "spoken": "Third, chlorine, phosgene, and mustard gas attacks burned lungs, eyes, and skin, pushing urine pads into PH hoods and charcoal-filtered Small Box Respirators.",
           "judgementLine": "Terror weapon — under 3% of deaths",
+          "judgementSpoken": "On point three, gas attacks terrified troops, yet respirators kept deaths below three percent.",
           "boost": [
             "Second Ypres Apr 1915",
             "Phosgene & mustard gas",
@@ -4176,73 +2858,9 @@
         "winningNodeIndex": 1,
         "headline": "Manured Soil & Gangrene Killed Relentlessly",
         "sub": "Helmets and masks cut losses — soil germs fought back",
+        "introSpoken": "Verdict: wound infection from manured soil and gangrene killed most relentlessly. Let's weigh all three.",
         "counter": "Chlorine, phosgene, and mustard gas spread immense fear, blinding eyes and searing lungs even though masks capped gas deaths under three percent."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 7.561,
-          "voiceEnd": 7.069,
-          "spoken": "How did wounds from rifles and explosives, shrapnel, and manured soil create terrifying new forms of trauma and infection?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 7.561,
-          "dur": 10.16,
-          "voiceEnd": 9.74,
-          "spoken": "First, artillery caused fifty-eight percent of wounds with jagged shrapnel, until swapping 1914 cloth caps for steel Brodie helmets cut fatal head injuries eighty percent."
-        },
-        {
-          "stageIdx": 2,
-          "start": 17.721,
-          "dur": 10.07,
-          "voiceEnd": 9.65,
-          "spoken": "Second, shrapnel dragged manured Flanders clay and wool into torn muscle, sparking tetanus and gas gangrene within forty-eight hours that forced urgent amputations."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.791,
-          "dur": 10.31,
-          "voiceEnd": 9.51,
-          "spoken": "Third, chlorine, phosgene, and mustard gas attacks burned lungs, eyes, and skin, pushing urine pads into PH hoods and charcoal-filtered Small Box Respirators."
-        },
-        {
-          "stageIdx": 4,
-          "start": 38.101,
-          "dur": 6.74,
-          "voiceEnd": 6.36,
-          "spoken": "Verdict: wound infection from manured soil and gangrene killed most relentlessly. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 44.841,
-          "dur": 6.35,
-          "voiceEnd": 5.97,
-          "spoken": "On point one, pressed-steel Brodie helmets deflected falling splinters and slashed fatal head injuries."
-        },
-        {
-          "stageIdx": 6,
-          "start": 51.191,
-          "dur": 6.27,
-          "voiceEnd": 5.89,
-          "spoken": "Most challenging, point two, manured Flanders earth turned small shrapnel cuts into lethal infections."
-        },
-        {
-          "stageIdx": 7,
-          "start": 57.461,
-          "dur": 5.96,
-          "voiceEnd": 5.46,
-          "spoken": "On point three, gas attacks terrified troops, yet respirators kept deaths below three percent."
-        },
-        {
-          "stageIdx": 8,
-          "start": 63.421,
-          "dur": 10.09,
-          "voiceEnd": 9.34,
-          "spoken": "Or argue: Chlorine, phosgene, and mustard gas spread immense fear, blinding eyes and searing lungs even though masks capped gas deaths under three percent."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_5_4",
@@ -4251,9 +2869,7 @@
       "lens": "features",
       "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
       "hookQuestion": "How Did the Chain of Evacuation Save Lives?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_5_4.mp3",
-      "totalAudioDuration": 75.75,
-      "avgWpm": 142.6,
+      "hookSpoken": "How did stages of treatment in the chain of evacuation move wounded soldiers from frontline trenches to hospitals?",
       "nodes": [
         {
           "tag": "FRONTLINE STAGE",
@@ -4264,7 +2880,9 @@
             "No internal surgery"
           ],
           "color": "#38BDF8",
+          "spoken": "First, sixteen stretcher bearers per battalion braved shellfire to carry wounded men two hundred yards to the Regimental Aid Post, where no internal surgery was possible.",
           "judgementLine": "First 200 yards were the deadliest",
+          "judgementSpoken": "Most challenging, point one, unarmed bearers hauled casualties through mud and gunfire without doctors.",
           "boost": [
             "4-man mud carry squads",
             "1 battalion doctor",
@@ -4297,7 +2915,9 @@
             "Anti-tetanus serum"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, RAMC Field Ambulances staffed Advanced Dressing Stations half a mile back, giving hot tea and anti-tetanus serum as horse and motor ambulances moved casualties.",
           "judgementLine": "Matched transport to mud and roads",
+          "judgementSpoken": "On point two, horse wagons crossed deep mud while motor ambulances sped down paved roads.",
           "boost": [
             "ADS & hot sweet tea",
             "6-horse mud wagons",
@@ -4330,7 +2950,9 @@
             "Coast base hospitals"
           ],
           "color": "#FB7185",
+          "spoken": "Third, near railways, Casualty Clearing Stations ran three-way triage with RAMC surgeons, QAIMNS nurses, and FANY drivers before trains and barges reached coastal base hospitals and hospital ships sailed for Britain.",
           "judgementLine": "Brought surgery closer to the front",
+          "judgementSpoken": "On point three, moving surgery into railway clearing stations cut delays before lethal sepsis spread.",
           "boost": [
             "7–12 miles from front",
             "RAMC, QAIMNS & FANY staff",
@@ -4360,73 +2982,9 @@
         "winningNodeIndex": 0,
         "headline": "Frontline Retrieval Was the Hardest Link",
         "sub": "Motor trucks sped roads — mud hit bearers first",
+        "introSpoken": "Verdict: frontline retrieval across the first two hundred yards was the hardest link. Let's weigh all three.",
         "counter": "Casualty surges still jammed Casualty Clearing Stations seven to twelve miles back, forcing strict three-way triage to decide who received surgery first."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 7.236,
-          "voiceEnd": 6.747,
-          "spoken": "How did stages of treatment in the chain of evacuation move wounded soldiers from frontline trenches to hospitals?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 7.236,
-          "dur": 10.039,
-          "voiceEnd": 9.63,
-          "spoken": "First, sixteen stretcher bearers per battalion braved shellfire to carry wounded men two hundred yards to the Regimental Aid Post, where no internal surgery was possible."
-        },
-        {
-          "stageIdx": 2,
-          "start": 17.276,
-          "dur": 10.29,
-          "voiceEnd": 9.87,
-          "spoken": "Second, RAMC Field Ambulances staffed Advanced Dressing Stations half a mile back, giving hot tea and anti-tetanus serum as horse and motor ambulances moved casualties."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.566,
-          "dur": 12.999,
-          "voiceEnd": 12.188,
-          "spoken": "Third, near railways, Casualty Clearing Stations ran three-way triage with RAMC surgeons, QAIMNS nurses, and FANY drivers before trains, barges, and ships reached coastal base hospitals."
-        },
-        {
-          "stageIdx": 4,
-          "start": 40.565,
-          "dur": 6.664,
-          "voiceEnd": 6.296,
-          "spoken": "Verdict: frontline retrieval across the first two hundred yards was the hardest link. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 47.229,
-          "dur": 6.18,
-          "voiceEnd": 5.8,
-          "spoken": "Most challenging, point one, unarmed bearers hauled casualties through mud and gunfire without doctors."
-        },
-        {
-          "stageIdx": 6,
-          "start": 53.409,
-          "dur": 5.678,
-          "voiceEnd": 5.312,
-          "spoken": "On point two, horse wagons crossed deep mud while motor ambulances sped down paved roads."
-        },
-        {
-          "stageIdx": 7,
-          "start": 59.087,
-          "dur": 6.26,
-          "voiceEnd": 5.76,
-          "spoken": "On point three, moving surgery into railway clearing stations cut delays before lethal sepsis spread."
-        },
-        {
-          "stageIdx": 8,
-          "start": 65.347,
-          "dur": 10.4,
-          "voiceEnd": 9.65,
-          "spoken": "Or argue: Casualty surges still jammed Casualty Clearing Stations seven to twelve miles back, forcing strict three-way triage to decide who received surgery first."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_5_5",
@@ -4435,9 +2993,7 @@
       "lens": "features",
       "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
       "hookQuestion": "How Did Surgery Overcome Sepsis & Fractures?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_5_5.mp3",
-      "totalAudioDuration": 73.57,
-      "avgWpm": 141.9,
+      "hookSpoken": "How did early twentieth century medicine and Western Front experiments in surgery conquer wound sepsis and fractures?",
       "nodes": [
         {
           "tag": "WOUND INFECTION",
@@ -4448,7 +3004,9 @@
             "Carrel-Dakin bleach"
           ],
           "color": "#38BDF8",
+          "spoken": "First, peacetime aseptic surgery failed in Flanders mud, so surgeons used wound debridement, leaving cuts open forty-eight hours and flushing with Carrel-Dakin bleach tubes.",
           "judgementLine": "Fought soil germs without burning flesh",
+          "judgementSpoken": "Most challenging, point one, soil sepsis defied antiseptics until open debridement and gentle flushing arrived.",
           "boost": [
             "Early 1900s aseptic shift",
             "Debridement & 48h open",
@@ -4481,7 +3039,9 @@
             "Survival rose to 82%"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, eighty percent of men with shattered thigh bones died in 1914 until Robert Jones rolled out the Thomas splint, lifting survival to eighty-two percent.",
           "judgementLine": "Fastest survival jump of the war",
+          "judgementSpoken": "On point two, the rigid Thomas splint turned lethal thigh fractures into survivable injuries.",
           "boost": [
             "Bones sliced thigh artery",
             "Hugh Owen Thomas design",
@@ -4514,7 +3074,9 @@
             "Missed cloth & soil"
           ],
           "color": "#FB7185",
+          "spoken": "Third, building on 1895 X-rays, truck-mounted mobile X-ray units took two angled scans finding buried metal, though tubes overheated and missed cloth or soil.",
           "judgementLine": "Found steel — invisible to cloth & mud",
+          "judgementSpoken": "On point three, mobile X-rays ended blind probing, yet surgeons still hunted hidden soil by hand.",
           "boost": [
             "Röntgen's 1895 discovery",
             "Two angled X-ray plates",
@@ -4544,73 +3106,9 @@
         "winningNodeIndex": 0,
         "headline": "Defeating Invisible Sepsis Stayed Hardest",
         "sub": "Thomas splints cut shock — soil bacteria resisted everything",
+        "introSpoken": "Verdict: defeating invisible wound sepsis stayed the hardest surgical challenge. Let's weigh all three.",
         "counter": "The Thomas splint jumped femur survival from twenty to eighty-two percent in a single year — proving simple mechanics sometimes beat high-tech tools."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 6.867,
-          "voiceEnd": 6.376,
-          "spoken": "How did early twentieth century medicine and Western Front experiments in surgery conquer wound sepsis and fractures?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 6.867,
-          "dur": 10.94,
-          "voiceEnd": 10.52,
-          "spoken": "First, peacetime aseptic surgery failed in Flanders mud, so surgeons used wound debridement, leaving cuts open forty-eight hours and flushing with Carrel-Dakin bleach tubes."
-        },
-        {
-          "stageIdx": 2,
-          "start": 17.807,
-          "dur": 9.52,
-          "voiceEnd": 9.1,
-          "spoken": "Second, eighty percent of men with shattered thigh bones died in 1914 until Robert Jones rolled out the Thomas splint, lifting survival to eighty-two percent."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.327,
-          "dur": 10.71,
-          "voiceEnd": 9.91,
-          "spoken": "Third, building on 1895 X-rays, truck-mounted mobile X-ray units took two angled scans finding buried metal, though tubes overheated and missed cloth or soil."
-        },
-        {
-          "stageIdx": 4,
-          "start": 38.037,
-          "dur": 6.68,
-          "voiceEnd": 6.3,
-          "spoken": "Verdict: defeating invisible wound sepsis stayed the hardest surgical challenge. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 44.717,
-          "dur": 7.02,
-          "voiceEnd": 6.64,
-          "spoken": "Most challenging, point one, soil sepsis defied antiseptics until open debridement and gentle flushing arrived."
-        },
-        {
-          "stageIdx": 6,
-          "start": 51.737,
-          "dur": 5.5,
-          "voiceEnd": 5.12,
-          "spoken": "On point two, the rigid Thomas splint turned lethal thigh fractures into survivable injuries."
-        },
-        {
-          "stageIdx": 7,
-          "start": 57.237,
-          "dur": 6.54,
-          "voiceEnd": 6.04,
-          "spoken": "On point three, mobile X-rays ended blind probing, yet surgeons still hunted hidden soil by hand."
-        },
-        {
-          "stageIdx": 8,
-          "start": 63.777,
-          "dur": 9.79,
-          "voiceEnd": 9.04,
-          "spoken": "Or argue: The Thomas splint jumped femur survival from twenty to eighty-two percent in a single year — proving simple mechanics sometimes beat high-tech tools."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_5_6",
@@ -4619,9 +3117,7 @@
       "lens": "features",
       "lensLabel": "3 BREAKTHROUGHS + BIGGEST IMPACT",
       "hookQuestion": "How Did Blood Banks & Surgery Save Lives?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_5_6.mp3",
-      "totalAudioDuration": 77.54,
-      "avgWpm": 135.4,
+      "hookSpoken": "How did Western Front casualties drive lifesaving breakthroughs in blood storage and specialist surgery?",
       "nodes": [
         {
           "tag": "BLOOD STORAGE",
@@ -4632,7 +3128,9 @@
             "Glucose: 4 wks chilled"
           ],
           "color": "#38BDF8",
+          "spoken": "First, early direct blood transfusions clotted inside tubes, so 1915 sodium citrate and 1916 chilled glucose storage kept fresh blood usable for four weeks.",
           "judgementLine": "Beat clotting to stockpile donor blood",
+          "judgementSpoken": "Most crucially, point one, stopping clots and chilling cells let medics stockpile blood before battles.",
           "boost": [
             "1914 clotting problem",
             "Hustin & Weil (1915)",
@@ -4665,7 +3163,9 @@
             "11 of 20 dying lived"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, in 1917 Captain Oswald Robertson created a blood bank for the Battle of Cambrai, chilling twenty-two bottles on ice so eleven of twenty dying casualties survived.",
           "judgementLine": "Proved stored blood saved hopeless cases",
+          "judgementSpoken": "On point two, Cambrai turned laboratory refrigeration into the first working battlefield blood bank.",
           "boost": [
             "Universal Type O donors",
             "Sawdust-lined iceboxes",
@@ -4698,7 +3198,9 @@
             "Gillies: tubed grafts"
           ],
           "color": "#FB7185",
+          "spoken": "Third, Harvey Cushing cut brain-surgery deaths from fifty-four to twenty-nine percent with magnets and silver clips, while Harold Gillies led eleven thousand plastic surgeries using tubed grafts.",
           "judgementLine": "Saved brains and rebuilt torn faces",
+          "judgementSpoken": "On point three, patient specialist techniques rescued shattered skulls and faces once considered fatal.",
           "boost": [
             "Local injections, no gas",
             "Magnets & silver clips",
@@ -4728,85 +3230,18 @@
         "winningNodeIndex": 0,
         "headline": "Keeping Donor Blood Unclotted Came First",
         "sub": "No storage meant no Cambrai blood bank at all",
+        "introSpoken": "Verdict: keeping donor blood unclotted in storage came first. Let's weigh all three.",
         "counter": "Harvey Cushing's drop in brain-surgery deaths from 54% to 29% and Harold Gillies' 11,000 Sidcup operations proved specialist skill saved shattered faces and skulls too."
-      },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 5.95,
-          "voiceEnd": 5.45,
-          "spoken": "How did Western Front casualties drive lifesaving breakthroughs in blood storage and specialist surgery?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 5.95,
-          "dur": 11.21,
-          "voiceEnd": 10.79,
-          "spoken": "First, early direct blood transfusions clotted inside tubes, so 1915 sodium citrate and 1916 chilled glucose storage kept fresh blood usable for four weeks."
-        },
-        {
-          "stageIdx": 2,
-          "start": 17.16,
-          "dur": 10.52,
-          "voiceEnd": 10.1,
-          "spoken": "Second, in 1917 Captain Oswald Robertson created a blood bank for the Battle of Cambrai, chilling twenty-two bottles on ice so eleven of twenty dying casualties survived."
-        },
-        {
-          "stageIdx": 3,
-          "start": 27.68,
-          "dur": 11.85,
-          "voiceEnd": 11.05,
-          "spoken": "Third, Harvey Cushing cut brain-surgery deaths from fifty-four to twenty-nine percent with magnets and silver clips, while Harold Gillies led eleven thousand plastic surgeries using tubed grafts."
-        },
-        {
-          "stageIdx": 4,
-          "start": 39.53,
-          "dur": 5.76,
-          "voiceEnd": 5.38,
-          "spoken": "Verdict: keeping donor blood unclotted in storage came first. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 45.29,
-          "dur": 6.58,
-          "voiceEnd": 6.2,
-          "spoken": "Most crucially, point one, stopping clots and chilling cells let medics stockpile blood before battles."
-        },
-        {
-          "stageIdx": 6,
-          "start": 51.87,
-          "dur": 5.66,
-          "voiceEnd": 5.28,
-          "spoken": "On point two, Cambrai turned laboratory refrigeration into the first working battlefield blood bank."
-        },
-        {
-          "stageIdx": 7,
-          "start": 57.53,
-          "dur": 6.3,
-          "voiceEnd": 5.8,
-          "spoken": "On point three, patient specialist techniques rescued shattered skulls and faces once considered fatal."
-        },
-        {
-          "stageIdx": 8,
-          "start": 63.83,
-          "dur": 13.71,
-          "voiceEnd": 12.96,
-          "spoken": "Or argue: Harvey Cushing's drop in brain-surgery deaths from 54% to 29% and Harold Gillies' 11,000 Sidcup operations proved specialist skill saved shattered faces and skulls too."
-        }
-      ]
+      }
     },
     {
       "id": "lesson_5_7",
-      "hasQuickStory": false,
       "kt": "KT 5.7",
       "title": "Archival Sources & Follow-Up Enquiries (1914–18)",
       "lens": "features",
       "lensLabel": "3 SOURCE GROUPS + KEY SKILL",
       "hookQuestion": "How Do Historians Select & Judge Sources?",
-      "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_5_7.mp3",
-      "totalAudioDuration": 80.95,
-      "avgWpm": 133.4,
+      "hookSpoken": "How do historians evaluate national and local archival sources and build targeted follow-up enquiries into Western Front medicine?",
       "nodes": [
         {
           "tag": "NATIONAL SOURCES",
@@ -4817,7 +3252,9 @@
             "Lancet & BMJ articles"
           ],
           "color": "#38BDF8",
+          "spoken": "First, national source types include army records like RAMC War Diaries, national newspapers, government reports, and medical articles in The Lancet and the BMJ.",
           "judgementLine": "Wide scale — watch censorship & purpose",
+          "judgementSpoken": "On point one, national records show broad trends, yet censorship shaped newspapers and reports.",
           "boost": [
             "War Office committees",
             "Press & official reports",
@@ -4850,7 +3287,9 @@
             "Local army statistics"
           ],
           "color": "#F59E0B",
+          "spoken": "Second, local source types include personal accounts in diaries and letters, photographs, hospital records like Admission and Discharge Registers and Casualty Clearing Station records, and army statistics.",
           "judgementLine": "Rich detail — may miss wider picture",
+          "judgementSpoken": "On point two, local personal records expose real hardship, though one unit cannot represent every sector.",
           "boost": [
             "Diaries & official photos",
             "Admission/Discharge logs",
@@ -4883,7 +3322,9 @@
             "Pick archival sources"
           ],
           "color": "#FB7185",
+          "spoken": "Third, strong historical enquiries evaluate source strengths and limitations, formulate targeted follow-up questions, and select relevant archival sources for specific follow-up investigations.",
           "judgementLine": "Match exact question to right archive",
+          "judgementSpoken": "Most crucially, point three, vague enquiries fail unless every follow-up question matches one exact archive.",
           "boost": [
             "Content + provenance test",
             "Quote exact source detail",
@@ -4913,73 +3354,10 @@
         "winningNodeIndex": 2,
         "headline": "Matching Exact Questions to Best Archives",
         "sub": "Good sources exist — picking the right one is key",
+        "introSpoken": "Verdict: matching exact questions to the best archives is the key source skill. Let's weigh all three.",
         "counter": "Even flawless enquiry questions stall when historians rely on censored national newspapers or one dramatic personal diary without cross-checking local army statistics and hospital registers."
       },
-      "beats": [
-        {
-          "stageIdx": 0,
-          "start": 0,
-          "dur": 7.98,
-          "voiceEnd": 7.48,
-          "spoken": "How do historians evaluate national and local archival sources and build targeted follow-up enquiries into Western Front medicine?"
-        },
-        {
-          "stageIdx": 1,
-          "start": 7.98,
-          "dur": 10.75,
-          "voiceEnd": 10.33,
-          "spoken": "First, national source types include army records like RAMC War Diaries, national newspapers, government reports, and medical articles in The Lancet and the BMJ."
-        },
-        {
-          "stageIdx": 2,
-          "start": 18.73,
-          "dur": 12.99,
-          "voiceEnd": 12.57,
-          "spoken": "Second, local source types include personal accounts in diaries and letters, photographs, hospital records like Admission and Discharge Registers and Casualty Clearing Station records, and army statistics."
-        },
-        {
-          "stageIdx": 3,
-          "start": 31.72,
-          "dur": 11.124,
-          "voiceEnd": 10.313,
-          "spoken": "Third, strong historical enquiries evaluate source strengths and limitations, formulate targeted follow-up questions, and select relevant archival sources for specific follow-up investigations."
-        },
-        {
-          "stageIdx": 4,
-          "start": 42.844,
-          "dur": 6.672,
-          "voiceEnd": 6.296,
-          "spoken": "Verdict: matching exact questions to the best archives is the key source skill. Let's weigh all three."
-        },
-        {
-          "stageIdx": 5,
-          "start": 49.516,
-          "dur": 6.29,
-          "voiceEnd": 5.91,
-          "spoken": "On point one, national records show broad trends, yet censorship shaped newspapers and reports."
-        },
-        {
-          "stageIdx": 6,
-          "start": 55.806,
-          "dur": 6.84,
-          "voiceEnd": 6.46,
-          "spoken": "On point two, local personal records expose real hardship, though one unit cannot represent every sector."
-        },
-        {
-          "stageIdx": 7,
-          "start": 62.646,
-          "dur": 6.87,
-          "voiceEnd": 6.37,
-          "spoken": "Most crucially, point three, vague enquiries fail unless every follow-up question matches one exact archive."
-        },
-        {
-          "stageIdx": 8,
-          "start": 69.516,
-          "dur": 11.43,
-          "voiceEnd": 10.68,
-          "spoken": "Or argue: Even flawless enquiry questions stall when historians rely on censored national newspapers or one dramatic personal diary without cross-checking local army statistics and hospital registers."
-        }
-      ]
+      "hasQuickStory": false
     }
   ]
 }

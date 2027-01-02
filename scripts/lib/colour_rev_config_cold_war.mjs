@@ -5,7 +5,7 @@
  * Full-Colour 8.5 × 11 in (Standard Color) Visual Revision Guide & Active Recall Book (v7):
  *
  *   Superpower Relations and the Cold War, 1941–91 (`gcse_cold_war`)
- *   Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 2P (Option P4, 1HI0/P4), 2026+
+ *   Aligned to Pearson Edexcel GCSE (9–1) History Paper 2P (Option P4, 1HI0/P4), 2026+
  *
  * Strictly zero Korean War / Vietnam War drift (only brief 1968 US diplomatic distraction context
  * where relevant to Czechoslovakia). Zero school identifiers. Zero AI images. Zero external raster maps.
@@ -140,7 +140,7 @@ function cwCfHead(k, kicker, title, hook, pillNum, pillDates, lessonQrHtml = '')
   </header>`;
 }
 
-const cwCfFoot = (pgNo, leftTxt, accentHex, totalPages = 86) => `
+const cwCfFoot = (pgNo, leftTxt, accentHex, totalPages = 90) => `
     <footer class="run-foot" style="margin-top:auto;">
       <span>${leftTxt}</span>
       <span style="color:${accentHex};font-weight:700;">HistoryStep &middot; historystep.co.uk</span>
@@ -154,7 +154,7 @@ function renderRevisionStudio(esc, cards, accentHex = '#14233C') {
   <div class="v5c-studio st-mode-b" style="--c:${accentHex};margin-bottom:4px;">
     <div class="st-hdr">
       <span class="st-hdr-l">Active Revision Studio &middot; Try on Scrap Paper</span>
-      <span class="st-hdr-r">Keep Part 1 clean &middot; Write in Part 2 (pp. 38–61)</span>
+      <span class="st-hdr-r">Keep Part 1 clean &middot; Write in Part 2 (pp. 40–63)</span>
     </div>
     <div class="st-grid">
       ${cards.map(([tag, title, body, cue], i) => `
@@ -588,7 +588,7 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
     const rows = [
       ['May 1989', 'Hungary', 'Opened border fence with neutral Austria — thousands of East Germans drove straight west.', 'Peaceful'],
       ['Jun 1989', 'Poland', 'Lech Wałęsa&rsquo;s <b>Solidarity</b> won 99/100 Senate seats; 1st non-Communist government in Eastern Europe.', 'Peaceful'],
-      ['9 Nov 1989', 'East Germany', '70k Leipzig march; spokesman Schabowski&rsquo;s press slip opened checkpoints — <b>Wall fell</b>.', 'Peaceful'],
+      ['9 Nov 1989', 'East Germany', '70k Leipzig march (Oct); spokesman Schabowski&rsquo;s press slip opened checkpoints — <b>Wall fell</b>.', 'Peaceful'],
       ['10 Nov 1989', 'Bulgaria', 'Long-serving Communist leader Todor Zhivkov resigned peacefully amid spreading protests.', 'Peaceful'],
       ['17 Nov–Dec 89', 'Czechoslovakia', '<b>Velvet Revolution</b>: crowds jingled house keys in Prague; playwright <b>Václav Havel</b> president.', 'Peaceful'],
       ['Dec 1989', 'Romania', 'Only bloody revolt: troops joined protesters and executed dictator <b>Ceaușescu</b> (25 Dec 89).', 'Violent'],
@@ -694,6 +694,113 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
             ['3 · Create', 'Error-Hunter Paragraph', 'Write a deliberately wrong 3-sentence Cold War paragraph mixing Stalin, Nagy &amp; SALT 1 — then swap with a friend or fix it in green pen!', '<b>Check:</b> Zero Korea/Vietnam'],
           ], k.main)}
           ${cwCfFoot(pgNo, 'Examiner Trap Buster &amp; Scope Firewall &middot; Zero Easy Errors', k.main, TOTAL_PAGES)}
+        </div>
+      </div>
+    </section>`;
+  }
+
+
+  // p. 12 (V): Visual Focus — Two Armed Blocs & Early Arms Race (1949–55)
+  if (slot.key === 'armed_blocs_arms_race') {
+    const lessonQrHtml = await makeLessonQrHtml('lesson_3', { idSuffix: 'cw-vf-blocs' });
+    const imgNato = 'images/gcse_cold_war/truman_signing_nato_1949.jpg';
+    const imgGdr = 'images/ks3_cold_war/cw_l3_b4_adenauer_pinay_nato_1955.jpg';
+    const { uri: u1 } = await loadImageUri(imgNato, { maxWidth: 960, maxHeight: 620, pageNo: pgNo, role: 'Visual Focus: NATO Treaty Signing 1949' });
+    const { uri: u2 } = await loadImageUri(imgGdr, { maxWidth: 960, maxHeight: 620, pageNo: pgNo, role: 'Visual Focus: West Germany Joins NATO May 1955' });
+    const qr1 = await makeSourceQrHtml(imgNato, { topicId: 'lesson_3', idSuffix: 'cw-vfb-nato', label: 'AUDIO', compact: true });
+    const qr2 = await makeSourceQrHtml(imgGdr, { topicId: 'lesson_3', idSuffix: 'cw-vfb-gdr', label: 'AUDIO', compact: true });
+    return `
+    <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
+      ${cwCfHead(k, 'KEY TOPIC 1 VISUAL FOCUS · APRIL 1949 – MAY 1955', 'Two Armed Blocs &amp; the Early Arms Race', 'How NATO, two Germanies, and the Warsaw Pact turned political mistrust into military deadlock.', 'VF 1', '1949–1955', lessonQrHtml)}
+      <div class="c-body-wrap">
+        ${cwCfEdge(k.main)}
+        <div class="c-inner cw-cf-inner" style="gap:18px;">
+          <div class="cw-duo-photos cw-duo-aligned">
+            <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u1}" alt="Dean Acheson signing the North Atlantic Treaty in April 1949"></div><figcaption${qr1 ? ' class="has-qr"' : ''}><div><b>NATO Signed (4 Apr 1949):</b> 12 Western nations pledged Article 5 collective defence under US nuclear protection.</div>${qr1}</figcaption></figure>
+            <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u2}" alt="West German Chancellor Konrad Adenauer shaking hands with French Foreign Minister Antoine Pinay in May 1955"></div><figcaption${qr2 ? ' class="has-qr"' : ''}><div><b>West Germany Joins NATO (May 1955):</b> Chancellor Adenauer&rsquo;s accession triggered Moscow&rsquo;s Warsaw Pact days later.</div>${qr2}</figcaption></figure>
+          </div>
+
+          <div class="cw-stat-strip cw-stat-c">
+            <div><b>Apr 1949</b><span>NATO (12 Western founders)</span></div>
+            <div><b>Aug 1949</b><span>Soviet RDS-1 atom bomb</span></div>
+            <div><b>May/Oct 49</b><span>FRG (West) &amp; GDR (East)</span></div>
+            <div><b>May 1955</b><span>Warsaw Pact (8 states)</span></div>
+          </div>
+
+          <table class="cw-cmp-tbl cw-tbl-roomy">
+            <thead><tr><th style="width:20%;">Feature</th><th style="width:40%;background:var(--kt1);">NATO (April 1949)</th><th style="width:40%;background:#991B1B;">Warsaw Pact (14 May 1955)</th></tr></thead>
+            <tbody>
+              <tr><td><b>Trigger Event</b></td><td>Stalin&rsquo;s <b>Berlin Blockade (1948–49)</b> convinced Western Europe that US troops had to stay permanently.</td><td><b>West Germany joined NATO (May 1955)</b> — rearming Germany terrified Moscow just 10 years after WW2.</td></tr>
+              <tr><td><b>Core Members</b></td><td>USA, Canada, UK, France + 8 European allies (later Greece &amp; Turkey 1952; West Germany 1955).</td><td>Soviet Union + 7 satellites: Poland, GDR, Czechoslovakia, Hungary, Romania, Bulgaria &amp; Albania.</td></tr>
+              <tr><td><b>Command &amp; Rule</b></td><td><b>Article 5:</b> Attack on one = attack on all; US atomic umbrella shielded Western Europe.</td><td><b>Soviet-led unified command</b> in Moscow — used to crush bloc revolts (Hungary 1956, Prague 1968).</td></tr>
+              <tr><td><b>Early Arms Race</b></td><td>US A-bomb (1945) &rarr; H-bomb (<b>Nov 1952</b>) &rarr; long-range B-52 bombers.</td><td>Soviet RDS-1 A-bomb (<b>Aug 1949</b>) &rarr; H-bomb (<b>1953</b>) &rarr; first ICBM test (<b>1957</b>).</td></tr>
+            </tbody>
+          </table>
+
+          <div class="cw-navy-callout">
+            <div class="cw-nc-k">&#9733; EXAM TRAP: DO NOT FLIP THE ORDER OF 1949 &amp; 1955</div>
+            <div class="cw-nc-b"><b>NATO came FIRST (April 1949)</b> in response to the Berlin Blockade. The <b>Warsaw Pact came six years later (14 May 1955)</b> directly after <b>rearmed West Germany joined NATO</b>. Always link the two treaties causally inside Q1 and Q2 answers.</div>
+          </div>
+
+          ${renderRevisionStudio(esc, [
+            ['1 · Ladder', '1945–55 Escalation Steps', 'Copy 5 rungs from memory: <b>1945 A-bomb &rarr; Apr 1949 NATO &rarr; Aug 1949 RDS-1 &rarr; 1952/53 H-bombs &rarr; May 1955 Warsaw Pact</b>.', '<b>Check:</b> Exact months'],
+            ['2 · Speak Aloud', 'Why 1955 Terrified Stalin’s Heirs', 'Say aloud in 20 seconds why <b>West Germany joining NATO</b> triggered a completely different fear from 1949.', '<b>Include:</b> 27m WW2 dead'],
+            ['3 · Compare', 'Political vs Military Split', 'Sort these 4 bodies into <b>Political / Trade</b> vs <b>Military</b>: Cominform, Comecon, NATO, Warsaw Pact.', '<b>Key:</b> 1947/49 vs 1949/55'],
+          ], k.main)}
+          ${cwCfFoot(pgNo, 'Visual Focus &middot; &larr; Notes: KT 1.3 (p. 11)', k.main, TOTAL_PAGES)}
+        </div>
+      </div>
+    </section>`;
+  }
+
+  // p. 23 (R): Visual Focus — Prague Invasion, Brezhnev Doctrine & Global Split (1968)
+  if (slot.key === 'brezhnev_doctrine_1968') {
+    const lessonQrHtml = await makeLessonQrHtml('lesson_8', { idSuffix: 'cw-vf-prague' });
+    const imgWenc = 'images/gcse_cold_war/kt2/cw_l8_banner_wenceslas_square_prague.jpg';
+    const imgRom = 'images/gcse_cold_war/prague_invasion_cia_photo_1968.jpg';
+    const { uri: u1 } = await loadImageUri(imgWenc, { maxWidth: 960, maxHeight: 620, pageNo: pgNo, role: 'Visual Focus: Wenceslas Square Prague' });
+    const { uri: u2 } = await loadImageUri(imgRom, { maxWidth: 960, maxHeight: 620, pageNo: pgNo, role: 'Visual Focus: Prague Invasion August 1968' });
+    const qr1 = await makeSourceQrHtml(imgWenc, { topicId: 'lesson_8', idSuffix: 'cw-vfp-wenc', label: 'AUDIO', compact: true });
+    const qr2 = await makeSourceQrHtml(imgRom, { topicId: 'lesson_8', idSuffix: 'cw-vfp-rom', label: 'AUDIO', compact: true });
+    return `
+    <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
+      ${cwCfHead(k, 'KEY TOPIC 2 VISUAL FOCUS · AUGUST – SEPTEMBER 1968', 'Invasion, Brezhnev Doctrine &amp; Communist Split', 'Why 500,000 Warsaw Pact troops crushed Prague — and how the backlash fractured global communism.', 'VF 2', '1968', lessonQrHtml)}
+      <div class="c-body-wrap">
+        ${cwCfEdge(k.main)}
+        <div class="c-inner cw-cf-inner" style="gap:18px;">
+          <div class="cw-duo-photos cw-duo-aligned">
+            <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u1}" alt="Wenceslas Square in Prague overlooking the National Museum (modern view)"></div><figcaption${qr1 ? ' class="has-qr"' : ''}><div><b>Wenceslas Square (modern view):</b> Heart of the 1968 Prague protests, where citizens challenged Soviet troops calmly.</div>${qr1}</figcaption></figure>
+            <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u2}" alt="Czechoslovak protesters carrying the national flag past a burning Soviet tank in Prague, August 1968"></div><figcaption${qr2 ? ' class="has-qr"' : ''}><div><b>Prague Streets (Aug 1968):</b> Demonstrators wave the Czechoslovak flag beside a burning Warsaw Pact tank; Romania, Yugoslavia &amp; China condemned Moscow.</div>${qr2}</figcaption></figure>
+          </div>
+
+          <div class="cw-stat-strip cw-stat-c">
+            <div><b>Apr 1968</b><span>Action Programme reforms</span></div>
+            <div><b>500,000</b><span>Warsaw Pact troops (Aug 68)</span></div>
+            <div><b>Sep 1968</b><span>Brezhnev Doctrine announced</span></div>
+            <div><b>3 Critics</b><span>Romania, Yugoslavia &amp; Albania</span></div>
+          </div>
+
+          <table class="cw-cmp-tbl cw-tbl-roomy">
+            <thead><tr><th style="width:22%;">Impact Area</th><th style="width:39%;background:var(--kt2);">What Happened in 1968</th><th style="width:39%;background:#14233C;">Why It Mattered for the Cold War</th></tr></thead>
+            <tbody>
+              <tr><td><b>Czechoslovakia</b></td><td>Dub&#269;ek kept on briefly, then replaced by hardliner <b>Gust&aacute;v Hus&aacute;k (Apr 1969)</b>; 470,000+ purged.</td><td>Crushed &ldquo;Socialism with a Human Face&rdquo; and froze Czechoslovak reform for <b>21 years</b> until 1989.</td></tr>
+              <tr><td><b>Brezhnev Doctrine</b></td><td>Moscow claimed the right to invade <b>any socialist state</b> threatening one-party rule or the Warsaw Pact.</td><td>Locked Eastern Europe inside Soviet control until Gorbachev&rsquo;s <b>Sinatra Doctrine (1989)</b> reversed it.</td></tr>
+              <tr><td><b>Communist Split</b></td><td><b>Romania</b> refused troops; <b>Yugoslavia</b> &amp; <b>China</b> condemned Moscow; <b>Albania</b> quit the Pact (Sep 68).</td><td>Destroyed Soviet unity &mdash; helping push <b>Mao&rsquo;s China</b> towards Nixon&rsquo;s USA in 1972.</td></tr>
+              <tr><td><b>USA &amp; Western Europe</b></td><td>Washington condemned the invasion at the UN yet sent <b>zero troops</b> (distracted by domestic &amp; Vietnam pressures).</td><td>Proved spheres of influence still held &mdash; yet both superpowers soon sought <b>1970s D&eacute;tente</b>.</td></tr>
+            </tbody>
+          </table>
+
+          <div class="cw-navy-callout">
+            <div class="cw-nc-k">&#9733; EXAM LINK: CONNECT 1968 TO 1956 AND 1989</div>
+            <div class="cw-nc-b">Unlike Hungary 1956, <b>Dub&#269;ek never left the Warsaw Pact</b> and begged citizens not to fight &mdash; yet Brezhnev still invaded because East Germany &amp; Poland feared reform spreading across their borders.</div>
+          </div>
+
+          ${renderRevisionStudio(esc, [
+            ['1 · Split Map', '3 Critics + 5 Invaders', 'Write down the <b>5 Warsaw Pact invaders</b> (USSR, Poland, Hungary, Bulgaria, GDR) vs <b>3 Communist critics</b> (Romania, Yugoslavia, Albania).', '<b>Check:</b> Zero NATO'],
+            ['2 · Speak Aloud', 'Brezhnev Doctrine in 1 Sentence', 'Cover the table and define the <b>Brezhnev Doctrine (Sep 1968)</b> in one crisp exam sentence — then link it to <b>1989</b>.', '<b>Include:</b> One-party rule'],
+            ['3 · Judge', 'Bigger Crisis: 1956 or 1968?', 'Write 2 lines judging whether <b>Hungary 1956</b> or <b>Prague 1968</b> hurt Moscow&rsquo;s global reputation more.', '<b>Tip:</b> China split'],
+          ], k.main)}
+          ${cwCfFoot(pgNo, 'Visual Focus &middot; &larr; Notes: KT 2.4 (p. 22)', k.main, TOTAL_PAGES)}
         </div>
       </div>
     </section>`;
@@ -1296,13 +1403,13 @@ async function renderColdWarExamPages({ esc, runningChrome, P, CFG, L, PAPER_PRE
 export const COLD_WAR_COLOUR_CONFIG = {
   unitId: 'gcse_cold_war',
   slug: 'gcse-cold-war-1941-1991',
-  editionId: 'HS-CRB-CW-COLOUR-86P-V7',
-  versionLabel: 'v7',
+  editionId: 'HS-CRB-CW-COLOUR-90P-V8',
+  versionLabel: 'v8',
   designTheme: 'C',
   interiorBleed: true,
   fileBase: 'HistoryStep-Cold-War-Colour-Active-Recall-KDP',
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_COLD_WAR_COLOUR_86P_V7.md',
-  pageCount: 86,
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_COLD_WAR_COLOUR_90P_V8.md',
+  pageCount: 90,
   examPageCount: 8,
   paperType: 'p2p',
   expectedQuizQs: 80,
@@ -1330,12 +1437,12 @@ export const COLD_WAR_COLOUR_CONFIG = {
   coverExamPill: 'Paper 2 · 1HI0/P4',
   coverTypeBadge: 'All-in-One Colour Guide · Recall · Models',
   coverSteps: [
-    ['1. Revise', 'Colour Notes & 8 Full Maps'],
+    ['1. Revise', 'Colour Notes & 6 Giant Maps'],
     ['2. Recall', '12 Write-In Recall Spreads'],
     ['3. Master', '80 Qs + 5 Colour Models'],
   ],
   coverFootBold: 'Revise · Recall · Master Paper 2P',
-  coverFootSub: '86 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 2 (1HI0/P4)',
+  coverFootSub: '90 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 2 (1HI0/P4)',
   coverEras: [
     ['1941–1958', 'Origins & Berlin Blockade'],
     ['1958–1970', 'Wall, Cuba & Prague'],
@@ -1421,17 +1528,17 @@ export const COLD_WAR_COLOUR_CONFIG = {
   p5BarLeft: '<b>PAPER 2P (2026+):</b> 55 mins &middot; 32 marks &middot; 20% GCSE &middot; <b style="color:#fff;">Zero Sources &middot; Zero SPaG</b>',
   p5BarRight: 'Q1a/b (4+4 marks) &middot; Q2 Narrative (8 marks) &middot; Q3 Importance (2&times;8 marks)',
   quizScoreboard: [
-    ['Key Topic 1 (pp. 62–63)', 'var(--kt1)'],
-    ['Key Topic 2 (pp. 64–65)', 'var(--kt2)'],
-    ['Key Topic 3 (pp. 66–67)', 'var(--kt3)'],
-    ['Mixed Round (pp. 68–69)', 'var(--navy)'],
+    ['Key Topic 1 (pp. 66–67)', 'var(--kt1)'],
+    ['Key Topic 2 (pp. 68–69)', 'var(--kt2)'],
+    ['Key Topic 3 (pp. 70–71)', 'var(--kt3)'],
+    ['Mixed Round (pp. 72–73)', 'var(--navy)'],
   ],
   specChecklist: {
     totalPts: 26,
     boardLine: 'Aligned Nominatively to Edexcel 1HI0/P4 (2026+)',
     subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) — every point links directly to Part 1 and its Part 2 Recall spread (R).',
     startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; 1917–41 Ideology &amp; Roots (<b>p.&nbsp;6</b>).',
-    mapBarRight: 'Maps: pp. 8, 10, 12, 17, 19, 23, 27, 31 &middot; Deep Dives &amp; Focus: pp. 13, 15, 20, 25, 29 &middot; Reference: pp. 32–37 &middot; Recall: pp. 38–61 &middot; Quiz: pp. 62–71 &middot; Mock &amp; Models: pp.&nbsp;72–79 &middot; Timeline: pp.&nbsp;80–83 &middot; Back: pp.&nbsp;84–86',
+    mapBarRight: 'Maps: pp. 8, 10, 12, 17, 19, 23, 27, 31 &middot; Deep Dives &amp; Focus: pp. 13, 15, 20, 25, 29 &middot; Reference: pp. 32–37 &middot; Recall: pp. 40–63 &middot; Quiz: pp. 66–75 &middot; Mock &amp; Models: pp.&nbsp;76–83 &middot; Timeline: pp.&nbsp;84–87 &middot; Back: pp.&nbsp;88–90',
     groups: [
       {
         ktNum: 1,
@@ -1533,11 +1640,11 @@ export const COLD_WAR_COLOUR_CONFIG = {
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1941–1991',
   backCoverHook: 'Revise visually. Recall from memory. Lock in every fact.',
   backCoverSub:
-    'A clear, structured 86-page full-colour revision guide covering Superpower Relations (1941–91) so every crisis is easy to understand, recall from memory, and master with colour-annotated Grade 8–9 exam models.',
+    'A clear, structured 90-page full-colour revision guide covering Superpower Relations (1941–91) so every crisis is easy to understand, recall from memory, and master with colour-annotated Grade 8–9 exam models.',
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Cover: INF Treaty signing, White House (8 Dec 1987), U.S. National Archives NAID 198588.',
   backCoverBenefits: [
-    '<b>1. Visual Revision Guide + 8 Full-Page Maps:</b> 12 colour topic pages (+ 1917–41 roots) with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, Source Audio QRs on every visual, 8 full-colour maps, 3 crisis deep dives, Hungary vs Prague, Détente Focus, Leaders chart &amp; 16 portraits.',
+    '<b>1. Visual Revision Guide + 6 Giant Maps:</b> 12 colour topic pages (+ 1917–41 roots) with Open Lesson &amp; Quick Story Audio QRs, 6 Key Terms, Active Revision Studio tasks, 6 rotated full-page maps, 7 deep dives &amp; focus pages, Leaders chart &amp; 16 portraits.',
     '<b>2. 12 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, write or say key facts aloud using free audio QR codes, then green-pen immediately.',
     '<b>3. 80 Quiz Qs, Full Mock Paper &amp; 5 Colour Models:</b> Rapid short-answer retrieval questions with a compact 2-page Answer Key, a full Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8–9 model answers + Upgrade Clinic, and a 4-page fillable visual timeline.',
   ],
@@ -1545,14 +1652,14 @@ export const COLD_WAR_COLOUR_CONFIG = {
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Middle East · Weimar · Elizabeth)',
   companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
-    'Scan the free QR code on p. 85 — or visit historystep.co.uk/?unit=gcse_cold_war — for timed Paper 2P practice, extra unseen mocks, and browser-private Grade 8–9 model feedback with zero logins.',
+    'Scan the free QR code on p. 89 — or visit historystep.co.uk/?unit=gcse_cold_war — for timed Paper 2P practice, extra unseen mocks, and browser-private Grade 8–9 model feedback with zero logins.',
   amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
 <p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
-<p>Designed in one calm, structured study flow inside an <b>86-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>8 giant full-page historical atlas maps</b>, <b>12 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2P Mock Exam Paper plus 5 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+<p>Designed in one calm, structured study flow inside a <b>90-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>6 giant rotated full-page atlas maps</b>, <b>12 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2P Mock Exam Paper plus 5 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
 <ul>
-  <li><b>Full-Colour Visual Notes, 8 Giant Atlas Maps &amp; 5 Crisis Deep Dives (pp. 6&ndash;37):</b> Clear 1917&ndash;41 roots (p. 6), <b>12 structured topic pages</b> with genuine archival photographs, <b>8 giant full-page historical atlas maps placed right beside their notes</b>, 5 Crisis Deep Dives, Treaties, Leaders Matrix, 1989&ndash;91 Domino Collapse, Trap Buster &amp; 16 colour portraits.</li>
-  <li><b>12 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 38&ndash;61):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 62&ndash;83):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 62&ndash;71), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 72&ndash;73), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 74&ndash;79), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 80&ndash;83).</li>
+  <li><b>Full-Colour Visual Notes, 6 Giant Maps &amp; 7 Focus Pages (pp. 6&ndash;37):</b> Clear 1917&ndash;41 roots (p. 6), <b>12 structured topic pages</b> with genuine archival photographs, <b>6 giant rotated full-page atlas maps placed right beside their notes</b>, 7 Deep Dives & Focus Pages, Treaties, Leaders Matrix, 1989&ndash;91 Domino Collapse, Trap Buster &amp; 16 colour portraits.</li>
+  <li><b>12 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 40&ndash;63):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
+  <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;87):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 66&ndash;75), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 76&ndash;77), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 78&ndash;83), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 84&ndash;87).</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
 <p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), Conflict in the Middle East (Paper 2), and Early Elizabethan England (Paper 2).</p>
@@ -1564,12 +1671,12 @@ export const COLD_WAR_COLOUR_CONFIG = {
     ['3 · Keep Leaders, Treaties &amp; Decades Exact', 'Never confuse Stalin (died 1953) with Hungary 1956, Nagy (1956) with Dubček (1968), or Cominform (1947, political) with Comecon (1949, economic). Tie every treaty to its exact year.'],
   ],
   p80IndexCols: [
-    ['Part 1 · Visual Notes &amp; Maps', 'pp. 6–31', '12 topic pages, 8 GIS maps &amp; 5 Crisis Deep Dives'],
+    ['Part 1 · Visual Notes &amp; Maps', 'pp. 6–31', '12 topic pages, 6 giant maps &amp; 7 focus pages'],
     ['Reference Dossier', 'pp. 32–37', 'Key treaties, leaders comparison &amp; 16 colour portraits'],
-    ['Part 2 · Active Recall', 'pp. 38–61', '12 facing Recall Keys &amp; 8.5 mm write-in sheets'],
-    ['80-Question Quiz &amp; Key', 'pp. 62–71', 'Non-MCQ retrieval check across Key Topics 1–3'],
-    ['Paper 2P Mock &amp; 5 Models', 'pp. 72–79', 'Quick-Map, Mock Paper, 5 annotated models &amp; Clinic'],
-    ['Fillable Timeline &amp; Clock', 'pp. 80–83', '4 organiser pages (2-line links) &amp; 55-minute clock'],
+    ['Part 2 · Active Recall', 'pp. 38–63', 'Opener, tracker &amp; 12 Recall Spreads'],
+    ['80-Question Quiz &amp; Key', 'pp. 64–75', 'Opener, score log, Fix-It QRs &amp; Key'],
+    ['Paper 2P Mock &amp; 5 Models', 'pp. 76–83', 'Quick-Map, Mock Paper, 5 annotated models &amp; Clinic'],
+    ['Fillable Timeline &amp; Clock', 'pp. 84–87', '4 organiser pages (2-line links) &amp; 55-minute clock'],
   ],
   p80HallCheck: [
     ['1 · Strictly 1941–1991', 'Focus on Europe, Cuba, and Afghanistan. Skip Korean War, Vietnam War essays, and post-1991 news.'],
@@ -1577,7 +1684,8 @@ export const COLD_WAR_COLOUR_CONFIG = {
     ['3 · Exact Leaders & Links', 'Never mix Stalin (d. 1953) with 1956–62 or Nagy (1956) with Dubček (1968). Link every stage causally.'],
   ],
 
-  lookInsidePages: { v1: 7, map: 17, blurt: 75 },
+  lookInsideRotateMap: true,
+  lookInsidePages: { v1: 7, map: 17, blurt: 79 },
   lookInsideLabels: ['Full-Colour Topic Page', '1961 Berlin Wall Map', 'Grade 8–9 Model Answer'],
 
   // Distinct Cold War Signature Accent (#8B1E2D crimson bars vs CME #0F766E teal!)
@@ -1743,9 +1851,9 @@ export const COLD_WAR_COLOUR_CONFIG = {
 .page[data-page="15"] .cw-fig-slot { height: 214px !important; }
 .page[data-page="15"] .cw-fig-slot img { max-height: 206px !important; }
 .page[data-page="15"] .cw-tbl-p15 td { padding: 9.2px 8px !important; line-height: 1.38 !important; }
-.page[data-page="34"] .cw-cf-inner { gap: 10px !important; }
+.page[data-page="34"] .cw-cf-inner { gap: 7.5px !important; }
 .page[data-page="34"] .cw-fig-slot { height: auto !important; padding: 0 !important; background: #F8FAFC; }
-.page[data-page="34"] .cw-duo-photos img { width: 100% !important; height: auto !important; max-height: 222px !important; object-fit: contain !important; }
+.page[data-page="34"] .cw-duo-photos img { width: 100% !important; height: auto !important; max-height: 196px !important; object-fit: contain !important; }
 .cw-duo-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .cw-duo-photos figure { display: flex; flex-direction: column; align-items: center; }
 .cw-duo-photos img { width: auto; max-width: 100%; height: auto; max-height: 204px; background: #fff; border-top: 2px solid var(--c); border-bottom: 1px solid #cbd5e1; display: block; margin: 0 auto; }
@@ -1754,6 +1862,7 @@ export const COLD_WAR_COLOUR_CONFIG = {
 .cw-duo-compact .cw-fig-slot { height: 186px; }
 .cw-duo-compact .cw-fig-slot img { max-height: 178px; }
 .cw-duo-photos figcaption { width: 100%; font-size: 9.4px; line-height: 1.35; color: #475569; padding-top: 5px; }
+.cw-duo-photos figcaption.has-qr { display: flex; align-items: flex-start; gap: 8px; justify-content: space-between; }
 .cw-duo-photos figcaption b { color: var(--navy); }
 .cw-tbl-tight td { padding: 6.2px 7px !important; line-height: 1.32 !important; }
 .cw-tbl-roomy td { padding: 10.5px 8px !important; font-size: 9.6px !important; line-height: 1.4 !important; }
@@ -1852,7 +1961,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
 .cw-p35-split .cw-c-blk { padding: 11px 13px; }
 .cw-p35-split .cw-c-blk li { margin-bottom: 4.5px; }
 
-/* ---- Cold War 86p v7 Paper 2P Exam Masterclass & Colour-Annotated Models (pp. 72–79) ---- */
+/* ---- Cold War 90p v8 Paper 2P Exam Masterclass & Colour-Annotated Models (pp. 76–83) ---- */
 .cw-time-bar { display: flex; height: 22px; border-radius: 5px; overflow: hidden; font-size: 8.4px; font-weight: 800; color: #FFFFFF; text-align: center; line-height: 22px; flex: 0 0 auto; }
 .cw-mock-inner { gap: 15px !important; }
 .cw-mock-inner .wng-stem-box { padding: 15px 17px; }
@@ -1898,28 +2007,28 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
 
   // Title page / p.2 / p.3 / p.4 / p.5 / ref / p.84-86 copy overrides
   p1Pillars: [
-    ['Part 1 · Full Colour', '12 Visual Pages + 8 Full Maps'],
+    ['Part 1 · Full Colour', '12 Visual Pages + 6 Giant Maps'],
     ['Part 2 · Write-In Recall', '12 Recall Spreads + Audio QRs'],
     ['Part 3 · Exam Masterclass', '80 Qs + Mock & 5 Models'],
   ],
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>12</b> colour topic pages + Key Terms', '<b>8</b> maps, 3 deep dives &amp; 2 focus pages', 'QR codes for audio lessons &amp; recaps', 'Treaties (p. 32), Trap Buster (p. 35) &amp; 16 portraits'],
+    ['<b>12</b> colour topic pages + Key Terms', '<b>8</b> maps, 3 deep dives &amp; 2 focus pages', 'Lesson, <b>Quick Story</b> &amp; audio QRs', 'Treaties (p. 32), Trap Buster (p. 35) &amp; 16 portraits'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
-    ['<b>80</b> quiz questions + Answer Key', 'Full Paper 2P mock paper (p. 73)', '<b>5</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 80–83)'],
+    ['<b>80</b> quiz Qs + <b>Mark &amp; Fix</b> QRs', 'Full Paper 2P mock paper (p. 77)', '<b>5</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 84–87)'],
   ],
   p2Steps: [
     [
-      'Part 1 — Visual Pages, 8 Full Maps & Deep Dives (Pages 6–37)',
-      'Read the <b>1917–41 Ideology &amp; Roots</b> intro (p. 6), then master all <b>12 examined colour topic pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> tasks, and <b>Source Audio QRs on every visual</b> — plus <b>8 full-colour Atlas maps</b>, <b>3 crisis deep dives</b>, Hungary vs Prague, Détente Focus (p. 25), Leaders, Treaties (p. 32), Trap Buster (p. 35) &amp; 16 portraits (pp. 36–37).',
+      'Part 1 — Visual Pages, 6 Giant Maps & Deep Dives (Pages 6–37)',
+      'Read the <b>1917–41 Ideology &amp; Roots</b> intro (p. 6), then master all <b>12 examined colour topic pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> tasks, and <b>Quick Story Audio QRs on every visual</b> — plus <b>8 full-colour Atlas maps</b>, <b>3 crisis deep dives</b>, Hungary vs Prague, Détente Focus (p. 25), Leaders, Treaties (p. 32), Trap Buster (p. 35) &amp; 16 portraits (pp. 36–37).',
     ],
     [
-      'Part 2 — 12 Facing Active Recall Spreads (Pages 38–61)',
+      'Part 2 — 12 Facing Active Recall Spreads (Pages 40–63)',
       'Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page, write 3 facts per pillar on spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and <b>say them out loud</b> — then check and fix every gap in <b>green pen</b>.',
     ],
     [
-      'Part 3 — 80 Quiz Qs, Mock Paper, Models & Timeline (Pages 62–83)',
-      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 62–69) with the compact 2-page Answer Key (pp. 70–71), attempt our full <b>Paper 2P Mock Exam Paper</b> (p. 73), study <b>5 colour-annotated Grade 8–9 models &amp; Upgrade Clinic</b> (pp. 74–79), and complete the <b>4-page Fillable Timeline</b> (pp. 80–83, with the 55-minute Exam Clock).',
+      'Part 3 — 80 Quiz Qs, Mock Paper, Models & Timeline (Pages 66–87)',
+      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 66–73) with the compact 2-page Answer Key (pp. 74–75), attempt our full <b>Paper 2P Mock Exam Paper</b> (p. 77), study <b>5 colour-annotated Grade 8–9 models &amp; Upgrade Clinic</b> (pp. 78–83), and complete the <b>4-page Fillable Timeline</b> (pp. 84–87, with the 55-minute Exam Clock).',
     ],
   ],
   p2RulesHeading: 'Three Golden Rules for Top-Band Cold War Writing',
@@ -1929,7 +2038,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['3. Strictly 1941–1991', 'Focus on Europe, Cuba, and Afghanistan. Skip Korean War, Vietnam War essays, and post-1991 news.'],
   ],
   p2ImprintBoard:
-    '<b>Independent Publication Notice (UK TMA 1994 s.11(2)(c)):</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 2 Period Study, Option P4 (1HI0/P4), 2026+ revised specification (55 mins, 32 marks, split Q1a/b 4+4m, 0 SPaG). Independent study guide; not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.',
+    '<b>Independent Publication Notice (UK TMA 1994 s.11(2)(c)):</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 2 Period Study, Option P4 (1HI0/P4), 2026+ revised specification (55 mins, 32 marks, split Q1a/b 4+4m, 0 SPaG). Independent study guide; not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.',
   p2ImprintImpartial: false,
   omitStatutoryImpartiality: true,
   ctxBannerHtml:
@@ -1945,10 +2054,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     <tr class="kt-sep" style="--c:var(--navy);--w:#f1f5f9;--b:#cbd5e1;"><td colspan="7">Deep Dives, Reference, Quizzes, Exam Skills &amp; Fillable Timeline</td></tr>
     <tr class="meta-row"><td class="toc-code" style="--c:var(--kt1);">FOCUS</td><td>Berlin (p. 13) &middot; 1956 vs 68 (p. 15) &middot; 13 Days (p. 20) &middot; Détente (p. 25) &middot; Arms/SDI (p. 29)</td><td class="toc-pg">pp. 13–29</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt1);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
     <tr class="meta-row"><td class="toc-code" style="--c:var(--navy);">REF</td><td>Treaties (32) &middot; Leaders &amp; Wave (33) &middot; 1989 Domino (34) &middot; Traps (35) &middot; Who&rsquo;s Who (36–37)</td><td class="toc-pg">pp. 32–37</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--navy);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt3);">QUIZ</td><td>80 Quick-Fire Retrieval Qs (pp. 62–69) &amp; Compact Answer Key (pp. 70–71)</td><td class="toc-pg">pp. 62–71</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c" style="--c:var(--kt3);"><span class="chk-sq"></span></td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--gold);">EXAM</td><td>Paper 2P Quick-Map (p. 72), Mock Paper (p. 73) &amp; 5 Models + Clinic (pp. 74–79)</td><td class="toc-pg">pp. 72–79</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--gold);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt1);">ORG</td><td>4-Page Fillable Visual Timeline: 1941–91 (pp. 80–83) + 55-Min Exam Clock</td><td class="toc-pg">pp. 80–83</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt1);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 84) &middot; Free Audio Hub (p. 85) &middot; Checklist &amp; Details (p. 86)</td><td class="toc-pg">pp. 84–86</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`,
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt3);">QUIZ</td><td>80 Quick-Fire Retrieval Qs (pp. 66–73) &amp; Compact Answer Key (pp. 74–75)</td><td class="toc-pg">pp. 66–75</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c" style="--c:var(--kt3);"><span class="chk-sq"></span></td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--gold);">EXAM</td><td>Paper 2P Quick-Map (p. 76), Mock Paper (p. 77) &amp; 5 Models + Clinic (pp. 78–83)</td><td class="toc-pg">pp. 76–83</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--gold);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt1);">ORG</td><td>4-Page Fillable Visual Timeline: 1941–91 (pp. 84–87) + 55-Min Exam Clock</td><td class="toc-pg">pp. 84–87</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt1);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 88) &middot; Free Audio Hub (p. 89) &middot; Checklist &amp; Details (p. 90)</td><td class="toc-pg">pp. 88–90</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`,
 
   p4RunTitle: 'Master Timeline (1917–1991)',
   p4Kicker: 'Chronological Spine · 1917 Roots to Soviet Collapse',
@@ -2102,7 +2211,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · Medicine in Britain (1HI0/11) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',
   p80Tiles: [
     ['12', 'Examined Visual Pages'],
-    ['8', 'Full-Colour Atlas Maps'],
+    ['6', 'Giant Rotated Atlas Maps'],
     ['12', 'Facing Recall Spreads'],
     ['80+5', 'Quiz Qs + Exam Models'],
   ],
@@ -2114,7 +2223,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['Korean War Essay Drift', 'korean\\s+war\\s+essay|inchon|panmunjom', 'i'],
     ['Complete Course Claim', 'complete\\s+course', 'i'],
   ],
-  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86],
+  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 62, 63, 64, 65, 66, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90],
 
   // EXACT 86-page sequence: pp. 6–31 (26p) + pp. 32–37 (6p ref) = 32p -> Part 2 starts p. 38 (Verso!) -> 38–61 -> 62–71 Quiz/Key -> 72–79 Mock & 5 Models -> 80–83 Timeline -> 84–86 Back!
   part1Sequence: [
@@ -2124,26 +2233,26 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     { kind: 'topic', id: 'lesson_2' },        // p. 9  (R)
     { kind: 'map', num: 2 },                  // p. 10 (V) 1946–49 Iron Curtain
     { kind: 'topic', id: 'lesson_3' },        // p. 11 (R)
-    { kind: 'map', num: 3 },                  // p. 12 (V) 1955 NATO vs Warsaw Pact
+    { kind: 'custom', key: 'armed_blocs_arms_race', ktNum: 1, runLeft: 'Visual Focus · Two Armed Blocs', runRight: 'NATO, Warsaw Pact & Arms Race' }, // p. 12 (V)
     { kind: 'custom', key: 'berlin_airlift', ktNum: 1, runLeft: 'Deep Dive 1 · Berlin Blockade & Airlift', runRight: 'June 1948 – May 1949' }, // p. 13 (R)
     { kind: 'topic', id: 'lesson_4' },        // p. 14 (V) Hungary 1956
     { kind: 'custom', key: 'hungary_vs_prague', ktNum: 2, runLeft: 'Crisis Comparison · 1956 vs 1968', runRight: 'Hungary & Prague' }, // p. 15 (R)
     { kind: 'topic', id: 'lesson_5' },        // p. 16 (V) Berlin Wall 1958–63
-    { kind: 'map', num: 4 },                  // p. 17 (R) FACING! 1961 Wall
+    { kind: 'map', num: 3 },                  // p. 17 (R) FACING! 1961 Wall (Rotated)
     { kind: 'topic', id: 'lesson_6' },        // p. 18 (V) Cuba 1959–62
-    { kind: 'map', num: 5 },                  // p. 19 (R) FACING! 1962 Missile Crisis
+    { kind: 'map', num: 4 },                  // p. 19 (R) FACING! 1962 Missile Crisis (Rotated)
     { kind: 'custom', key: 'thirteen_days', ktNum: 2, runLeft: 'Deep Dive 2 · The Thirteen Days', runRight: 'Oct 1962' }, // p. 20 (V)
     { kind: 'topic', id: 'lesson_7' },        // p. 21 (R) Prague Spring 1968
     { kind: 'topic', id: 'lesson_8' },        // p. 22 (V) Invasion & Brezhnev Doctrine
-    { kind: 'map', num: 6 },                  // p. 23 (R) FACING! 1968 Invasion
+    { kind: 'custom', key: 'brezhnev_doctrine_1968', ktNum: 2, runLeft: 'Visual Focus · Brezhnev Doctrine', runRight: 'Aug–Sep 1968 Impact' }, // p. 23 (R)
     { kind: 'topic', id: 'lesson_9' },        // p. 24 (V) Détente & Helsinki
     { kind: 'custom', key: 'detente_helsinki', ktNum: 3, runLeft: 'Visual Focus · 1970s Détente & Helsinki', runRight: 'SALT 1, 3 Baskets & SALT 2' }, // p. 25 (R)
     { kind: 'topic', id: 'lesson_10' },       // p. 26 (V) Afghanistan & Second CW
-    { kind: 'map', num: 7 },                  // p. 27 (R) FACING! 1979 Afghanistan
+    { kind: 'map', num: 5 },                  // p. 27 (R) FACING! 1979 Afghanistan (Rotated)
     { kind: 'topic', id: 'lesson_11' },       // p. 28 (V) Gorbachev & Summits
     { kind: 'custom', key: 'arms_sdi', ktNum: 3, runLeft: 'Deep Dive 3 · Arms Control & SDI', runRight: '1945–1987' }, // p. 29 (R)
     { kind: 'topic', id: 'lesson_12' },       // p. 30 (V) Fall of Wall & USSR
-    { kind: 'map', num: 8 },                  // p. 31 (R) FACING! 1989–91 Collapse
+    { kind: 'map', num: 6 },                  // p. 31 (R) FACING! 1989–91 Collapse (Rotated)
   ],
   refSequence: [
     { kind: 'treaties' },                     // p. 32 (V)
@@ -2182,8 +2291,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['Feb 1956', 'Khrushchev’s “Secret Speech” denounces Stalin'],
     ['Oct–Nov 56', 'Hungarian Uprising crushed; 200k flee'],
     ['Nov 1958', 'Khrushchev issues Berlin ultimatum (6 months)'],
-    ['1959–61', 'Geneva, Camp David, U-2, Paris & Vienna'],
     ['Jan 1959', 'Cuban Revolution brings Castro to power'],
+    ['1959–61', 'Geneva, Camp David, U-2, Paris & Vienna'],
     ['Apr 1961', 'Bay of Pigs invasion fails in 72 hours'],
     ['13 Aug 61', 'Berlin Wall built; Checkpoint Charlie (Oct)'],
     ['Oct 1962', 'Cuban Missile Crisis — 13 days near war'],
@@ -2206,25 +2315,25 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     {
       ktNum: 1,
       items: [
-        { code: '1.1', title: 'Early Tension (1941–46)', summary: 'Grand Alliance, Tehran, Yalta & Potsdam, ideological differences, attitudes of Stalin, Truman & Churchill, atomic bomb, Long & Novikov telegrams & satellite states.', revPages: 'pp. 7–10', blurtPages: 'pp. 38–41' },
-        { code: '1.2', title: 'Development of Cold War (1947–49)', summary: 'Truman Doctrine & Marshall Plan (1947), Cominform (47), Comecon (49), NATO (49), Berlin zones, Blockade & Airlift (48–49) & creation of FRG & GDR.', revPages: 'pp. 9–13', blurtPages: 'pp. 40–43' },
-        { code: '1.3', title: 'Cold War Intensifies (1949–56)', summary: 'Nuclear arms race, Warsaw Pact (1955), events of the 1956 Hungarian Uprising, Khrushchev’s response & international reaction to the Soviet invasion.', revPages: 'pp. 11–15', blurtPages: 'pp. 42–45' },
+        { code: '1.1', title: 'Early Tension (1941–46)', summary: 'Grand Alliance, Tehran, Yalta & Potsdam, ideological differences, attitudes of Stalin, Truman & Churchill, atomic bomb, Long & Novikov telegrams & satellite states.', revPages: 'pp. 7–10', blurtPages: 'pp. 40–43' },
+        { code: '1.2', title: 'Development of Cold War (1947–49)', summary: 'Truman Doctrine & Marshall Plan (1947), Cominform (47), Comecon (49), NATO (49), Berlin zones, Blockade & Airlift (48–49) & creation of FRG & GDR.', revPages: 'pp. 9–13', blurtPages: 'pp. 42–45' },
+        { code: '1.3', title: 'Cold War Intensifies (1949–56)', summary: 'Nuclear arms race, Warsaw Pact (1955), events of the 1956 Hungarian Uprising, Khrushchev’s response & international reaction to the Soviet invasion.', revPages: 'pp. 11–15', blurtPages: 'pp. 44–47' },
       ],
     },
     {
       ktNum: 2,
       items: [
-        { code: '2.1', title: 'Increased Tension (1958–68)', summary: 'Berlin refugee problem, 1958 ultimatum, 1959–61 summits, Cuban Revolution, US refusal to recognise Castro, USSR ties, Bay of Pigs & Prague Spring.', revPages: 'pp. 16–21', blurtPages: 'pp. 46–51' },
-        { code: '2.2', title: 'Cold War Crises (1961–68)', summary: 'Construction of the Berlin Wall (1961), events of the Cuban Missile Crisis (Oct 1962), Brezhnev Doctrine & restored Soviet control in Czechoslovakia.', revPages: 'pp. 16–23', blurtPages: 'pp. 46–53' },
-        { code: '2.3', title: 'Reaction to Crisis (1961–70)', summary: 'Impact of Berlin Wall & JFK’s 1963 visit; Cuba consequences (hotline), Limited Test Ban (63), Outer Space (67), NPT (68) & reaction to Prague invasion.', revPages: 'pp. 16–23', blurtPages: 'pp. 46–53' },
+        { code: '2.1', title: 'Increased Tension (1958–68)', summary: 'Berlin refugee problem, 1958 ultimatum, 1959–61 summits, Cuban Revolution, US refusal to recognise Castro, USSR ties, Bay of Pigs & Prague Spring.', revPages: 'pp. 16–21', blurtPages: 'pp. 48–53' },
+        { code: '2.2', title: 'Cold War Crises (1961–68)', summary: 'Construction of the Berlin Wall (1961), events of the Cuban Missile Crisis (Oct 1962), Brezhnev Doctrine & restored Soviet control in Czechoslovakia.', revPages: 'pp. 16–23', blurtPages: 'pp. 48–55' },
+        { code: '2.3', title: 'Reaction to Crisis (1961–70)', summary: 'Impact of Berlin Wall & JFK’s 1963 visit; Cuba consequences (hotline), Limited Test Ban (63), Outer Space (67), NPT (68) & reaction to Prague invasion.', revPages: 'pp. 16–23', blurtPages: 'pp. 48–55' },
       ],
     },
     {
       ktNum: 3,
       items: [
-        { code: '3.1', title: '1970s Détente', summary: 'Détente & attempts to reduce superpower tensions in the 1970s; significance of SALT 1 (1972), the Helsinki Accords (1975) & SALT 2 (1979).', revPages: 'pp. 24–25', blurtPages: 'pp. 54–55' },
-        { code: '3.2', title: 'Second Cold War (1979–88)', summary: 'Soviet invasion of Afghanistan, Carter Doctrine, Olympic boycotts (1980/84), Reagan’s Second Cold War, Strategic Defence Initiative (SDI) & Reagan–Gorbachev talks.', revPages: 'pp. 26–29', blurtPages: 'pp. 56–59' },
-        { code: '3.3', title: 'Collapse of Soviet Control (1985–91)', summary: 'Gorbachev’s ‘new thinking’, loosening Soviet grip on Eastern Europe, fall of the Berlin Wall (1989) & collapse of the Soviet Union bringing the end of the Warsaw Pact (1991).', revPages: 'pp. 30–34', blurtPages: 'pp. 60–61' },
+        { code: '3.1', title: '1970s Détente', summary: 'Détente & attempts to reduce superpower tensions in the 1970s; significance of SALT 1 (1972), the Helsinki Accords (1975) & SALT 2 (1979).', revPages: 'pp. 24–25', blurtPages: 'pp. 56–57' },
+        { code: '3.2', title: 'Second Cold War (1979–88)', summary: 'Soviet invasion of Afghanistan, Carter Doctrine, Olympic boycotts (1980/84), Reagan’s Second Cold War, Strategic Defence Initiative (SDI) & Reagan–Gorbachev talks.', revPages: 'pp. 26–29', blurtPages: 'pp. 58–61' },
+        { code: '3.3', title: 'Collapse of Soviet Control (1985–91)', summary: 'Gorbachev’s ‘new thinking’, loosening Soviet grip on Eastern Europe, fall of the Berlin Wall (1989) & collapse of the Soviet Union bringing the end of the Warsaw Pact (1991).', revPages: 'pp. 30–34', blurtPages: 'pp. 62–63' },
       ],
     },
   ],
@@ -2232,244 +2341,93 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   // 8 Original Landscape `d3-geo` Natural Earth SVG Maps with DK/Oxford Photo Companions!
   atlasMaps: [
     {
-      num: 1,
-      ktNum: 1,
-      pageNo: 8,
-      topicId: 'lesson_1',
+      num: 1, ktNum: 1, pageNo: 8, topicId: 'lesson_1', rotatedFullPage: true,
       badge: 'ATLAS MAP 1 · 1945',
+      shortLabel: 'Four-Zone Germany & Berlin (1945)',
       title: 'Allied Division of Germany & Four-Sector Berlin (1945)',
-      src: 'images/gcse_cold_war/kt1/cw_map_l1_germany_berlin_four_zones_1945.svg',
-      backPg: 7,
-      backLabel: 'KT 1.1 (p. 7)',
+      src: 'images/gcse_cold_war/maps/kdp_cw_map1_germany_1945_rotated.svg',
+      backPg: 7, backLabel: 'KT 1.1 (p. 7)',
       htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.4"/></svg>', 'British Zone (North-West)', 'Ruhr industry, Hamburg & Kiel'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#dbeafe" stroke="#0369a1" stroke-width="1.4"/></svg>', 'US Zone (South & Bremen)', 'Bavaria, Hesse, N. BW & Bremen port'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.4"/></svg>', 'French Zone (South-West)', 'Rhineland, Saar & S. Baden (Yalta)'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/></svg>', 'Soviet Zone (East / SBZ)', 'Surrounds 4-Sector Berlin (100 mi)'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="5" x2="21" y2="5" stroke="#d97706" stroke-width="2.6" stroke-dasharray="5,2.5"/><rect x="1" y="10" width="20" height="7" rx="1.5" fill="#fef3c7" stroke="#d97706" stroke-width="1"/></svg>', 'Oder–Neisse Line (1945)', 'Poland shifted west at Potsdam'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.4"/></svg>', 'British Zone (NW)', 'Ruhr industry & Hamburg'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#bbf7d0" stroke="#15803d" stroke-width="1.4"/></svg>', 'US Zone (South)', 'Bavaria, Hesse & Stuttgart'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.4"/></svg>', 'French Zone (SW)', 'Rhineland, Saar & Baden'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/></svg>', 'Soviet Zone (East)', 'Surrounds 4-Sector Berlin'],
       ],
-      takeaway: 'Yalta and Potsdam split Germany and Berlin into four zones — trapping Western-controlled West Berlin 100 miles inside the Soviet Zone, setting up both the 1948–49 Blockade and 1961 Wall.',
-      companion: {
-        photo: { src: 'images/cold_war/yalta_conference_1945.jpg', cap: '**Yalta Conference (Feb 1945):** Churchill, Roosevelt & Stalin agreed Germany’s four occupation zones.' },
-        steps: [
-          ['Feb 1945', 'Yalta agreed **4 zones** across Germany and Berlin plus free-election pledges for Eastern Europe.'],
-          ['Jul 1945', 'Potsdam shifted **Poland west** to the Oder–Neisse Line and argued over Soviet reparations.'],
-          ['Aug 1945', 'US **atomic monopoly** deepened mistrust — setting up Cold War rivalry after WW2 ended.'],
-        ],
-        pinsTitle: 'Key Map Locations',
-        pins: ['**Berlin inset:** Four Allied sectors governed jointly inside the Soviet Zone.', '**Oder–Neisse Line:** Germany lost land east of the river to Poland.', '**Ruhr (British Zone):** Industrial heartland fuelling Soviet fears of German recovery.'],
-        quickCheck: ['Locate West Berlin 100 miles inside the Soviet Zone — with written rights only for air corridors (not road/rail).', 'Do not say Germany was split into two states in 1945 — FRG & GDR came in 1949.'],
-      },
+      takeaway: 'Yalta & Potsdam split Germany and Berlin into four zones — trapping West Berlin 100 miles inside the Soviet Zone (note: two states FRG & GDR came in 1949, not 1945).',
     },
     {
-      num: 2,
-      ktNum: 1,
-      pageNo: 10,
-      topicId: 'lesson_2',
+      num: 2, ktNum: 1, pageNo: 10, topicId: 'lesson_2', rotatedFullPage: true,
       badge: 'ATLAS MAP 2 · 1946–49',
+      shortLabel: 'Iron Curtain & Marshall Plan (1946–49)',
       title: 'The Iron Curtain, Marshall Plan & Satellite States (1946–49)',
-      src: 'images/gcse_cold_war/kt1/cw_map_l2_iron_curtain_satellites_1948.svg',
-      backPg: 9,
-      backLabel: 'KT 1.2 (p. 9)',
+      src: 'images/gcse_cold_war/maps/kdp_cw_map2_iron_curtain_1948_rotated.svg',
+      backPg: 9, backLabel: 'KT 1.2 (p. 9)',
       htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#dbeafe" stroke="#64748b" stroke-width="1.2"/></svg>', 'Marshall Plan (1948 · $13bn+)', '16 Western European ERP recipients'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#99f6e4" stroke="#0f766e" stroke-width="1.3"/></svg>', 'Truman Doctrine (Mar 1947)', '$400m US aid to Greece & Turkey'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.3"/></svg>', 'Soviet Satellite States (1945–49)', 'Cominform (1947) & Comecon (1949)'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.3"/></svg>', 'Yugoslavia (Tito Split, Jun 48)', 'Expelled from Cominform by Stalin'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="5" x2="21" y2="5" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="5,2.5"/><rect x="1" y="10" width="20" height="7" rx="1.5" fill="#ffe4e6" stroke="#be123c" stroke-width="1"/></svg>', 'Iron Curtain (Mar 1946)', 'Stettin–Trieste line & USSR'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#dbeafe" stroke="#64748b" stroke-width="1.2"/></svg>', 'Marshall Plan ($13bn+)', '16 Western ERP states'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#99f6e4" stroke="#0f766e" stroke-width="1.3"/></svg>', 'Truman Doctrine (1947)', '$400m Greece & Turkey'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fcd34d" stroke="#b45309" stroke-width="1.3"/></svg>', 'Soviet Satellites (incl. Albania)', 'Cominform (47) & Comecon (49)'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.3"/></svg>', 'Yugoslavia (Tito Split)', 'Expelled Jun 1948'],
       ],
-      takeaway: 'Between 1946 and 1949, US dollars (Truman Doctrine & Marshall Plan) and Soviet control (Cominform, Comecon & satellite states) split Europe economically and politically.',
-      companion: {
-        photo: { src: 'images/ks3_cold_war/cw_l3_b1_marshall_plan_germany_nara_541691.jpg', cap: '**Marshall Plan Aid, West Berlin (1948–50):** West Berliners clearing war rubble beneath a “Marshall Plan Help” billboard.' },
-        steps: [
-          ['1946–47', 'Stalin built loyal **satellite states** from Poland to Bulgaria behind the Red Army.'],
-          ['Mar–Jun 47', '**Truman Doctrine** ($400m Greece/Turkey) & **Marshall Plan** ($13bn+ to 16 states).'],
-          ['1947–49', 'Moscow countered with **Cominform (47)**, Tito’s expulsion (48) & **Comecon (49)**.'],
-        ],
-        pinsTitle: 'Key Map Locations',
-        pins: ['**Stettin–Trieste line:** Churchill’s “Iron Curtain” split Europe north to south.', '**Greece & Turkey:** First Truman Doctrine recipients stopping Soviet expansion.', '**Yugoslavia (purple):** Tito defied Stalin and was expelled from Cominform (1948).'],
-        quickCheck: ['Compare the teal Truman states with amber Soviet satellite states.', 'Never confuse Cominform (political, 1947) with Comecon (trade, 1949).'],
-      },
+      takeaway: 'US dollars (Truman Doctrine & Marshall Plan) and Soviet control (Cominform, Comecon & satellite states) split Europe economically and politically by 1949.',
     },
     {
-      num: 3,
-      ktNum: 1,
-      pageNo: 12,
-      topicId: 'lesson_3',
-      badge: 'ATLAS MAP 3 · 1949–55',
-      title: 'NATO (1949–55), Rearmed West Germany & Warsaw Pact (1955)',
-      src: 'images/gcse_cold_war/kt1/cw_map_l3_nato_vs_warsaw_pact_1955.svg',
-      backPg: 11,
-      backLabel: 'KT 1.3 (p. 11)',
-      htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#dbeafe" stroke="#1e40af" stroke-width="1.3"/></svg>', 'NATO Members (1949–52)', 'USA, Can., W. Europe + Greece/Turkey'],
-        ['<svg viewBox="0 0 22 18"><defs><pattern id="leg-frg-h" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#bfdbfe"/><line x1="0" y1="0" x2="0" y2="6" stroke="#1d4ed8" stroke-width="2" stroke-opacity="0.55"/></pattern></defs><rect x="1" y="2" width="20" height="14" rx="2" fill="url(#leg-frg-h)" stroke="#1d4ed8" stroke-width="1.3"/></svg>', 'West Germany Joins NATO', 'Rearmed FRG admitted (May 1955)'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fda4af" stroke="#9f1239" stroke-width="1.3"/></svg>', 'Warsaw Pact Satellites (7)', 'Signed 14 May 1955 in Warsaw'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#9f1239" stroke-width="1.3"/></svg>', 'Soviet Union (USSR)', 'Unified Warsaw Pact command'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="5" x2="21" y2="5" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="5,2.5"/><rect x="1" y="10" width="20" height="7" rx="1.5" fill="#ece7dc" stroke="#94a3b8" stroke-width="1"/></svg>', 'Iron Curtain (dashed red)', 'Beige: Neutral (Austria, Swed., Yugo.)'],
-      ],
-      takeaway: 'Following the Berlin Blockade (1948–49), NATO (April 1949) and the Warsaw Pact (May 1955) turned Europe’s political divide into two rival armed alliances facing each other in Germany.',
-      companion: {
-        photo: { src: 'images/gcse_cold_war/truman_signing_nato_1949.jpg', cap: '**NATO Signed (4 Apr 1949):** US Secretary of State Dean Acheson signs the collective-defence pact in Washington as President Truman looks on.' },
-        steps: [
-          ['Apr 1949', '12 Western nations formed **NATO** under Article 5 collective defence.'],
-          ['May/Oct 49', '**FRG (West)** & **GDR (East)** locked Germany into two rival sovereign states.'],
-          ['May 1955', 'West Germany joined NATO — triggering the **Warsaw Pact** days later.'],
-        ],
-        pinsTitle: 'Key Map Locations',
-        pins: ['**Hatched West Germany:** Rearmed NATO member (1955) that alarmed Moscow.', '**Warsaw (14 May 1955):** Unified Soviet military command over 7 allies.', '**Austria (beige):** Signed 1955 neutral treaty — what Nagy wanted for Hungary.'],
-        quickCheck: ['Count which rival alliance states face each other across the Central European frontline (FRG, GDR, Czechoslovakia).', 'NATO came first (1949) after Berlin; Warsaw Pact followed (1955) after FRG joined.'],
-      },
-    },
-    {
-      num: 4,
-      ktNum: 2,
-      pageNo: 17,
-      topicId: 'lesson_5',
-      badge: 'ATLAS MAP 4 · 1961',
+      num: 3, ktNum: 2, pageNo: 17, topicId: 'lesson_5', rotatedFullPage: true,
+      badge: 'ATLAS MAP 3 · 1961',
+      shortLabel: 'Divided Berlin & 155 km Wall Ring (1961)',
       title: 'Divided Berlin & Construction of the Berlin Wall (1961)',
-      src: 'images/gcse_cold_war/kt2/cw_map_l5_berlin_wall_sectors_1961.svg',
-      backPg: 16,
-      backLabel: 'KT 2.1 (p. 16)',
+      src: 'images/gcse_cold_war/maps/kdp_cw_map4_berlin_wall_1961_rotated.svg',
+      backPg: 16, backLabel: 'KT 2.1 (p. 16)',
       htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#fef08a" stroke-width="7"/><line x1="1" y1="9" x2="21" y2="9" stroke="#991b1b" stroke-width="3.6"/></svg>', 'Inner-City Sector Wall (43 km)', 'Cut streets & rail across Berlin (Aug 61)'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#dc2626" stroke-width="3.2"/><line x1="1" y1="9" x2="21" y2="9" stroke="#450a0a" stroke-width="5.2" stroke-dasharray="2,4.5"/></svg>', 'Outer GDR Wall Ring (112 km)', '155 km total ring sealing West Berlin'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="6.7" height="14" fill="#c7d2fe"/><rect x="7.7" y="2" width="6.7" height="14" fill="#bae6fd"/><rect x="14.3" y="2" width="6.7" height="14" fill="#93c5fd"/><rect x="1" y="2" width="20" height="14" rx="2" fill="none" stroke="#1d4ed8" stroke-width="1.3"/></svg>', 'West Berlin (Fr. / Br. / US)', 'Capitalist “Window” inside GDR'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#be123c" stroke-width="1.3"/></svg>', 'Soviet Sector (East Berlin)', 'GDR capital under Ulbricht & Stasi'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fed7aa" stroke="#ea580c" stroke-width="1.2"/></svg>', 'Surrounding GDR (1949–61)', 'Border sealed to halt skilled refugee drain'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#fef08a" stroke-width="7"/><line x1="1" y1="9" x2="21" y2="9" stroke="#991b1b" stroke-width="3.6"/></svg>', 'Inner Sector Wall (43 km)', 'Split East & West Berlin'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#dc2626" stroke-width="3.2"/><line x1="1" y1="9" x2="21" y2="9" stroke="#450a0a" stroke-width="5.2" stroke-dasharray="2,4.5"/></svg>', 'Outer GDR Ring (112 km)', '155 km total encirclement'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="6.7" height="14" fill="#c7d2fe"/><rect x="7.7" y="2" width="6.7" height="14" fill="#bae6fd"/><rect x="14.3" y="2" width="6.7" height="14" fill="#93c5fd"/><rect x="1" y="2" width="20" height="14" rx="2" fill="none" stroke="#1d4ed8" stroke-width="1.3"/></svg>', 'West Berlin (Fr./Br./US)', 'Kept East Germans OUT'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#be123c" stroke-width="1.3"/></svg>', 'East Berlin (GDR)', '2.7–3m fled before Aug 61'],
       ],
-      takeaway: 'The 155 km Berlin Wall sealed 2.7–3 million East Germans’ main escape route in August 1961 — ending Khrushchev’s immediate war threat while creating communism’s starkest symbol of oppression.',
-      companion: {
-        photo: { src: 'images/gcse_cold_war/checkpoint_charlie_tanks_1961.jpg', cap: '**Checkpoint Charlie (Oct 1961):** US & Soviet tanks stood 100 metres apart in divided Berlin.' },
-        steps: [
-          ['1949–61', '**2.7m+ East Germans** escaped through open West Berlin (“brain drain”).'],
-          ['13 Aug 61', 'GDR troops strung wire & slabs overnight: **43 km inner wall**, **155 km ring**.'],
-          ['Oct 61–63', 'Checkpoint Charlie standoff eased; **JFK visited West Berlin (Jun 1963)**.'],
-        ],
-        pinsTitle: 'Key Map Locations',
-        pins: ['**Brandenburg Gate:** Sealed 13 Aug 1961 — iconic symbol of division.', '**Checkpoint Charlie:** Site of the Oct 1961 US–Soviet tank standoff.', '**Rathaus Schöneberg:** Where JFK spoke “Ich bin ein Berliner” (Jun 1963).'],
-        quickCheck: ['Trace the full 155 km outer ring surrounding ALL of West Berlin (not just one street!).', 'Remember: the Wall kept East Germans IN — it did NOT block Allied air access.'],
-      },
+      takeaway: 'The 155 km Wall encircled ALL of West Berlin (not one straight street!), sealing East Germany’s “brain drain” without blocking Allied air corridors.',
     },
     {
-      num: 5,
-      ktNum: 2,
-      pageNo: 19,
-      topicId: 'lesson_6',
-      badge: 'ATLAS MAP 5 · OCT 1962',
-      title: 'The Cuban Missile Crisis: Ranges & US Quarantine (Oct 1962)',
-      src: 'images/gcse_cold_war/kt2/cw_map_l6_cuban_missile_crisis_ranges_1962.svg',
-      backPg: 18,
-      backLabel: 'KT 2.2 (p. 18)',
+      num: 4, ktNum: 2, pageNo: 19, topicId: 'lesson_6', rotatedFullPage: true,
+      badge: 'ATLAS MAP 4 · OCT 1962',
+      shortLabel: 'Cuban Missile Ranges & Quarantine (1962)',
+      title: 'The Cuban Missile Crisis: Strike Ranges & Quarantine (Oct 1962)',
+      src: 'images/gcse_cold_war/maps/kdp_cw_map5_cuba_1962_rotated.svg',
+      backPg: 18, backLabel: 'KT 2.2 (p. 18)',
       htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#be123c" stroke-width="1.3"/></svg>', 'Cuba & Missile Sites (1962)', 'San Cristóbal U-2 discovery (14 Oct)'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="5,2.5"/></svg>', 'SS-4 MRBM (~1,100 NM)', 'Hits Miami, Atlanta & Washington, D.C.'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#991b1b" stroke-width="2.4" stroke-dasharray="7,2.5,2,2.5"/></svg>', 'SS-5 IRBM (~2,200 NM)', 'Reaches NY, Chicago & Omaha SAC'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#1d4ed8" stroke-width="3.2" stroke-dasharray="6,3.5"/></svg>', 'US Naval Quarantine (24 Oct)', '500-nautical-mile warship barrier'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#be123c" stroke-width="2.8"/></svg>', 'Soviet Ships Turn Back', '24 Oct convoy halt at quarantine line'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#be123c" stroke-width="1.3"/></svg>', 'Cuba & Missile Sites', 'U-2 photo 14 Oct 1962'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="5,2.5"/></svg>', 'SS-4 (~1,100 NM)', 'Hits Miami & Washington'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#991b1b" stroke-width="2.4" stroke-dasharray="7,2.5,2,2.5"/></svg>', 'SS-5 (~2,200 NM)', 'Reaches NY & Omaha SAC'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#1d4ed8" stroke-width="3.2" stroke-dasharray="6,3.5"/></svg>', 'US Quarantine (500 NM)', 'Ships halted 24 Oct'],
       ],
-      takeaway: 'Medium- and intermediate-range Soviet missiles placed just 90 miles from Florida threatened major US cities in minutes — sparking a 500-mile US naval quarantine and secret Turkey swap.',
-      companion: {
-        photo: { src: 'images/cold_war/u2_cuba_missile_site_1962.jpg', cropBox: [0, 0, 0.91, 1], cap: '**U-2 Aerial Photo (14 Oct 1962):** Declassified spy image exposing San Cristóbal missile pads.' },
-        steps: [
-          ['14–17 Oct', 'U-2 flights discovered **SS-4** (1,100 NM) & **SS-5** (2,200 NM) launch sites.'],
-          ['22–24 Oct', 'JFK ordered **500-mile naval quarantine**; Soviet ships turned back.'],
-          ['28 Oct 62', 'Public non-invasion pledge + **secret Turkey Jupiter swap** ended crisis.'],
-        ],
-        pinsTitle: 'Key Map Locations',
-        pins: ['**SS-4 inner ring:** Hits Washington, D.C., Miami & Atlanta in ~15 mins.', '**SS-5 outer ring:** Covers nearly all mainland USA (including Omaha SAC HQ).', '**500-mile quarantine arc:** Where Soviet ships halted on 24 Oct.'],
-        quickCheck: ['Spot the Bay of Pigs (Apr 1961) southeast of San Cristóbal on Cuba’s coast.', 'Always call it a “quarantine” (avoiding formal war declaration), not a “blockade”.'],
-      },
+      takeaway: 'Missiles 90 miles from Florida threatened major US cities in minutes — JFK used a naval “quarantine” (not blockade) and traded secret Turkey Jupiter missiles.',
     },
     {
-      num: 6,
-      ktNum: 2,
-      pageNo: 23,
-      topicId: 'lesson_8',
-      badge: 'ATLAS MAP 6 · AUG 1968',
-      title: 'Prague Spring & Warsaw Pact Invasion (August 1968)',
-      src: 'images/gcse_cold_war/kt2/cw_map_l8_warsaw_pact_invasion_czechoslovakia_1968.svg',
-      backPg: 22,
-      backLabel: 'KT 2.4 (p. 22)',
-      htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/></svg>', 'Czechoslovakia (Prague Spring)', 'Dubček reforms & passive resistance'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#be123c" stroke-width="1.3"/></svg>', 'Warsaw Pact Invaders (1968)', 'USSR, Poland, Hungary, Bulgaria & GDR'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#be123c" stroke-width="3.2"/></svg>', 'Operation Danube Thrusts', '~500,000 troops & Ruzyně airlift'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.3"/></svg>', 'Communist States Condemning', 'Romania, Yugoslavia & Albania'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="5" x2="21" y2="5" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="5,2.5"/><rect x="1" y="10" width="20" height="7" rx="1.5" fill="#dbeafe" stroke="#64748b" stroke-width="1"/></svg>', 'Iron Curtain (1968)', 'NATO Western Europe'],
-      ],
-      takeaway: 'Five Warsaw Pact allies sent ~500,000 troops across four borders into Czechoslovakia on 20–21 August 1968 — while Romania, Yugoslavia, and Albania publicly broke ranks with Moscow.',
-      companion: {
-        photo: { src: 'images/gcse_cold_war/soviet_tanks_hradcany_prague_1968.png', cap: '**Prague, Aug 1968:** Clandestine photograph showing Soviet tanks near Hradčany Castle.' },
-        steps: [
-          ['Jul 1968', 'Nervous East Germany & Poland joined USSR in stern **Warsaw Letter**.'],
-          ['20–21 Aug', 'Paratroopers took **Ruzyně Airport**; **500,000** troops rolled in from 4 sides.'],
-          ['Sep 1968', '**Brezhnev Doctrine** justified force; Albania quit Warsaw Pact permanently.'],
-        ],
-        pinsTitle: 'Key Map Locations',
-        pins: ['**Czechoslovakia’s border:** Touched NATO West Germany — key Soviet fear.', '**Purple states:** Romania (Ceaușescu), Yugoslavia (Tito) & Albania condemned Moscow.', '**Čierna nad Tisou:** Failed July 1968 last-chance border talks.'],
-        quickCheck: ['Name the 4 invading neighbours shown with red thrusts around Czechoslovakia.', 'Do NOT say West Germany or NATO intervened — the USA stayed out (Vietnam).'],
-      },
-    },
-    {
-      num: 7,
-      ktNum: 3,
-      pageNo: 27,
-      topicId: 'lesson_10',
-      badge: 'ATLAS MAP 7 · 1979–80',
+      num: 5, ktNum: 3, pageNo: 27, topicId: 'lesson_10', rotatedFullPage: true,
+      badge: 'ATLAS MAP 5 · 1979–80',
+      shortLabel: 'Afghanistan & Carter Doctrine (1979–80)',
       title: 'Soviet Invasion of Afghanistan & Carter Doctrine (1979–80)',
-      src: 'images/gcse_cold_war/kt3/cw_map_l10_soviet_invasion_afghanistan_1979.svg',
-      backPg: 26,
-      backLabel: 'KT 3.2 (p. 26)',
+      src: 'images/gcse_cold_war/maps/kdp_cw_map7_afghanistan_1979_rotated.svg',
+      backPg: 26, backLabel: 'KT 3.2 (p. 26)',
       htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/></svg>', 'Afghanistan (Dec 1979)', 'Amin killed; Babrak Karmal installed'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#be123c" stroke-width="3.2"/></svg>', 'Soviet 40th Army Invasion', 'Termez–Salang–Kabul & Kushka–Herat'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.3"/></svg>', 'Iran (1979 Revolution)', 'Islamist threat near Soviet Asia'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#047857" stroke-width="2.6" stroke-dasharray="5,2.5"/></svg>', 'Mujahideen & CIA Supply', 'Peshawar & Quetta (Op. Cyclone)'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="15" y2="9" stroke="#1d4ed8" stroke-width="2.6" stroke-dasharray="4.5,2.5"/><polygon points="14,5 21,9 14,13" fill="#1d4ed8"/></svg>', 'Carter Doctrine (Jan 1980)', 'US naval force pledge for Persian Gulf'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/></svg>', 'Afghanistan (Dec 1979)', 'Amin killed; Karmal installed'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#be123c" stroke-width="3.2"/></svg>', 'Soviet 40th Army', 'Salang Pass & Kabul airlift'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#047857" stroke-width="2.6" stroke-dasharray="5,2.5"/></svg>', 'CIA / Mujahideen Supply', 'Peshawar & Quetta routes'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="15" y2="9" stroke="#1d4ed8" stroke-width="2.6" stroke-dasharray="4.5,2.5"/><polygon points="14,5 21,9 14,13" fill="#1d4ed8"/></svg>', 'Carter Doctrine (1980)', 'Defends Persian Gulf oil'],
       ],
-      takeaway: 'Invading Kabul in December 1979 shattered Détente instantly — drawing US CIA arms through Pakistan and triggering Carter’s pledge to defend Persian Gulf oil lanes by force.',
-      companion: {
-        photo: { src: 'images/gcse_cold_war/kt3/cw_l10_banner_salang_pass_snow.jpg', cap: '**Hindu Kush / Salang Pass:** Brutal mountain terrain bogged Soviet armour down for ten years.' },
-        steps: [
-          ['Dec 1979', 'Soviet **40th Army** swept Termez–Salang–Kabul; killed Amin, installed Karmal.'],
-          ['Jan 1980', '**Carter Doctrine** vowed force at the **Strait of Hormuz** to protect Gulf oil.'],
-          ['1980–89', 'CIA **Operation Cyclone** armed Mujahideen via **Peshawar & Quetta**; USSR left Feb 89.'],
-        ],
-        pinsTitle: 'Key Map Locations',
-        pins: ['**Iran (purple):** 1979 Islamic Revolution fuelled Soviet fears of Islamist spread.', '**Salang Pass & Kabul:** Main Soviet highway/airlift corridor from Uzbek SSR.', '**Strait of Hormuz:** Oil chokepoint defended under the 1980 Carter Doctrine.'],
-        quickCheck: ['Trace the green dashed supply lines entering Afghanistan from Pakistan.', 'Avoid blaming Reagan for ending Détente — Carter pulled SALT 2 & boycotted Moscow 1980 FIRST.'],
-      },
+      takeaway: 'Invading Kabul in Dec 1979 ended Détente immediately — Carter pulled SALT 2, boycotted Moscow 1980, and pledged US force at the Strait of Hormuz.',
     },
     {
-      num: 8,
-      ktNum: 3,
-      pageNo: 31,
-      topicId: 'lesson_12',
-      badge: 'ATLAS MAP 8 · 1989–91',
+      num: 6, ktNum: 3, pageNo: 31, topicId: 'lesson_12', rotatedFullPage: true,
+      badge: 'ATLAS MAP 6 · 1989–91',
+      shortLabel: 'Collapse of Eastern Bloc & USSR (1989–91)',
       title: 'Collapse of the Eastern Bloc & USSR Dissolution (1989–91)',
-      src: 'images/gcse_cold_war/kt3/cw_map_l12_collapse_eastern_bloc_ussr_1989_91.svg',
-      backPg: 30,
-      backLabel: 'KT 3.4 (p. 30)',
+      src: 'images/gcse_cold_war/maps/kdp_cw_map8_collapse_1991_rotated.svg',
+      backPg: 30, backLabel: 'KT 3.4 (p. 30)',
       htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.3"/></svg>', '1989 Eastern Bloc Revolutions (6)', 'Poland, Hungary, GDR, Czechoslovakia, Bulgaria & Romania'],
-        ['<svg viewBox="0 0 22 18"><defs><pattern id="leg-gdr-h" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#fde68a"/><line x1="0" y1="0" x2="0" y2="6" stroke="#60a5fa" stroke-width="1.8" stroke-opacity="0.5"/></pattern></defs><rect x="1" y="2" width="20" height="14" rx="2" fill="url(#leg-gdr-h)" stroke="#b45309" stroke-width="1.3"/></svg>', 'German Reunification (3 Oct 1990)', 'GDR joins West Germany inside NATO'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fbbf24" stroke="#92400e" stroke-width="1.3"/></svg>', 'Baltic Independence (1990–91)', 'Lithuania (Mar 90), Latvia & Estonia'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#9f1239" stroke-width="1.5" stroke-dasharray="4,2"/></svg>', 'Dissolved USSR · 15 States (Dec 91)', 'Belavezha Accords, CIS & Gorbachev resigns'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="5" x2="21" y2="5" stroke="#1e293b" stroke-width="2.8" stroke-dasharray="5,2.5"/><rect x="1" y="10" width="20" height="7" rx="1.5" fill="#dbeafe" stroke="#64748b" stroke-width="1"/></svg>', 'Iron Curtain (1989, navy dashed)', 'Blue: NATO & Western Europe'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.3"/></svg>', '1989 Revolutions (6)', 'Poland → Romania'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fbbf24" stroke="#92400e" stroke-width="1.3"/></svg>', 'Baltic Independence', 'Lithuania, Latvia & Estonia'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#9f1239" stroke-width="1.5" stroke-dasharray="4,2"/></svg>', 'Dissolved USSR (15 States)', 'Belavezha & Alma-Ata (Dec 91)'],
       ],
-      takeaway: 'Between 1989 and Christmas Day 1991, six Eastern Bloc states turned non-Communist, Germany reunited inside NATO, the Warsaw Pact ended, and the Soviet Union broke into 15 independent republics.',
-      companion: {
-        photo: { src: 'images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg', cap: '**Brandenburg Gate (Dec 1989):** Crowds watch a crane lifting a graffiti-covered Berlin Wall slab in front of the Brandenburg Gate.' },
-        steps: [
-          ['1989', 'Poland, Hungary, GDR, Czechoslovakia, Bulgaria & Romania ended Communist rule.'],
-          ['Oct 1990', '**German reunification** brought former East Germany inside **NATO**.'],
-          ['Jul–Dec 91', 'Warsaw Pact ended (Jul); Belavezha/Alma-Ata formed **CIS**; USSR ended **25 Dec 91**.'],
-        ],
-        pinsTitle: 'Key Map Locations',
-        pins: ['**Baltics (orange):** Lithuania (Mar 90), Latvia & Estonia broke away first.', '**Belavezha & Alma-Ata:** Dec 1991 accords formally dissolving the USSR.', '**15 former republics:** 12 pink (+ 3 orange Baltics) became independent states.'],
-        quickCheck: ['Count the 6 amber 1989 revolution states along the USSR’s former western buffer.', 'Do not say the Berlin Wall fall alone ended the USSR — that took two more years (Dec 1991).'],
-      },
+      takeaway: 'Between 1989 and 25 Dec 1991, six Eastern Bloc states left Communist rule, Germany reunited inside NATO (Oct 1990), and the USSR broke into 15 republics.',
     },
   ],
 
@@ -2778,7 +2736,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['2 · Speak Aloud', 'speech', 'Why Stalin Backed Down', 'Cover the page and explain aloud why the **Berlin Airlift** forced Stalin to lift the blockade without shooting.', '**Include:** 275k+ flights'],
         ['3 · Judge', 'scale', 'Biggest 1949–55 Conseq.', 'Write 2 sentences judging whether **German division (1949)** or **rival armed alliances (1949–55)** locked Europe tighter.', '**Check:** Article 5 shield'],
       ],
-      mapRef: { num: 3, page: 12, label: 'NATO vs Warsaw Pact (1955)' },
+      mapRef: { num: 3, page: 12, label: 'VF: Two Armed Blocs (1949–55)' },
       imgs: [{ src: 'images/cold_war/berlin_airlift_c54_tempelhof.jpg', cap: 'Berliners watching a **C-54 Skymaster** at Tempelhof, **1948**' }],
     },
 
@@ -2899,7 +2857,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['2 · Speak Aloud', 'speech', '3 Failed Summits (59–61)', 'Cover the page and explain aloud how **U-2 (May 60)** and **Vienna (Jun 61)** led straight to 13 August 1961.', '**Include:** Gary Powers'],
         ['3 · Judge', 'scale', 'Who “Won” the Wall?', 'Write 2 balanced sentences weighing **Ulbricht’s economic stability** against **JFK’s 1963 propaganda victory**.', '**Check:** Ich bin ein Berliner'],
       ],
-      mapRef: { num: 4, page: 17, label: 'Berlin Wall Sectors (1961)' },
+      mapRef: { num: 3, page: 17, label: 'Berlin Wall Sectors (1961)' },
       imgs: [{ src: 'images/gcse_cold_war/kennedy_west_berlin_1963.jpg', cap: 'Crowds welcoming **President Kennedy** to West Berlin, **26 Jun 1963**' }],
     },
 
@@ -2960,7 +2918,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['2 · Speak Aloud', 'speech', 'How 1962 Eased Risk', 'Cover the page and name all **4 post-Cuba safety rails (1963–68)** aloud, with one line on what each stopped.', '**Include:** Hotline, LTBT, OST, NPT'],
         ['3 · Judge', 'scale', 'Why JFK Picked Quarantine', 'Write 2 sentences explaining why **quarantine beat airstrikes** — and why Khrushchev still lost power in 1964.', '**Check:** Sub B-59 (Arkhipov)'],
       ],
-      mapRef: { num: 5, page: 19, label: 'Cuban Missile Ranges & Quarantine (1962)' },
+      mapRef: { num: 4, page: 19, label: 'Cuban Missile Ranges & Quarantine (1962)' },
       imgs: [{ src: 'images/gcse_cold_war/bay_of_pigs_captured_brigade_1961.jpg', cap: 'Captured Brigade 2506 exiles after **Bay of Pigs, Apr 1961**' }],
     },
 
@@ -3071,7 +3029,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
       sig: [
         'Froze Eastern European politics for **twenty years** until Gorbachev scrapped the doctrine in 1988.',
-        'Fractured **global communism** — pushing China closer to Nixon’s USA in 1972 (→ Map p. 23).',
+        'Fractured **global communism** — pushing China closer to Nixon’s USA in 1972 (→ VF p. 23).',
       ],
       figures: [['Leonid Brezhnev', 'Issued 1968 Doctrine'], ['Gustáv Husák', '20-year normalisation purge'], ['Jan Palach', 'Student martyr (Jan 69)']],
       terms: [['Brezhnev Doctrine', 'Joint force rule (1968)'], ['Passive resistance', 'Non-violent defiance'], ['Normalisation', 'Husák purge era'], ['Eurocommunism', 'Independent West CPs'], ['Operation Danube', 'Aug 1968 Pact invasion'], ['Moscow Protocol', 'Forced end of reforms']],
@@ -3081,7 +3039,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['2 · Speak Aloud', 'speech', 'Hungary vs Prague Contrast', 'Cover the page and state aloud **2 clear ways** Prague’s passive defiance kept deaths far below Budapest 1956.', '**Include:** <100 vs ~2,500'],
         ['3 · Judge', 'scale', 'Strength or Weakness?', 'Write 2 sentences judging whether **500,000 troops** strengthened Soviet security or damaged Communist unity more.', '**Check:** Jan Palach (Jan 69)'],
       ],
-      mapRef: { num: 6, page: 23, label: 'Warsaw Pact Invasion (Aug 1968)' },
+      mapRef: { num: 6, page: 23, label: 'VF: Prague & Brezhnev Doctrine (1968)' },
       imgs: [{ src: 'images/gcse_cold_war/kt2/cw_l7_b4_josip_broz_tito_archival.jpg', cap: '**Marshal Tito** of Yugoslavia — backed Dubček & condemned the 1968 invasion' }],
     },
 
@@ -3203,7 +3161,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['2 · Speak Aloud', 'speech', 'Why SDI Scared Moscow', 'Cover the page and explain aloud why **proposed space lasers** rattled a struggling Soviet economy in 1983.', '**Include:** Tech & cash gap'],
         ['3 · Judge', 'scale', 'Carter vs Reagan Role', 'Write 2 sentences noting why **Carter (1979–80)** ended Détente first, before **Reagan** escalated the arms race.', '**Check:** SALT 2 pulled & SDI'],
       ],
-      mapRef: { num: 7, page: 27, label: 'Afghanistan & Carter Doctrine (1979–80)' },
+      mapRef: { num: 5, page: 27, label: 'Afghanistan & Carter Doctrine (1979–80)' },
       imgs: [{ src: 'images/gcse_cold_war/reagan_sdi_speech_1983.jpg', cap: '**Reagan** announcing **SDI (“Star Wars”)** from the Oval Office, **Mar 1983**' }],
     },
 
@@ -3324,7 +3282,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['2 · Speak Aloud', 'speech', 'Why Collapse Came Fast', 'Cover the page and explain aloud in 45 seconds how **Sinatra Doctrine** + **citizen marches** toppled 6 regimes.', '**Include:** Yeltsin & CIS'],
         ['3 · Judge', 'scale', 'Main Reason USSR Fell', 'Write 2 sentences weighing **economic strain**, **Gorbachev’s reforms** & **Eastern European people power**.', '**Check:** Stop at 25 Dec 91'],
       ],
-      mapRef: { num: 8, page: 31, label: 'Collapse of Bloc & USSR (1989–91)' },
+      mapRef: { num: 6, page: 31, label: 'Collapse of Bloc & USSR (1989–91)' },
       imgs: [{ src: 'images/gcse_cold_war/kt3/cw_l11_b4_bush_gorbachev_malta_1989.jpg', cap: '**Gorbachev & Bush** at the **Malta Summit, Dec 1989** — declaring Cold War over' }],
     },
   ],
@@ -3591,14 +3549,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/gcse_cold_war/fdr_portrait_1944.jpg': 'Leon Perskie / NARA',
   },
   titleOverrides: {
-    'images/gcse_cold_war/kt1/cw_map_l1_germany_berlin_four_zones_1945.svg': 'Map 1: Four-Zone Germany & Berlin (1945)',
-    'images/gcse_cold_war/kt1/cw_map_l2_iron_curtain_satellites_1948.svg': 'Map 2: Iron Curtain & Marshall Plan (1946–49)',
-    'images/gcse_cold_war/kt1/cw_map_l3_nato_vs_warsaw_pact_1955.svg': 'Map 3: NATO vs Warsaw Pact (1949–55)',
-    'images/gcse_cold_war/kt2/cw_map_l5_berlin_wall_sectors_1961.svg': 'Map 4: Berlin Wall Sectors (1961)',
-    'images/gcse_cold_war/kt2/cw_map_l6_cuban_missile_crisis_ranges_1962.svg': 'Map 5: Cuban Missile Crisis Ranges (1962)',
-    'images/gcse_cold_war/kt2/cw_map_l8_warsaw_pact_invasion_czechoslovakia_1968.svg': 'Map 6: Prague Invasion (Aug 1968)',
-    'images/gcse_cold_war/kt3/cw_map_l10_soviet_invasion_afghanistan_1979.svg': 'Map 7: Afghanistan & Carter Doctrine (1979–80)',
-    'images/gcse_cold_war/kt3/cw_map_l12_collapse_eastern_bloc_ussr_1989_91.svg': 'Map 8: Eastern Bloc & USSR Collapse (1989–91)',
+    'images/gcse_cold_war/maps/kdp_cw_map1_germany_1945_rotated.svg': 'Map 1: Four-Zone Germany & Berlin (1945)',    'images/gcse_cold_war/maps/kdp_cw_map2_iron_curtain_1948_rotated.svg': 'Map 2: Iron Curtain & Marshall Plan (1946–49)',    'images/gcse_cold_war/maps/kdp_cw_map4_berlin_wall_1961_rotated.svg': 'Map 3: Berlin Wall Sectors (1961)',    'images/gcse_cold_war/maps/kdp_cw_map5_cuba_1962_rotated.svg': 'Map 4: Cuban Missile Crisis Ranges (1962)',    'images/gcse_cold_war/maps/kdp_cw_map7_afghanistan_1979_rotated.svg': 'Map 5: Afghanistan & Carter Doctrine (1979–80)',    'images/gcse_cold_war/maps/kdp_cw_map8_collapse_1991_rotated.svg': 'Map 6: Eastern Bloc & USSR Collapse (1989–91)',
     'images/cold_war/vladimir_lenin_speech_1920.jpg': 'Lenin Addressing Red Army Troops (1920)',
     'images/gcse_cold_war/tehran_conference_1943.jpg': 'Stalin, Roosevelt & Churchill, Tehran (1943)',
     'images/cold_war/yalta_conference_1945.jpg': 'Big Three at Livadia Palace, Yalta (1945)',
@@ -3614,7 +3565,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/aqa_cold_war/ki_richard_nixon.jpg': 'Official Portrait of Richard Nixon',
     'images/gcse_cold_war/soviet_tank_budapest_1956.jpg': 'Soviet Tank in Budapest Square (1956)',
     'images/gcse_cold_war/nixon_brezhnev_salt1_1972.jpg': 'Nixon & Brezhnev Signing SALT 1 (1972)',
-    'images/gcse_cold_war/prague_invasion_cia_photo_1968.jpg': 'Prague Invasion Street Photo (1968, comparison)',
+    'images/gcse_cold_war/prague_invasion_cia_photo_1968.jpg': 'Prague Invasion Street Photo (Aug 1968)',
     'images/gcse_cold_war/kennedy_west_berlin_1963.jpg': 'Crowds Welcoming JFK, West Berlin (1963)',
     'images/gcse_cold_war/checkpoint_charlie_tanks_1961.jpg': 'US & Soviet Tanks, Checkpoint Charlie (1961)',
     'images/gcse_cold_war/bay_of_pigs_captured_brigade_1961.jpg': 'Captured Brigade 2506, Bay of Pigs (1961)',
@@ -3622,6 +3573,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/cold_war/jfk_excomm_cabinet_room_1962.jpg': 'JFK & ExComm in Cabinet Room (Oct 1962)',
     'images/cold_war/soviet_b59_submarine_1962.jpg': 'Soviet Submarine B-59 off Cuba (Oct 1962)',
     'images/gcse_cold_war/truman_signing_nato_1949.jpg': 'Dean Acheson Signing NATO Treaty (1949)',
+    'images/ks3_cold_war/cw_l3_b4_adenauer_pinay_nato_1955.jpg': 'Adenauer & Pinay, West Germany Joins NATO (1955)',
     'images/gcse_cold_war/reagan_sdi_speech_1983.jpg': 'Reagan SDI Oval Office Address (1983)',
     'images/gcse_cold_war/kt3/cw_l10_banner_salang_pass_snow.jpg': 'Salang Pass, Hindu Kush, Afghanistan',
     'images/upgraded/gcse-cw-cme/cw_l11_reagan_gorbachev_reykjavik_1986.jpg': 'Reagan & Gorbachev at Höfði House (1986)',

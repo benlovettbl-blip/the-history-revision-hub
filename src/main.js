@@ -277,6 +277,20 @@ if (typeof window !== 'undefined') {
     const mod = await import('./engine/museum_archive.js');
     return mod.openMuseumExhibitLightbox(...args);
   };
+  window.hhOpenSeeItReal = async ({ venueId = '', unitId = 'ALL' } = {}) => {
+    const cleanUnit = String(unitId || 'ALL').trim() || 'ALL';
+    if (typeof window.switchView === 'function') {
+      const nextUrl = new URL(window.location.href);
+      nextUrl.searchParams.set('view', 'museum');
+      nextUrl.searchParams.set('tab', 'uk');
+      if (venueId) nextUrl.searchParams.set('venue', String(venueId));
+      else nextUrl.searchParams.delete('venue');
+      window.history.replaceState(window.history.state || {}, '', nextUrl.toString());
+      return window.switchView('museum', cleanUnit);
+    }
+    const mod = await import('./engine/museum_v2.js');
+    return mod.openSeeItRealView({ venueId, unitId: cleanUnit });
+  };
   window.hhOpenStepInto = async (placeId = 'ypres', opts = {}) => {
     const mod = await import('./step_into_gallery.js');
     return mod.openStepIntoPlayer(placeId, opts);
@@ -1758,6 +1772,23 @@ const bootHistoryHubApp = async () => {
           window.openInfographicModal({ slug: targetMat, unitId: uId });
         }
       }, 120);
+    });
+  }
+
+  // Direct Cinema Quick Story Deep-Link (?unit=...&lesson=...&story=1)
+  const storyParam = (urlParams.get('story') || urlParams.get('cinema') || '').trim();
+  if (storyParam && !matParam) {
+    const uId = unit || 'eee';
+    const targetStory =
+      storyParam === 'true' || storyParam === '1'
+        ? initialLesson || 'lesson_1'
+        : storyParam;
+    import('./infographic_viewer.js').then(() => {
+      setTimeout(() => {
+        if (typeof window.openLessonInfographicModal === 'function') {
+          window.openLessonInfographicModal(targetStory, uId, { initialMode: 'interactive' });
+        }
+      }, 140);
     });
   }
 

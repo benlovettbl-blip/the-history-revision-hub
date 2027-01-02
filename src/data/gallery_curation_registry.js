@@ -10,8 +10,10 @@
 
 import {
   resolveMuseumInstitution,
+  getInstitutionVisitUrl,
   isFreeEntryInstitution,
   isUkInstitution,
+  isVisitableUkInstitution,
 } from './museum_institutions.js';
 
 export const GALLERY_MEDIUMS = [
@@ -518,7 +520,9 @@ export function resolveGalleryMuseumLink(item = {}) {
   const deepLink = GALLERY_OBJECT_DEEP_LINKS[id] || null;
   const isFreeEntry = isFreeEntryInstitution(institution);
   const isUk = isUkInstitution(institution);
+  const isVisitableUk = isVisitableUkInstitution(institution);
   const url = deepLink?.url || institution?.url || '';
+  const visitUrl = getInstitutionVisitUrl(institution);
   const name = institution?.name || locText.split('/')[0].trim() || '';
   const cityTag = institution?.location || '';
   const label =
@@ -527,14 +531,18 @@ export function resolveGalleryMuseumLink(item = {}) {
 
   return {
     institution,
+    institutionId: institution?.id || '',
     name,
     cityTag,
     url,
+    visitUrl,
     label,
     isObjectDeepLink: Boolean(deepLink),
     isFreeEntry,
     isUk,
     isUkFree: Boolean(isUk && isFreeEntry),
+    isVisitableUk,
+    familyTip: institution?.familyTip || '',
   };
 }
 

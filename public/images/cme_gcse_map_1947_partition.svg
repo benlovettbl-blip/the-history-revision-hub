@@ -142,12 +142,12 @@
     <text x="415" y="886" text-anchor="end" class="lake-lbl" font-size="10">Gulf of Aqaba</text>
 
     <!-- Internal Region Labels (carefully offset from all 5 pin positions at both 340px & 780px!) -->
-    <text x="504" y="176" text-anchor="middle" class="zone-lbl" font-size="9.4" letter-spacing="0.4" fill="#065f46">WESTERN</text>
-    <text x="504" y="187" text-anchor="middle" class="zone-lbl" font-size="9.4" letter-spacing="0.4" fill="#065f46">GALILEE</text>
+    <text x="503" y="175" text-anchor="middle" class="zone-lbl" font-size="8.4" letter-spacing="0.2" fill="#065f46">WESTERN</text>
+    <text x="503" y="185" text-anchor="middle" class="zone-lbl" font-size="8.4" letter-spacing="0.2" fill="#065f46">GALILEE</text>
     <text x="512" y="298" text-anchor="middle" class="zone-lbl" fill="#065f46">SAMARIA</text>
-    <text x="466" y="568" text-anchor="middle" class="zone-lbl" fill="#92400e" letter-spacing="2.2">NEGEV</text>
-    <text x="466" y="583" text-anchor="middle" class="zone-lbl" fill="#92400e" letter-spacing="2.2">DESERT</text>
-    <text x="466" y="597" text-anchor="middle" class="city-sub" fill="#92400e">(Jewish State · 56%)</text>
+    <text x="454" y="568" text-anchor="middle" class="zone-lbl" fill="#92400e" letter-spacing="1.6">NEGEV</text>
+    <text x="454" y="583" text-anchor="middle" class="zone-lbl" fill="#92400e" letter-spacing="1.6">DESERT</text>
+    <text x="454" y="597" text-anchor="middle" class="city-sub" fill="#92400e">(Jewish State · 56%)</text>
 
     <!-- Leader Lines for Coastal / Enclave Callouts -->
     <g stroke="#334155" stroke-width="1.15" fill="none">
@@ -156,7 +156,7 @@
       <!-- Haifa Port leader cleanly left into open sea below Acre -->
       <line x1="460.0" y1="205.5" x2="412.0" y2="210.0" />
       <!-- Tiberias short leader from Sea of Galilee west shore dot to open space below border -->
-      <line x1="552.0" y1="221.5" x2="569.5" y2="243.5" />
+      <line x1="549.5" y1="221.5" x2="561.5" y2="255.0" />
       <!-- Tel Aviv leader -->
       <line x1="413.6" y1="349.0" x2="381.6" y2="339.0" />
       <!-- Jaffa Arab enclave leader -->
@@ -166,26 +166,26 @@
       <!-- Jerusalem Corpus Separatum leader to right so Pin 4 sits unobstructed on purple zone -->
       <polyline points="512,427 578,412 602,412" stroke="#5b21b6" stroke-width="1.4" />
       <!-- Bethlehem leader -->
-      <polyline points="504,443 578,448 602,448" stroke="#5b21b6" stroke-width="1.1" stroke-dasharray="3,2" />
+      <polyline points="504,443 578,448 602,448" stroke="#5b21b6" stroke-width="1.25" />
     </g>
 
     <!-- City Dots -->
-    <circle cx="470.1" cy="188.0" r="3.6" fill="#047857" stroke="#ffffff" stroke-width="1.6" />
-    <circle cx="464.5" cy="205.0" r="4.2" fill="#0284c7" stroke="#ffffff" stroke-width="1.6" />
+    <circle cx="470.1" cy="188.0" r="3.6" fill="#0f172a" stroke="#ffffff" stroke-width="1.6" />
+    <circle cx="464.5" cy="205.0" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6" />
     <circle cx="549.5" cy="218.5" r="3.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.6" />
-    <circle cx="508.5" cy="224.0" r="3.4" fill="#047857" stroke="#ffffff" stroke-width="1.6" />
+    <circle cx="508.5" cy="224.0" r="3.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.6" />
     <circle cx="500.5" cy="338.0" r="3.5" fill="#0f172a" stroke="#ffffff" stroke-width="1.6" />
-    <circle cx="417.6" cy="349.0" r="4.2" fill="#b45309" stroke="#ffffff" stroke-width="1.6" />
-    <circle cx="412.8" cy="362.5" r="3.5" fill="#047857" stroke="#ffffff" stroke-width="1.6" />
+    <circle cx="417.6" cy="349.0" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6" />
+    <circle cx="412.8" cy="362.5" r="3.5" fill="#0f172a" stroke="#ffffff" stroke-width="1.6" />
     <g transform="translate(499.0,427.5)">
     <circle cx="0" cy="0" r="5.5" fill="#ffffff" stroke="#5b21b6" stroke-width="1.6" />
     <circle cx="0" cy="0" r="2.6" fill="#5b21b6" />
   </g>
-    <circle cx="497.5" cy="441.5" r="3" fill="#5b21b6" stroke="#ffffff" stroke-width="1.6" />
-    <circle cx="359.3" cy="469.0" r="3.8" fill="#047857" stroke="#ffffff" stroke-width="1.6" />
+    <circle cx="497.5" cy="441.5" r="3" fill="#0f172a" stroke="#ffffff" stroke-width="1.6" />
+    <circle cx="359.3" cy="469.0" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.6" />
     <circle cx="484.0" cy="474.5" r="3.5" fill="#0f172a" stroke="#ffffff" stroke-width="1.6" />
-    <circle cx="424.0" cy="519.2" r="3.8" fill="#047857" stroke="#ffffff" stroke-width="1.6" />
-    <circle cx="444.5" cy="862.5" r="3.6" fill="#b45309" stroke="#ffffff" stroke-width="1.6" />
+    <circle cx="424.0" cy="519.2" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.6" />
+    <circle cx="444.5" cy="862.5" r="3.6" fill="#0f172a" stroke="#ffffff" stroke-width="1.6" />
     <g transform="translate(611.7,379.3)">
     <circle cx="0" cy="0" r="5.5" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
     <circle cx="0" cy="0" r="2.6" fill="#475569" />
@@ -199,7 +199,7 @@
     <text x="427.5" y="168.5" text-anchor="end" class="city-lbl" fill="#065f46">Acre</text>
     <text x="407.5" y="214.0" text-anchor="end" class="city-lbl-major" fill="#0369a1">Haifa Port</text>
     <text x="502.5" y="215.0" text-anchor="middle" class="city-lbl" font-size="10.4" fill="#065f46">Nazareth</text>
-    <text x="572.5" y="247.5" text-anchor="start" class="city-lbl">Tiberias</text>
+    <text x="565.5" y="259.5" text-anchor="start" class="city-lbl">Tiberias</text>
     <text x="508.5" y="342.0" text-anchor="start" class="city-lbl">Nablus</text>
 
     <text x="377.6" y="341.0" text-anchor="end" class="city-lbl-major">Tel Aviv</text>

@@ -1,0 +1,59 @@
+{
+  "books": [
+    {
+      "code": "eee",
+      "unitId": "eee",
+      "title": "Early Elizabethan England",
+      "years": "1558–1588",
+      "paper": "Paper 2B (1HI0/B4)",
+      "totalPages": 90,
+      "navy": "#14233C",
+      "accent": "#1B4D3E",
+      "quizRange": "pp. 66–73"
+    },
+    {
+      "code": "cw",
+      "unitId": "gcse_cold_war",
+      "title": "The Cold War",
+      "years": "1941–1991",
+      "paper": "Paper 2P (1HI0/P4)",
+      "totalPages": 90,
+      "navy": "#14233C",
+      "accent": "#8B1E2D",
+      "quizRange": "pp. 66–73"
+    },
+    {
+      "code": "cme",
+      "unitId": "cme_new",
+      "title": "Conflict in the Middle East",
+      "years": "1945–1995",
+      "paper": "Paper 2P (1HI0/P5)",
+      "totalPages": 90,
+      "navy": "#14233C",
+      "accent": "#0F766E",
+      "quizRange": "pp. 66–73"
+    },
+    {
+      "code": "wng",
+      "unitId": "weimar_nazi_germany",
+      "title": "Weimar & Nazi Germany",
+      "years": "1918–1939",
+      "paper": "Paper 3 (1HI0/31)",
+      "totalPages": 96,
+      "navy": "#14233C",
+      "accent": "#5B2349",
+      "quizRange": "pp. 70–77"
+    },
+    {
+      "code": "med",
+      "unitId": "edexcel_medicine",
+      "title": "Medicine in Britain",
+      "years": "c1250–present",
+      "paper": "Paper 1 (1HI0/11)",
+      "totalPages": 132,
+      "navy": "#14233C",
+      "accent": "#1E3A8A",
+      "quizRange": "pp. 102–109"
+    }
+  ]
+}

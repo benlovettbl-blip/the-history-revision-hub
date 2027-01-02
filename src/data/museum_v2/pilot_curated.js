@@ -14,7 +14,25 @@ import {
   getUnitRelicCollection,
   isMuseumExcludedUnit,
 } from '../unit_relics.js';
-import { resolveMuseumInstitution } from '../museum_institutions.js';
+import {
+  resolveMuseumInstitution,
+  getInstitutionVisitUrl,
+  isFreeEntryInstitution,
+  isUkInstitution,
+  isVisitableUkInstitution,
+} from '../museum_institutions.js';
+
+function buildInstitutionMeta(inst) {
+  return {
+    institutionId: inst?.id || '',
+    institutionName: inst?.name || '',
+    institutionLocation: inst?.location || '',
+    visitUrl: getInstitutionVisitUrl(inst),
+    isUkMuseum: isUkInstitution(inst),
+    isUkFreeMuseum: Boolean(isUkInstitution(inst) && isFreeEntryInstitution(inst)),
+    isVisitableUkMuseum: isVisitableUkInstitution(inst),
+  };
+}
 import { isKs1UnitId } from '../../utils/ks1_mode.js';
 import { isKs2UnitId } from '../../utils/ks2_mode.js';
 import { ALL_UNIT_CURATED } from './units/index.js';
@@ -835,6 +853,7 @@ function buildFallbackExhibit(ex, col) {
     alt: ex.name,
     archiveName: ex.archive,
     archiveUrl: inst?.url || '',
+    ...buildInstitutionMeta(inst),
     institutionType: isDb ? 'database' : 'museum',
     lightBackdrop: false,
     isDocumentaryPhoto: false,
@@ -944,6 +963,7 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks1Only = false, ks2Only =
     if (isKs1UnitId(uid)) {
       const ks1Items = Object.values(KS1_MUSEUM_CURATED).filter((x) => x.unitId === uid);
       for (const rawKs1 of ks1Items) {
+        const inst = resolveMuseumInstitution(rawKs1.archiveName, rawKs1.museumId);
         const filteredLessons = (rawKs1.lessons || []).filter((l) => isKs1UnitId(l.unitId));
         const filteredConnected = (rawKs1.connected || []).filter((c) => {
           const target = KS1_MUSEUM_CURATED[c.id];
@@ -951,6 +971,8 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks1Only = false, ks2Only =
         });
         out.push({
           ...rawKs1,
+          archiveUrl: rawKs1.archiveUrl || inst?.url || '',
+          ...buildInstitutionMeta(inst),
           isCuratedV2: true,
           lessons: filteredLessons,
           connected: filteredConnected,
@@ -962,8 +984,11 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks1Only = false, ks2Only =
     }
     if (uid === 'the_shoah') {
       for (const rawShoah of Object.values(THE_SHOAH_CURATED)) {
+        const inst = resolveMuseumInstitution(rawShoah.archiveName, rawShoah.museumId);
         out.push({
           ...rawShoah,
+          archiveUrl: rawShoah.archiveUrl || inst?.url || '',
+          ...buildInstitutionMeta(inst),
           isCuratedV2: true,
           tone: 'solemn',
           hideLabelPrompt: '',
@@ -1015,6 +1040,7 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks1Only = false, ks2Only =
         image: rawEx.image.startsWith('/') ? rawEx.image : `/${rawEx.image}`,
         archiveName: rawEx.archive,
         archiveUrl: inst?.url || '',
+        ...buildInstitutionMeta(inst),
         lessons: filteredLessons,
         connected: filteredConnected,
         hasStoryTour: MUSEUM_V2_AUDIO_CLOSE_LOOK_IDS.has(rawEx.id),
