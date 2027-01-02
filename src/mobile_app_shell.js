@@ -1293,7 +1293,7 @@ export function renderHomepageMuseumSpotlightHtml({ ks2Only = false } = {}) {
         </div>
         <div class="hh-rail-progress-metric">
           <strong>The Material Archive</strong>
-          <span>Inspect real historical objects, tailored stories &amp; Audio Close-Looks across ${museumTotalUnits} units.</span>
+          <span>Inspect real historical objects, tailored stories &amp; Audio Tours across ${museumTotalUnits} units.</span>
         </div>
         <div class="hh-rail-mini-actions">
           <button type="button" class="hh-rail-link-btn hh-rail-link-primary" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' })">

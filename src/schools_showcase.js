@@ -443,7 +443,7 @@ export function renderSchoolsShowcase(options = {}) {
     },
     {
       title: 'The Museum',
-      count: `${VERIFIED_STATS.museumCloseLooks} close-looks`,
+      count: `${VERIFIED_STATS.museumCloseLooks} audio tours`,
       icon: 'fa-building-columns',
       desc: 'Interactive artefact collection across 76 units, with 100+ free-entry UK museum objects & printable A4 Spotter Trails.',
       href: '/?view=museum',

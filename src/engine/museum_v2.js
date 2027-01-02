@@ -493,7 +493,7 @@ function updateTourPlayUi(ex) {
     } else {
       playBtn.innerHTML = isSolemn
         ? '<span aria-hidden="true">&#9654;</span> Listen'
-        : '<span aria-hidden="true">&#9654;</span> Close-Look';
+        : '<span aria-hidden="true">&#9654;</span> Audio Tour';
       playBtn.removeAttribute('aria-label');
       playBtn.classList.remove('is-playing');
     }
@@ -588,7 +588,7 @@ function renderLeftStage(ex) {
     const firstLesson = ex.lessons && ex.lessons.length ? ex.lessons[0] : null;
     const heroLabel = isSolemn
       ? `<span aria-hidden="true">&#9654;</span> Archival Context &middot; ${formatTimeSec(tour.durationSec)}`
-      : `<span aria-hidden="true">&#9654;</span> Listen &middot; ${formatTimeSec(tour.durationSec)} Close-Look`;
+      : `<span aria-hidden="true">&#9654;</span> Audio Tour &middot; ${formatTimeSec(tour.durationSec)}`;
 
     leftContent.innerHTML = `
       <div class="mv2-tour-shell ${isSolemn ? 'is-solemn' : ''}">
@@ -603,8 +603,8 @@ function renderLeftStage(ex) {
           <button type="button" class="mv2-tour-hero-play ${isSolemn ? 'is-solemn' : ''} ${isStarted || state.tourPlaying ? 'is-hidden' : ''}" id="mv2-tour-hero-play">
             ${heroLabel}
           </button>
-          <div class="mv2-tour-end-bar ${state.tourEnded && !state.hideLabelMode ? 'is-visible' : ''}" id="mv2-tour-end-bar" role="region" aria-label="Close-look finished">
-            <span class="mv2-tour-end-label">${isSolemn ? 'Archival context complete' : 'Close-look complete'}</span>
+          <div class="mv2-tour-end-bar ${state.tourEnded && !state.hideLabelMode ? 'is-visible' : ''}" id="mv2-tour-end-bar" role="region" aria-label="Audio tour finished">
+            <span class="mv2-tour-end-label">${isSolemn ? 'Archival context complete' : 'Audio tour complete'}</span>
             <div class="mv2-tour-end-actions">
               <button type="button" class="mv2-ghost-btn mv2-end-btn" id="mv2-end-replay">&#8634; Replay</button>
               <button type="button" class="mv2-ghost-btn mv2-end-btn" id="mv2-end-notes">Read Notes &amp; Deeper</button>
@@ -636,8 +636,8 @@ function renderLeftStage(ex) {
         ${contextStripHtml}
 
         <div class="mv2-tour-controls">
-          <button type="button" class="mv2-btn-gold mv2-btn-play-primary ${isSolemn ? 'is-solemn' : ''}" id="mv2-tour-play">&#9654; Close-Look</button>
-          <div class="mv2-tour-beats" role="group" aria-label="Close-look beats">
+          <button type="button" class="mv2-btn-gold mv2-btn-play-primary ${isSolemn ? 'is-solemn' : ''}" id="mv2-tour-play">&#9654; Audio Tour</button>
+          <div class="mv2-tour-beats" role="group" aria-label="Audio tour beats">
             ${tour.beats
               .map(
                 (b, i) =>
@@ -645,7 +645,7 @@ function renderLeftStage(ex) {
               )
               .join('')}
           </div>
-          <input type="range" class="mv2-tour-progress" id="mv2-tour-progress" min="0" max="${Math.max(0.1, Number(tour.durationSec) || 1)}" step="0.1" value="0" aria-label="Audio close-look timeline" />
+          <input type="range" class="mv2-tour-progress" id="mv2-tour-progress" min="0" max="${Math.max(0.1, Number(tour.durationSec) || 1)}" step="0.1" value="0" aria-label="Audio tour timeline" />
           <span class="mv2-tour-time" id="mv2-tour-time">0:00 / ${formatTimeSec(tour.durationSec)}</span>
           <button type="button" class="mv2-ghost-btn mv2-tour-speed-btn ${state.tourSpeed !== 1 ? 'is-active' : ''}" id="mv2-tour-speed" title="Cycle playback speed (0.85×, 1×, 1.15×)" aria-label="Playback speed ${state.tourSpeed}×">${state.tourSpeed}×</button>
           <button type="button" class="mv2-ghost-btn mv2-tour-tr-btn" id="mv2-tour-tr-btn" aria-pressed="${state.tourCcOpen}" title="Toggle live captions (C)">CC</button>
@@ -1274,7 +1274,7 @@ async function renderStageBody() {
                     <span>${escapeHtml(ex.archiveName)}</span>
                     ${ex.isUkFreeMuseum && ex.isVisitableUkMuseum ? `<span class="mv2-free-pill">UK Free Entry</span>` : ''}
                   </span>
-                  <span class="mv2-card-cta">${ex.hasStoryTour || ex.storyTour ? '&#127911; Audio Close-Look &rarr;' : 'Inspect &rarr;'}</span>
+                  <span class="mv2-card-cta">${ex.hasStoryTour || ex.storyTour ? '&#127911; Audio Tour &rarr;' : 'Inspect &rarr;'}</span>
                 </div>
               </div>
             </button>`,

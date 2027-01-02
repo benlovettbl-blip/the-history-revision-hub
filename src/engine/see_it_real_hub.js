@@ -382,7 +382,7 @@ export function openSeeItRealVenueDialog({
                   return `${trimmed}…`;
                 })();
                 const isGallery = it.sourceType === 'gallery';
-                const btnLabel = isGallery ? 'Open in Gallery' : 'Open Close-Look';
+                const btnLabel = isGallery ? 'Open in Gallery' : 'Open Audio Tour';
                 return `
                 <article class="sir-obj-card">
                   <div class="sir-obj-thumb">
