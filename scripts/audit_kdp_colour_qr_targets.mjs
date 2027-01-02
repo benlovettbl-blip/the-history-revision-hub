@@ -3,17 +3,20 @@
  * scripts/audit_kdp_colour_qr_targets.mjs
  *
  * Verifies 100% of printed QR code URLs dumped by
- * `generate_kdp_colour_revision_blurt_book.mjs --dump-qrs=<manifest>`
- * against live local repo data:
+ * `generate_kdp_colour_revision_blurt_book.mjs --dump-qrs-only=<manifest>`
+ * across all 5 full-colour KDP books (including `eee`, `MARK & FIX` `/q/?b=&p=`,
+ * and `UNIT TRAILER` / `UNIT OVERVIEW` QRs):
  *   - unit JSON (`data/<unitId>.json`) + real lesson IDs
  *   - source tours (`public/data/source_tours/<unitId>.json`) + non-empty audio path
  *   - Who's Who audio dossiers (`public/data/whos_who_audio/<unitId>.json`) + figures
  *   - Rapid Recap lessons (`data/rapid_recap/<unitId>.json`) + real dist/<slug>/ route
- *   - Allowed live web query parameters (`src/main.js` router)
+ *   - Mark & Fix quiz checker (`public/q/data/<code>.json`) + 10 non-empty Q&As per page
+ *   - Optional `--live` HTTP check against https://historystep.co.uk
  *
  * Usage:
  *   node scripts/audit_kdp_colour_qr_targets.mjs
- *   node scripts/audit_kdp_colour_qr_targets.mjs --manifests=temp_backups/kdp_qr_audit_weimar.json
+ *   node scripts/audit_kdp_colour_qr_targets.mjs --live
+ *   node scripts/audit_kdp_colour_qr_targets.mjs --manifests=temp_backups/kdp_qr_audit_wave5_weimar.json
  */
 
 import fs from 'node:fs';
@@ -21,19 +24,26 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const DEFAULT_MANIFESTS = [
-  'temp_backups/kdp_qr_audit_weimar.json',
-  'temp_backups/kdp_qr_audit_cme.json',
-  'temp_backups/kdp_qr_audit_cold_war.json',
-  'temp_backups/kdp_qr_audit_medicine.json',
+  'temp_backups/kdp_qr_audit_wave5_weimar.json',
+  'temp_backups/kdp_qr_audit_wave5_medicine.json',
+  'temp_backups/kdp_qr_audit_wave5_eee.json',
+  'temp_backups/kdp_qr_audit_wave5_cold_war.json',
+  'temp_backups/kdp_qr_audit_wave5_cme.json',
 ];
 
-const argManifests = process.argv.slice(2).find((a) => a.startsWith('--manifests='));
-const manifests = argManifests ? argManifests.slice(12).split(',').map((s) => s.trim()).filter(Boolean) : DEFAULT_MANIFESTS;
+const argv = process.argv.slice(2);
+const argManifests = argv.find((a) => a.startsWith('--manifests='));
+const doLive = argv.includes('--live');
+const manifests = argManifests
+  ? argManifests.slice(12).split(',').map((s) => s.trim()).filter(Boolean)
+  : DEFAULT_MANIFESTS;
 
 const unitCache = new Map();
 const tourCache = new Map();
 const wwCache = new Map();
 const recapCache = new Map();
+const fixItCache = new Map();
+const liveUrlsToCheck = new Set();
 
 function loadJson(rel) {
   const fp = path.join(ROOT, rel);
@@ -72,6 +82,13 @@ function getRecaps(unitId) {
   return recapCache.get(unitId);
 }
 
+function getFixIt(code) {
+  if (!fixItCache.has(code)) {
+    fixItCache.set(code, loadJson(`public/q/data/${code}.json`));
+  }
+  return fixItCache.get(code);
+}
+
 function checkUnitSlugFromDist(slug) {
   const distPath = path.join(ROOT, 'dist', slug, 'index.html');
   return fs.existsSync(distPath);
@@ -79,7 +96,6 @@ function checkUnitSlugFromDist(slug) {
 
 let totalQrs = 0;
 let totalErrors = 0;
-const allFailures = [];
 
 for (const mf of manifests) {
   const fp = path.resolve(ROOT, mf);
@@ -90,15 +106,13 @@ for (const mf of manifests) {
   }
   const data = JSON.parse(fs.readFileSync(fp, 'utf8'));
   const { unitId, qrs = [] } = data;
-  const seen = new Set();
   let okCount = 0;
   let errCount = 0;
   const unitFails = [];
-  const counts = { tour: 0, recap: 0, whoswho: 0, lesson: 0, hub: 0 };
+  const counts = { tour: 0, trailer: 0, recap: 0, whoswho: 0, lesson: 0, hub: 0, fixit: 0 };
 
   for (const entry of qrs) {
     totalQrs++;
-    const key = `${entry.label}::${entry.url}`;
     const rawUrl = String(entry.url || '');
     let u;
     try {
@@ -119,13 +133,38 @@ for (const mf of manifests) {
     const pTour = u.searchParams.get('tour');
     const pWhosWho = u.searchParams.get('whoswho');
     const pRecap = u.searchParams.get('recap');
+    const pBook = u.searchParams.get('b');
+    const pPage = u.searchParams.get('p');
     const slug = u.pathname.replace(/^\/+|\/+$/g, '');
 
     let failReason = '';
 
-    // Mode 1: Guided Source Tour QR (?unit=<id>&tour=<tourId>)
-    if (pTour) {
-      counts.tour++;
+    // Mode 5: Mark & Fix Quiz QR (/q/?b=<code>&p=<N>)
+    if (slug === 'q' || (pBook && pPage)) {
+      counts.fixit++;
+      if (!pBook || !pPage || !/^\d+$/.test(pPage)) {
+        failReason = `BAD_FIXIT_PARAMS:b=${pBook}&p=${pPage}`;
+      } else {
+        const fx = getFixIt(pBook);
+        const pgIdx = Number(pPage) - 1;
+        if (!fx || !Array.isArray(fx.pages)) {
+          failReason = `MISSING_FIXIT_JSON:public/q/data/${pBook}.json`;
+        } else if (pgIdx < 0 || pgIdx >= fx.pages.length) {
+          failReason = `FIXIT_PAGE_OOB:${pBook} p=${pPage}/${fx.pages.length}`;
+        } else {
+          const qs = fx.pages[pgIdx].questions || [];
+          const badQs = qs.filter((q) => !String(q.q || q.stem || '').trim() || !String(q.a || q.answer || '').trim());
+          if (qs.length !== 10) failReason = `FIXIT_BAD_QCOUNT:${pBook} p=${pPage} got=${qs.length}`;
+          else if (badQs.length > 0) failReason = `FIXIT_EMPTY_QA:${pBook} p=${pPage} bad=${badQs.length}`;
+        }
+        liveUrlsToCheck.add(`https://historystep.co.uk/q/?b=${encodeURIComponent(pBook)}&p=${encodeURIComponent(pPage)}`);
+        liveUrlsToCheck.add(`https://historystep.co.uk/q/data/${encodeURIComponent(pBook)}.json`);
+      }
+    }
+    // Mode 1: Guided Source Tour / Unit Trailer QR (?unit=<id>&tour=<tourId>)
+    else if (pTour) {
+      if (entry.label === 'p5-unit-trailer' || /_unit_cover$/i.test(pTour)) counts.trailer++;
+      else counts.tour++;
       const tUnit = pUnit || unitId;
       const tours = getTours(tUnit);
       if (!tours || !tours[pTour]) {
@@ -140,6 +179,8 @@ for (const mf of manifests) {
         const lessons = getUnit(tUnit);
         if (!lessons || !lessons.has(pLesson)) failReason = `MISSING_LESSON_ON_TOUR:${tUnit}/${pLesson}`;
       }
+      liveUrlsToCheck.add(`https://historystep.co.uk/?unit=${encodeURIComponent(tUnit)}`);
+      liveUrlsToCheck.add(`https://historystep.co.uk/data/source_tours/${encodeURIComponent(tUnit)}.json`);
     }
     // Mode 2: Who's Who Audio Dossier QR (?unit=<id>&whoswho=1|2|all)
     else if (pWhosWho) {
@@ -156,6 +197,7 @@ for (const mf of manifests) {
         const noAudio = needed.filter((f) => !(f.audio || f.audioUrl || f.src));
         if (noAudio.length) failReason = `MISSING_WHOS_WHO_AUDIO:${wUnit}/${noAudio.map((f) => f.slug || f.name).join(',')}`;
       }
+      liveUrlsToCheck.add(`https://historystep.co.uk/data/whos_who_audio/${encodeURIComponent(wUnit)}.json`);
     }
     // Mode 3: Rapid Recap QR (/<slug>/?recap=<lessonId>)
     else if (pRecap) {
@@ -169,6 +211,8 @@ for (const mf of manifests) {
       if (!failReason && (!recaps || !recaps.has(pRecap))) {
         failReason = `MISSING_RECAP_LESSON:${unitId}/${pRecap}`;
       }
+      liveUrlsToCheck.add(`https://historystep.co.uk/${slug}/`);
+      liveUrlsToCheck.add(`https://historystep.co.uk/data/rapid_recap/${encodeURIComponent(unitId)}.json`);
     }
     // Mode 4: Lesson / Unit Hub QR (?unit=<id>[&lesson=<id>])
     else if (pUnit) {
@@ -181,6 +225,8 @@ for (const mf of manifests) {
       } else {
         counts.hub++;
       }
+      liveUrlsToCheck.add(`https://historystep.co.uk/?unit=${encodeURIComponent(pUnit)}`);
+      liveUrlsToCheck.add(`https://historystep.co.uk/data/${encodeURIComponent(pUnit)}.json`);
     } else {
       failReason = 'UNKNOWN_QR_ROUTE';
     }
@@ -191,20 +237,47 @@ for (const mf of manifests) {
     } else {
       okCount++;
     }
-    seen.add(key);
   }
 
   totalErrors += errCount;
-  if (unitFails.length) allFailures.push({ unitId, fails: unitFails });
   console.log(
     `${errCount === 0 ? '✅' : '❌'} ${unitId.padEnd(22)} total=${String(qrs.length).padStart(3)} ok=${String(okCount).padStart(3)} err=${errCount} ` +
-      `(tour=${counts.tour}, recap=${counts.recap}, whoswho=${counts.whoswho}, lesson=${counts.lesson}, hub=${counts.hub})`,
+      `(tour=${counts.tour}, trailer=${counts.trailer}, recap=${counts.recap}, fixit=${counts.fixit}, whoswho=${counts.whoswho}, lesson=${counts.lesson}, hub=${counts.hub})`,
   );
-  for (const f of unitFails.slice(0, 10)) {
+  for (const f of unitFails.slice(0, 15)) {
     console.log(`   → [${f.label}] ${f.url} :: ${f.reason}`);
   }
 }
 
-console.log(`\nQR TARGET AUDIT SUMMARY: ${totalQrs} QRs checked across ${manifests.length} books | errors=${totalErrors}`);
+console.log(`\nLOCAL QR TARGET AUDIT SUMMARY: ${totalQrs} QRs checked across ${manifests.length} books | errors=${totalErrors}`);
+
+if (doLive) {
+  console.log(`\n=== LIVE HTTP CHECK (${liveUrlsToCheck.size} unique URLs on historystep.co.uk) ===`);
+  let liveErrs = 0;
+  const urls = [...liveUrlsToCheck].sort();
+  for (const url of urls) {
+    try {
+      const res = await fetch(url, { method: 'HEAD', redirect: 'follow', signal: AbortSignal.timeout(12000) });
+      if (res.status >= 400) {
+        // Fallback GET in case HEAD is blocked
+        const r2 = await fetch(url, { method: 'GET', redirect: 'follow', signal: AbortSignal.timeout(12000) });
+        if (r2.status >= 400) {
+          console.log(`❌ HTTP ${r2.status} ${url}`);
+          liveErrs++;
+        } else {
+          console.log(`✅ HTTP ${r2.status} ${url}`);
+        }
+      } else {
+        console.log(`✅ HTTP ${res.status} ${url}`);
+      }
+    } catch (e) {
+      console.log(`❌ ERR ${url} :: ${e.message}`);
+      liveErrs++;
+    }
+  }
+  totalErrors += liveErrs;
+  console.log(`LIVE HTTP SUMMARY: ${urls.length} checked | errors=${liveErrs}`);
+}
+
 if (totalErrors > 0) process.exit(1);
 console.log('ALL QR TARGETS VERIFIED LIVE & VALID.');

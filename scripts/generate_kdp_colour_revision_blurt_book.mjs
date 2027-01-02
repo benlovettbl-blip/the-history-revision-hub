@@ -102,6 +102,7 @@ function parseArgs(argv) {
     author: authorDefaults.author,
     authorOnFront: authorDefaults.authorOnFront,
     dumpQrs: '',
+    dumpQrsOnly: '',
     uploadSheetOnly: false,
     coverAndSheetOnly: false,
   };
@@ -112,6 +113,7 @@ function parseArgs(argv) {
     else if (a.startsWith('--keep-html=')) args.keepHtml = a.slice(12).trim();
     else if (a.startsWith('--author=')) args.author = a.slice(9).trim();
     else if (a.startsWith('--dump-qrs=')) args.dumpQrs = a.slice(11).trim();
+    else if (a.startsWith('--dump-qrs-only=')) args.dumpQrsOnly = a.slice(16).trim();
     else if (a === '--author-on-front') args.authorOnFront = true;
     else if (a === '--no-author-on-front') args.authorOnFront = false;
     else if (a === '--all-previews') args.allPreviews = true;
@@ -5599,6 +5601,13 @@ async function main() {
   if (ARGS.keepHtml) {
     fs.mkdirSync(path.dirname(ARGS.keepHtml), { recursive: true });
     fs.writeFileSync(ARGS.keepHtml, fullHtml, 'utf8');
+  }
+
+  if (ARGS.dumpQrsOnly) {
+    fs.mkdirSync(path.dirname(path.resolve(ARGS.dumpQrsOnly)), { recursive: true });
+    fs.writeFileSync(path.resolve(ARGS.dumpQrsOnly), JSON.stringify({ unitId: CFG.unitId, totalPages: TOTAL_PAGES, count: GENERATED_QR_URLS.length, qrs: GENERATED_QR_URLS }, null, 2), 'utf8');
+    console.log(`✅ QR MANIFEST ONLY (${GENERATED_QR_URLS.length} QRs, 0 PDFs modified): ${ARGS.dumpQrsOnly}`);
+    return;
   }
 
   const browser = await puppeteer.launch({ headless: 'new', args: ['--no-sandbox', '--disable-setuid-sandbox', '--font-render-hinting=none'] });
