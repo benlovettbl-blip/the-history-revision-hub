@@ -159,7 +159,7 @@
     <text data-check-box="1" x="577.9" y="640" text-anchor="middle" class="sea-lbl-sm">Mediterranean Sea</text>
     <text data-check-box="1" x="524.8" y="517.2" text-anchor="middle" class="sea-lbl-xs" transform="rotate(42 524.8 517.2)">Adriatic Sea</text>
     <text data-check-box="1" x="851.4" y="459.2" text-anchor="middle" class="sea-lbl-sm">Black Sea</text>
-    <text data-check-box="1" x="463.7" y="350.9" text-anchor="end" class="curtain-lbl">IRON CURTAIN</text>
+    <text data-check-box="1" x="466" y="342" text-anchor="end" class="curtain-lbl kdp-halo"><tspan x="466" dy="0">IRON</tspan><tspan x="466" dy="14.5">CURTAIN</tspan></text>
     <text data-check-box="1" x="285.1" y="245.9" text-anchor="middle" class="lbl-west"><tspan x="285.1" dy="0">UNITED</tspan><tspan x="285.1" dy="13">KINGDOM</tspan></text>
     <text data-check-box="1" x="203.2" y="213.3" text-anchor="middle" class="lbl-west-sm">IRELAND</text>
     <text data-check-box="1" x="318.2" y="401.1" text-anchor="middle" class="lbl-west"><tspan x="318.2" dy="0">FRANCE</tspan><tspan x="318.2" dy="13" class="lbl-sub">(Marshall Aid)</tspan></text>
@@ -177,19 +177,19 @@
     <text data-check-box="1" x="877.8" y="555.1" text-anchor="middle" class="lbl-truman"><tspan x="877.8" dy="0">TURKEY</tspan><tspan x="877.8" dy="13" class="lbl-sub">(Truman Doctrine • $400m)</tspan></text>
     <text data-check-box="1" x="490.9" y="302.8" text-anchor="middle" class="lbl-sat-sm">GDR</text>
     <text data-check-box="1" x="566.3" y="298.2" text-anchor="middle" class="lbl-sat"><tspan x="566.3" dy="0">POLAND</tspan><tspan x="566.3" dy="13" class="lbl-sub">(1947 Rigged Vote)</tspan></text>
-    <text data-check-box="1" x="584" y="357" text-anchor="middle" class="lbl-sat-sm" transform="rotate(14 584 357)"><tspan x="584" dy="0">CZECHOSLOVAKIA</tspan><tspan x="584" dy="13" class="lbl-sub">(Feb 1948 Coup)</tspan></text>
+    <text data-check-box="1" x="584" y="362" text-anchor="middle" class="lbl-sat-sm kdp-halo" transform="rotate(14 584 362)"><tspan x="584" dy="0">CZECHOSLOVAKIA</tspan><tspan x="584" dy="13" class="lbl-sub">(Feb 1948 Coup)</tspan></text>
     <text data-check-box="1" x="597" y="419.6" text-anchor="middle" class="lbl-sat-sm"><tspan x="597" dy="0">HUNGARY</tspan><tspan x="597" dy="13" class="lbl-sub">(1947–49)</tspan></text>
     <text data-check-box="1" x="683.1" y="425.3" text-anchor="middle" class="lbl-sat"><tspan x="683.1" dy="0">ROMANIA</tspan><tspan x="683.1" dy="13" class="lbl-sub">(Dec 1947)</tspan></text>
     <text data-check-box="1" x="703" y="501.1" text-anchor="middle" class="lbl-sat-sm"><tspan x="703" dy="0">BULGARIA</tspan><tspan x="703" dy="13" class="lbl-sub">(1946–47)</tspan></text>
     <line x1="611" y1="545.5" x2="583.6" y2="564.2" stroke="#78350f" stroke-width="1.05" />
     <circle cx="611" cy="545.5" r="1.8" fill="#78350f" />
     <text data-check-box="1" x="574" y="569" text-anchor="end" class="lbl-sat-sm kdp-halo">ALBANIA</text>
-    <text data-check-box="1" x="586.4" y="471.9" text-anchor="middle" class="lbl-yugo"><tspan x="586.4" dy="0">YUGOSLAVIA</tspan><tspan x="586.4" dy="13" class="lbl-sub">(Tito • Expelled Jun 48)</tspan></text>
+    <text data-check-box="1" x="586.4" y="471.9" text-anchor="middle" class="lbl-yugo kdp-halo"><tspan x="586.4" dy="0">YUGOSLAVIA</tspan><tspan x="586.4" dy="13" class="lbl-sub">(Tito • Expelled Jun 48)</tspan></text>
     <text data-check-box="1" x="794.7" y="231.3" text-anchor="middle" class="lbl-ussr"><tspan x="794.7" dy="0">SOVIET UNION (USSR)</tspan><tspan x="794.7" dy="13" class="lbl-sub">(Cominform Sep 1947 • Comecon Jan 1949)</tspan></text>
     <circle cx="303.5" cy="281" r="2.3" fill="#0f172a" stroke="#ffffff" stroke-width="1.25" />
     <text data-check-box="1" x="308.5" y="285" text-anchor="start" class="city-lbl">London</text>
     <circle cx="328.2" cy="349" r="2.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.25" />
-    <text data-check-box="1" x="333.2" y="352" text-anchor="start" class="city-lbl-maj">Paris</text>
+    <text data-check-box="1" x="324" y="352" text-anchor="end" class="city-lbl-maj kdp-halo">Paris</text>
     <circle cx="500" cy="280.3" r="3.7" fill="#dc2626" stroke="#ffffff" stroke-width="1.25" />
     <text data-check-box="1" x="505" y="275.3" text-anchor="start" class="city-lbl-maj">Berlin</text>
     <circle cx="516.7" cy="259.3" r="3.7" fill="#dc2626" stroke="#ffffff" stroke-width="1.25" />
@@ -197,7 +197,7 @@
     <circle cx="609.2" cy="284.7" r="2.3" fill="#0f172a" stroke="#ffffff" stroke-width="1.25" />
     <text data-check-box="1" x="614.2" y="280.7" text-anchor="start" class="city-lbl">Warsaw</text>
     <circle cx="513.8" cy="337.9" r="2.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.25" />
-    <text data-check-box="1" x="514" y="328" text-anchor="start" class="city-lbl-maj">Prague</text>
+    <text data-check-box="1" x="514" y="338" text-anchor="start" class="city-lbl-maj kdp-halo">Prague</text>
     <circle cx="586.1" cy="397.2" r="2.3" fill="#0f172a" stroke="#ffffff" stroke-width="1.25" />
     <circle cx="707.5" cy="458.1" r="2.3" fill="#0f172a" stroke="#ffffff" stroke-width="1.25" />
     <circle cx="612.7" cy="458.9" r="2.3" fill="#0f172a" stroke="#ffffff" stroke-width="1.25" />

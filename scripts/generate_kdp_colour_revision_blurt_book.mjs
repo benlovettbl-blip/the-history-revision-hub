@@ -218,7 +218,7 @@ const PAPER_PRESETS = {
     commandWords: [
       { badge: 'Q1a & Q1b', sub: '2 + 2 = 4 marks', html: '<b>&ldquo;Describe one feature of&hellip;&rdquo;</b> Name one precise historical feature + one specific supporting detail.', watchOut: 'Give two completely separate features — never blend Q1a and Q1b.' },
       { badge: 'Q2 Explain Why', sub: '12 marks · ~18 mins', html: '<b>&ldquo;Explain why&hellip;&rdquo;</b> Write 3 developed PEEL paragraphs (3+ aspects required past 8/12), linking back to the exact stem words.', watchOut: 'Sticking only to the 2 bullet prompts caps your mark at 8/12.' },
-      { badge: 'Q3 OR Q4', sub: '16 marks · ~25 mins', html: '<b>&ldquo;How far do you agree?&rdquo;</b> Pick ONE statement. Balanced thesis, 3 distinct aspects, and a weighed conclusion.', watchOut: 'Pick ONE essay only and reach a clear, weighed judgement.' },
+      { badge: 'Q3 OR Q4', sub: '16 marks · ~25 mins', html: '<b>&ldquo;How far do you agree?&rdquo;</b> Pick ONE statement. Balanced thesis, 3 distinct aspects, and a balanced conclusion.', watchOut: 'Pick ONE essay only and reach a clear, weighed judgement.' },
     ],
     hallCheck: [
       ['1 · Separate Q1a & Q1b', 'One sharp feature + one exact detail in each box; zero overlap.'],
@@ -1119,6 +1119,7 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 }
 .rot-key-item { display: flex; align-items: center; gap: 7px; min-width: 0; }
 .rot-key-sw { flex: 0 0 auto; display: flex; align-items: center; }
+.rot-key-sw svg { width: 22px; height: 18px; display: block; flex: 0 0 auto; }
 .rot-key-tx { min-width: 0; line-height: 1.18; }
 .rot-key-tx b { display: block; font-size: 8.8px; font-weight: 800; color: #0F172A; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .rot-key-tx span { display: block; font-size: 7.7px; color: #475569; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -1916,13 +1917,13 @@ ${CFG.extraCss || ''}
 .fto-band { border-top: 2.5px solid var(--c); border-bottom: 1px solid #cbd5e1; padding: 6px 0 7px; background: #fff; }
 .fto-stack.has-clock .fto-band { padding: 4.5px 0 5.5px; }
 .fto-bh { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: baseline; }
-.fto-dates { font-size: 9.4px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #fff; background: var(--c); padding: 2px 7.5px; border-radius: 2px; white-space: nowrap; }
+.fto-dates { font-size: 9.4px; font-weight: 800; letter-spacing: 0.06em; color: #fff; background: var(--c); padding: 2px 7.5px; border-radius: 2px; white-space: nowrap; }
 .fto-bh h2 { font-family: 'Lora', serif; font-size: 14.2px; font-weight: 700; color: var(--navy); line-height: 1.15; }
 .fto-meta { font-size: 9.2px; font-weight: 700; color: var(--muted); white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
 .fto-chain { display: grid; grid-template-columns: 1fr 16px 1fr 16px 1fr; gap: 3px; align-items: stretch; margin-top: 5px; }
 .fto-node { background: #fff; border: 0.8px solid #cbd5e1; border-top: 2px solid var(--c); padding: 5.5px 8px 6px; display: flex; flex-direction: column; }
 .fto-stack.has-clock .fto-node { padding: 4.5px 7.5px 5px; }
-.fto-tag { font-size: 8.6px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c); margin-bottom: 1.5px; }
+.fto-tag { font-size: 8.6px; font-weight: 800; letter-spacing: 0.06em; color: var(--c); margin-bottom: 1.5px; }
 .fto-prompt { font-size: 10.6px; font-weight: 700; line-height: 1.22; color: var(--navy); }
 .fto-cue { font-family: 'Lora', serif; font-style: italic; font-size: 9.2px; line-height: 1.24; color: #475569; margin: 1px 0 2px; }
 .fto-line { height: 25.5px; border-bottom: 0.85px solid #94a3b8; }
@@ -4787,7 +4788,7 @@ function renderPage78Provenance(verifiedImages) {
       <div class="vh-main">
         <div class="vh-kt">100% Genuine Archives &amp; Original HistoryStep Cartography</div>
         <h1>Picture Credits &amp; Rights Register</h1>
-        <div class="vh-q">Every image and map is cleared for worldwide print &mdash; zero AI artwork, zero NC/ND, zero ShareAlike, zero external raster maps.</div>
+        <div class="vh-q">Every photo and map is commercially cleared &mdash; zero AI artwork, zero NC/ND, zero ShareAlike, zero raster maps.</div>
       </div>
       <div class="vh-hub">
         <div class="vh-num-pill"><b>${verifiedImages.length}</b><span>VERIFIED ASSETS</span></div>
@@ -5057,8 +5058,8 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
 
 /* OPTION 1: MIDNIGHT AUTHORITY (Brand-Only Front · Oxford Revise x Economist Shelf Punch) */
 .a-board-bar {
-  flex: 0 0 auto; background: ${COVER_ACCENT}; color: #fff;
-  padding: ${BLEED_IN + 0.14}in ${BLEED_IN + 0.50}in 0.13in 0.48in;
+  flex: 0 0 auto; height: ${BLEED_IN + 0.58}in; box-sizing: border-box; background: ${COVER_ACCENT}; color: #fff;
+  padding: ${BLEED_IN + 0.10}in ${BLEED_IN + 0.50}in 0.10in 0.48in;
   display: flex; justify-content: space-between; align-items: center; gap: 12px;
   border-bottom: 3px solid #D9A441;
 }
@@ -5133,7 +5134,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
 .has-sub { font-weight: 800; letter-spacing: 0.08em; white-space: nowrap; }
 
 /* ZERO-JARGON BACK COVER */
-.bk-top { background: #112038; color: #fff; padding: ${BLEED_IN + 0.19}in 0.45in 0.15in 0.48in; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid ${P.goldBright}; }
+.bk-top { flex: 0 0 auto; height: ${BLEED_IN + 0.58}in; box-sizing: border-box; background: #112038; color: #fff; padding: ${BLEED_IN + 0.10}in 0.45in 0.10in 0.48in; display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid #D9A441; }
 .bk-top b { font-family: 'Cinzel', serif; font-size: 13.5pt; letter-spacing: 0.13em; color: #FFFFFF; }
 .bk-top b em { font-style: normal; color: #F6CF78; }
 .bk-top > span { font-size: 7.7pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #E2E8F0; }
@@ -5322,7 +5323,7 @@ ${(CFG.uploadPrices || [[8.99, ''], [9.99, ' *(Recommended)*'], [10.99, '']]).ma
 ## 4. Physical Proof Copy Checklist (Order Before Publishing!)
 1. **Standard Color paper & bleed-through test:** Write on a Part 2 Recall sheet (p. ${L.part2Start + 1}) using a biro **and** a fineliner — check ghosting/bleed-through on 80 gsm matte paper.
 2. **Real phone-camera QR scan test:** Scan the smallest Part 1 \`AUDIO\` QR (e.g., p. 7 or map companion), a Part 2 Recall QR (p. ${L.part2Start + 1}), a Who's Who Audio QR, and the Digital Hub QR (p. ${L.hubPg}) on uncoated paper under normal indoor light.
-3. **Pale map fills & pastel diagrams:** Check Atlas maps, charts, and diagrams (e.g., pastel zone fills, Coxcomb wedges, data bars) to ensure labels and borders print cleanly without washing out.
+3. **Pale map fills & pastel diagrams:** Check Atlas maps, charts, and diagrams (e.g., pastel zone fills, boundary lines, data bars) to ensure labels and borders print cleanly without washing out.
 4. **Grade 8–9 model highlight contrast:** Open the colour-annotated model answers and confirm yellow, blue, purple, and green highlights keep serif text razor-sharp and legible.
 5. **Spine & cover alignment:** Verify trim centring, ${CFG.spineText ? `centred lettered spine (${dims.spineMm} mm)` : `unlettered navy spine (${dims.spineMm} mm)`}, and pure empty white barcode reserve.
 6. **Facing Recall spreads & Answer Key:** Open \`pp. ${L.part2Start}–${L.part2Start + 1}\` flat and check \`pp. ${L.quizStart}–${L.ansEnd}\` quiz stems + 40 answers/page + \`pp. ${L.orgStart}–${L.orgEnd}\` Fillable Timeline writing lines.

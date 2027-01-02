@@ -53,6 +53,8 @@ const BOOK_SPECS = {
     role: 'senior Edexcel GCSE History Paper 3 (Option 31: Weimar & Nazi Germany, 1918–39, 1HI0/31, 2026+ Issue 6) examiner',
     defaultDir: path.join(ROOT, 'temp_backups', 'kdp_wave5', 'final_weimar_nazi_germany'),
     defaultCover: path.join(ROOT, 'temp_backups', 'kdp_wave5', 'final_weimar_nazi_germany', 'kdp_wrap_cover.png'),
+    aplusDir: 'G:\\My Drive\\HistoryStep Exports\\kdp\\weimar_colour_96p_v4\\aplus',
+    targetedPages: [2,12,17,23,28,29,31,32,34,35,40,48,52,64,68,69,93,94],
     defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'weimar_colour_96p_v4_vision_audit.md'),
     totalPages: 96,
     mapPages: [7, 9, 20],
@@ -80,6 +82,8 @@ const BOOK_SPECS = {
     role: 'senior Edexcel GCSE History Paper 2P (Option P5: Conflict in the Middle East, 1945–95, 1HI0/P5, 2026+) examiner',
     defaultDir: path.join(ROOT, 'temp_backups', 'kdp_wave5', 'final_cme_new'),
     defaultCover: path.join(ROOT, 'temp_backups', 'kdp_wave5', 'final_cme_new', 'kdp_wrap_cover.png'),
+    aplusDir: 'G:\\My Drive\\HistoryStep Exports\\kdp\\cme_colour_90p_v15\\aplus',
+    targetedPages: [2,5,8,12,16,29,30,32,33,48,54,64],
     defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'cme_colour_90p_v15_vision_audit.md'),
     totalPages: 90,
     mapPages: [8, 11, 13, 17, 22, 25, 28],
@@ -107,6 +111,8 @@ const BOOK_SPECS = {
     role: 'senior Edexcel GCSE History Paper 2P (Option P4: Superpower Relations & the Cold War, 1941–91, 1HI0/P4, 2026+) examiner',
     defaultDir: path.join(ROOT, 'temp_backups', 'kdp_wave5', 'final_gcse_cold_war'),
     defaultCover: path.join(ROOT, 'temp_backups', 'kdp_wave5', 'final_gcse_cold_war', 'kdp_wrap_cover.png'),
+    aplusDir: 'G:\\My Drive\\HistoryStep Exports\\kdp\\cold_war_colour_90p_v8\\aplus',
+    targetedPages: [2,3,4,8,10,12,16,17,19,23,27,31,34,38,39,40,44,64,72,78,87,88,90],
     defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'cold_war_colour_90p_v8_vision_audit.md'),
     totalPages: 90,
     mapPages: [8, 10, 17, 19, 27, 31],
@@ -134,6 +140,8 @@ const BOOK_SPECS = {
     role: 'senior Edexcel GCSE History Paper 1 (Option 11: Medicine in Britain, c1250–present & British sector of the Western Front, 1914–18, 1HI0/11, 2026+) examiner',
     defaultDir: path.join(ROOT, 'temp_backups', 'kdp_wave5', 'final_edexcel_medicine'),
     defaultCover: path.join(ROOT, 'temp_backups', 'kdp_wave5', 'final_edexcel_medicine', 'kdp_wrap_cover.png'),
+    aplusDir: 'G:\\My Drive\\HistoryStep Exports\\kdp\\medicine_colour_132p_v11\\aplus',
+    targetedPages: [2,3,5,11,18,20,21,22,31,32,35,38,40,44,47,76,82,92,96,100,101,104,112,116,119,126,127,128,132],
     defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'medicine_colour_132p_v11_vision_audit.md'),
     totalPages: 132,
     mapPages: [33],
@@ -162,6 +170,8 @@ const BOOK_SPECS = {
     role: 'senior Edexcel GCSE History Paper 2B (Option B4: Early Elizabethan England, 1558–88, 1HI0/B4, 2026+) examiner',
     defaultDir: path.join(ROOT, 'temp_backups', 'kdp_wave5', 'final_eee'),
     defaultCover: path.join(ROOT, 'temp_backups', 'kdp_wave5', 'final_eee', 'kdp_wrap_cover.png'),
+    aplusDir: 'G:\\My Drive\\HistoryStep Exports\\kdp\\eee_colour_90p_v2\\aplus',
+    targetedPages: [2,4,8,12,14,16,22,23,24,28,29,31,38,39,40,44,54,64,75,76,79,80,81,90],
     defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'eee_colour_90p_v2_vision_audit.md'),
     totalPages: 90,
     mapPages: [8, 12, 22, 29],
@@ -198,6 +208,8 @@ function parseArgs(argv) {
     cover: null,
     pages: null,
     includeCover: true,
+    includeAplus: false,
+    targeted: false,
     out: null,
     batchSize: 4,
     concurrency: 4,
@@ -220,6 +232,8 @@ function parseArgs(argv) {
       out.includeCover = false;
     } else if (a === '--include-cover') out.includeCover = true;
     else if (a === '--no-cover') out.includeCover = false;
+    else if (a === '--include-aplus') out.includeAplus = true;
+    else if (a === '--targeted') out.targeted = true;
     else if (a.startsWith('--out=')) out.out = path.resolve(a.slice('--out='.length).trim());
     else if (a.startsWith('--batch-size=')) out.batchSize = Math.max(1, Math.min(6, Number(a.slice('--batch-size='.length)) || 4));
     else if (a.startsWith('--concurrency=')) out.concurrency = Math.max(1, Math.min(5, Number(a.slice('--concurrency='.length)) || 4));
@@ -322,7 +336,36 @@ async function prepareJpegBase64(filePath, maxW = 1080) {
   return buf.toString('base64');
 }
 
+function buildAplusPrompt(spec, items) {
+  const labels = items.map((it, idx) => `Image ${idx + 1}: ${it.label}`).join('\n');
+  return `You are an Amazon KDP Compliance & Visual Design auditor reviewing Amazon A+ Content banners (${spec.totalPages}p edition, ${spec.reportTitle}).
+
+Inspect EVERY attached A+ image strictly:
+${labels}
+
+Check EVERY image for these HARD KDP A+ POLICY & DESIGN rules:
+1. ZERO_QR_CODES (CRITICAL HIGH): Flag ANY visible QR code (even partially exposed/peeking behind an AUDIO mask badge!) anywhere in ANY A+ banner pixel.
+2. ZERO_URLS_DOMAINS (HIGH): Flag ANY visible URL or domain (.co.uk, .com, www, http) on any banner or mocked-up front cover.
+3. ZERO_PROMO_WORDS (HIGH): Flag ANY Amazon-rejected promo word ("free", "bonus", "best", "save", "discount", "new", "#1", "scan qr", "official edexcel", "blurt").
+4. ACCURATE_METADATA (HIGH/MED): Confirm page counts (${spec.totalPages}p), map counts, paper codes, covers, and upright/rotated maps match Wave 5 (Weimar 96p / 3 Atlas Maps; CME 90p / 7 Atlas Maps; Cold War 90p / 6 Giant Maps; Medicine 132p / Ypres Atlas; EEE 90p / 4 Giant Maps).
+5. VISUAL_CRAFT & MOBILE_360PX (MED/LOW): Check cropping (no sliced headlines/bottom boxes/callouts), contrast, and crisp 360px mobile readability on APLUS_MOBILE_PREVIEW_360PX.
+
+Mark clean images "PASS" with empty "issues": []. Return ONLY valid JSON:
+{
+  "pages": [
+    {
+      "page": "<label exactly as listed above>",
+      "status": "PASS",
+      "issues": [
+        { "severity": "HIGH", "category": "APLUS_QR", "detail": "...", "fix": "..." }
+      ]
+    }
+  ]
+}`;
+}
+
 function buildBatchPrompt(spec, items) {
+  if (items.every((it) => it.isAplus)) return buildAplusPrompt(spec, items);
   const labels = items.map((it, idx) => `Image ${idx + 1}: ${it.label}`).join('\n');
   const isCover = items.some((it) => it.isCover);
   const hasMap = items.some((it) => spec.mapPages.includes(it.pageNo));
@@ -375,7 +418,7 @@ Return ONLY valid JSON matching this exact schema (no prose outside JSON):
 }`;
 }
 
-function collectBookBatches(spec, dir, cover, pagesFilter, includeCover, batchSize) {
+function collectBookBatches(spec, dir, cover, pagesFilter, includeCover, batchSize, includeAplus = false) {
   if (!fs.existsSync(dir)) throw new Error(`Previews directory not found: ${dir}`);
   const items = [];
   const files = fs
@@ -393,6 +436,23 @@ function collectBookBatches(spec, dir, cover, pagesFilter, includeCover, batchSi
   }
   for (let i = 0; i < items.length; i += batchSize) {
     batches.push(items.slice(i, i + batchSize));
+  }
+  if (includeAplus && spec.aplusDir && fs.existsSync(spec.aplusDir)) {
+    const aplusFiles = [
+      '01_hero_banner.png',
+      '02_topic_page_closeup.png',
+      '03_grade9_model_full.png',
+      '04_recall_and_map.png',
+      '05_series_fallback.png',
+      'APLUS_MOBILE_PREVIEW_360PX.png',
+    ];
+    const aplusItems = aplusFiles
+      .map((f) => ({ label: `APLUS: ${f}`, pageNo: 0, isCover: false, isAplus: true, filePath: path.join(spec.aplusDir, f) }))
+      .filter((x) => fs.existsSync(x.filePath));
+    // Group A+ images separately (3 per request for high clarity!)
+    for (let i = 0; i < aplusItems.length; i += 3) {
+      batches.push(aplusItems.slice(i, i + 3));
+    }
   }
   return { itemCount: items.length, batches };
 }
@@ -419,7 +479,7 @@ function writeReport({ spec, unit, outPath, model, tier, itemCount, includeCover
     `- **Unit:** \`${unit}\` (${spec.totalPages}p)`,
     `- **Audited:** ${new Date().toISOString()}`,
     `- **Model & Service Tier:** \`${model}\` · **\`${tier}\`** (${tier === 'standard' ? 'standard rate' : '50%-off discount'})`,
-    `- **Scope:** ${itemCount} interior page(s)${includeCover ? ' + Wraparound Cover' : ''}${errorCount ? ` (**${errorCount} API/parse error item(s)**)` : ''}`,
+    `- **Scope:** ${itemCount} interior page(s)${includeCover ? ' + Wraparound Cover' : ''}${allPages.some((p) => String(p.page || '').startsWith('APLUS:')) ? ' + A+ Content Pack (5 banners + 360px mobile preview)' : ''}${errorCount ? ` (**${errorCount} API/parse error item(s)**)` : ''}`,
     `- **Token Usage & Est. Cost:** input=\`${totals.input.toLocaleString()}\` (cached=\`${totals.cached.toLocaleString()}\`, uncached=\`${uncachedInput.toLocaleString()}\`) · output=\`${totals.output.toLocaleString()}\` (thoughts=\`${totals.thoughts.toLocaleString()}\`) · **est. \`$${estUsd.toFixed(4)}\` USD**`,
     `- **Summary:** **${high.length} HIGH** · **${med.length} MED** · **${low.length} LOW** (${cleanCount}/${allPages.length} pages clean PASS)`,
     '',
@@ -473,7 +533,7 @@ async function runBatchApiMode({ args, apiKey, targets }) {
       console.log(`[BATCH-VISION] ${t.unit}: already done (${state.books[t.unit].outPath})`);
       continue;
     }
-    const { itemCount, batches } = collectBookBatches(t.spec, t.dir, t.cover, t.pages, t.includeCover, args.batchSize);
+    const { itemCount, batches } = collectBookBatches(t.spec, t.dir, t.cover, t.pages, t.includeCover, args.batchSize, t.includeAplus);
     if (!state.books[t.unit]) {
       state.books[t.unit] = {
         unit: t.unit,
@@ -574,7 +634,7 @@ async function runBatchApiMode({ args, apiKey, targets }) {
       const parts = [{ text: buildBatchPrompt(t.spec, batch) }];
       for (const it of batch) {
         const isMap = t.spec.mapPages.includes(it.pageNo);
-        const maxW = it.isCover ? 1500 : (isMap ? 1300 : 1080);
+        const maxW = (it.isCover || it.isAplus) ? 1400 : (isMap ? 1300 : 1080);
         const data = await prepareJpegBase64(it.filePath, maxW);
         parts.push({ inlineData: { mimeType: 'image/jpeg', data } });
       }
@@ -782,7 +842,7 @@ async function callInteractionsBatch({ apiKey, model, tier, spec, items }) {
   const content = [{ type: 'text', text: buildBatchPrompt(spec, items) }];
   for (const it of items) {
     const isMap = spec.mapPages.includes(it.pageNo);
-    const maxW = it.isCover ? 1500 : (isMap ? 1300 : 1080);
+    const maxW = (it.isCover || it.isAplus) ? 1400 : (isMap ? 1300 : 1080);
     const data = await prepareJpegBase64(it.filePath, maxW);
     content.push({ type: 'image', data, mime_type: 'image/jpeg' });
   }
@@ -832,7 +892,7 @@ async function callInteractionsBatch({ apiKey, model, tier, spec, items }) {
 
 async function runSyncInteractionsMode({ args, apiKey, targets }) {
   for (const t of targets) {
-    const { itemCount, batches } = collectBookBatches(t.spec, t.dir, t.cover, t.pages, t.includeCover, args.batchSize);
+    const { itemCount, batches } = collectBookBatches(t.spec, t.dir, t.cover, t.pages, t.includeCover, args.batchSize, t.includeAplus);
     console.log(`[COLOUR-VISION] Unit=${t.unit} | Tier=${args.tier.toUpperCase()} | Model=${args.model} | ${itemCount} page(s)${t.includeCover ? ' + cover' : ''} across ${batches.length} batch(es)...`);
     const results = new Array(batches.length);
     let nextIdx = 0;
@@ -885,8 +945,9 @@ async function main() {
       spec,
       dir: resolvedDir,
       cover: resolvedCover,
-      pages: args.pages,
+      pages: args.pages || (args.targeted ? spec.targetedPages : null),
       includeCover: args.includeCover,
+      includeAplus: args.includeAplus,
       outPath: resolvedOut,
     };
   });

@@ -123,7 +123,7 @@
     <path d="M540,655.6 Q491.2,602.4 425.8,571.7" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" opacity="0.88" />
     <path d="M540,655.6 Q491.2,602.4 425.8,571.7" fill="none" stroke="#1d4ed8" stroke-width="2.7" stroke-dasharray="7,4" stroke-linecap="round" marker-end="url(#arr-us-l10)" />
     <g class="layer-waters">
-      <text data-check-box="1" x="309.7" y="147.7" text-anchor="middle" class="sea-lbl-sm" transform="rotate(-65 309.7 147.7)">Caspian Sea</text>
+      <text data-check-box="1" x="309.7" y="147.7" text-anchor="middle" class="sea-lbl-sm" transform="rotate(62 309.7 147.7)">Caspian Sea</text>
       <text data-check-box="1" x="296.5" y="531.6" text-anchor="middle" class="sea-lbl-sm" transform="rotate(-28 296.5 531.6)">Persian Gulf</text>
       <text data-check-box="1" x="610" y="646" text-anchor="middle" class="sea-lbl">Arabian Sea</text>
       </g>
@@ -132,7 +132,7 @@
       <text data-check-box="1" x="457.8" y="228.7" text-anchor="middle" class="lbl-ussr-sm">TURKMEN SSR</text>
       <text data-check-box="1" x="628.5" y="177.1" text-anchor="middle" class="lbl-ussr-sm">UZBEK SSR</text>
       <text data-check-box="1" x="756.8" y="219.7" text-anchor="middle" class="lbl-ussr-sm">TAJIK SSR</text>
-      <text data-check-box="1" x="612" y="346" text-anchor="middle" class="lbl-amber"><tspan x="612" dy="0">AFGHANISTAN</tspan><tspan x="612" dy="14" class="lbl-sub">Karmal Installed</tspan></text>
+      <text data-check-box="1" x="638" y="352" text-anchor="middle" class="lbl-amber kdp-halo"><tspan x="638" dy="0">AFGHANISTAN</tspan><tspan x="638" dy="14" class="lbl-sub">Karmal Installed</tspan></text>
       <text data-check-box="1" x="375.2" y="385.8" text-anchor="middle" class="lbl-purple"><tspan x="375.2" dy="0">IRAN</tspan><tspan x="375.2" dy="14" class="lbl-sub">1979 Islamic Revolution</tspan></text>
       <text data-check-box="1" x="796.7" y="461.4" text-anchor="middle" class="lbl-green"><tspan x="796.7" dy="0">PAKISTAN</tspan><tspan x="796.7" dy="14" class="lbl-sub">CIA / Mujahideen Bases</tspan></text>
       <text data-check-box="1" x="140.1" y="368.8" text-anchor="middle" class="lbl-ctx">IRAQ</text>
@@ -141,7 +141,7 @@
       <text data-check-box="1" x="879.2" y="226.2" text-anchor="middle" class="lbl-ctx">CHINA</text>
     </g>
     <g class="layer-callouts">
-      <text data-check-box="1" x="485" y="608" text-anchor="middle" class="act-blue kdp-halo"><tspan x="485" dy="0">Strait of Hormuz</tspan><tspan x="485" dy="13.5" class="lbl-sub">Carter Doctrine · Jan 1980</tspan></text>
+      <text data-check-box="1" x="530" y="608" text-anchor="middle" class="act-blue kdp-halo"><tspan x="530" dy="0">Strait of Hormuz</tspan><tspan x="530" dy="13.5" class="lbl-sub">Carter Doctrine · Jan 1980</tspan></text>
       <text data-check-box="1" x="733.8" y="175.7" text-anchor="start" class="act-red"><tspan x="733.8" dy="0">Soviet Airlift</tspan><tspan x="733.8" dy="14" class="lbl-sub">(24–27 Dec 1979)</tspan></text>
     </g>
     <g class="layer-cities">

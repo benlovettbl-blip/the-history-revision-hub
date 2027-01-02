@@ -354,7 +354,7 @@
       <path d="M803.9,654.8L948.0,539.3" fill="none" stroke="#1d4ed8" stroke-width="2.2" stroke-dasharray="5,3" />
       <text data-check-box="1" x="874" y="605" text-anchor="middle" class="lbl-sub" transform="rotate(-30 874 605)">Frankfurt Corridor</text>
       <circle cx="848.6" cy="486.8" r="2.3" fill="#1e3a8a" stroke="#ffffff" stroke-width="1.1" />
-      <text data-check-box="1" x="834" y="497" text-anchor="end" class="inset-city">Hamburg</text>
+      <text data-check-box="1" x="834" y="490" text-anchor="end" class="inset-city">Hamburg</text>
       <circle cx="839.5" cy="544.7" r="2.3" fill="#1e3a8a" stroke="#ffffff" stroke-width="1.1" />
       <text data-check-box="1" x="834.5" y="540.7" text-anchor="end" class="inset-city">Hanover</text>
       <circle cx="877.9" cy="552" r="2.3" fill="#1e3a8a" stroke="#ffffff" stroke-width="1.1" />

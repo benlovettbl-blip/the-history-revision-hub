@@ -31,9 +31,6 @@ const NW_EUROPE = new Set([
   'Isle of Man',
   'Jersey',
   'Guernsey',
-  'France',
-  'Belgium',
-  'Netherlands',
 ]);
 
 const nwGeoms = countriesTopo10m.objects.countries.geometries.filter(

@@ -777,7 +777,7 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
             <div><b>Apr 1968</b><span>Action Programme reforms</span></div>
             <div><b>500,000</b><span>Warsaw Pact troops (Aug 68)</span></div>
             <div><b>Sep 1968</b><span>Brezhnev Doctrine announced</span></div>
-            <div><b>3 Critics</b><span>Romania, Yugoslavia &amp; Albania</span></div>
+            <div><b>3 European Critics</b><span>Romania, Yugoslavia &amp; Albania</span></div>
           </div>
 
           <table class="cw-cmp-tbl cw-tbl-roomy">
@@ -796,7 +796,7 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
           </div>
 
           ${renderRevisionStudio(esc, [
-            ['1 · Split Map', '3 Critics + 5 Invaders', 'Write down the <b>5 Warsaw Pact invaders</b> (USSR, Poland, Hungary, Bulgaria, GDR) vs <b>3 Communist critics</b> (Romania, Yugoslavia, Albania).', '<b>Check:</b> Zero NATO'],
+            ['1 · Split Map', '3 Critics + 5 Invaders', 'Write down the <b>5 Warsaw Pact invaders</b> (USSR, Poland, Hungary, Bulgaria, GDR) vs <b>3 European Communist critics</b> (Romania, Yugoslavia, Albania).', '<b>Check:</b> Zero NATO'],
             ['2 · Speak Aloud', 'Brezhnev Doctrine in 1 Sentence', 'Cover the table and define the <b>Brezhnev Doctrine (Sep 1968)</b> in one crisp exam sentence — then link it to <b>1989</b>.', '<b>Include:</b> One-party rule'],
             ['3 · Judge', 'Bigger Crisis: 1956 or 1968?', 'Write 2 lines judging whether <b>Hungary 1956</b> or <b>Prague 1968</b> hurt Moscow&rsquo;s global reputation more.', '<b>Tip:</b> China split'],
           ], k.main)}
@@ -1016,7 +1016,7 @@ async function renderColdWarExamPages({ esc, runningChrome, P, CFG, L, PAPER_PRE
             <p><mark class="hl-b">One consequence of the Olympic boycotts of 1980 and 1984 was that they deepened superpower hostility and ended remaining 1970s d&eacute;tente goodwill.</mark> <mark class="hl-y">Over sixty nations joined President Jimmy Carter in skipping the Moscow Games after the Soviet invasion of Afghanistan, prompting Moscow and fourteen Eastern Bloc allies to boycott the 1984 Los Angeles Games.</mark> <mark class="hl-g">As a result, international sport became a visible Cold War propaganda clash, hardening mutual suspicion across the Second Cold War.</mark></p>
           </div>
 
-          <aside class="wm-rail">
+          <aside class="wm-rail" style="justify-content:flex-start;gap:12px;">
             <div class="wm-call" style="--cc:${P.kt[1].main};--cw:${P.kt[1].wash};">
               <b>Strictly AFTER the Event</b>
               <p>Both blue openings jump straight into what changed <i>next</i> — nuclear competition after Aug 1945, and frozen relations after 1980–84.</p>
@@ -1027,7 +1027,7 @@ async function renderColdWarExamPages({ esc, runningChrome, P, CFG, L, PAPER_PRE
             </div>
             <div class="wm-call" style="--cc:#166534;--cw:#F0FDF4;">
               <b>Causal Glue Seals 4/4</b>
-              <p>Closing with <i>&ldquo;This meant that&hellip;&rdquo;</i> and <i>&ldquo;As a result&hellip;&rdquo;</i> proves clear AO2 explanation across ~80 words per answer.</p>
+              <p>Closing with <i>&ldquo;This meant that&hellip;&rdquo;</i> and <i>&ldquo;As a result&hellip;&rdquo;</i>&nbsp;proves clear AO2 explanation across ~80 words per answer.</p>
             </div>
           </aside>
         </div>
@@ -1145,7 +1145,7 @@ async function renderColdWarExamPages({ esc, runningChrome, P, CFG, L, PAPER_PRE
             <p><mark class="hl-b">Equally important for Cold War development, the Truman Doctrine convinced Stalin that the United States sought aggressive encirclement, driving Moscow to lock down Eastern Europe.</mark> <mark class="hl-y">Viewing American aid as dollar imperialism aimed at weakening Soviet security, Stalin barred satellite states from accepting Marshall funds and established Cominform in September 1947 to enforce strict political obedience across European Communist parties, followed by Comecon in January 1949 to bind Eastern Bloc trade.</mark> When Yugoslavia&rsquo;s Marshal Tito resisted Soviet orders, Moscow expelled him in 1948, showing no dissent would be tolerated. <mark class="hl-g">Overall, the Truman Doctrine was decisive because it replaced uneasy post-war negotiations with two rival political and economic blocs divided across Europe.</mark></p>
           </div>
 
-          <aside class="wm-rail">
+          <aside class="wm-rail" style="justify-content:flex-start;gap:12px;">
             <div class="wm-call" style="--cc:${P.kt[1].main};--cw:${P.kt[1].wash};">
               <b>Anchored to Target Y</b>
               <p>Every paragraph opens and closes answering <i>&ldquo;what difference did it make for the development of the Cold War?&rdquo;</i></p>
@@ -1416,8 +1416,8 @@ export const COLD_WAR_COLOUR_CONFIG = {
   quizPageCount: 8,
   answerKeyPageCount: 2,
   uploadPrices: [
-    [9.99, ' *(Recommended Launch — £2.82 net)*'],
-    [10.99, ' *(Post-25 Reviews Peak — £3.42 net)*'],
+    [9.99, ' *(Recommended Launch — £2.71 net)*'],
+    [10.99, ' *(Post-25 Reviews Peak — £3.31 net)*'],
     [11.99, ''],
   ],
 
@@ -1535,10 +1535,10 @@ export const COLD_WAR_COLOUR_CONFIG = {
   ],
   specChecklist: {
     totalPts: 26,
-    boardLine: 'Aligned Nominatively to Edexcel 1HI0/P4 (2026+)',
+    boardLine: 'Aligned to Edexcel 1HI0/P4 (2026+)',
     subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) — every point links directly to Part 1 and its Part 2 Recall spread (R).',
     startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; 1917–41 Ideology &amp; Roots (<b>p.&nbsp;6</b>).',
-    mapBarRight: 'Maps: pp. 8, 10, 12, 17, 19, 23, 27, 31 &middot; Deep Dives &amp; Focus: pp. 13, 15, 20, 25, 29 &middot; Reference: pp. 32–37 &middot; Recall: pp. 40–63 &middot; Quiz: pp. 66–75 &middot; Mock &amp; Models: pp.&nbsp;76–83 &middot; Timeline: pp.&nbsp;84–87 &middot; Back: pp.&nbsp;88–90',
+    mapBarRight: 'Maps: pp. 8, 10, 17, 19, 27, 31 &middot; Deep Dives &amp; Focus: pp. 12, 13, 15, 20, 23, 25, 29 &middot; Reference: pp. 32–37 &middot; Recall: pp. 40–63 &middot; Quiz: pp. 66–75 &middot; Mock &amp; Models: pp.&nbsp;76–83 &middot; Timeline: pp.&nbsp;84–87 &middot; Back: pp.&nbsp;88–90',
     groups: [
       {
         ktNum: 1,
@@ -1660,7 +1660,7 @@ export const COLD_WAR_COLOUR_CONFIG = {
   <li><b>Full-Colour Visual Notes, 6 Giant Maps &amp; 7 Focus Pages (pp. 6&ndash;37):</b> Clear 1917&ndash;41 roots (p. 6), <b>12 structured topic pages</b> with genuine archival photographs, <b>6 giant rotated full-page atlas maps placed right beside their notes</b>, 7 Deep Dives & Focus Pages, Treaties, Leaders Matrix, 1989&ndash;91 Domino Collapse, Trap Buster &amp; 16 colour portraits.</li>
   <li><b>12 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 40&ndash;63):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
   <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;87):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 66&ndash;75), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 76&ndash;77), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 78&ndash;83), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 84&ndash;87).</li>
-  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
+  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided archival photo &amp; map audio walkthroughs, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
 <p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), Conflict in the Middle East (Paper 2), and Early Elizabethan England (Paper 2).</p>
 <p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 2P Option P4 (1HI0/P4, 1941&ndash;91);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
@@ -2013,7 +2013,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   ],
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>12</b> colour topic pages + Key Terms', '<b>8</b> maps, 3 deep dives &amp; 2 focus pages', 'Lesson, <b>Quick Story</b> &amp; audio QRs', 'Treaties (p. 32), Trap Buster (p. 35) &amp; 16 portraits'],
+    ['<b>12</b> colour topic pages + Key Terms', '<b>6</b> giant maps &amp; 7 focus pages', 'Open Lesson &amp; <b>Quick Story Audio</b> QRs', 'Treaties (p. 32), Trap Buster (p. 35) &amp; 16 portraits'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
     ['<b>80</b> quiz Qs + <b>Mark &amp; Fix</b> QRs', 'Full Paper 2P mock paper (p. 77)', '<b>5</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 84–87)'],
   ],
@@ -2203,7 +2203,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   examClockTitle: '55-Minute Paper 2P Exam Clock',
   examClockSub: 'Then switch straight to your British Depth paper (55 mins) · Stop at Dec 1991',
   provLegalNote:
-    '<b>Cartographic &amp; Legal Note:</b> All 8 interleaved maps (pp. 8, 10, 12, 17, 19, 23, 27, 31), the extracted 1948–49 air-corridors inset (p. 13), and the three analytical data graphics (1941–49 Escalation Graph p. 13, Nuclear Stockpile Curve p. 29 &amp; Tension Wave p. 33) are original HistoryStep vector graphics generated from Natural Earth public-domain coastlines and verified historical data. 2D faithful archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Complete accession IDs &amp; URLs are held in HistoryStep&rsquo;s digital rights register at <b>historystep.co.uk</b>.',
+    '<b>Cartographic &amp; Legal Note:</b> All 6 interleaved maps (pp. 8, 10, 17, 19, 27, 31), the extracted 1948–49 air-corridors inset (p. 13), and the three analytical data graphics (1941–49 Escalation Graph p. 13, Nuclear Stockpile Curve p. 29 &amp; Tension Wave p. 33) are original HistoryStep vector graphics generated from Natural Earth public-domain coastlines and verified historical data. 2D faithful archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Complete accession IDs &amp; URLs are held in HistoryStep&rsquo;s digital rights register at <b>historystep.co.uk</b>.',
   p79AudioText: 'Stream all 12 British two-voice revision recaps — ideal for recalling key facts out loud without looking at the page.',
   p79Card3Title: 'Guided Visual Tours',
   p79Card3Text: 'Listen to British historians walk through contextual archival photographs, speeches, maps, and museum plates.',
@@ -2736,7 +2736,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['2 · Speak Aloud', 'speech', 'Why Stalin Backed Down', 'Cover the page and explain aloud why the **Berlin Airlift** forced Stalin to lift the blockade without shooting.', '**Include:** 275k+ flights'],
         ['3 · Judge', 'scale', 'Biggest 1949–55 Conseq.', 'Write 2 sentences judging whether **German division (1949)** or **rival armed alliances (1949–55)** locked Europe tighter.', '**Check:** Article 5 shield'],
       ],
-      mapRef: { num: 3, page: 12, label: 'VF: Two Armed Blocs (1949–55)' },
+      mapRef: { num: 1, page: 8, label: 'Allied Zones & Air Corridors (1945–49)' },
       imgs: [{ src: 'images/cold_war/berlin_airlift_c54_tempelhof.jpg', cap: 'Berliners watching a **C-54 Skymaster** at Tempelhof, **1948**' }],
     },
 
@@ -2858,7 +2858,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['3 · Judge', 'scale', 'Who “Won” the Wall?', 'Write 2 balanced sentences weighing **Ulbricht’s economic stability** against **JFK’s 1963 propaganda victory**.', '**Check:** Ich bin ein Berliner'],
       ],
       mapRef: { num: 3, page: 17, label: 'Berlin Wall Sectors (1961)' },
-      imgs: [{ src: 'images/gcse_cold_war/kennedy_west_berlin_1963.jpg', cap: 'Crowds welcoming **President Kennedy** to West Berlin, **26 Jun 1963**' }],
+      imgs: [{ src: 'images/gcse_cold_war/kt2/cw_l5_b4_kennedy_rathaus_schoeneberg_1963.jpg', cap: '**President Kennedy** addressing West Berliners at **Rathaus Schöneberg, 26 Jun 1963**' }],
     },
 
     // 6. KT 2.2 (p. 18 <-> Recall pp. 48–49)
@@ -3039,7 +3039,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['2 · Speak Aloud', 'speech', 'Hungary vs Prague Contrast', 'Cover the page and state aloud **2 clear ways** Prague’s passive defiance kept deaths far below Budapest 1956.', '**Include:** <100 vs ~2,500'],
         ['3 · Judge', 'scale', 'Strength or Weakness?', 'Write 2 sentences judging whether **500,000 troops** strengthened Soviet security or damaged Communist unity more.', '**Check:** Jan Palach (Jan 69)'],
       ],
-      mapRef: { num: 6, page: 23, label: 'VF: Prague & Brezhnev Doctrine (1968)' },
+      mapRef: { num: 2, page: 10, label: 'Iron Curtain & Satellites (1946–49)' },
       imgs: [{ src: 'images/gcse_cold_war/kt2/cw_l7_b4_josip_broz_tito_archival.jpg', cap: '**Marshal Tito** of Yugoslavia — backed Dubček & condemned the 1968 invasion' }],
     },
 
@@ -3549,6 +3549,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/gcse_cold_war/fdr_portrait_1944.jpg': 'Leon Perskie / NARA',
   },
   titleOverrides: {
+    'images/gcse_cold_war/kt1/cw_map_l1_germany_berlin_four_zones_1945.svg': 'Berlin Airlift Corridors & Four-Sector Inset (1948–49)',
     'images/gcse_cold_war/maps/kdp_cw_map1_germany_1945_rotated.svg': 'Map 1: Four-Zone Germany & Berlin (1945)',    'images/gcse_cold_war/maps/kdp_cw_map2_iron_curtain_1948_rotated.svg': 'Map 2: Iron Curtain & Marshall Plan (1946–49)',    'images/gcse_cold_war/maps/kdp_cw_map4_berlin_wall_1961_rotated.svg': 'Map 3: Berlin Wall Sectors (1961)',    'images/gcse_cold_war/maps/kdp_cw_map5_cuba_1962_rotated.svg': 'Map 4: Cuban Missile Crisis Ranges (1962)',    'images/gcse_cold_war/maps/kdp_cw_map7_afghanistan_1979_rotated.svg': 'Map 5: Afghanistan & Carter Doctrine (1979–80)',    'images/gcse_cold_war/maps/kdp_cw_map8_collapse_1991_rotated.svg': 'Map 6: Eastern Bloc & USSR Collapse (1989–91)',
     'images/cold_war/vladimir_lenin_speech_1920.jpg': 'Lenin Addressing Red Army Troops (1920)',
     'images/gcse_cold_war/tehran_conference_1943.jpg': 'Stalin, Roosevelt & Churchill, Tehran (1943)',
@@ -3566,7 +3567,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/gcse_cold_war/soviet_tank_budapest_1956.jpg': 'Soviet Tank in Budapest Square (1956)',
     'images/gcse_cold_war/nixon_brezhnev_salt1_1972.jpg': 'Nixon & Brezhnev Signing SALT 1 (1972)',
     'images/gcse_cold_war/prague_invasion_cia_photo_1968.jpg': 'Prague Invasion Street Photo (Aug 1968)',
-    'images/gcse_cold_war/kennedy_west_berlin_1963.jpg': 'Crowds Welcoming JFK, West Berlin (1963)',
+    'images/gcse_cold_war/kt2/cw_l5_b4_kennedy_rathaus_schoeneberg_1963.jpg': 'JFK at Rathaus Schöneberg, Berlin (26 Jun 1963)',
     'images/gcse_cold_war/checkpoint_charlie_tanks_1961.jpg': 'US & Soviet Tanks, Checkpoint Charlie (1961)',
     'images/gcse_cold_war/bay_of_pigs_captured_brigade_1961.jpg': 'Captured Brigade 2506, Bay of Pigs (1961)',
     'images/cold_war/u2_cuba_missile_site_1962.jpg': 'U-2 Photo of San Cristóbal Missiles (1962)',

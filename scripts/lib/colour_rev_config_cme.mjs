@@ -623,14 +623,14 @@ export const CME_COLOUR_CONFIG = {
   uploadSheetFile: 'KDP_UPLOAD_SHEET_CME_COLOUR_90P_V15.md',
   fileBase: 'HistoryStep-CME-Colour-Active-Recall-KDP',
   uploadPrices: [
-    [9.99, ' *(Recommended Launch — £2.82 net)*'],
-    [10.99, ' *(Post-25 Reviews Peak — £3.42 net)*'],
+    [9.99, ' *(Recommended Launch — £2.71 net)*'],
+    [10.99, ' *(Post-25 Reviews Peak — £3.31 net)*'],
     [11.99, ''],
   ],
   previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 62, 63, 64, 65, 66, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90],
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>15</b> colour topic pages + Key Terms', '<b>7</b> full-page maps beside the notes', 'Lesson, <b>Quick Story</b> &amp; Quick Story Audio QRs', '14 Treaties (p. 29) &amp; Who&rsquo;s Who (pp. 30–31)'],
+    ['<b>15</b> colour topic pages + Key Terms', '<b>7</b> full-page maps beside the notes', 'Open Lesson &amp; <b>Quick Story Audio</b> QRs', '14 Treaties (p. 29) &amp; Who&rsquo;s Who (pp. 30–31)'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
     ['<b>80</b> quiz Qs + <b>Mark &amp; Fix</b> QRs', 'Full Paper 2P mock paper (p. 77)', '<b>5</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 84–87)'],
   ],
@@ -654,6 +654,7 @@ export const CME_COLOUR_CONFIG = {
     '<b>3. 80 Quiz Qs, Full Mock Paper &amp; 5 Colour Models:</b> Rapid non-MCQ retrieval questions with a compact 2-page Answer Key, a full Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8–9 model answers + Upgrade Clinic, and a 4-page fillable visual timeline.',
   ],
   titleOverrides: {
+    'images/cme_nasser_1956.jpg': 'Official Portrait of Gamal Abdel Nasser (1956)',
     'images/cme_new/kt3/cme_l9_banner_camp_david_signing_1978.jpg': 'Camp David Accords Signing: Sadat, Carter & Begin (1978)',
     'images/cme_bengurion_declaration_1948.jpg': 'David Ben-Gurion Declaring Israel’s Independence (1948)',
     'images/cme_port_said_british_troops_1956.jpg': 'Port Said Harbour During the Suez Crisis (Nov 1956)',
@@ -677,6 +678,7 @@ export const CME_COLOUR_CONFIG = {
     'units/cme_new/assets/henry_kissinger.jpg': 'US Secretary of State Henry Kissinger (Jan 1974)',
   },
   repoOverrides: {
+    'images/cme_nasser_1956.jpg': 'Egyptian State Archive (PD-Egypt)',
     'units/cme_new/assets/cme_david_ben_gurion__d597_087_.jpg': 'Israel State Archives',
     'units/cme_new/assets/card_eshkol.png': 'Wikimedia Commons / Israel GPO',
   },
@@ -808,7 +810,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     },
   ],
   p5Title: 'The Middle East Story Map (1945–1995)',
-  p5Subtitle: 'Ride the three colour lines from the end of the British Mandate to Oslo II — noticing what carried over at each bend.',
+  p5Subtitle: 'Ride the three colour lines from the British Mandate to Oslo II — tracking key shifts at every turn.',
   p5StoryRoute: {
     kicker: 'Big-Picture Story Route · 12 Stops From 1945 to 1995',
     legend: ['KT 1: Birth of Israel (1945–63)', 'KT 2: Escalating Conflict (1964–73)', 'KT 3: Attempts at a Solution (1974–95)'],
@@ -993,7 +995,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
   <li><b>Full-Colour Visual Notes &amp; 7 Giant Atlas Maps (pp. 6&ndash;31):</b> Clear 1915&ndash;39 background context (p. 6, with verbatim Balfour Declaration extract), <b>15 structured topic pages</b> covering 1945&ndash;95 with genuine archival photographs, <b>7 giant full-page historical atlas maps placed right beside their notes</b>, 14 key treaties &amp; 16 colour portraits.</li>
   <li><b>15 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 34&ndash;63):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
   <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;87):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 66&ndash;75), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 76&ndash;77), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 78&ndash;83), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 84&ndash;87).</li>
-  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
+  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided archival photo &amp; map audio walkthroughs, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
 <p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), and Early Elizabethan England (Paper 2).</p>
 <p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 2P Option P5 (1HI0/P5, 1945&ndash;95);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. Education Act 1996 balanced historical perspectives. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
@@ -1494,10 +1496,10 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     { name: 'Harry S. Truman', dates: '1945–53', ktNum: 1, role: 'President of the USA', img: 'images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg', crop: 'top', facts: ['Urged Britain to admit 100,000 survivors', 'Backed UN Resolution 181 partition (1947)', 'First leader to recognise Israel (1948)'] },
     { name: 'David Ben-Gurion', dates: '1948–54, 1955–63', ktNum: 1, role: 'Israel’s 1st PM', img: 'units/cme_new/assets/cme_david_ben_gurion__d597_087_.jpg', crop: 'top', facts: ['Declared Israel independent (14 May 1948)', 'Merged militias into one IDF', 'Passed 1950 Law of Return'] },
     { name: 'King Abdullah I', dates: '1946–51', ktNum: 1, role: 'King of Jordan', img: 'images/cme_king_abdullah_i_beaton_1942.jpg', facts: ['Arab Legion took Old City (1948)', 'Annexed West Bank (April 1950)', 'Assassinated in Jerusalem (July 1951)'] },
-    { name: 'Gamal Abdel Nasser', dates: '1954–70', ktNum: 1, role: 'President of Egypt', img: 'images/cme_new/kt1/cme_l3_iconic_nasser_cairo_1956.jpg', cropBox: [0.47, 0.27, 0.30, 0.50], facts: ['Nationalised Suez Canal (July 1956)', 'Led UAR union with Syria (1958–61)', 'Closed Straits of Tiran (May 1967)'] },
+    { name: 'Gamal Abdel Nasser', dates: '1954–70', ktNum: 1, role: 'President of Egypt', img: 'images/cme_nasser_1956.jpg', crop: 'top', facts: ['Nationalised Suez Canal (July 1956)', 'Led UAR union with Syria (1958–61)', 'Closed Straits of Tiran (May 1967)'] },
     { name: 'Levi Eshkol', dates: '1963–69', ktNum: 2, role: 'Prime Minister of Israel', img: 'units/cme_new/assets/card_eshkol.png', crop: 'top', facts: ['Opened National Water Carrier (1964)', 'Formed unity cabinet before June 1967', 'Oversaw Six-Day War victory'] },
     { name: 'Hafez al-Assad', dates: '1971–2000', ktNum: 2, role: 'President of Syria', img: 'images/cme_new/hafez_al_assad_1977_nara.jpg', crop: 'top', facts: ['Seized power in Syria (Nov 1970)', 'Co-launched 1973 Yom Kippur Golan attack', 'Opposed Camp David; key force in Lebanon'] },
-    { name: 'Moshe Dayan', dates: 'Chief 1953–58 · Min. 1967–74', ktNum: 2, role: 'IDF Chief & Defence Minister', img: 'units/cme_new/assets/dayan_rabin_lions_gate_1967.jpg', cropBox: [0.38, 0.31, 0.33, 0.27], facts: ['Led Sinai campaign in 1956', 'Defence Minister in June 1967 War', 'Helped negotiate Camp David (1978)'] },
+    { name: 'Moshe Dayan', dates: 'Chief 1953–58 · Min. 1967–74', ktNum: 2, role: 'IDF Chief & Defence Minister', img: 'units/cme_new/assets/dayan_rabin_lions_gate_1967.jpg', cropBox: [0.38, 0.31, 0.33, 0.27], facts: ['Led Sinai campaign in 1956', 'Defence Minister in June 1967 War', 'Foreign Min.; helped negotiate Camp David (1978)'] },
     { name: 'King Hussein', dates: '1952–99', ktNum: 2, role: 'King of Jordan', img: 'images/cme_nixon_hussein_dec1970_nara.jpg', cropBox: [0.00, 0.32, 0.39, 0.32], facts: ['Lost West Bank in June 1967', 'Expelled PLO in Black September (1970)', 'Signed 1994 Israel–Jordan treaty'] },
     // Page 31 (KT 2–3)
     { name: 'Golda Meir', dates: '1969–74', ktNum: 2, role: 'Prime Minister of Israel', img: 'images/cme_golda_meir_knesset_oct_1972.jpg', cropBox: [0.08, 0.02, 0.48, 0.88], facts: ['Rejected Sadat’s 1971 peace feeler', 'Ordered reprisals after Munich (1972)', 'Resigned after 1974 Agranat report'] },

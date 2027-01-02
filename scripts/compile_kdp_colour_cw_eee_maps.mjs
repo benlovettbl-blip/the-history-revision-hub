@@ -25,6 +25,8 @@ import { fileURLToPath } from 'node:url';
 
 const require = createRequire(import.meta.url);
 const puppeteer = require('puppeteer');
+const topojson = require('topojson-client');
+const d3Geo = require('d3-geo');
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -202,6 +204,68 @@ function patchLiveCmeMap1() {
   }
 }
 
+function buildPortugalPathForEeeL1() {
+  const countries = JSON.parse(fs.readFileSync(path.join(ROOT, 'node_modules/world-atlas/countries-10m.json'), 'utf8'));
+  const fc = topojson.feature(countries, countries.objects.countries);
+  const rawPt = fc.features.find((f) => f.properties && f.properties.name === 'Portugal');
+  if (!rawPt) throw new Error('Portugal polygon missing from world-atlas/countries-10m.json');
+  const rawPolys = rawPt.geometry.type === 'Polygon' ? [rawPt.geometry.coordinates] : rawPt.geometry.coordinates;
+  const mainlandPolys = rawPolys.filter((poly) => {
+    const [lon, lat] = d3Geo.geoCentroid({ type: 'Polygon', coordinates: poly });
+    return lon >= -10 && lon <= -5 && lat >= 36 && lat <= 43;
+  }).map((poly) => {
+    const pf = { type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: poly } };
+    return d3Geo.geoArea(pf) > Math.PI * 2 ? poly.map((r) => r.slice().reverse()) : poly;
+  });
+  const portugalFeat = {
+    type: 'Feature',
+    properties: { name: 'Portugal' },
+    geometry: mainlandPolys.length === 1
+      ? { type: 'Polygon', coordinates: mainlandPolys[0] }
+      : { type: 'MultiPolygon', coordinates: mainlandPolys },
+  };
+  const pts = [];
+  for (let i = 0; i <= 24; i++) pts.push([-11.2 + (20.4 * i) / 24, 40.2]);
+  for (let i = 0; i <= 24; i++) pts.push([9.2, 40.2 + (18.45 * i) / 24]);
+  for (let i = 24; i >= 0; i--) pts.push([-11.2 + (20.4 * i) / 24, 58.65]);
+  for (let i = 24; i >= 0; i--) pts.push([-11.2, 40.2 + (18.45 * i) / 24]);
+  const rawProj = d3Geo.geoConicConformal()
+    .rotate([1.2, 0])
+    .parallels([45.0, 56.0])
+    .fitExtent([[145, 72], [935, 652]], { type: 'MultiPoint', coordinates: pts });
+  const clippedProj = d3Geo.geoConicConformal()
+    .rotate([1.2, 0])
+    .parallels([45.0, 56.0])
+    .scale(rawProj.scale())
+    .translate(rawProj.translate())
+    .clipExtent([[-24, 34], [1104, 690]]);
+  const d = d3Geo.geoPath(clippedProj)(portugalFeat);
+  if (!d) throw new Error('Projected Portugal path empty');
+  return d.replace(/(-?\d+\.\d)\d+/g, '$1');
+}
+
+function injectPortugalSvg(svg, ptPath) {
+  if (svg.includes('data-kdp-portugal="1"')) return svg;
+  const tag = `    <path data-kdp-portugal="1" d="${ptPath}" fill="#ece7dc" stroke="#94a3b8" stroke-width="0.9" stroke-linejoin="round" />\n`;
+  const idx = svg.search(/<path[^>]*fill="#fed7aa"/);
+  if (idx < 0) throw new Error('Spain #fed7aa path not found in EEE Map 1');
+  return svg.slice(0, idx) + tag + svg.slice(idx);
+}
+
+function patchLiveEeeMap1Portugal() {
+  const ptPath = buildPortugalPathForEeeL1();
+  const p = path.join(ROOT, 'public/images/eee/kt1/eee_map_l1_england_foreign_threats_1558.svg');
+  const orig = fs.readFileSync(p, 'utf8');
+  const next = injectPortugalSvg(orig, ptPath);
+  if (next !== orig) {
+    fs.writeFileSync(p, next);
+    console.log('[LIVE-FIX] Restored mainland Portugal polygon in eee_map_l1_england_foreign_threats_1558.svg');
+  } else {
+    console.log('[LIVE-FIX] eee_map_l1_england_foreign_threats_1558.svg already has Portugal');
+  }
+  return ptPath;
+}
+
 // =========================================================================
 // 2. THE 10 ROTATED FULL-PAGE KDP PLATES
 // =========================================================================
@@ -309,7 +373,15 @@ const JOBS = [
         /(<path d="M597\.5,529\.2[^"]*" fill=")#(?:fde68a|fcd34d)(" stroke=")#b45309(" stroke-width=")[0-9.]+(")/,
         '$1#fcd34d$2#b45309$31.1$4'
       );
-      // Clear border touches on WEST GERMANY & Belgrade + drop SBZ abbreviation
+      // Clear border touches on WEST GERMANY, Belgrade, IRON CURTAIN vs Paris, Czechoslovakia, Yugoslavia
+      s = s.replace(
+        '<text data-check-box="1" x="463.7" y="350.9" text-anchor="end" class="curtain-lbl">IRON CURTAIN</text>',
+        '<text data-check-box="1" x="466" y="342" text-anchor="end" class="curtain-lbl kdp-halo"><tspan x="466" dy="0">IRON</tspan><tspan x="466" dy="14.5">CURTAIN</tspan></text>'
+      );
+      s = s.replace(
+        '<text data-check-box="1" x="333.2" y="352" text-anchor="start" class="city-lbl-maj">Paris</text>',
+        '<text data-check-box="1" x="324" y="352" text-anchor="end" class="city-lbl-maj kdp-halo">Paris</text>'
+      );
       s = s.replace(
         '<tspan x="430.8" dy="0">WEST</tspan><tspan x="430.8" dy="10">GERMANY</tspan>',
         '<tspan x="415" dy="0">WEST</tspan><tspan x="415" dy="12">GERMANY</tspan>'
@@ -320,15 +392,16 @@ const JOBS = [
         '<text data-check-box="1" x="617.7" y="461.9" text-anchor="start" class="city-lbl">Belgrade</text>',
         '<text data-check-box="1" x="603" y="454" text-anchor="end" class="city-lbl kdp-halo">Belgrade</text>'
       );
+      s = s.replace('class="lbl-yugo"', 'class="lbl-yugo kdp-halo"');
       // Remove redundant tiny city labels that clutter central Europe
       for (const drop of ['Stettin', 'Trieste', 'Budapest', 'Bucharest', 'Ankara']) {
         s = removeTextMatching(s, drop, true);
       }
       // Nudge Czechoslovakia label slightly north-east clear of Austria & Prague
-      s = s.replace('x="565.2" y="356.9" text-anchor="middle" class="lbl-sat-sm" transform="rotate(16 565.2 356.9)"', 'x="584" y="357" text-anchor="middle" class="lbl-sat-sm" transform="rotate(14 584 357)"');
+      s = s.replace('x="565.2" y="356.9" text-anchor="middle" class="lbl-sat-sm" transform="rotate(16 565.2 356.9)"', 'x="584" y="362" text-anchor="middle" class="lbl-sat-sm kdp-halo" transform="rotate(14 584 362)"');
       s = s.replace(/<tspan x="565\.2"/g, '<tspan x="584"');
-      // Nudge Prague slightly north-west
-      s = s.replace('x="518.8" y="334.9"', 'x="514" y="328"');
+      // Nudge Prague slightly north-west with white halo
+      s = s.replace('x="518.8" y="334.9" text-anchor="start" class="city-lbl-maj"', 'x="514" y="338" text-anchor="start" class="city-lbl-maj kdp-halo"');
       s = s.replace('x="580.6" y="567.2" text-anchor="end" class="lbl-sat-sm">ALBANIA', 'x="574" y="569" text-anchor="end" class="lbl-sat-sm kdp-halo">ALBANIA');
       // Boost line spacing in multiline tspans
       s = s.replace(/<tspan x="([0-9.]+)" dy="(9\.3|10|13)"/g, '<tspan x="$1" dy="13"');
@@ -367,13 +440,23 @@ const JOBS = [
         '.poi-air': 1.28, '.gdr-surround-lbl': 1.25, '.drain-lbl': 1.26,
         '.city-lbl-maj': 1.26, '.lbl-sub': 1.32,
       }, 10.8, 1.28);
-      // Adjust Checkpoint Charlie slightly right & Soviet Sector slightly up-right for crisp clearance
+      // Adjust Checkpoint Charlie, Soviet Sector, GDR surround, Wannsee & landmark halos
       s = s.replace(/x="566\.3" y="356\.4"/g, 'x="572" y="358"');
       s = s.replace(/<tspan x="566\.3"/g, '<tspan x="572"');
       s = s.replace('x="714.1" y="293"', 'x="738" y="286"');
       s = s.replace(/<tspan x="714\.1"/g, '<tspan x="738"');
       s = s.replace('x="594.6" y="245"', 'x="588" y="220"');
       s = s.replace(/<tspan x="594\.6"/g, '<tspan x="588"');
+      s = s.replace(
+        'x="775.2" y="122.6" text-anchor="middle" class="gdr-surround-lbl">SURROUNDING EAST GERMANY (GDR)',
+        'x="775.2" y="104" text-anchor="middle" class="gdr-surround-lbl kdp-halo">SURROUNDING EAST GERMANY (GDR)'
+      );
+      s = s.replace(
+        'x="297.3" y="493.9" text-anchor="middle" class="sea-lbl-xs" transform="rotate(-54 297.3 493.9)">Wannsee / Havel',
+        'x="306" y="458" text-anchor="middle" class="sea-lbl-xs kdp-halo" transform="rotate(-55 306 458)">Wannsee'
+      );
+      s = s.replace('class="poi-flash"><tspan x="474.1"', 'class="poi-flash kdp-halo"><tspan x="474.1"');
+      s = s.replace('class="poi-flash"><tspan x="489.2"', 'class="poi-flash kdp-halo"><tspan x="489.2"');
       return s;
     },
   },
@@ -406,15 +489,25 @@ const JOBS = [
       }, 10.8, 1.25);
       // Keep Caribbean Sea label comfortably inside 666 viewBox
       s = s.replace('y="619.3"', 'y="625"');
-      // Ensure Chicago & Omaha never collide
-      s = s.replace('x="344" y="211.4"', 'x="330" y="206"');
-      s = s.replace('x="425.6" y="212.6"', 'x="440" y="216"');
-      // Ensure Soviet Ships Turn Back doesn't clip right edge at 1080
-      s = s.replace('x="796" y="412.4" text-anchor="start"', 'x="1058" y="412" text-anchor="end"');
+      // Ensure Chicago & Omaha sit cleanly next to their dots (Omaha dot: 338, 218.4)
+      s = s.replace('x="344" y="211.4" text-anchor="middle" class="city-lbl">Omaha (SAC HQ)', 'x="338" y="207" text-anchor="middle" class="city-lbl kdp-halo">Omaha (SAC HQ)');
+      s = s.replace('x="425.6" y="212.6"', 'x="442" y="214"');
+      // Nudge Washington, USA & Mexico clear of inner SS-4 red dashed arc
+      s = s.replace(
+        '<text data-check-box="1" x="558.5" y="266.7" text-anchor="start" class="city-lbl-maj">Washington, D.C.</text>',
+        '<text data-check-box="1" x="572" y="254" text-anchor="start" class="city-lbl-maj kdp-halo">Washington, D.C.</text>'
+      );
+      s = s.replace('x="211.5" y="278.8" text-anchor="middle" class="lbl-nato"', 'x="198" y="258" text-anchor="middle" class="lbl-nato kdp-halo"');
+      s = s.replace(/<tspan x="211\.5"/g, '<tspan x="198"');
+      s = s.replace(
+        '<text data-check-box="1" x="197" y="447.1" text-anchor="middle" class="lbl-ctx">MEXICO</text>',
+        '<text data-check-box="1" x="180" y="454" text-anchor="middle" class="lbl-ctx kdp-halo">MEXICO</text>'
+      );
+      // Place SS-4 cleanly beside the INNER red dashed arc (x~728) & Soviet Ships clear of OUTER SS-5 arc
+      s = s.replace('x="710.4" y="338.1" text-anchor="start" class="act-red"', 'x="728" y="318" text-anchor="middle" class="act-red kdp-halo"');
+      s = s.replace(/<tspan x="710\.4"/g, '<tspan x="728"');
+      s = s.replace('x="796" y="412.4" text-anchor="start" class="act-red"', 'x="1058" y="468" text-anchor="end" class="act-red kdp-halo"');
       s = s.replace(/<tspan x="796"/g, '<tspan x="1058"');
-      // Ensure SS-4 label doesn't clip right edge
-      s = s.replace('x="710.4" y="338.1" text-anchor="start"', 'x="1058" y="336" text-anchor="end"');
-      s = s.replace(/<tspan x="710\.4"/g, '<tspan x="1058"');
       return s;
     },
   },
@@ -440,18 +533,23 @@ const JOBS = [
       s = s.replace('Carter Doctrine (Jan 1980 • US Gulf Force)', 'Carter Doctrine · Jan 1980');
       s = s.replace('Peshawar (Khyber Pass)', 'Peshawar');
       s = s.replace('Karachi (CIA Port)', 'Karachi');
-      // Fix Vision-flagged collisions: nudge Kabul east-up slightly clear of Kandahar & Hormuz into open water
+      // Fix upside-down Caspian Sea label (rotate +62 deg so right-side up when book turns 90 deg CW)
+      s = s.replace(
+        'transform="rotate(-65 309.7 147.7)">Caspian Sea</text>',
+        'transform="rotate(62 309.7 147.7)">Caspian Sea</text>'
+      );
+      // Fix Vision-flagged collisions: nudge Kabul east-up, AFGHANISTAN clear of Herat arrow, Hormuz clear of blue arrow
       s = s.replace(
         '<text data-check-box="1" x="692.3" y="385.3" text-anchor="middle" class="city-lbl-maj"><tspan x="692.3" dy="0">Kabul</tspan><tspan x="692.3" dy="9.5" class="lbl-sub">(Amin Killed, 27 Dec)</tspan></text>',
         '<text data-check-box="1" x="720" y="376" text-anchor="start" class="city-lbl-maj kdp-halo"><tspan x="720" dy="0">Kabul</tspan><tspan x="720" dy="13.5" class="lbl-sub">(Amin Killed, 27 Dec)</tspan></text>'
       );
-      s = s.replace('x="632.3" y="353.4"', 'x="612" y="346"');
-      s = s.replace(/<tspan x="632\.3"/g, '<tspan x="612"');
+      s = s.replace('x="632.3" y="353.4" text-anchor="middle" class="lbl-amber"', 'x="638" y="352" text-anchor="middle" class="lbl-amber kdp-halo"');
+      s = s.replace(/<tspan x="632\.3"/g, '<tspan x="638"');
       s = s.replace('x="549.5" y="348.5"', 'x="534" y="350"');
       s = s.replace('x="629.1" y="411.8"', 'x="612" y="418"');
       s = s.replace(
         '<text data-check-box="1" x="522.7" y="614.8" text-anchor="start" class="act-blue"><tspan x="522.7" dy="0">Strait of Hormuz</tspan><tspan x="522.7" dy="10" class="lbl-sub">Carter Doctrine · Jan 1980</tspan></text>',
-        '<text data-check-box="1" x="485" y="608" text-anchor="middle" class="act-blue kdp-halo"><tspan x="485" dy="0">Strait of Hormuz</tspan><tspan x="485" dy="13.5" class="lbl-sub">Carter Doctrine · Jan 1980</tspan></text>'
+        '<text data-check-box="1" x="530" y="608" text-anchor="middle" class="act-blue kdp-halo"><tspan x="530" dy="0">Strait of Hormuz</tspan><tspan x="530" dy="13.5" class="lbl-sub">Carter Doctrine · Jan 1980</tspan></text>'
       );
       // Keep Arabian Sea inside viewBox 666
       s = s.replace('y="660.4"', 'y="646"');
@@ -487,8 +585,19 @@ const JOBS = [
         '.lbl-bloc-xs': 1.26, '.lbl-bloc-sm': 1.24, '.lbl-baltic': 1.24,
         '.city-lbl-maj': 1.26, '.city-lbl': 1.24, '.lbl-sub': 1.32,
       }, 10.6, 1.24);
-      // Spread Central European labels so zero overlap at larger font size
-      s = s.replace('x="111.3" y="384.3"', 'x="92" y="390"');
+      // Spread Central & Central Asian labels clear of crimson dashed borders
+      s = s.replace('x="111.3" y="384.3"', 'x="78" y="388"');
+      s = s.replace('class="lbl-bloc-sm"><tspan x="120.6"', 'class="lbl-bloc-sm kdp-halo"><tspan x="128"');
+      s = s.replace('x="120.6" y="308"', 'x="128" y="302"');
+      s = s.replace('<tspan x="120.6" dy="13.5"', '<tspan x="128" dy="13.5"');
+      s = s.replace(
+        'x="975.5" y="418.7" text-anchor="middle" class="lbl-ussr-sm">KYRGYZSTAN',
+        'x="944" y="414" text-anchor="middle" class="lbl-ussr-sm kdp-halo">KYRGYZSTAN'
+      );
+      s = s.replace(
+        'x="950.2" y="496.6" text-anchor="middle" class="lbl-ussr-sm">TAJIKISTAN',
+        'x="926" y="484" text-anchor="middle" class="lbl-ussr-sm kdp-halo">TAJIKISTAN'
+      );
       s = s.replace('x="180.6" y="364.6" text-anchor="middle" class="lbl-bloc-xs" transform="rotate(23 180.6 364.6)"', 'x="186" y="365" text-anchor="middle" class="lbl-bloc-xs" transform="rotate(22 186 365)"');
       s = s.replace(/<tspan x="180\.6"/g, '<tspan x="186"');
       s = s.replace('x="144" y="334"', 'x="142" y="329"');
@@ -519,13 +628,21 @@ const JOBS = [
       for (const drop of ['R. Loire', 'R. Rhine', 'SWISS CONFED.', 'PORTUGAL', 'Santander', 'Dublin (The Pale)', 'MADRID']) {
         s = removeTextMatching(s, drop, true);
       }
-      // Shift IRELAND left & HOLY ROMAN EMPIRE down-right & SPAIN label slightly right
+      // Restore Portugal polygon if absent from source
+      s = injectPortugalSvg(s, buildPortugalPathForEeeL1());
+      // Shift IRELAND left, HOLY ROMAN EMPIRE down-right, SPAIN east, LONDON inland, SCOTLAND west, Irish Sea south
       s = s.replace('x="403" y="261.3"', 'x="362" y="260"');
       s = s.replace(/<tspan x="403"/g, '<tspan x="362"');
       s = s.replace('x="774.8" y="278.7"', 'x="805" y="294"');
       s = s.replace(/<tspan x="774\.8"/g, '<tspan x="805"');
-      s = s.replace('x="474.2" y="596.5"', 'x="484" y="598"');
-      s = s.replace(/<tspan x="474\.2"/g, '<tspan x="484"');
+      s = s.replace('x="474.2" y="596.5" text-anchor="middle" class="lbl-esp"', 'x="504" y="596" text-anchor="middle" class="lbl-esp kdp-halo"');
+      s = s.replace(/<tspan x="474\.2"/g, '<tspan x="504"');
+      s = s.replace('x="358" y="112" text-anchor="middle" class="lbl-sct"', 'x="336" y="110" text-anchor="middle" class="lbl-sct kdp-halo"');
+      s = s.replace(/<tspan x="358"/g, '<tspan x="336"');
+      s = s.replace(
+        '<text data-check-box="1" x="467.7" y="223.9" text-anchor="middle" class="sea-lbl-xs">Irish Sea</text>',
+        '<text data-check-box="1" x="456" y="229" text-anchor="middle" class="sea-lbl-xs kdp-halo">Irish Sea</text>'
+      );
       // Simplify wordy callouts into punchy GCSE phrases
       s = s.replace('French Garrison • Jul 1560 Treaty of Edinburgh', 'French garrison · 1560 Treaty');
       s = s.replace('Philip II • Vital English Wool Trade &amp; 14% Loans', 'Philip II · Wool trade &amp; loans');
@@ -543,7 +660,7 @@ const JOBS = [
       // Separate ENGLAND & WALES upward slightly from LONDON dot
       s = s.replace('x="526.3" y="269.4"', 'x="520" y="254"');
       s = s.replace(/<tspan x="526\.3"/g, '<tspan x="520"');
-      s = s.replace('x="548.9" y="307.4"', 'x="556" y="313"');
+      s = s.replace('x="548.9" y="307.4" text-anchor="end" class="city-lbl-maj"', 'x="546" y="308" text-anchor="end" class="city-lbl-maj kdp-halo"');
       // Fix Madrid/Spain inside 666 viewBox
       s = s.replace('y="596.5"', 'y="598"');
       s = s.replace(/<tspan x="([0-9.]+)" dy="(10|10\.2|10\.8|11|11\.2)"/g, '<tspan x="$1" dy="14.5"');
@@ -594,8 +711,11 @@ const JOBS = [
       );
       // Push ENGLISH CHANNEL comfortably south into open sea
       s = s.replace('x="508.1" y="633.2"', 'x="545" y="628"');
-      // Tighten long text slightly so boosted font never clips right edge
-      s = s.replace('NORTHERN CATHOLIC STRONGHOLDS', 'NORTHERN CATHOLIC HEARTLANDS');
+      // Tighten long text slightly without overwriting header title
+      s = s.replace('<tspan x="630.5" dy="0">NORTHERN CATHOLIC STRONGHOLDS</tspan>', '<tspan x="630.5" dy="0">NORTHERN CATHOLIC HEARTLANDS</tspan>');
+      s = s.replace('class="site-bold"><tspan x="649"', 'class="site-bold kdp-halo"><tspan x="649"');
+      s = s.replace('x="440.2" y="421.1" text-anchor="middle" class="polity-lbl">WALES', 'x="424" y="406" text-anchor="middle" class="polity-lbl kdp-halo">WALES');
+      s = s.replace('x="366" y="321.1" text-anchor="middle" class="sea-lbl-sm">IRISH SEA', 'x="346" y="324" text-anchor="middle" class="sea-lbl-sm kdp-halo">IRISH SEA');
       s = s.replace('4. Tutbury (1569) &amp; Chartley (1585–86)', '4. Tutbury &amp; Chartley (1569–86)');
       s = s.replace('5. Fotheringhay Castle (Feb 1587)', '5. Fotheringhay (Feb 1587)');
       s = s.replace('3. Sheffield Manor (1570–84)', '3. Sheffield (1570–84)');
@@ -660,6 +780,12 @@ const JOBS = [
       s = s.replace(/<tspan x="579\.9"/g, '<tspan x="570"');
       s = s.replace('x="670" y="448"', 'x="694" y="444"');
       s = s.replace(/<tspan x="670"/g, '<tspan x="694"');
+      // Nudge English Channel, North Sea, Tilbury Camp & ENGLAND & WALES halo
+      s = s.replace('x="530.9" y="421.3" text-anchor="middle" class="sea-lbl-sm" transform="rotate(-12 530.9 421.3)">English Channel', 'x="538" y="438" text-anchor="middle" class="sea-lbl-sm kdp-halo" transform="rotate(-12 538 438)">English Channel');
+      s = s.replace('x="608" y="246" text-anchor="middle" class="sea-lbl">North Sea', 'x="634" y="236" text-anchor="middle" class="sea-lbl kdp-halo">North Sea');
+      s = s.replace('x="592" y="338" text-anchor="middle" class="city-lbl"', 'x="582" y="336" text-anchor="middle" class="city-lbl kdp-halo"');
+      s = s.replace(/<tspan x="592"/g, '<tspan x="582"');
+      s = s.replace('class="lbl-eng"><tspan x="558"', 'class="lbl-eng kdp-halo"><tspan x="558"');
       // Shift Stage 7 slightly left inside Atlantic Ocean
       s = s.replace('x="405" y="198.7"', 'x="395" y="194"');
       s = s.replace(/<tspan x="405"/g, '<tspan x="395"');
@@ -696,7 +822,7 @@ const JOBS = [
       s = s.replace('26 Tons Silver &amp; Gold (£140,000 Prize)', '£140k silver prize');
       s = s.replace('California Claimed for Queen Elizabeth I', 'California claimed');
       s = s.replace('Sultan’s Spice Treaty &amp; 6 Tons of Cloves', 'Clove trade treaty');
-      s = s.replace('Rounds Africa → 4,700% Profit &amp; Deptford Knighthood', '4,700% return · Knighted');
+      s = s.replace('Rounds Africa → 4,700% Profit &amp; Deptford Knighthood', 'Jun 1580 · Homeward leg');
       s = s.replace('1. Plymouth (England)', '1. Plymouth');
       s = s.replace('2. Strait of Magellan (Aug–Sep 1578)', '2. Magellan Strait (1578)');
       s = s.replace('3. Cacafuego Captured (1 Mar 1579)', '3. Cacafuego (Mar 1579)');
@@ -715,7 +841,7 @@ const JOBS = [
       s = s.replace(/<tspan x="131\.3"/g, '<tspan x="136"');
       s = s.replace('x="452.5" y="221.3"', 'x="442" y="206"');
       s = s.replace(/<tspan x="452\.5"/g, '<tspan x="442"');
-      s = s.replace('x="388.4" y="276.8"', 'x="396" y="286"');
+      s = s.replace('x="388.4" y="276.8" text-anchor="middle" class="sea-lbl">North Atlantic Ocean', 'x="316" y="294" text-anchor="middle" class="sea-lbl kdp-halo">North Atlantic Ocean');
       s = s.replace('x="927.9" y="434"', 'x="926" y="424"');
       s = s.replace(/<tspan x="927\.9"/g, '<tspan x="926"');
       return s;
@@ -775,6 +901,7 @@ function registerInRightsDb(jobs) {
 async function main() {
   patchLiveColdWarMap2();
   patchLiveCmeMap1();
+  patchLiveEeeMap1Portugal();
 
   for (const job of JOBS) {
     const raw = fs.readFileSync(path.join(ROOT, job.src), 'utf8');

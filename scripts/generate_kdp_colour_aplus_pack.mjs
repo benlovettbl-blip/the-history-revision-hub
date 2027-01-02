@@ -59,44 +59,44 @@ const BOOKS = [
   {
     unitId: 'weimar_nazi_germany',
     shortKey: 'weimar',
-    folder: 'weimar_colour_v3',
-    previewDir: 'temp_backups/kdp_previews_weimar_v3_final',
+    folder: 'weimar_colour_96p_v4',
+    previewDir: 'temp_backups/kdp_wave5/final_weimar_nazi_germany',
     paperPill: 'PAPER 3 · 1HI0/31',
     shortTitle: 'Weimar & Nazi Germany',
     years: '1918–1939',
-    heroSub: '92 Colour Pages · Recall · 3 Atlas Maps · 7 Models',
+    heroSub: '96 Colour Pages · Recall · 3 Atlas Maps · 7 Models',
     accent: '#5B2349',
     accentSoft: '#F9A8D4',
-    pages: 92,
+    pages: 96,
     shots: {
       topic: 'p06.png',
-      model: 'p82.png',
+      model: 'p86.png',
       map: 'p09.png',
-      recallL: 'p34.png',
-      recallR: 'p35.png',
+      recallL: 'p36.png',
+      recallR: 'p37.png',
     },
-    // Padded QR masks for topic page (verified pixel bounds + generous safety margin)
+    // Padded QR masks covering paired header QRs (Open Lesson + Quick Story) + photo Audio QR
     topicQrMasks: [
-      { x: 0.846, y: 0.025, w: 0.102, h: 0.075, label: 'AUDIO' },
-      { x: 0.842, y: 0.296, w: 0.098, h: 0.106, label: 'AUDIO' },
+      { x: 0.778, y: 0.020, w: 0.172, h: 0.082, label: 'AUDIO' },
+      { x: 0.838, y: 0.292, w: 0.108, h: 0.098, label: 'AUDIO' },
     ],
     topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.455 },
     topicBotBox: { left: 0.02, top: 0.560, width: 0.96, height: 0.375 },
     topicBarTitle: 'Inside Every Topic Page · Timeline, Debate & Verdict',
-    topicCaps: ['Top Half · Timeline, Clear Notes & Audio Photo', 'Lower Half · Debate, Exam Verdict & Active Studio'],
+    topicCaps: ['Top Half · Timeline, Clear Notes & Archive Photo', 'Lower Half · Debate, Exam Verdict & Active Studio'],
     modelHeaderBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.115 },
     modelProseBox: { left: 0.02, top: 0.135, width: 0.59, height: 0.725 },
     modelCalloutBox: { left: 0.61, top: 0.135, width: 0.37, height: 0.735 },
     modelBottomBox: { left: 0.02, top: 0.872, width: 0.96, height: 0.068 },
     modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
     mapExtract: { mode: 'rotated90', left: 0.122, top: 0.052, width: 0.760, height: 0.879 },
-    recallCropH: 0.66,
+    recallCropH: 0.96,
     altPrefix: 'Edexcel GCSE History Weimar Nazi Germany 1918-39',
-    coverCropRatio: { spineIn: 0.20718 },
+    coverCropRatio: { spineIn: 0.21619 },
     nativeCopy: [
       {
         heading: 'All-in-One Value: Guide, Workbook, Mock Paper & Audio in One Book',
-        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 3 Option 31 (1HI0/31), this 92-page full-colour paperback replaces a separate revision guide, write-in workbook, mock exam paper, and audio app — with genuine museum photographs and zero AI artwork.',
+        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 3 Option 31 (1HI0/31), this 96-page full-colour paperback replaces a separate revision guide, write-in workbook, mock exam paper, and audio app — with genuine museum photographs and zero AI artwork.',
       },
       {
         heading: 'Every Topic Page Teaches Grade 8-9 Thinking Without Clutter',
@@ -117,7 +117,7 @@ const BOOKS = [
     ],
     comparisonRow: {
       paper: 'Paper 3 (1HI0/31)',
-      pages: '92 Full-Colour',
+      pages: '96 Full-Colour',
       recall: '16 Facing Spreads',
       maps: '3 Giant Atlas Maps',
       models: 'Mock Paper + 7 Models',
@@ -127,25 +127,25 @@ const BOOKS = [
   {
     unitId: 'cme_new',
     shortKey: 'cme',
-    folder: 'cme_colour_86p_v14',
-    previewDir: 'temp_backups/kdp_previews_cme_v14',
+    folder: 'cme_colour_90p_v15',
+    previewDir: 'temp_backups/kdp_wave5/final_cme_new',
     paperPill: 'PAPER 2 · 1HI0/P5',
     shortTitle: 'Conflict in the Middle East',
     years: '1945–1995',
-    heroSub: '86 Colour Pages · Recall · 7 Atlas Maps · 5 Models',
+    heroSub: '90 Colour Pages · Recall · 7 Atlas Maps · 5 Models',
     accent: '#0F766E',
     accentSoft: '#5EEAD4',
-    pages: 86,
+    pages: 90,
     shots: {
       topic: 'p07.png',
-      model: 'p75.png',
+      model: 'p79.png',
       map: 'p08.png',
-      recallL: 'p32.png',
-      recallR: 'p33.png',
+      recallL: 'p34.png',
+      recallR: 'p35.png',
     },
     topicQrMasks: [
-      { x: 0.840, y: 0.025, w: 0.112, h: 0.075, label: 'AUDIO' },
-      { x: 0.842, y: 0.300, w: 0.102, h: 0.106, label: 'AUDIO' },
+      { x: 0.778, y: 0.020, w: 0.172, h: 0.082, label: 'AUDIO' },
+      { x: 0.840, y: 0.296, w: 0.108, h: 0.112, label: 'AUDIO' },
     ],
     topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.455 },
     topicBotBox: { left: 0.02, top: 0.560, width: 0.96, height: 0.375 },
@@ -156,13 +156,13 @@ const BOOKS = [
     modelBottomBox: { left: 0.02, top: 0.820, width: 0.96, height: 0.115 },
     modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
     mapExtract: { mode: 'portrait', left: 0.04, top: 0.075, width: 0.92, height: 0.795 },
-    recallCropH: 0.66,
+    recallCropH: 0.96,
     altPrefix: 'Edexcel GCSE History Middle East 1945-95',
-    coverCropRatio: { spineIn: 0.19367 },
+    coverCropRatio: { spineIn: 0.20268 },
     nativeCopy: [
       {
         heading: 'All-in-One Value: Guide, Workbook, Mock Paper & Audio in One Book',
-        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 2P Option P5 (1HI0/P5), this 86-page full-colour paperback replaces a separate revision guide, write-in workbook, mock exam paper, and audio app — balanced historical perspectives with zero AI artwork.',
+        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 2P Option P5 (1HI0/P5), this 90-page full-colour paperback replaces a separate revision guide, write-in workbook, mock exam paper, and audio app — balanced historical perspectives with zero AI artwork.',
       },
       {
         heading: 'Every Topic Page Builds Balanced, Grade 8-9 Understanding',
@@ -173,7 +173,7 @@ const BOOKS = [
         body: 'Includes a complete Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8-9 model answers (Q1a+b, Q2 narrative, and all three Q3 options), plus a Grade 5 to Grade 9 Upgrade Clinic. Highlighted prose, margin callouts, and causal-link diagrams show exactly how top marks are earned — zero colour print budget wasted on blank booklets.',
       },
       {
-        heading: '5-Minute Parent Check, 7 Giant Maps & Included Studio Audio',
+        heading: '5-Minute Parent Check, 7 Giant Atlas Maps & Included Studio Audio',
         body: 'Open any of the 15 facing Active Recall spreads flat: hold the left-hand 1-Min Recall Key (no History degree needed) while your teenager writes or speaks on 8.5 mm lines, then green-pen gaps together. Includes 7 giant full-page historical atlas maps (1947 Partition through Oslo II), 80 quiz questions with bolded answers, a 4-page fillable timeline, and included British two-voice Studio Audio.',
       },
       {
@@ -183,7 +183,7 @@ const BOOKS = [
     ],
     comparisonRow: {
       paper: 'Paper 2P (1HI0/P5)',
-      pages: '86 Full-Colour',
+      pages: '90 Full-Colour',
       recall: '15 Facing Spreads',
       maps: '7 Giant Atlas Maps',
       models: 'Mock Paper + 5 Models',
@@ -193,25 +193,24 @@ const BOOKS = [
   {
     unitId: 'gcse_cold_war',
     shortKey: 'cold_war',
-    folder: 'cold_war_colour_86p_v7',
-    previewDir: 'temp_backups/kdp_previews_cw_v7',
+    folder: 'cold_war_colour_90p_v8',
+    previewDir: 'temp_backups/kdp_wave5/final_gcse_cold_war',
     paperPill: 'PAPER 2 · 1HI0/P4',
     shortTitle: 'The Cold War',
     years: '1941–1991',
-    heroSub: '86 Colour Pages · Recall · 8 Atlas Maps · 5 Models',
+    heroSub: '90 Colour Pages · Recall · 6 Giant Maps · 5 Models',
     accent: '#8B1E2D',
     accentSoft: '#FDA4AF',
-    pages: 86,
+    pages: 90,
     shots: {
       topic: 'p16.png',
-      model: 'p75.png',
+      model: 'p79.png',
       map: 'p17.png',
-      recallL: 'p46.png',
-      recallR: 'p47.png',
+      recallL: 'p48.png',
+      recallR: 'p49.png',
     },
     topicQrMasks: [
-      { x: 0.855, y: 0.025, w: 0.088, h: 0.072, label: 'AUDIO' },
-      { x: 0.832, y: 0.300, w: 0.104, h: 0.106, label: 'AUDIO' },
+      { x: 0.778, y: 0.020, w: 0.172, h: 0.082, label: 'AUDIO' },
     ],
     topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.455 },
     topicBotBox: { left: 0.02, top: 0.560, width: 0.96, height: 0.375 },
@@ -221,26 +220,26 @@ const BOOKS = [
     modelCalloutBox: { left: 0.61, top: 0.135, width: 0.37, height: 0.675 },
     modelBottomBox: { left: 0.02, top: 0.820, width: 0.96, height: 0.115 },
     modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
-    mapExtract: { mode: 'portrait', left: 0.04, top: 0.042, width: 0.92, height: 0.495 },
-    recallCropH: 0.66,
+    mapExtract: { mode: 'rotated90', left: 0.122, top: 0.052, width: 0.760, height: 0.879 },
+    recallCropH: 0.96,
     altPrefix: 'Edexcel GCSE History Cold War 1941-91',
-    coverCropRatio: { spineIn: 0.19367 },
+    coverCropRatio: { spineIn: 0.20268 },
     nativeCopy: [
       {
         heading: 'All-in-One Value: Guide, Workbook, Mock Paper & Audio in One Book',
-        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 2P Option P4 (1HI0/P4), this 86-page full-colour paperback replaces a separate revision guide, write-in workbook, mock exam paper, and audio app — genuine museum archives with zero AI artwork.',
+        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 2P Option P4 (1HI0/P4), this 90-page full-colour paperback replaces a separate revision guide, write-in workbook, mock exam paper, and audio app — genuine museum archives with zero AI artwork.',
       },
       {
         heading: 'Every Topic Page Makes 50 Years of Crises Immediately Clear',
-        body: 'Covers 1917-41 roots, 12 full-colour topic pages, 5 Crisis Deep Dives, Treaties, Leaders Matrix, 1989-91 Domino Collapse, and Trap Buster. Each topic page pairs a 4-step micro-timeline, stat tiles, Western vs Eastern perspectives, an Exam Verdict, and three Active Revision Studio tasks.',
+        body: 'Covers 1917-41 roots, 12 full-colour topic pages, 7 Deep Dives & Visual Focus pages, Treaties, Leaders Matrix, 1989-91 Domino Collapse, and Trap Buster. Each topic page pairs a 4-step micro-timeline, stat tiles, Western vs Eastern perspectives, an Exam Verdict, and three Active Revision Studio tasks.',
       },
       {
         heading: 'Grade 8-9 Model Answers — Decoded Sentence by Sentence',
         body: 'Includes a complete Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8-9 model answers (Q1a+b, Q2 narrative, and all three Q3 options), plus a Grade 5 to Grade 9 Upgrade Clinic. Highlighted prose, margin callouts, and causal stage boxes show exactly how top marks are won — zero colour print budget wasted on empty writing booklets.',
       },
       {
-        heading: '5-Minute Parent Check, 8 Giant Maps & Included Studio Audio',
-        body: 'Open any of the 12 facing Active Recall spreads flat: hold the left-hand 1-Min Recall Key (no History degree needed) while your teenager writes or speaks on 8.5 mm lines, then green-pen gaps together. Includes 8 giant full-page historical atlas maps (Four Zones through 1991), 80 quiz questions with bolded answers, a 4-page fillable timeline, and included British two-voice Studio Audio.',
+        heading: '5-Minute Parent Check, 6 Giant Rotated Maps & Included Studio Audio',
+        body: 'Open any of the 12 facing Active Recall spreads flat: hold the left-hand 1-Min Recall Key (no History degree needed) while your teenager writes or speaks on 8.5 mm lines, then green-pen gaps together. Includes 6 giant full-page historical atlas maps (turn sideways for crisp geography, Four Zones through 1991), 80 quiz questions with bolded answers, a 4-page fillable timeline, and included British two-voice Studio Audio.',
       },
       {
         heading: 'Consistent Full-Colour Edexcel GCSE History Series',
@@ -249,9 +248,9 @@ const BOOKS = [
     ],
     comparisonRow: {
       paper: 'Paper 2P (1HI0/P4)',
-      pages: '86 Full-Colour',
+      pages: '90 Full-Colour',
       recall: '12 Facing Spreads',
-      maps: '8 Giant Atlas Maps',
+      maps: '6 Giant Rotated Maps',
       models: 'Mock Paper + 5 Models',
       audio: 'Included (No App)',
     },
@@ -259,26 +258,26 @@ const BOOKS = [
   {
     unitId: 'edexcel_medicine',
     shortKey: 'medicine',
-    folder: 'medicine_colour_128p_v10',
-    previewDir: 'temp_backups/kdp_previews_med_v10',
+    folder: 'medicine_colour_132p_v11',
+    previewDir: 'temp_backups/kdp_wave5/final_edexcel_medicine',
     paperPill: 'PAPER 1 · 1HI0/11',
     shortTitle: 'Medicine in Britain',
     years: 'c1250–present',
-    heroSub: '128 Colour Pages · Recall · Ypres Atlas · 7 Models',
+    heroSub: '132 Colour Pages · Recall · Ypres Atlas · 7 Models',
     accent: '#1E3A8A',
     accentSoft: '#93C5FD',
-    pages: 128,
+    pages: 132,
     shots: {
       topic: 'p24.png',
-      model: 'p112.png',
+      model: 'p116.png',
       map: 'p33.png',
-      recallL: 'p44.png',
-      recallR: 'p45.png',
+      recallL: 'p46.png',
+      recallR: 'p47.png',
     },
     topicQrMasks: [
-      { x: 0.846, y: 0.025, w: 0.102, h: 0.075, label: 'AUDIO' },
-      { x: 0.422, y: 0.365, w: 0.080, h: 0.068, label: 'AUDIO' },
-      { x: 0.868, y: 0.365, w: 0.080, h: 0.068, label: 'AUDIO' },
+      { x: 0.840, y: 0.020, w: 0.112, h: 0.082, label: 'AUDIO' },
+      { x: 0.422, y: 0.355, w: 0.080, h: 0.078, label: 'AUDIO' },
+      { x: 0.868, y: 0.355, w: 0.080, h: 0.078, label: 'AUDIO' },
     ],
     topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.425 },
     topicBotBox: { left: 0.02, top: 0.440, width: 0.96, height: 0.490 },
@@ -290,13 +289,13 @@ const BOOKS = [
     modelBottomBox: { left: 0.02, top: 0.875, width: 0.96, height: 0.070 },
     modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
     mapExtract: { mode: 'rotated90', left: 0.122, top: 0.052, width: 0.760, height: 0.879 },
-    recallCropH: 0.66,
+    recallCropH: 0.96,
     altPrefix: 'Edexcel GCSE History Medicine c1250-present',
-    coverCropRatio: { spineIn: 0.28826 },
+    coverCropRatio: { spineIn: 0.29726 },
     nativeCopy: [
       {
-        heading: 'All-in-One Value: 128 Full-Colour Pages Replacing 2-3 Guides',
-        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 1 Option 11 (1HI0/11), this 128-page full-colour paperback covers c1250-present plus the Western Front (1914-18) — replacing a separate revision guide, write-in workbook, mock paper, and audio app.',
+        heading: 'All-in-One Value: 132 Full-Colour Pages Replacing 2-3 Guides',
+        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 1 Option 11 (1HI0/11), this 132-page full-colour paperback covers c1250-present plus the Western Front (1914-18) — replacing a separate revision guide, write-in workbook, mock paper, and audio app.',
       },
       {
         heading: '7 Visual Focus Guides Turn Complex History Into Memorable Stories',
@@ -317,7 +316,7 @@ const BOOKS = [
     ],
     comparisonRow: {
       paper: 'Paper 1 (1HI0/11)',
-      pages: '128 Full-Colour',
+      pages: '132 Full-Colour',
       recall: '27 Facing Spreads',
       maps: 'Western Front Atlas',
       models: 'Mock Paper + 7 Models',
@@ -327,24 +326,24 @@ const BOOKS = [
   {
     unitId: 'eee',
     shortKey: 'eee',
-    folder: 'eee_colour_v1',
-    previewDir: 'temp_backups/kdp_previews_eee_colour_v1',
+    folder: 'eee_colour_90p_v2',
+    previewDir: 'temp_backups/kdp_wave5/final_eee',
     paperPill: 'PAPER 2 · 1HI0/B4',
     shortTitle: 'Early Elizabethan England',
     years: '1558–1588',
-    heroSub: '86 Colour Pages · Recall · 7 Atlas Maps · 4 Models',
+    heroSub: '90 Colour Pages · Recall · 4 Giant Maps · 4 Models',
     accent: '#1B4D3E',
     accentSoft: '#6EE7B7',
-    pages: 86,
+    pages: 90,
     shots: {
       topic: 'p07.png',
-      model: 'p75.png',
+      model: 'p79.png',
       map: 'p22.png',
-      recallL: 'p38.png',
-      recallR: 'p39.png',
+      recallL: 'p40.png',
+      recallR: 'p41.png',
     },
     topicQrMasks: [
-      { x: 0.846, y: 0.025, w: 0.104, h: 0.078, label: 'AUDIO' },
+      { x: 0.778, y: 0.020, w: 0.172, h: 0.082, label: 'AUDIO' },
     ],
     topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.455 },
     topicBotBox: { left: 0.02, top: 0.569, width: 0.96, height: 0.366 },
@@ -354,26 +353,26 @@ const BOOKS = [
     modelCalloutBox: { left: 0.610, top: 0.178, width: 0.320, height: 0.520 },
     modelBottomBox: { left: 0.04, top: 0.794, width: 0.910, height: 0.136 },
     modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
-    mapExtract: { mode: 'portrait', left: 0.04, top: 0.045, width: 0.92, height: 0.482 },
-    recallCropH: 0.66,
+    mapExtract: { mode: 'rotated90', left: 0.122, top: 0.052, width: 0.760, height: 0.879 },
+    recallCropH: 0.96,
     altPrefix: 'Edexcel GCSE History Early Elizabethan England 1558-88',
-    coverCropRatio: { spineIn: 0.19367 },
+    coverCropRatio: { spineIn: 0.20268 },
     nativeCopy: [
       {
         heading: 'All-in-One Value: Guide, Workbook, Mock Paper & Audio in One Book',
-        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 2B Option B4 (1HI0/B4), this 86-page full-colour paperback replaces a separate revision guide, write-in workbook, mock exam paper, and audio app — genuine museum archives with zero AI artwork.',
+        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 2B Option B4 (1HI0/B4), this 90-page full-colour paperback replaces a separate revision guide, write-in workbook, mock exam paper, and audio app — genuine museum archives with zero AI artwork.',
       },
       {
         heading: 'Every Topic Page Makes 1558-88 Politics, Faith & Empire Clear',
-        body: 'Covers 1533-58 Tudor setup, 12 full-colour topic pages, 7 deep-dive focus pages, 14 key laws, a 30-Year Threat Wave, Trap Buster, and 16 colour portraits. Each topic page pairs a 4-step micro-timeline, stat tiles, balanced viewpoints, an Exam Verdict, and three Active Revision Studio tasks.',
+        body: 'Covers 1533-58 Tudor setup, 12 full-colour topic pages, 10 deep-dive focus pages, 14 key laws, a 30-Year Threat Wave, Trap Buster, and 16 colour portraits. Each topic page pairs a 4-step micro-timeline, stat tiles, balanced viewpoints, an Exam Verdict, and three Active Revision Studio tasks.',
       },
       {
         heading: 'Grade 8-9 Model Answers — Decoded Sentence by Sentence',
         body: 'Includes a complete Paper 2B Mock Exam Paper, 4 colour-annotated Grade 8-9 model answers (Q1a+b, Q2, Q3 and Q4), a Grade 5 to Grade 9 Upgrade Clinic, and 6 extra practice stems. Highlighted prose, right-margin examiner callouts, and 3-stage flow strips show exactly how top marks are earned — zero colour print budget wasted on blank booklets.',
       },
       {
-        heading: '5-Minute Parent Check, 7 Giant Maps & Included Studio Audio',
-        body: 'Open any of the 12 facing Active Recall spreads flat: hold the left-hand 1-Min Recall Key (no History degree needed) while your teenager writes or speaks on 8.5 mm lines, then green-pen gaps together. Includes 7 giant full-page historical atlas maps (1558 Threats through the 1588 Spanish Armada and Roanoke), 80 quiz questions with bolded answers, a 4-page fillable timeline, and included British two-voice Studio Audio.',
+        heading: '5-Minute Parent Check, 4 Giant Rotated Maps & Included Studio Audio',
+        body: 'Open any of the 12 facing Active Recall spreads flat: hold the left-hand 1-Min Recall Key (no History degree needed) while your teenager writes or speaks on 8.5 mm lines, then green-pen gaps together. Includes 4 giant full-page historical atlas maps (turn sideways for crisp geography, 1558 Threats through the 1588 Spanish Armada and Drake), 80 quiz questions with bolded answers, a 4-page fillable timeline, and included British two-voice Studio Audio.',
       },
       {
         heading: 'Consistent Full-Colour Edexcel GCSE History Series',
@@ -382,9 +381,9 @@ const BOOKS = [
     ],
     comparisonRow: {
       paper: 'Paper 2B (1HI0/B4)',
-      pages: '86 Full-Colour',
+      pages: '90 Full-Colour',
       recall: '12 Facing Spreads',
-      maps: '7 Giant Atlas Maps',
+      maps: '4 Giant Rotated Maps',
       models: 'Mock Paper + 4 Models',
       audio: 'Included (No App)',
     },
@@ -566,7 +565,7 @@ ${baseCss(book.accent, book.accentSoft)}
 .pill { display: inline-block; background: ${book.accent}; color: #FFFFFF; font-size: 13px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 7px 14px; border-radius: 3px; border: 1.5px solid #C9932F; margin-bottom: 18px; }
 .m1-left h1 { font-family: 'Cinzel', serif; font-size: 40px; line-height: 1.06; color: #FFFFFF; margin-bottom: 12px; letter-spacing: 0.01em; }
 .m1-years { font-family: 'Cinzel', serif; font-size: 27px; font-weight: 800; color: #F6CF78; letter-spacing: 0.08em; margin-bottom: 20px; }
-.m1-sub { font-size: 19px; font-weight: 700; color: #E2EBF5; line-height: 1.32; padding-top: 16px; border-top: 2px solid #C9932F; }
+.m1-sub { font-size: 18px; font-weight: 700; color: #E2EBF5; line-height: 1.32; padding-top: 16px; border-top: 2px solid #C9932F; }
 .m1-stage { position: relative; height: 520px; }
 .peek { position: absolute; background: #FFFFFF; border: 2px solid #CBD5E1; border-radius: 6px; box-shadow: 0 12px 24px rgba(0,0,0,0.42); overflow: hidden; }
 .peek img { width: 100%; height: 100%; object-fit: contain; display: block; background: #FFFFFF; }
@@ -582,7 +581,7 @@ ${baseCss(book.accent, book.accentSoft)}
       <div class="pill">Edexcel GCSE (9–1) History &middot; ${esc(book.paperPill)}</div>
       <h1>${esc(book.shortTitle)}</h1>
       <div class="m1-years">${esc(book.years)}</div>
-      <div class="m1-sub">${esc(book.heroSub).replace(/(\d+)\s+(Models|Atlas)/g, '$1&nbsp;$2')}</div>
+      <div class="m1-sub">${esc(book.heroSub).replace(/(\d+)\s+(Models|Atlas|Giant)/g, '$1&nbsp;$2')}</div>
     </div>
     <div class="m1-stage">
       <div class="peek p-map"><img src="${uris.mapHero}" alt=""></div>
@@ -597,7 +596,7 @@ ${baseCss(book.accent, book.accentSoft)}
 
 // Module 2: NEW Crown Jewel — Flagship Topic Page 2-Panel Close-Up
 function module2Html(book, uris) {
-  const caps = book.topicCaps || ['Top Half · Timeline, Clear Notes & Audio Photo', 'Lower Half · Debate, Exam Verdict & Active Studio'];
+  const caps = book.topicCaps || ['Top Half · Timeline, Clear Notes & Archive Photo', 'Lower Half · Debate, Exam Verdict & Active Studio'];
   return `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>
 ${baseCss(book.accent, book.accentSoft)}
 .m2-grid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px 22px 14px; align-items: stretch; min-height: 0; }
@@ -665,7 +664,7 @@ ${baseCss(book.accent, book.accentSoft)}
   <div class="top-stripe"></div>
   <div class="bar-hdr">
     <h2>Facing Active Recall &amp; Giant Historical Maps</h2>
-    <span>8.5 mm Write-In + Upright Atlas</span>
+    <span>8.5 mm Write-In + ${esc(book.comparisonRow.maps)}</span>
   </div>
   <div class="m4-grid">
     <div class="m4-panel">
@@ -698,12 +697,12 @@ ${baseCss(book.accent, book.accentSoft)}
 .m5-hdr { padding: 26px 32px 14px; text-align: center; }
 .m5-hdr h2 { font-family: 'Cinzel', serif; font-size: 31px; color: #FFFFFF; letter-spacing: 0.02em; margin-bottom: 6px; }
 .m5-hdr p { font-size: 16.5px; font-weight: 600; color: #FDE68A; }
-.m5-shelf { flex: 1; background: #FAF7F0; margin: 4px 22px 18px; border-radius: 9px; padding: 16px 12px 14px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; align-items: stretch; }
-.sr-card { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 6px; border-radius: 7px; border: 2px solid transparent; }
+.m5-shelf { flex: 1; background: #FAF7F0; margin: 4px 22px 18px; border-radius: 9px; padding: 14px 12px 12px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; align-items: start; }
+.sr-card { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 6px 8px; border-radius: 7px; border: 2px solid transparent; }
 .sr-card.active { background: #FFFFFF; border-color: ${book.accent}; box-shadow: 0 6px 16px rgba(15,23,42,0.12); }
-.sr-img { flex: 1; width: 100%; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.sr-img { flex: 0 0 292px; height: 292px; width: 100%; display: flex; align-items: center; justify-content: center; overflow: hidden; }
 .sr-img img { max-width: 100%; max-height: 290px; width: auto; height: auto; object-fit: contain; display: block; box-shadow: 0 8px 18px rgba(15,23,42,0.24); border-radius: 2px; }
-.sr-card b { font-size: 12.5px; color: #14233C; text-align: center; line-height: 1.16; }
+.sr-card b { font-size: 12.5px; color: #14233C; text-align: center; line-height: 1.16; min-height: 30px; display: flex; align-items: center; justify-content: center; }
 .sr-card span { font-size: 10.2px; font-weight: 800; color: ${book.accent}; text-align: center; }
 </style></head><body><div class="canvas navy-bg">
   <div class="top-stripe"></div><div class="gold-rule"></div>

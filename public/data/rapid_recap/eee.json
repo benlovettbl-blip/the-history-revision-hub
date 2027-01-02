@@ -129,7 +129,7 @@
         "badge": "VERDICT • KEY FACTOR",
         "winningNodeIndex": 0,
         "headline": "Legitimacy Doubts Shook Everything",
-        "sub": "Debts weakened power — disputed birth invited rivals",
+        "sub": "Debts weakened power, and disputed birth invited rivals.",
         "introSpoken": "Verdict: legitimacy doubts shook everything. Let's weigh all three.",
         "counter": "France held Calais and garrisoned Scotland under the Auld Alliance, turning domestic doubts into an immediate invasion threat in 1558."
       }
@@ -377,7 +377,7 @@
         "badge": "VERDICT • KEY FACTOR",
         "winningNodeIndex": 2,
         "headline": "Foreign Powers Raised the Threat",
-        "sub": "Home dissent simmered — foreign armies lit the fuse",
+        "sub": "Home dissent simmered, while foreign armies lit the fuse",
         "introSpoken": "Verdict: foreign powers raised the threat. Let's weigh all three.",
         "counter": "Northern Catholic nobility remained deeply stubborn inside England, giving foreign monarchs ready-made allies whenever rebellion seemed likely."
       }
@@ -937,7 +937,7 @@
           "boost": [
             "7 Aug fireships drift",
             "8 Aug Gravelines battle",
-            "Slow 2-wheel carts"
+            "Slow 2-wheel carriages"
           ],
           "boostDetails": [
             {
@@ -951,7 +951,7 @@
               "link": "English gunfire battered the fleet and pushed Medina Sidonia north past Parma."
             },
             {
-              "title": "Four-Wheel vs Two-Wheel Carts",
+              "title": "Four-wheel vs two-wheel carriages",
               "detail": "English bronze culverins sat on small four-wheeled carriages that rolled back for quick reloading. Spanish ships used clumsy two-wheeled carts and hoped soldiers could board enemy decks instead.",
               "link": "Faster reloading let English crews outshoot bigger Spanish ships safely from afar."
             }

@@ -413,7 +413,7 @@
       </g>
     </g>
     <g class="layer-oceans">
-      <text data-check-box="1" x="396" y="286" text-anchor="middle" class="sea-lbl">North Atlantic Ocean</text>
+      <text data-check-box="1" x="316" y="294" text-anchor="middle" class="sea-lbl kdp-halo">North Atlantic Ocean</text>
       <text data-check-box="1" x="492.7" y="534.8" text-anchor="middle" class="sea-lbl">South Atlantic Ocean</text>
       <text data-check-box="1" x="138.4" y="472.9" text-anchor="middle" class="sea-lbl"><tspan x="138.4" dy="0">Pacific Ocean</tspan><tspan x="138.4" dy="14.5" class="sea-lbl-sm">(“Spanish Lake” Breached, 1578–79)</tspan></text>
       <text data-check-box="1" x="780.9" y="494.8" text-anchor="middle" class="sea-lbl">Indian Ocean</text>
@@ -456,7 +456,7 @@
       <text data-check-box="1" x="926" y="424" text-anchor="middle" class="pin-title"><tspan x="926" dy="0">5. Ternate (Nov 1579)</tspan><tspan x="926" dy="14.5" class="pin-sub">Clove trade treaty</tspan></text>
       <line x1="594.6" y1="508.9" x2="627.3" y2="550.7" stroke="#b45309" stroke-width="1.35" />
       <circle cx="594.6" cy="508.9" r="4.6" fill="#b45309" stroke="#ffffff" stroke-width="1.5" />
-      <text data-check-box="1" x="632.3" y="552.7" text-anchor="start" class="pin-title"><tspan x="632.3" dy="0">6. Cape of Good Hope (1580)</tspan><tspan x="632.3" dy="14.5" class="pin-sub">4,700% return · Knighted</tspan></text>
+      <text data-check-box="1" x="632.3" y="552.7" text-anchor="start" class="pin-title"><tspan x="632.3" dy="0">6. Cape of Good Hope (1580)</tspan><tspan x="632.3" dy="14.5" class="pin-sub">Jun 1580 · Homeward leg</tspan></text>
     </g>
   </g>
 

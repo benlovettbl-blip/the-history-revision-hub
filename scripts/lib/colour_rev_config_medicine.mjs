@@ -142,10 +142,10 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
   const qRows = [
     ['Q1(a) & Q1(b)', 'Section A · 2 + 2 = 4m · ~5m', 5, 'Describe one feature of [topic A]. / Describe one feature of [topic B].', '1 valid feature + 1 specific supporting detail (date/fact/place) per item. Two completely separate features!', 'Never blend Q1a and Q1b into one essay or write vague generalities.', '“One feature of… was… For example, …”'],
     ['Q2(a) Utility', 'Section A · 8 marks · ~12m', 5, 'How useful are Sources A and B for an enquiry into…?', 'Judge BOTH sources separately: content quote + accurate own knowledge + NOP provenance (nature, origin, purpose) — strengths AND limits.', 'Do not say “biased = useless” or compare A vs B. Every source has utility.', '“Source A is useful for showing… However, its purpose as…”'],
-    ['Q2(b) Follow-Up', 'Section A · 4 marks · ~7m', 5, 'How could you follow up Source A/B to find out more about…?', '4 sharp lines: (1) Detail from content, (2) Enquiry question linked to stem, (3) Specific real archive/record, (4) What data inside answers Q2.', 'Never write generic “RAMC records”, “diary”, or “Google/interview”.', '“RAMC War Diaries at The National Archives (WO 95)…”'],
+    ['Q2(b) Follow-Up', 'Section A · 4 marks · ~7m', 5, 'How could you follow up Source A/B to find out more about…?', '4 sharp lines: (1) Detail from content, (2) Enquiry question linked to stem, (3) Specific real archive/record, (4) What data inside answers your question.', 'Never write generic “RAMC records”, “diary”, or “Google/interview”.', '“RAMC War Diaries at The National Archives (WO 95)…”'],
     ['Q3 Comparison', 'Section B · 4 marks · ~6m', 1, 'Explain one way in which [X] in period 1 was similar to / different from period 2.', 'ONE explained similarity OR difference backed by exact dated facts from BOTH named periods.', 'Describing both periods separately with zero explicit link caps at 2/4.', '“One similarity was… In c1250–c1500… Similarly, in c1500–c1700…”'],
     ['Q4 Explain Why', 'Section B · 12 marks · ~18m', 3, 'Explain why [change / continuity] in period… (2 bullets)', '3 developed PEEL paragraphs (3+ aspects required past 8/12) + exact dates + explicit link back to the exact stem words.', 'Sticking only to the 2 bullet prompts caps your mark at 8/12.', '“A third decisive reason was… Therefore, this caused…”'],
-    ['Q5 OR Q6', 'Section B · 16 + 4 SPaG · ~27m', 4, '[Statement.] How far do you agree? (Pick ONE only)', 'Balanced intro verdict + 3 distinct aspects (for & against) + sustained criteria + weighed conclusion. Keep SPaG & specialist terms crisp (+4m).', 'Never answer both Q5 and Q6. Avoid sitting on the fence with zero judgement.', '“While X mattered greatly, Y was more decisive overall because…”'],
+    ['Q5 OR Q6', 'Section B · 16 + 4 SPaG · ~27m', 4, '[Statement.] How far do you agree? (Pick ONE only)', 'Balanced intro verdict + 3 distinct aspects (for & against) + sustained criteria + balanced conclusion. Keep SPaG & specialist terms crisp (+4m).', 'Never answer both Q5 and Q6. Avoid sitting on the fence with zero judgement.', '“While X mattered greatly, Y was more decisive overall because…”'],
   ];
 
   pages.push(`
@@ -412,7 +412,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
         </div>
 
         <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[5].wash};border-left-color:${P.kt[5].main};color:#14233C;padding:12px 15px;">
-          <b style="color:${P.kt[5].main};">Examiner Check:</b> Total combined length is just <b>144 words</b> (zero parentheses) — clean, fast, and 100% anchored to the British Sector of the Western Front. Next: Q2(a) Source Utility on <b style="color:${P.kt[5].main};">p.&nbsp;${pQ2a}</b>.
+          <b style="color:${P.kt[5].main};">Examiner Check:</b> Total combined length is just <b>144 words</b> — clean, fast, and 100% anchored to the British Sector of the Western Front. Next: Q2(a) Source Utility on <b style="color:${P.kt[5].main};">p.&nbsp;${pQ2a}</b>.
         </div>
         ${c111.ftr}
       </div>
@@ -474,7 +474,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
         <div class="med-contrast" style="padding:9px 12px;">
           <div class="med-contrast-hd">LEVEL 2 VS LEVEL 3 UTILITY CONTRAST &mdash; 8/8 MARK-SCHEME BREAKDOWN</div>
           <table class="med-tbl">
-            <thead><tr><th style="width:17%;">Skill Checked</th><th style="width:41%;">Level 2 Ceiling (3–5 / 8 Marks)</th><th>Level 3 Full-Mark Model (7–8 / 8 Marks)</th></tr></thead>
+            <thead><tr><th style="width:17%;">Skill Checked</th><th style="width:41%;">Level 2 Ceiling (3–5 / 8 Marks)</th><th>Level 3 Full-Mark Model (6–8 / 8 Marks)</th></tr></thead>
             <tbody>
               <tr><td><b style="color:#991B1B;">Content &amp; Context</b></td><td>Describes the photo or copies quotes from Source B without testing whether conditions were typical across the sector.</td><td>Links Source A &amp; B details directly to <b>80,000+ shell-shock cases</b>, <b>lice-borne trench fever</b>, and <b>20,000+ trench-foot cases (1914–15)</b>.</td></tr>
               <tr><td><b style="color:#991B1B;">NOP Provenance</b></td><td>Dismisses Source A as &ldquo;biased War Office propaganda so useless&rdquo; or forgets to evaluate Source B&rsquo;s purpose.</td><td>Weighs <b>Brooks&rsquo;s official morale angle</b> (omits wounded men) and <b>standing orders&rsquo; purpose</b> (rules vs frontline reality) while keeping utility clear.</td></tr>
@@ -484,7 +484,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
         </div>
 
         <div class="wng-ex-note wng-ex-note-lt" style="background:#F5F3FF;border-left-color:#6D28D9;color:#14233C;padding:9px 14px;">
-          <b style="color:#6D28D9;">Model Word Count: 242 words (Zero Parentheses) &middot; Avoid This Trap:</b> Never write <i>&ldquo;Source A is official propaganda so it is useless.&rdquo;</i> Even censored photographs prove real trench conditions and what Britain chose to show the public.
+          <b style="color:#6D28D9;">Model Word Count: 242 words &middot; Avoid This Trap:</b> Never write <i>&ldquo;Source A is official propaganda so it is useless.&rdquo;</i> Even censored photographs prove real trench conditions and what Britain chose to show the public.
         </div>
         ${c112.ftr}
       </div>
@@ -567,7 +567,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
         </div>
 
         <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[5].wash};border-left-color:${P.kt[5].main};color:#14233C;">
-          <b style="color:${P.kt[5].main};">Quick Check:</b> Full 4/4 answers need just <b>105 words</b> (zero parentheses) in ~6–7 minutes. Revise all 5 Western Front archive categories on <b style="color:${P.kt[5].main};">p.&nbsp;${pArch}</b>.
+          <b style="color:${P.kt[5].main};">Quick Check:</b> Full 4/4 answers need just <b>105 words</b> in ~6–7 minutes. Revise all 5 Western Front archive categories on <b style="color:${P.kt[5].main};">p.&nbsp;${pArch}</b>.
         </div>
         ${c113.ftr}
       </div>
@@ -638,7 +638,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
         </div>
 
         <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[1].wash};border-left-color:${P.kt[1].main};color:#14233C;">
-          <b style="color:${P.kt[1].main};">Word Count Check: 149 words (Zero Parentheses) &middot; Clock Target: ~6 Minutes.</b> Notice how a single focused paragraph earns full marks cleanly. Next: Q4 Explain Why (12 marks) on <b style="color:${P.kt[1].main};">p.&nbsp;${pQ4}</b>.
+          <b style="color:${P.kt[1].main};">Word Count Check: 149 words &middot; Clock Target: ~6 Minutes.</b> Notice how a single focused paragraph earns full marks cleanly. Next: Q4 Explain Why (12 marks) on <b style="color:${P.kt[1].main};">p.&nbsp;${pQ4}</b>.
         </div>
         ${c114.ftr}
       </div>
@@ -696,7 +696,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
         </div>
 
         <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[3].wash};border-left-color:${P.kt[3].main};color:#14233C;">
-          <b style="color:${P.kt[3].main};">Word Count Check: 299 words (Zero Parentheses) &middot; Stay Inside c1700–c1900:</b> Keep blood loss as a quick mental note only — Landsteiner&rsquo;s ABO blood groups arrived in <b>1901</b> (Era 4). Next: Q5 Facing Spread on <b style="color:${P.kt[3].main};">pp.&nbsp;${pQ5a}–${pQ5b}</b>.
+          <b style="color:${P.kt[3].main};">Word Count Check: 299 words &middot; Stay Inside c1700–c1900:</b> Keep blood loss as a quick mental note only — Landsteiner&rsquo;s ABO blood groups arrived in <b>1901</b> (Era 4). Next: Q5 Facing Spread on <b style="color:${P.kt[3].main};">pp.&nbsp;${pQ5a}–${pQ5b}</b>.
         </div>
         ${c115.ftr}
       </div>
@@ -1086,7 +1086,7 @@ const PUBLIC_HEALTH_FLOW_SVG = `<svg viewBox="0 0 724 146" xmlns="http://www.w3.
     <text x="362" y="76" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">MPs backed &#163;3m</text>
     <text x="362" y="92" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">for Bazalgette&#8217;s</text>
     <text x="362" y="108" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">intercepting pipes</text>
-    <text x="362" y="128" text-anchor="middle" font-size="9.7" font-weight="800" fill="#B45309">82-mi main sewers</text>
+    <text x="362" y="128" text-anchor="middle" font-size="9.7" font-weight="800" fill="#B45309">82-mile sewers</text>
 
     <line x1="429" y1="73" x2="441" y2="73" stroke="#0F766E" stroke-width="2.4" marker-end="url(#phArr5)"/>
 
@@ -1201,7 +1201,7 @@ const SURGERY_MORTALITY_SVG = `<svg viewBox="0 0 724 184" xmlns="http://www.w3.o
   <rect x="250" y="115" width="20.8" height="11" rx="2" fill="#0F766E"/>
   <text x="278" y="124.5" font-family="Inter,Arial,sans-serif" font-size="10.5" font-weight="800" fill="#0F766E">&lt;5% (&#8722;40 pts)</text>
 
-  <text x="18" y="148" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="800" fill="#14233C">WWI Thomas Splint (1916)</text>
+  <text x="18" y="148" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="800" fill="#14233C">WW1 Thomas Splint (1916)</text>
   <rect x="250" y="133" width="332.8" height="11" rx="2" fill="#991B1B"/>
   <text x="590" y="142.5" font-family="Inter,Arial,sans-serif" font-size="10.5" font-weight="800" fill="#991B1B">80%</text>
   <rect x="250" y="146" width="83.2" height="11" rx="2" fill="#0F766E"/>
@@ -1310,7 +1310,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
               <figcaption style="padding-top:6px;"><b>Four Humours Wheel:</b> Health meant balancing Blood, Yellow Bile, Phlegm &amp; Black Bile across the seasons.</figcaption>
             </figure>
             <div class="med-vf1-locks" style="justify-content:space-between;gap:8px;">
-              <div class="med-sec-lbl" style="margin-bottom:0;color:var(--kt1);">Why Galen &amp; Church Held Power (c1250&#8211;1500)</div>
+              <div class="med-sec-lbl" style="margin-bottom:0;color:var(--kt1);">Why Galen &amp; Church Held Power (<span style="text-transform:none;">c</span>1250&#8211;1500)</div>
               ${locks.map(([hd, bd], i) => `<div class="med-c-rail v5-fac-card" style="--c:var(--kt1);--bg:#F8FAFC;"><b>${i + 1}. ${hd}</b><span>${bd}</span></div>`).join('')}
             </div>
           </div>
@@ -1547,12 +1547,12 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
     const lessonQrHtml = await makeLessonQrHtml('lesson_4_4', { idSuffix: 'vf5-44' });
     const posterImg = 'images/edexcel_medicine/kt4/med_kt4_4_s3_penicillin_saves_soldiers_poster.jpg';
     const { uri: posterUri } = await loadImageUri(posterImg, {
-      maxWidth: 900, maxHeight: 750, pageNo: pgNo, role: 'Visual Focus 5: WWII Penicillin Saves Soldiers Poster',
+      maxWidth: 900, maxHeight: 750, pageNo: pgNo, role: 'Visual Focus 5: WW2 Penicillin Saves Soldiers Poster',
     });
     const posterQr = await makeSourceQrHtml(posterImg, { topicId: 'lesson_4_4', idSuffix: 'vf5-poster', label: 'AUDIO', compact: true });
     const factors = [
       ['1 · Individuals &amp; Chance', '<strong>Fleming (1928)</strong> spotted mould killing bacteria. Oxford&rsquo;s <strong>Florey, Chain &amp; Heatley (1938&#8211;41)</strong> purified it using milk churns &amp; bedpans.', '#7C2D12'],
-      ['2 · WWII Wartime Urgency', 'The Blitz halted UK factories. Fear of gangrene pushed Florey &amp; Heatley to carry live spores to the USA in 1941 for <strong>D-Day (1944)</strong>.', '#3F5230'],
+      ['2 · WW2 Wartime Urgency', 'The Blitz halted UK factories. Fear of gangrene pushed Florey &amp; Heatley to carry live spores to the USA in 1941 for <strong>D-Day (1944)</strong>.', '#3F5230'],
       ['3 · US Government Funding', 'With UK firms stretched, the <strong>US government invested $80m</strong> (Pfizer, Merck, Squibb) via grants &amp; patents to scale up fast.', '#1D4ED8'],
       ['4 · Science &amp; Deep-Tank Tech', 'Peoria&rsquo;s USDA lab swapped flasks for <strong>deep-tank fermenters</strong>, corn-steep liquor &amp; melon mould &mdash; jumping output <strong>200&times;</strong>!', '#0F766E'],
     ];
@@ -1582,8 +1582,8 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
             <div class="med-pen-side v5-pen-side">
               <div class="v5-poster-wrap">
                 <figure class="med-c-fig">
-                  <img src="${posterUri}" alt="WWII Penicillin Saves Soldiers Lives poster" style="width:auto;max-width:100%;max-height:262px;display:block;margin:0 auto;border-radius:4px;">
-                  <figcaption${posterQr ? ' class="has-qr"' : ''}><div><b>WWII Poster:</b> State urgency scaled mould into an Allied lifeline by June 1944.</div>${posterQr}</figcaption>
+                  <img src="${posterUri}" alt="WW2 Penicillin Saves Soldiers Lives poster" style="width:auto;max-width:100%;max-height:262px;display:block;margin:0 auto;border-radius:4px;">
+                  <figcaption${posterQr ? ' class="has-qr"' : ''}><div><b>WW2 Poster:</b> State urgency scaled mould into an Allied lifeline by June 1944.</div>${posterQr}</figcaption>
                 </figure>
               </div>
               <div class="med-c-rail v5-brit-card" style="--c:var(--kt4);--bg:var(--kt4-w);">
@@ -1601,7 +1601,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
             <div class="med-sec-lbl" style="color:var(--kt4);margin-bottom:6px;">16-Mark Essay Firewall &mdash; Link 2 Factors &amp; Keep It British</div>
             <div class="v5-fw-grid">
               <div class="v5-fw-bad"><b>Weak (Max 8/16)</b><span>&ldquo;Fleming found mould, then Peoria made lots in corn juice for D-Day.&rdquo; <em>(Tells a story &amp; forgets Britain!)</em></span></div>
-              <div class="v5-fw-good"><b>Grade 8&ndash;9 Chain</b><span>&ldquo;British individuals discovered it, WWII &amp; $80m US aid scaled it, and the <strong>1948 NHS</strong> freed UK access.&rdquo;</span></div>
+              <div class="v5-fw-good"><b>Grade 8&ndash;9 Chain</b><span>&ldquo;British individuals discovered it, WW2 &amp; $80m US aid scaled it, and the <strong>1948 NHS</strong> freed UK access.&rdquo;</span></div>
             </div>
             <div class="v5-starter">
               <b>Model Sentence Starter:</b> <i>&ldquo;Although Alexander Fleming first spotted Penicillium mould in 1928, penicillin only became a mass British lifesaver after&hellip;&rdquo;</i>
@@ -1640,7 +1640,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
       ],
       [
         'Hospitals',
-        '<strong>1,100+ abbeys</strong>: &ldquo;care, not cure&rdquo;.',
+        '<strong>1,100+ hospitals</strong>: &ldquo;care, not cure&rdquo;.',
         '<strong>1536 Dissolution</strong>; charity wards &amp; pest houses.',
         '<strong>Nightingale (1854)</strong>: Scutari 42%&rarr;2%, pavilions.',
         '<strong>Free NHS (1948)</strong>: universal GP, ICU &amp; scans.',
@@ -1651,7 +1651,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
       ['2. Keep It British', 'Cite Pasteur/Koch/Peoria &mdash; then explain <strong>Britain&rsquo;s impact</strong> (Lister, NHS).', '#1E3A8A'],
       ['3. Snow &#8800; Koch', 'Snow proved <strong>water link</strong> (1854). <strong>Koch</strong> found the cholera microbe (1883).', '#0F766E'],
       ['4. 1848 vs 1875 Act', '<strong>1848</strong> = optional/weak. <strong>1875</strong> = compulsory clean water &amp; sewers.', '#B45309'],
-      ['5. No WWI Antibiotics', 'Penicillin came in <strong>1928 / WWII</strong>. WWI used <strong>debridement &amp; Carrel&#8211;Dakin</strong>.', '#3F5230'],
+      ['5. No WW1 Antibiotics', 'Penicillin came in <strong>1928 / WW2</strong>. WW1 used <strong>debridement &amp; Carrel&#8211;Dakin</strong>.', '#3F5230'],
       ['6. Theory Beat Cures', 'Vesalius &amp; Harvey fixed <em>knowledge</em> &mdash; daily cures waited until 1847+.', '#6D28D9'],
     ];
     return `
@@ -1788,7 +1788,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
     ['Church / Institutions', 'Controlled Latin texts &amp; jailed Roger Bacon; ran 1,100+ medieval &ldquo;care, not cure&rdquo; hospitals.', '#6D28D9'],
     ['Government &amp; Law', '1349 &amp; 1665 orders &rarr; 1853 Jab &amp; 1875 Health Act &rarr; 1948 NHS &amp; 2007 smoke ban.', '#0F766E'],
     ['Science &amp; Tech', 'Print press &rarr; microscope &rarr; Germ Theory, chloroform &rarr; X-rays, DNA, CT/MRI &amp; keyhole ops.', '#1D4ED8'],
-    ['War', 'Crimea (Nightingale), WWI (Thomas splint, X-rays, blood bank, Gillies), WWII (penicillin).', '#3F5230'],
+    ['War', 'Crimea (Nightingale), WW1 (Thomas splint, X-rays, blood bank, Gillies), WW2 (penicillin).', '#3F5230'],
     ['Communication', 'Latin copying &rarr; print &amp; Royal Society (1660; Phil. Trans. 1665) &rarr; telegrams &amp; instant digital trials.', '#B45309'],
     ['Attitudes in Society', 'Tradition &amp; laissez-faire slowed reform &rarr; 1867 vote &amp; NHS expectations sped lasting change.', '#475569'],
   ];
@@ -1829,7 +1829,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
 
         <div class="med-navy-callout">
           <div class="v5-nc-k">&#9733; LINK TWO FACTORS TO BREAK PAST 8/12 ON Q4 &amp; 12/16 ON Q5/Q6</div>
-          <div class="v5-nc-b"><span>Strong essays chain factors instead of listing them separately &mdash; e.g. <strong>Penicillin</strong> linked <em>Individuals</em> (Fleming, Florey, Chain) + <em>War</em> (WWII) + <em>Government</em> ($80m US cash) + <em>Science &amp; Tech</em> (deep-tank fermenters).</span></div>
+          <div class="v5-nc-b"><span>Strong essays chain factors instead of listing them separately &mdash; e.g. <strong>Penicillin</strong> linked <em>Individuals</em> (Fleming, Florey, Chain) + <em>War</em> (WW2) + <em>Government</em> ($80m US cash) + <em>Science &amp; Tech</em> (deep-tank fermenters).</span></div>
           <div class="v5-starter v5-starter-dark"><b>Essay Check:</b> <i>Does every paragraph name 1 factor, 1 dated British example, and 1 link back to the exact words of the question?</i></div>
         </div>
         ${cFoot('Q2(b) Archive &amp; 7 Factors Cheat-Sheet', k.main)}
@@ -1860,8 +1860,8 @@ export const MEDICINE_COLOUR_CONFIG = {
   fileBase: 'HistoryStep-Medicine-Colour-Active-Recall-KDP',
   coverCropBox: [0.015, 0.018, 0.970, 0.945],
   uploadPrices: [
-    [10.99, ' *(Recommended Launch — £2.28 net)*'],
-    [11.99, ' *(Post-25 Reviews Peak — £2.88 net)*'],
+    [10.99, ' *(Recommended Launch — £2.18 net)*'],
+    [11.99, ' *(Post-25 Reviews Peak — £2.78 net)*'],
     [12.99, ''],
   ],
 
@@ -1970,7 +1970,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       { title: 'Individuals & Ideas', sub: 'Vesalius · Snow · Lister · Fleming', color: '#7C2D12', subColor: '#FED7AA' },
       { title: 'Government & Law', sub: '1853 Jab · 1875 Act · 1948 NHS', color: '#0F766E', subColor: '#CCFBF1' },
       { title: 'Science & Tech', sub: 'Press · Microscopes · X-rays · DNA', color: '#1D4ED8', subColor: '#DBEAFE' },
-      { title: 'War & Attitudes', sub: 'Crimea · WWI · WWII · 1867 Vote', color: '#3F5230', subColor: '#E2E8C8' },
+      { title: 'War & Attitudes', sub: 'Crimea · WW1 · WW2 · 1867 Vote', color: '#3F5230', subColor: '#E2E8C8' },
     ],
   },
   finalRecallColLabel: 'FINAL 1-SENTENCE JUDGEMENT (1914–18)',
@@ -2025,6 +2025,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     lesson_5_3: 'Severe shrapnel wounds, 48-hour gas gangrene, and gas casualties forced the RAMC to build a rapid four-stage chain of evacuation (KT 5.4, p.&nbsp;36).',
     lesson_5_4: 'Moving casualties swiftly to railhead CCS hubs enabled frontline surgical experiments with debridement, Thomas splints, and mobile X-rays (KT 5.5, p.&nbsp;38).',
     lesson_5_5: 'Even after splints and debridement curbed shock and sepsis, severe blood loss and skull or facial wounds still demanded stored blood banks and specialist surgery (KT 5.6, p.&nbsp;39).',
+    lesson_5_6: 'Next: See KT 5.7 (p.&nbsp;40) for how RAMC war diaries, admission registers &amp; Field Ambulance logs become real Section A historical sources.',
   },
   quizPatches: {
     23: { q: 'Which German scientist identified anthrax (1876) and TB (1882) using staining and agar jelly?' },
@@ -2033,7 +2034,7 @@ export const MEDICINE_COLOUR_CONFIG = {
   p5BarRight: 'Q1 (4m) &middot; Q2a (8m) &middot; Q2b (4m) &middot; Q3 (4m) &middot; Q4 (12m) &middot; Q5/Q6 (16+4)',
   specChecklist: {
     totalPts: 29,
-    boardLine: 'Aligned Nominatively to Edexcel 1HI0/11 (2026+)',
+    boardLine: 'Aligned to Edexcel 1HI0/11 (2026+)',
     subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) across all 4 Thematic eras (Section B) and the Western Front (Section A).',
     startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; Key Laws &amp; 16 Portraits (<b>pp.&nbsp;41–43</b>).',
     mapBarRight: 'Visual Guides: pp. 11, 17, 23–24, 29, 31, 33, 37 &middot; Recall: pp. 46–99 &middot; Quiz: pp. 102–111 &middot; Exam &amp; Models: pp. 112–123 &middot; Timeline: pp. 124–128 &middot; Archives: p. 129',
@@ -2327,8 +2328,8 @@ export const MEDICINE_COLOUR_CONFIG = {
         .replace(/\.hub-mid \{[^}]+\}/, ".hub-mid { font-family: Georgia, serif; font-size: 16.5px; font-weight: 700; fill: #ffffff; }")
         .replace(/\.hub-sub \{[^}]+\}/, ".hub-sub { font-family: 'Inter', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #f1f5f9; }")
         .replace(/\.footer-line \{[^}]+\}/, ".footer-line { font-family: 'Inter', Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #1e293b; }")
-        .replace('<text x="364" y="547" text-anchor="middle" class="quad-sign" font-size="10.4">Excess: coughs</text>', '<text x="366" y="540" text-anchor="middle" class="quad-sign">Excess: coughs, mucus</text>')
-        .replace('<text x="556" y="547" text-anchor="middle" class="quad-sign" font-size="10.4">Excess: gloom</text>', '<text x="554" y="540" text-anchor="middle" class="quad-sign">Excess: gloom, lethargy</text>');
+        .replace('<text x="364" y="547" text-anchor="middle" class="quad-sign">Excess: coughs, mucus</text>', '<text x="378" y="545" text-anchor="middle" class="quad-sign" font-size="12.2"><tspan x="378" dy="0">Excess: coughs,</tspan><tspan x="378" dy="14">mucus</tspan></text>')
+        .replace('<text x="556" y="547" text-anchor="middle" class="quad-sign">Excess: gloom, lethargy</text>', '<text x="542" y="545" text-anchor="middle" class="quad-sign" font-size="12.2"><tspan x="542" dy="0">Excess: gloom,</tspan><tspan x="542" dy="14">lethargy</tspan></text>');
     }
     let out = svg
       .replace(/EDEXCEL GCSE HISTORY\s*(?:•|·)\s*PAPER 1\s*\([^)]+\):\s*/gi, 'HISTORYSTEP · ')
@@ -2658,7 +2659,7 @@ export const MEDICINE_COLOUR_CONFIG = {
 .page[data-page="118"] .wng-ex-note { padding: 10px 14px; font-size: 10.2px; }
 .page[data-page="119"] .wm-prose { gap: 10px; padding: 11px 6px 10px 2px; }
 .page[data-page="119"] .wm-prose-12 p { font-size: 13.75px; line-height: 1.51; }
-.page[data-page="119"] .wm-rail { gap: 10px; }
+.page[data-page="119"] .wm-rail { justify-content: flex-start; gap: 14px; }
 .page[data-page="119"] .wm-call { padding: 11px 13px; }
 .page[data-page="119"] .wm-call p { font-size: 10.5px; line-height: 1.42; }
 .page[data-page="120"] .wm-prose,
@@ -2705,8 +2706,8 @@ section.page[data-page="21"] .vr-fig .im-box { overflow: hidden; }
 section.page[data-page="21"] .vr-fig .im-box img { transform: scale(1.19) translateY(7.8%); transform-origin: center center; }
 
 /* p. 20 & p. 22: print-safe contrast/brightness lift for pale Nightingale Coxcomb & dark Punch Father Thames */
-section.page[data-page="20"] .vr-fig .im-box img { filter: contrast(1.18) saturate(1.22); }
-section.page[data-page="22"] .vr-fig .im-box img { filter: contrast(1.16) brightness(1.13); }
+section.page[data-page="20"] .vr-fig .im-box img { filter: contrast(1.26) saturate(1.32); }
+section.page[data-page="22"] .vr-fig .im-box img { filter: contrast(1.12) brightness(1.17) saturate(0.84); }
 
 /* p. 20 & p. 35: align KEY FIGURES flush at bottom of right column level with KEY TERMS */
 section.page[data-page="20"] .vr-col-r .vb-figs.v5d-figs,
@@ -2786,7 +2787,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
   ],
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>20</b> thematic pages across 4 eras', '<b>7</b> Western Front pages + Ypres map (p. 33)', 'Lesson, <b>Quick Story</b> &amp; Quick Story Audio QRs', 'Key Laws (p. 41) &amp; 16 portraits (pp. 42–43)'],
+    ['<b>20</b> thematic pages across 4 eras', '<b>7</b> Western Front pages + Ypres map (p. 33)', 'Open Lesson &amp; <b>Quick Story Audio</b> QRs', 'Key Laws (p. 41) &amp; 16 portraits (pp. 42–43)'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
     ['<b>80</b> quiz Qs + <b>Mark &amp; Fix</b> QRs', 'Paper 1 mock with Sources A &amp; B (pp. 113–114)', '<b>7</b> colour-annotated Grade 8–9 models', '5-page visual timeline (pp. 124–128)'],
   ],
@@ -2829,7 +2830,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
     <tr class="meta-row"><td class="toc-code" style="--c:var(--kt5);">ARCH</td><td>Western Front Q2(b) Follow-Up Archive &amp; 7 Factors Cheat-Sheet</td><td class="toc-pg">p. 129</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt5);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
     <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 130) &middot; Free Audio Hub (p. 131) &middot; Command Words &amp; Details (p. 132)</td><td class="toc-pg">pp. 130–132</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`,
   quizScoreboard: [
-    ['Medieval & Renaissance (102–103)', 'var(--kt1)'],
+    ['Medieval & Ren. (102–103)', 'var(--kt1)'],
     ['18th–19th Century (104–105)', 'var(--kt3)'],
     ['Modern Britain (106–107)', 'var(--kt4)'],
     ['Western Front & Mixed (108–109)', 'var(--kt5)'],
@@ -3582,7 +3583,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ['**Biggest scientific turning point in history** — destroyed miasma and explained infection.', 'Koch’s staining let labs worldwide identify new killer microbes rapidly.'],
         ['**Slow British acceptance:** took ~15–20 years for doctors to abandon bad-air beliefs.', 'Still lacked *antibiotics* to kill bacteria inside living bodies.'],
       ],
-      sig: ['Directly enabled **Lister (1865)**, **1875 Public Health Act**, **Ehrlich (1909)** & **penicillin**.', 'Core Paper 1 bridge between **theory and real-life cures**.'],
+      sig: ['Directly enabled **Lister (1865)**, Koch’s microbe hunting, later **1880s+ public health reforms**, **Ehrlich (1909)** & **penicillin**.', 'Core Paper 1 bridge between **theory and real-life cures**.'],
       figures: [['Louis Pasteur', 'Germ Theory (1861)'], ['Robert Koch', 'Anthrax, TB & cholera'], ['John Tyndall', 'Won over UK doctors']],
       terms: [
         ['Germ Theory', 'Microbes cause decay'], ['Spontaneous gen.', 'False “rot makes germs”'],
@@ -3672,7 +3673,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ['Transformed hospital **cleanliness, airflow, nursing status & building design** nationwide.', 'Data charts forced British government action on military & civic hygiene.'],
         ['**Still believed miasma** until the 1870s — fresh air alone couldn’t cure internal infections.', 'Voluntary hospitals barred incurable & infectious poor patients for decades.'],
       ],
-      sig: ['Shows **War (Crimea) + Individual + Statistics** driving rapid hospital reform.', 'Pair with **Lister (p. 21)** & **1875 Act (p. 22)** for 19th-century Q4/Q6 essays.'],
+      sig: ['Shows **War (Crimea) + Individual + Statistics** driving rapid hospital reform.', 'Pair with **Lister (p. 21)** & **1875 Act (p. 22)** for 19th-century Q4/Q6 essays.', 'Key **continuity limit:** Nightingale backed **miasma** until the 1870s — clean wards cut deaths without Germ Theory.'],
       figures: [['Florence Nightingale', '42% → 2%; 1859 book'], ['Mary Seacole', 'Frontline British Hotel'], ['Sidney Herbert', 'Sent nurses to Scutari']],
       terms: [
         ['Scutari', 'Crimean army hospital'], ['Pavilion ward', 'Airy separated wing'],
@@ -3724,7 +3725,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ['Chloroform', '1847 liquid vapour'], ['Antiseptic', 'Kills germs in wounds'],
         ['Black Period', '1847–70 sepsis spike'], ['Aseptic', 'Keeps all germs out'],
       ],
-      stats: [['1847', 'chloroform discovered'], ['46%→15%', 'Lister death drop'], ['1890s', 'aseptic rubber gloves']],
+      stats: [['1847', 'chloroform anaesthetic'], ['46%→15%', 'Lister death drop'], ['1890s', 'aseptic rubber gloves']],
       studio: [
         ['1 · Sketch', 'pencil', '1846 vs 1895 Theatre Sketch', 'Fold scrap paper in half. Sketch an **1846 ether theatre** (street coat, dirty tools) beside a **c.1895 aseptic theatre** (tiles, boiled kit, gloves).', '**Check:** 46% → 15% → <5%'],
         ['2 · Speak Aloud', 'speech', 'Explain the “Black Period”', 'Cover the page and explain aloud in 45 seconds why **chloroform (1847)** temporarily made surgical death rates rise until 1865.', '**Include:** Lister’s carbolic acid'],
@@ -3780,7 +3781,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
 
     // ---- KT 4: MODERN BRITAIN (c1900–present) ----
     {
-      id: 'lesson_4_1', ktNum: 4, ktCode: 'KT 4.1', dates: 'c1953–present',
+      id: 'lesson_4_1', ktNum: 4, ktCode: 'KT 4.1', dates: '1953–present',
       title: 'Genetics, DNA & the Human Genome Project',
       flow: [
         { k: 'Gap', t: 'Germs couldn’t explain **inherited disorders**' },
@@ -3887,7 +3888,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         { h: '2 · Access — National Insurance to NHS (1948)', b: [
           '**1911 National Insurance:** Covered sick *workers* only — leaving wives & children paying steep GP bills.',
           '**NHS (5 Jul 1948):** Built after the **1942 Beveridge Report** (“Five Giants”); **Aneurin Bevan** overcame BMA resistance to provide **free GP, hospital, dental & eye care for all**.',
-          '**Wartime catalyst:** WWII’s Emergency Medical Service proved state-run hospitals worked across the whole country.',
+          '**Wartime catalyst:** WW2’s Emergency Medical Service proved state-run hospitals worked across the whole country.',
         ]},
         { h: '3 · Modern — High-Tech Care & Mass Prevention', b: [
           '**Modern hospitals:** **Keyhole surgery**, laser eye ops, **kidney dialysis**, **organ transplants** (heart 1967) & robotic precision slashed recovery times.',
@@ -4132,8 +4133,8 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ['**Brodie helmets, anti-tetanus shots & Small Box Respirators** saved tens of thousands.', 'Kept gas deaths relatively low (~6,000 British) despite massive attacks.'],
         ['**Zero antibiotics existed in 1914–18** — deep soil infections still forced amputations.', 'Mustard gas burned skin *even when masks worked*, causing huge blindness tolls.'],
       ],
-      sig: ['Explains **why 1914 medicine failed** on the Western Front and forced rapid surgery experiments (→ p. 38).', 'Clear visual source link: **John Singer Sargent’s** *Gassed* (1919).'],
-      figures: [['Edward Harrison', 'Small Box Respirator'], ['John Singer Sargent', 'Painted Gassed (1919)'], ['Sir John French', 'Faced 1st Ypres gas']],
+      sig: ['Explains **why 1914 medicine failed** on the Western Front and forced rapid surgery experiments (→ p. 38).', 'Clear visual source link: **John Singer Sargent’s** *Gassed* (1919).', 'Q2(a) utility cue: Official war-artist painting shows mustard-gas blindness vividly — weigh against heroic composition.'],
+      figures: [['Edward Harrison', 'Small Box Respirator'], ['John Singer Sargent', 'Painted Gassed (1919)'], ['Sir John French', 'Faced 2nd Ypres gas (1915)']],
       terms: [
         ['Shrapnel', 'Exploding shell fragments'], ['Gas gangrene', 'Fast soil wound rot'],
         ['Phosgene', 'Delayed choking gas'], ['Brodie helmet', '1915 steel bowl helmet'],
@@ -4141,7 +4142,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
       ],
       stats: [['~58%', 'wounds from shrapnel'], ['Apr 1915', '1st chlorine gas (Ypres)'], ['1916', 'Small Box Respirator']],
       studio: [
-        ['1 · Sketch', 'pencil', 'Kit Evolution Line', 'Draw 2 arrows: **Cloth cap → Brodie helmet (1915)**; **Cotton pad → Small Box Respirator (1916)**.', '**Check:** ~80% head-cut'],
+        ['1 · Sketch', 'pencil', 'Kit Evolution Line', 'Draw 2 arrows: **Cloth cap → Brodie helmet (1915)**; **Cotton pad → Small Box Respirator (1916)**.', '**Check:** ~80% head-wound drop'],
         ['2 · Speak Aloud', 'speech', '3 Gases in Exact Order', 'Say aloud **Chlorine (Apr 1915)**, **Phosgene (Dec 1915)** & **Mustard gas (Jul 1917)** + 1 main symptom each.', '**Include:** ~6,000 gas deaths'],
         ['3 · Judge', 'scale', 'Why Wounds Turned Fatal', 'Write 2 sentences explaining why **manured soil** beat **no antibiotics** inside deep shrapnel wounds.', '**Check:** 24–48 hrs rot'],
       ],
@@ -4224,7 +4225,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ['**Huge survival leap:** Thomas splint alone cut broken-thigh mortality by three-quarters.', 'Mobile X-rays prevented blind probing that carried dirt deeper into flesh.'],
         ['**Carrel–Dakin needed clean piped water & beds** — impossible inside flooded cellars.', 'Only **6 mobile X-ray vans** served hundreds of miles of British trenches initially.'],
       ],
-      sig: ['**Classic Paper 1 essay pair:** *Early 20th-century context* + *Western Front experiments*.', 'Quote exact **80% → 20% death-rate drop** whenever mentioning the Thomas splint!'],
+      sig: ['**Classic Section A knowledge pair:** *Early 20th-century context* + *Western Front experiments*.', 'Quote exact **80% → 20% death-rate drop** whenever mentioning the Thomas splint!'],
       figures: [['Hugh Owen Thomas', 'Orthopaedic leg splint'], ['Carrel & Dakin', '1915 antiseptic tubes'], ['Marie Curie', 'Pioneered mobile X-rays']],
       terms: [
         ['Debridement', 'Cutting dead tissue out'], ['Carrel–Dakin', 'Tube bleach-wash'],
@@ -4266,10 +4267,10 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ]},
       ],
       pov: [
-        ['**Created modern blood banking** — saving millions in WWII & NHS hospitals ever since.', 'Gillies & Cushing pioneered **plastic surgery & neurosurgery** under extreme pressure.'],
+        ['**Created modern blood banking** — saving millions in WW2 & NHS hospitals ever since.', 'Gillies & Cushing pioneered **plastic surgery & neurosurgery** under extreme pressure.'],
         ['**Type O supplies stayed scarce** early on, limiting use to the gravest emergencies.', 'Early grafts still lacked **penicillin** — risking slow painful re-infection.'],
       ],
-      sig: ['**Unbeatable War-as-a-catalyst evidence** connecting WWI straight to modern hospitals.', 'Remember exact dates: **1901 ABO → 1915 citrate → 1916 glucose → Nov 1917 Cambrai**.'],
+      sig: ['**Unbeatable War-as-a-catalyst evidence** connecting WW1 straight to modern hospitals.', 'Remember exact dates: **1901 ABO → 1915 citrate → 1916 glucose → Nov 1917 Cambrai**.'],
       figures: [['Oswald Robertson', '1917 Cambrai blood bank'], ['Harvey Cushing', 'Magnet brain surgery'], ['Harold Gillies', 'Sidcup facial grafts']],
       terms: [
         ['Sodium citrate', 'Stops blood clotting'], ['Blood depot', 'Chilled stored bank'],
@@ -4280,7 +4281,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
       studio: [
         ['1 · Sketch', 'pencil', 'Blood-Storage Ladder', 'Draw 4 steps: **1901 ABO → 1915 citrate (2d) → 1916 glucose (4w) → Nov 1917 Cambrai depot**.', '**Check:** 22 Type O units'],
         ['2 · Speak Aloud', 'speech', 'Cushing & Gillies Duo', 'Say aloud **1 innovation and 1 result** for **Harvey Cushing (brain)** and **Harold Gillies (Sidcup face)**.', '**Include:** ~54%→29% · 5k+'],
-        ['3 · Judge', 'scale', 'Greatest WWI Legacy?', 'Write 2 sentences judging whether **blood banks** or **facial plastic surgery** helped NHS care most.', '**Check:** No penicillin yet'],
+        ['3 · Judge', 'scale', 'Greatest WW1 Legacy?', 'Write 2 sentences judging whether **blood banks** or **facial plastic surgery** helped NHS care most.', '**Check:** No penicillin yet'],
       ],
       imgs: [{ src: 'images/robertson_blood_depot_1917.jpg', cap: 'Capt. **Oswald Robertson’s** portable WW1 **blood transfusion kit** (1917)' }],
     },
@@ -4504,7 +4505,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
   examClock: [
     ['0–25 min', 'Section A (16 marks)', 'Q1a+b (5 min) · Q2a Utility (12 min) · Q2b 4-step Archive (6–8 min).'],
     ['25–49 min', 'Q3 & Q4 (16 marks)', 'Q3 comparison (6 min, both periods) · Q4 3-PEEL (18 min).'],
-    ['49–75 min', 'Q5 OR Q6 (16 + 4 SPaG)', 'Pick ONE only! Intro verdict, 3 aspects, weighed conclusion.'],
+    ['49–75 min', 'Q5 OR Q6 (16 + 4 SPaG)', 'Pick ONE only! Intro verdict, 3 aspects, balanced conclusion.'],
     ['75–80 min', 'SPaG Check', 'Check dates, terms & spelling on Q5/Q6 (+4 marks).'],
   ],
 
@@ -4606,7 +4607,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         { ktNum: 3, code: '3.5', dates: '1842–1875', title: 'Cholera, John Snow & 1875 Public Health Act', checkPages: 'Check: pp. 22–23',
           stages: [
             { tag: '1848–54', prompt: 'Snow’s Spot Map', cue: 'Weak 1848 Act; Broad St handle off' },
-            { tag: '1858', prompt: 'Great Stink', cue: '£3m for Bazalgette 82-mi sewers' },
+            { tag: '1858', prompt: 'Great Stink', cue: '£3m for Bazalgette 82-mile sewers' },
             { tag: '1867–75', prompt: 'Compulsory Law', cue: 'New voters + germs → 1875 Act' },
           ],
           linkPrompt: 'What ended laissez-faire permanently between 1854 and 1875?',
@@ -4623,7 +4624,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         { ktNum: 4, code: '4.1–4.2', dates: '1895–2003', title: 'DNA, Genome, Lifestyle & High-Tech Scans', checkPages: 'Check: pp. 25–26',
           stages: [
             { tag: 'GENETICS', prompt: 'DNA → Genome', cue: 'Photo 51, 1953 helix & 2003 map' },
-            { tag: 'SCANS', prompt: 'Imaging Revolution', cue: 'X-ray (1895), CT (71), MRI (77)' },
+            { tag: 'SCANS', prompt: 'Imaging Revolution', cue: 'X-ray (1895), CT (1971), MRI (1977)' },
             { tag: 'LIFESTYLE', prompt: 'Blood Tests & Risks', cue: 'Biopsies, scopes & heart monitors' },
           ],
           linkPrompt: 'How do modern scans improve diagnosis before surgery?',

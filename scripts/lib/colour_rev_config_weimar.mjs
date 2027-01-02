@@ -1578,8 +1578,8 @@ export const WEIMAR_COLOUR_CONFIG = {
     '9-1 specification 2026 2027 2028 summer exams',
   ],
   uploadPrices: [
-    [9.99, ' *(Recommended Launch — £2.66 net)*'],
-    [10.99, ' *(Post-25 Reviews Peak — £3.26 net)*'],
+    [9.99, ' *(Recommended Launch — £2.55 net)*'],
+    [10.99, ' *(Post-25 Reviews Peak — £3.15 net)*'],
     [11.99, ''],
   ],
   amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
@@ -1605,13 +1605,13 @@ export const WEIMAR_COLOUR_CONFIG = {
     '<b>3. Paper 3 Exam Masterclass &amp; 7 Colour-Annotated Models:</b> Quick-Map with Q3(b) vs Q3(c) Bridge, full Paper 3 Mock Exam Paper (full sources &amp; questions), 7 full Grade 8–9 model answers (Q1, Q2a, Q2b, Q3a–d), 80 quiz Qs + Key &amp; 4-page Fillable Timeline.',
   ],
   backCoverQrText: 'Scan to hear all 16 two-voice 1-minute audio recaps and explore extra free practice at',
-  backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Cold War · Middle East)',
+  backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Cold War · Middle East · Elizabeth)',
   companionMockNote:
     'Scan the free QR code on p. 95 — or visit historystep.co.uk/?unit=weimar_nazi_germany — for British Studio Audio recaps, interactive 5-Ring Mind Maps, and an extra free unseen Paper 3 inside Mock Review Studio with zero logins.',
 
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>16</b> colour topic pages (1918–1939)', '<b>3</b> full-page maps &amp; 4 focus pages', 'Lesson, <b>Quick Story</b> &amp; Quick Story Audio QRs', 'Election Data (p. 29) &amp; 16 portraits (pp. 32–33)'],
+    ['<b>16</b> colour topic pages (1918–1939)', '<b>3</b> full-page maps &amp; 4 focus pages', 'Open Lesson &amp; <b>Quick Story Audio</b> QRs', 'Election Data (p. 29) &amp; 16 portraits (pp. 32–33)'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
     ['<b>80</b> quiz Qs + <b>Mark &amp; Fix</b> QRs', 'Paper 3 mock paper (pp. 81–82)', '<b>7</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 90–93)'],
   ],
@@ -2570,7 +2570,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         ] },
         { h: '2 · Why Hitler & Nazi Propaganda Won Voters', b: [
           '**Hitler’s appeal:** *“Hitler Over Germany”* flew him to **20+ rallies/week**; promised decisive strongman leadership.',
-          '**Tailored slogans:** *“Work and Bread”* (workers), debt relief (farmers), anti-Communism (**middle class & bosses**).',
+          '**Targeted slogans:** *“Work and Bread”* (workers), debt relief (farmers), anti-Communism (**middle class & bosses**).',
           '**Goebbels’s media:** Simple bold posters (*“Our Last Hope”*), loudspeakers, films & newspapers kept Nazis omnipresent.',
         ] },
         { h: '3 · Role of the SA in 1929–32', b: [
@@ -2679,7 +2679,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       figures: [['Marinus van der Lubbe', 'Arrested for Reichstag Fire'], ['Ernst Röhm', 'SA chief purged 30 Jun 1934'], ['Hermann Göring', 'Prussian police & Gestapo start']],
       terms: [['Emergency Decree', '28 Feb 1933 rights suspended'], ['Enabling Act', '23 Mar 1933 law-making power'], ['Kroll Opera', 'Venue for Enabling Act vote'], ['One-party state', 'Law of 14 July 1933'], ['Long Knives', '30 Jun 1934 SS purge of SA'], ['Army Oath', '2 Aug 1934 pledge to Hitler']],
-      stats: [['444–94', 'Enabling Act vote'], ['2m+', 'SA size, June 1934'], ['2 Aug 34', 'Hindenburg died; Führer']],
+      stats: [['444–94', 'Enabling Act vote'], ['2m+', 'SA (June 1934)'], ['2 Aug 34', 'Hindenburg died; Führer']],
       studio: [
         ['1 · Sketch', 'pencil', '5-Step Dictatorship Chain', 'Draw 5 arrowed tiles: **Fire → Enabling → One-Party → Long Knives → Army Oath** with dates.', '**Check:** Kroll Opera'],
         ['2 · Speak Aloud', 'speech', 'Why Purge Loyal SA?', 'Explain aloud **2 reasons** Hitler sacrificed Röhm’s SA in June 1934 to secure the German Army.', '**Include:** 2m vs 100k'],
@@ -3041,7 +3041,7 @@ export const WEIMAR_COLOUR_CONFIG = {
     { name: 'Friedrich Ebert', role: 'SPD President', dates: '1871–1925', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l01_cameo_friedrich_ebert.jpg', crop: 'top', facts: ['Led 1918 republic & Armistice', 'Ebert–Groener Pact (Nov 1918)', 'Used Article 48 136 times'] },
     { name: 'Marie Juchacz', role: 'SPD Deputy', dates: '1879–1956', ktNum: 1, img: 'images/aqa_germany/ki_marie_juchacz.jpg', crop: 'top', cropBox: [0.06, 0.04, 0.44, 0.42], facts: ['First woman to address parliament', 'Spoke in Weimar (Feb 1919)', 'Symbol of 1919 women’s vote'] },
     { name: 'Walther Rathenau', role: 'Foreign Minister', dates: '1867–1922', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l02_cameo_walther_rathenau.jpg', crop: 'top', facts: ['Signed Rapallo Treaty (1922)', 'Targeted as Jewish republican', 'Murdered by far-right gunmen'] },
-    { name: 'Gustav Stresemann', role: 'Chancellor & Foreign Min.', dates: '1878–1929', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l03_b4_stresemann_kellogg_briand_1928.jpg', crop: 'top', cropBox: [0.24, 0.16, 0.25, 0.38], facts: ['Rentenmark (23) & Dawes (24)', 'Locarno (25) & League (26)', 'Died weeks before 1929 Crash'] },
+    { name: 'Gustav Stresemann', role: 'Chancellor & FM', dates: '1878–1929', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l03_b4_stresemann_kellogg_briand_1928.jpg', crop: 'top', cropBox: [0.24, 0.16, 0.25, 0.38], facts: ['Rentenmark (23) & Dawes (24)', 'Locarno (25) & League (26)', 'Died weeks before 1929 Crash'] },
     { name: 'Walter Gropius', role: 'Bauhaus Founder', dates: '1883–1969', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l04_cameo_walter_gropius_1919.jpg', crop: 'top', facts: ['Led modernist design school', 'Steel/glass Dessau campus (25)', 'Condemned by Nazi critics'] },
     { name: 'Heinrich Brüning', role: 'Chancellor', dates: '1885–1970', ktNum: 2, img: 'images/weimar_nazi_germany/kt2/wng_l2_3_cameo_heinrich_bruning_1931.jpg', crop: 'top', facts: ['Cut benefits; raised taxes', 'Ruled via Article 48 decrees', 'Nicknamed “Hunger Chancellor”'] },
     { name: 'Kurt von Schleicher', role: 'General & Chancellor', dates: '1882–1934', ktNum: 2, img: 'images/upgraded/gcse-p3/weimar_l08_s1_kurt_von_schleicher_1932.jpg', crop: 'top', facts: ['Last Weimar Chancellor (Dec 32)', 'Failed to split Nazi Party', 'Murdered in Long Knives (34)'] },
@@ -3221,7 +3221,7 @@ export const WEIMAR_COLOUR_CONFIG = {
           wordBank: ['RAD (1935)', 'Autobahns', 'Rearmament', 'Robert Ley / DAF', 'Strength / Joy', 'Zero KdF cars'],
         },
         {
-          ktNum: 4, code: '4.4', dates: '1933–39', title: 'Persecution of Minorities', checkPages: 'Check: pp. 27–28',
+          ktNum: 4, code: '4.4', dates: '1933–39', title: 'Persecution of Minorities', checkPages: 'Check: p. 27',
           stages: [
             { tag: 'GROUPS', prompt: 'Slavs, Roma & Disabled', cue: '1933 Sterilisation Law' },
             { tag: '1933–35', prompt: 'Boycott & Nuremberg', cue: 'Citizenship stripped (Sep 35)' },
@@ -3370,6 +3370,7 @@ export const WEIMAR_COLOUR_CONFIG = {
     'images/weimar_nazi_germany/kt4/wng_kt4_l14_b0_hj_march_camp_1937.jpg': 'Source B: HJ spring camp (23 Mar 1937)',
   },
   repoOverrides: {
+    'images/papen_hitler_cartoon.jpg': 'British Cartoon Archive / Punch',
     'images/weimar_nazi_germany/kt1/wng_l04_banner_potsdamer_platz_1920s.jpg': 'Landesarchiv Baden-Württemberg',
     'images/upgraded/gcse-p3/weimar_l13_banner_ns_frauenschaft_assembly.jpg': 'Landesarchiv Baden-Württemberg',
     'images/weimar_nazi_germany/kt4/wng_kt4_l14_s2_bdm_sportfest_1937.jpg': 'Stadtarchiv Tübingen',
