@@ -745,7 +745,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
 `,
 
   // Combined Title + ": " + Subtitle = 74 + 2 + 67 = 143 chars (strictly <= 148!)
-  title: 'Edexcel GCSE History: Conflict in the Middle East 1945–95 Guide & Workbook',
+  title: 'For Edexcel GCSE History: Conflict in the Middle East 1945–95 Guide & Workbook',
   coverTitle: 'Conflict in the Middle East',
   coverTitleFontPt: 38.5,
   coverYears: '1945–1995',
@@ -994,7 +994,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
 <ul>
   <li><b>Full-Colour Visual Notes &amp; 7 Giant Atlas Maps (pp. 6&ndash;31):</b> Clear 1915&ndash;39 background context (p. 6, with verbatim Balfour Declaration extract), <b>15 structured topic pages</b> covering 1945&ndash;95 with genuine archival photographs, <b>7 giant full-page historical atlas maps placed right beside their notes</b>, 14 key treaties &amp; 16 colour portraits.</li>
   <li><b>15 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 34&ndash;63):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;87):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 66&ndash;75), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 76&ndash;77), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 78&ndash;83), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 84&ndash;87).</li>
+  <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;87):</b> 80 quick-fire questions with instant phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key (pp. 66&ndash;75), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 76&ndash;77), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 78&ndash;83), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 84&ndash;87).</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided archival photo &amp; map audio walkthroughs, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
 <p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), and Early Elizabethan England (Paper 2).</p>

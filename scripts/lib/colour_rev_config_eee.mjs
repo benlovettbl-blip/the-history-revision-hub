@@ -1481,7 +1481,7 @@ export const EEE_COLOUR_CONFIG = {
   ],
 
   // Combined Title + ": " + Subtitle = 141 chars (strictly <= 148 char desktop-safe target!)
-  title: 'Edexcel GCSE History: Early Elizabethan England 1558–88 Guide & Workbook',
+  title: 'For Edexcel GCSE History: Early Elizabethan England 1558–88 Guide & Workbook',
   coverTitle: 'Early Elizabethan England',
   coverYears: '1558–1588',
   subtitle: 'Paper 2 (1HI0/B4): Colour Notes, Recall, Mock Exam & Grade 9 Models',
@@ -3491,7 +3491,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
 <ul>
   <li><b>Full-Colour Visual Notes &amp; 4 Giant Maps (pp. 6&ndash;37):</b> Clear 1533&ndash;58 Tudor setup (p. 6), <b>12 structured topic pages</b> covering 1558&ndash;88 with genuine archival photographs, <b>4 giant rotated full-page atlas maps placed right beside their notes</b>, 10 focus &amp; deep-dive pages, 14 laws &amp; 16 colour portraits.</li>
   <li><b>12 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 40&ndash;63):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 2B Mock Exam, 4 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;87):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 66&ndash;75), a Paper 2B Quick-Map &amp; full Mock Exam Paper (pp. 76&ndash;77), <b>4 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2, Q3 &amp; Q4) + Grade 5 &rarr; Grade 9 Upgrade Clinic &amp; 6 extra practice stems</b> (pp. 78&ndash;83), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 84&ndash;87).</li>
+  <li><b>Built-In Paper 2B Mock Exam, 4 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;87):</b> 80 quick-fire questions with instant phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key (pp. 66&ndash;75), a Paper 2B Quick-Map &amp; full Mock Exam Paper (pp. 76&ndash;77), <b>4 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2, Q3 &amp; Q4) + Grade 5 &rarr; Grade 9 Upgrade Clinic &amp; 6 extra practice stems</b> (pp. 78&ndash;83), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 84&ndash;87).</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided archival photo &amp; map audio walkthroughs, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
 <p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), and Conflict in the Middle East (Paper 2).</p>

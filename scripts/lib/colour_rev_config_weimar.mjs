@@ -1495,7 +1495,7 @@ export const WEIMAR_COLOUR_CONFIG = {
   previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 20, 23, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 68, 69, 70, 78, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 93, 94, 95, 96],
 
   // Combined Title + ": " + Subtitle = 68 + 2 + 74 = 144 chars (strictly <= 148!)
-  title: 'Edexcel GCSE History: Weimar & Nazi Germany 1918–39 Guide & Workbook',
+  title: 'For Edexcel GCSE History: Weimar & Nazi Germany 1918–39 Guide & Workbook',
   coverTitle: 'Weimar & Nazi Germany',
   coverYears: '1918–1939',
   subtitle: 'Paper 3 (1HI0/31): Colour Notes, Active Recall, Mock Exam & Grade 9 Models',
@@ -1588,7 +1588,7 @@ export const WEIMAR_COLOUR_CONFIG = {
 <ul>
   <li><b>Full-Colour Visual Notes &amp; 3 Giant Atlas Maps (pp. 6&ndash;33):</b> 16 structured topic pages covering 1918&ndash;39, <b>3 giant full-page historical atlas maps</b> placed right beside their notes (turn sideways for uncluttered geography), 4 Visual Focus pages, Election Data, Treaties, German Terms (updated to the current Edexcel 1HI0/31 specification) &amp; 16 colour portraits.</li>
   <li><b>16 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 36&ndash;67):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 3 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 70&ndash;93):</b> 80 quick-fire questions across Key Topics 1&ndash;4 and Synoptic Mixed with a bolded 2-page Answer Key, a calm Paper 3 Quick-Map with the step-by-step Q3(b) vs Q3(c) Interpretations Bridge (where most Paper 3 marks are lost), a full <b>Paper 3 Mock Exam Paper</b> (with Sources A&ndash;C &amp; Interpretations 1&ndash;2), <b>7 colour-annotated Grade 8&ndash;9 model answers</b> covering Q1, Q2a, Q2b, Q3a, Q3b, Q3c &amp; Q3d + SPaG, and a <b>4-page Fillable Visual Timeline &amp; 90-Minute Exam Clock</b>.</li>
+  <li><b>Built-In Paper 3 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 70&ndash;93):</b> 80 quick-fire questions across Key Topics 1&ndash;4 and Synoptic Mixed with instant phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key, a calm Paper 3 Quick-Map with the step-by-step Q3(b) vs Q3(c) Interpretations Bridge (where most Paper 3 marks are lost), a full <b>Paper 3 Mock Exam Paper</b> (with Sources A&ndash;C &amp; Interpretations 1&ndash;2), <b>7 colour-annotated Grade 8&ndash;9 model answers</b> covering Q1, Q2a, Q2b, Q3a, Q3b, Q3c &amp; Q3d + SPaG, and a <b>4-page Fillable Visual Timeline &amp; 90-Minute Exam Clock</b>.</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
 <p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), The Cold War (Paper 2), Conflict in the Middle East (Paper 2), and Early Elizabethan England (Paper 2).</p>

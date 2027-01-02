@@ -1870,7 +1870,7 @@ export const MEDICINE_COLOUR_CONFIG = {
   spineFontPt: 7.5,
 
   // Combined Title + ": " + Subtitle = 72 + 2 + 67 = 141 chars (strictly <= 148!)
-  title: 'Edexcel GCSE History: Medicine in Britain c1250–present Guide & Workbook',
+  title: 'For Edexcel GCSE History: Medicine in Britain c1250–present Guide & Workbook',
   coverTitle: 'Medicine in Britain',
   coverYears: 'c1250–present',
   subtitle: 'Paper 1 (1HI0/11): Colour Notes, Recall, Mock Exam & Grade 9 Models',
@@ -4698,7 +4698,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
 <ul>
   <li><b>Full-Colour Visual Notes, 7 Visual Focuses &amp; Giant Atlas Map (pp. 6&ndash;43):</b> <b>27 structured topic pages</b> (Medieval to Modern Britain + Western Front 1914&ndash;18), <b>7 bespoke visual guides</b> (Four Humours Wheel, 1349 vs 1665 Plague Diptych, John Snow&rsquo;s 1854 Spot Map &amp; Bazalgette Cutaway, Surgical Breakthrough Flowchart, Penicillin Chain, 775-Year Matrix &amp; Evacuation Blueprint), a <b>giant full-page Western Front &amp; Ypres Atlas map</b> (p. 33, turn sideways for uncluttered geography), 16 key laws &amp; 16 colour portraits.</li>
   <li><b>27 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 46&ndash;99):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 1 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 102&ndash;129):</b> 80 quick-fire questions with a bolded 2-page Answer Key, a Paper 1 Quick-Map, a full <b>Paper 1 Mock Exam Paper</b> embedding Western Front Sources A &amp; B directly on the page, <b>7 colour-annotated Grade 8&ndash;9 model answers</b> (Q1a/b, Q2a, Q2b, Q3, Q4 &amp; facing 16+4 SPaG spreads for Q5 and Q6), a <b>5-page Fillable Visual Timeline &amp; 80-Minute Exam Clock</b>, plus the Q2(b) Archive &amp; 7 Factors cheat-sheet.</li>
+  <li><b>Built-In Paper 1 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 102&ndash;129):</b> 80 quick-fire questions with instant phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key, a Paper 1 Quick-Map, a full <b>Paper 1 Mock Exam Paper</b> embedding Western Front Sources A &amp; B directly on the page, <b>7 colour-annotated Grade 8&ndash;9 model answers</b> (Q1a/b, Q2a, Q2b, Q3, Q4 &amp; facing 16+4 SPaG spreads for Q5 and Q6), a <b>5-page Fillable Visual Timeline &amp; 80-Minute Exam Clock</b>, plus the Q2(b) Archive &amp; 7 Factors cheat-sheet.</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
 <p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), Conflict in the Middle East (Paper 2), and Early Elizabethan England (Paper 2).</p>
