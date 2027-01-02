@@ -1,6 +1,6 @@
 # HistoryStep — Pre-Term Technical Hardening 8-Leg Autonomous Relay State
 
-- **Overall Status:** `🚀 ACTIVE — LEG 6/8 COMPLETE · SPAWNING LEG 7/8`
+- **Overall Status:** `🚀 ACTIVE — LEG 7/8 COMPLETE · SPAWNING LEG 8/8`
 - **Protocol:** [pre_term_hardening_relay_protocol.md](file:///C:/Projects/historystep-pre-term-hardening/.agents/pre_term_hardening_relay_protocol.md)
 - **Isolated Worktree:** `C:\Projects\historystep-pre-term-hardening`
 - **Git Branch:** `worktree/pre-term-hardening` (base `main` commit `8e6b751aa`)
@@ -21,7 +21,7 @@
 | **`scripts/` Top-Level JS / Bloat** | `1,305` JS · `516 MB` (`336 MB` PNGs) | **`1,233` JS · `82.9 MB` (`71` archived via `git mv`, `15` CME QA PNG/HTML [`23.2 MB`] removed, `.gitignore` locked, `0` broken refs across `807` seed files)** | Archived cleanly, `.gitignore` locked |
 | **Rights DB Hard Blocks (`STOCK` / `UNREC`)** | `4` Stock · `36` Unrec · `223` Schema · `48` 3D | **`0` Stock · `0` Unrec · `0` Missing `rights_status` (`388` fixed) · `0` Duplicate Conflicts · `100%` `photo_type` & `commercial_kdp_eligible` (`7,648` true / `2,353` false; `14` PD-labelled 3D museum objects held KDP-ineligible)** | `0` Stock · `0` Unrec · `100%` tagged |
 | **`lesson_renderer.js` + `helpers.js` Size** | `10,200` + `9,301` lines (`1.025 MB`; pre-Leg-5 `10,254` + `9,299`) | **`1,234` + `92` lines (`58.5 KB` + `2.7 KB` = `61.2 KB`, `-93.2%` monolith lines; 6 acyclic `src/engine/lesson/*` modules, `75/75` exports preserved, `0` source/chunk cycles, max lesson chunk `247.5 kB`)** | Modularized into `src/engine/lesson/*` |
-| **Vision PDF Proofread Board Coverage** | KS1, KS2, KS3, Flagship 32, 5 KDP | **KS1, KS2, KS3, Flagship 32, 5 KDP + 82 UK GCSE PDFs (`2,104p`, `100%` / `28/28` Edexcel `1HI0` & AQA `8145` units; `0` anonymity leaks; `201/209` HIGHs fixed + `8` secondary voiced nuances deferred)** *(pending Leg 7: iGCSE + OCR)* | **100% of all 84 units** (`0` verified HIGHs) |
+| **Vision PDF Proofread Board Coverage** | KS1, KS2, KS3, Flagship 32, 5 KDP | **100% of all 84 units** (KS1, KS2, KS3, Flagship 32, 5 KDP + 82 UK GCSE PDFs [`2,104p`, `201/209` HIGHs fixed] + 30 International & Ancient PDFs [`964p`, `100%` / `15/15` Edexcel `4HI1`, CIE `0470` & OCR `J198` units; `0` anonymity leaks; `182/182` genuine HIGHs fixed + `1` verified FP, `2` delta Studio TTS clips]) | **100% of all 84 units** (`0` verified HIGHs) |
 
 ---
 
@@ -35,8 +35,8 @@
 | **4/8** | `scripts/` Dependency-Safe Archival & Rights DB Commercial Schema Hardening | `gemini-4-neon-high` | `e1ff669e-9713-4018-9379-9253880b91f1` | `✅ COMPLETE` | `78cd110f6` | ✅ Pass #4 (`f711811f-75c5-4763-8f50-b68dc2ff2bae`, 7/7 fixed) |
 | **5/8** | Incremental Modularization of `lesson_renderer.js` + `helpers.js` (4-Audience QA) | `gemini-4-carbon-medium` | `64519d2e-69d3-454f-b427-78f2d3173f60` | `✅ COMPLETE` | `c2ea6da42` | ✅ Pass #5 (`968f7804-8002-476e-ab5d-c9c86a150a93`, 6/6 fixed) |
 | **6/8** | Paid 50%-Off Batch Vision PDF Proofread & Fix Sweep: UK GCSE (`Edexcel 1HI0` + `AQA 8145`) | `gemini-4-neon-high` | `12fc0afa-523e-4b26-816f-9cc4842323f3` | `✅ COMPLETE` | `ee6b307e2` | ✅ Pass #6 (`ae154d00-adb1-4ce0-aef0-7e1e56d8a737`, 14/14 fixed) |
-| **7/8** | Paid 50%-Off Batch Vision PDF Proofread & Fix Sweep: `Edexcel 4HI1` + `CIE 0470` + `OCR J198` | `gemini-4-neon-high` | *spawning* | `QUEUED` | — | Pending Pass #7 |
-| **8/8** | Final Independent Deep QA, Safe Merge to `main`, Consolidated Push & Completion Report | `gemini-4-neon-high` | — | `PENDING` | — | Pending Pass #8 |
+| **7/8** | Paid 50%-Off Batch Vision PDF Proofread & Fix Sweep: `Edexcel 4HI1` + `CIE 0470` + `OCR J198` | `gemini-4-neon-high` | `65b29d13-7bd1-4218-8a77-3c1759db22aa` | `✅ COMPLETE` | `cc3d520c0` | ✅ Pass #7 (`faeaf817-6ca5-4098-aae2-a80e2e2df563`, 12/12 fixed) |
+| **8/8** | Final Independent Deep QA, Safe Merge to `main`, Consolidated Push & Completion Report | `gemini-4-neon-high` | *spawning* | `QUEUED` | — | Pending Pass #8 |
 
 ---
 
@@ -191,3 +191,35 @@
   12. **MEDIUM-12 & 13 (`units/` Parity & Duplicate PDFs):** Synced `units/` ↔ `public/units/` mirrors, restored tracked `eee` preview PNGs, removed 3 untracked preview PNGs, and deleted 21 duplicate `.pdf` files from `public/units/`.
   13. **LOW-14 (Working-Tree Churn):** Restored 12 zero-diff CRLF `public/data/ks2_workbook_tasks/*.json` files + `public/sitemap.xml` timestamp churn, and stripped `46,236` `mtimeMs`-only noise entries from `data/r2_audio_sync_manifest.json`.
   14. **Co-Adaptation Pre-Pass (`aqa_health_people` L8 S5 `concept_widget`):** Updated `Pasteur's 1870s Germ Theory` → `Pasteur's 1861 Germ Theory and 1879 vaccines` in `data/aqa_health_people.json` + mirrors prior to Pass #6.
+
+### LEG 7/8 — Paid 50%-Off Batch Gemini Vision PDF Proofread & Fix Sweep: International & Ancient (`Edexcel iGCSE 4HI1` + `Cambridge CIE 0470` + `OCR J198`) (`cc3d520c0`)
+- **Conversation ID:** `65b29d13-7bd1-4218-8a77-3c1759db22aa` · **Adversarial Pass #7:** `faeaf817-6ca5-4098-aae2-a80e2e2df563` (`research`, `Orchestrator (Neon)`)
+- **50%-Off Batch Vision Audit Metrics (`scripts/audit_igcse_ocr_pdfs_vision.mjs`, `gemini-4-neon`):**
+  - **Coverage:** **30 core Master Textbooks & Master Pupil Workbooks (`964` pages)** across 5 waves (`igcse-tb`, `igcse-wb`, `cie-tb`, `cie-wb`, `ocr-all`) covering **100% (`15/15`) International & Ancient units** — Edexcel iGCSE `4HI1` (6 units / 12 PDFs), Cambridge CIE `0470/0977` (5 units / 10 PDFs), and OCR GCSE Ancient History `J198` (4 units / 8 PDFs) — achieving **100% (`84/84` units) whole-platform Vision PDF proofread coverage**.
+  - **Results:** **`0` School Anonymity Leaks** · **183 HIGH** (`35` CIE + `92` Edexcel iGCSE + `56` OCR) · **298 MED** · **233 LOW** (`714` findings; `1,163,728` in / `110,506` out / `817,421` thoughts; est. `~£4.64`).
+  - **Reports:** `audits/igcse_ocr_pdfs_vision/IGCSE_OCR_PRINT_VISION_PROOFREAD_MASTER.md` (mirrored byte-for-byte to `G:\My Drive\HistoryStep Exports\audits\IGCSE_OCR_PRINT_VISION_PROOFREAD_MASTER.md`), `igcse_ocr_pdfs_vision_summary.json`, 30 per-PDF `*_report.md` files, and `IGCSE_OCR_FIX_SWEEP_LOG.md`.
+- **Verified Fixes (`182/182` Genuine HIGHs Fixed + `1` Eyes-First Verified Vision False Positive):**
+  - **180 Non-Voiced HIGHs Fixed (`$0.00` TTS):**
+    - *Shared Editorial Back Cover (`scripts/components/render_gcse_editorial_back_cover.cjs`):* Added `edexcel_4hi1_p1`, `edexcel_4hi1_p2a`, `edexcel_4hi1_p2b`, `cie_0470_depth_a/b/c/d` to `GCSE_EXAM_GUIDES` (clearing `undefined` × 6 on iGCSE & `Core Option B` on CIE Depth) and fixed dense tracker `cfg.startPage || cfg.leftPage` / `cfg.endPage || cfg.rightPage` off-by-two shift across all 11 iGCSE/CIE workbooks.
+    - *Cambridge CIE `0470` (`35/35` HIGHs):* Dynamic `Source A–E` cue matcher + complete-sentence `trimCleanCue`, full KT textbook running headers (no `.slice(0, 62)`), `Paper 1 (a) + Paper 4 (b)` headers + authentic Paper 4(b) `"Discuss..."` stems on `cie_germany`, 8 truncated stage questions rewritten in `cie_russia`, p.3 Master Timeline spacing, shuffled yearless p.28 chronology, self-contained `/ 20` on p.31.
+    - *Edexcel iGCSE `4HI1` (`91` genuine HIGHs + `1` Eyes-First verified FP — `igcse_edexcel_cold_war` p.1 cover photo confirmed via `read_file` to be Attlee, Truman, and Stalin at Potsdam, July 1945):* Cleared stale `Opt A4` → `Opt A3` on USA, added authentic P2A `Extract C` + genuine `Source A` / `Source B` titles & excerpts on Task 2 (`usa`, `ww1`), P2A p.29 planner, P1 `Extract A` / P2A `Source A–B` + `Extract C` mini-mocks, `25 mins` P2A timing, all 6 `quizCardTitles` sets (36 cards), 1-to-1 stage dates/titles/questions/vocab across all 6 units, 8 bonus truncated `KEY IDEA` `desc` sentences, shuffled yearless p.28 chronology, self-contained `/ 30` on p.31.
+    - *OCR Ancient History `J198` (`56/56` HIGHs):* Fixed `.cf-date-pill` black-on-white override (`32` invisible date pills across all 4 Master Workbooks), stripped Task A/B date-leaks + non-chronological Task B order, `[10 Marks • AO1/AO2]`, Lucretia contrast, Alexander KT1/2/3/4 banners & strictly chronological milestones, Persian Empire KT2 missing nodes + Q1(c) stem leak, Cleopatra p.1 reversed summons + KT2 `51–30 BC` + Q11(a) `"New Isis"` stem leak, Foundations of Rome KT3 `496 → 495 → 493 BC`.
+  - **2 Severe Factual/Chronology Voiced Prose HIGHs Fixed (`2` Delta Studio TTS Clips, `<= 15` Cap):** Synthesized `public/audio/lessons/igcse_edexcel_ww1/lesson_4_b2.mp3` (`197 KB`, `"Vienna sought German backing before acting"`) and `public/audio/lessons/ocr_persian_empire/lesson_4_1_b2.mp3` (`284 KB`, removing 150-year `Khababash` anachronism across prose, `paragraphs[]`, and 11 model answers) with `--lessons-only`, verified both MP3s via `read_file` audio inspection, and uploaded to Cloudflare R2 (`0` failed).
+- **Recompilation, Visual QA, R2 Sync & Automated Gates:**
+  - Recompiled all 30 Master Textbooks & Workbooks + 33 KT textbooks + 16 OCR KT booklets + 24 CIE per-lesson worksheet PDFs (**103 PDFs**, `0px` overflow, exact `pdf-parse` page counts, `0` stray unit PDFs).
+  - Eyes-First visually inspected **27 PNG pages** via `read_file` (21 Round-1 + 6 Pass #7 remediation pages).
+  - Delta-synced audio (`0` failed) & PDFs (`123` + `72` uploaded, `0` failed, `0` deletions) to Cloudflare R2.
+  - Automated gates: `audit_narrative_question_answerability.cjs --strict` (`15/15` units PASS), `sync_spotlight_stage_answers.cjs <unit> --audit` (`9/9` modified units PASS), `npm run audit:provenance` (`7,526` assets, `0` 404s, `0` AI, `0` violations), `node scripts/verify_images.cjs` PASS, **`npm run audit:pre-push` (`15/15` PASS**, `dist/` `11,587 / 20,000` files, `0` files ≥ 25 MiB, `21,629` files sanitized with `0` hits, `100% FRESH` across 84 units, `0` sidecar drift, `0` broken links, `audit:textbook-pure` PASS, `audit:seo` PASS).
+- **Adversarial Red-Team Pass #7 Defects Found & Fixed (`12/12` — `0` CRITICAL, `5` HIGH, `5` MEDIUM, `2` LOW):**
+  1. **HIGH-1 (`ocr_alexander` KT1 timeline order):** Fixed reversed `Spring 334 BC` before `Autumn 335 BC` in `data/timelines/ocr_alexander.json` & public mirror; recompiled Textbook + KT1–4/Master Workbooks; verified pp. 7 & 12 via `read_file`.
+  2. **HIGH-2 (`ocr_persian_empire` residual `Khababash`):** Purged all 8 remaining consumer files (`quick_story_cinema`, `rapid_recap`, `visual_sheets/lesson_10_visual_story.html`, `revision_guide.html`); verified `git grep Khababash` = `0` outside `audits/`.
+  3. **HIGH-3 (Stale consumer sheets/Cinema/Viva/Markschemes):** Surgically synced `visual_story_sheet`, `quick_story_cinema`, `viva_manifests`, `pupil_workbook_markscheme.html`, and `visual_sheets` HTMLs across 7 units while keeping 100% Cinema Quick Story HTML structure & `cinema.mp3` intact; verified `0` stale hits.
+  4. **HIGH-4 (Per-lesson CIE PDFs):** Re-sliced all `24` per-lesson worksheet PDFs (`cie_20c_core`, `cie_germany`) via `sync_all_lesson_worksheets.cjs <unit> --force`, verified via `pdf-parse`, and synced to R2.
+  5. **HIGH-5 (Edexcel `4HI1/02A` Task 2 real Sources A & B):** Upgraded `render_igcse_edexcel_workbooks.cjs` to render genuine `lesson.sources[0]` (`Source A`) and `lesson.sources[1]` (`Source B`) titles + excerpts; recompiled & verified p.3 of `igcse_edexcel_usa` & `igcse_edexcel_ww1` via `read_file`.
+  6. **MEDIUM-1 (Truncated L8 questions):** Rewrote `why was it a turning?` / `under Nazi racial?` across `cie_germany` & `igcse_edexcel_germany` JSON, timelines, spotlights, Textbooks & Workbooks (`git grep` = `0`); verified `cie_germany` WB p.16 via `read_file`.
+  7. **MEDIUM-2 (1-to-1 stage title/date parity):** Reconciled `narrative_blocks` ↔ `workbook_stages` ↔ `causal_domino_spine` across 5 iGCSE units + verified via `sync_stage_questions.cjs` & `--strict` answerability gate.
+  8. **MEDIUM-3 (p.28 chronology years):** Stripped remaining `1848`/`1875` (`igcse_edexcel_medicine`) & `1936` (`cie_russia`) and recompiled.
+  9. **MEDIUM-4 (`ocr_cleopatra` KT2 banner):** Unified KT2 header to `51–30 BC` across Textbook & Workbook; verified p.1 via `read_file`.
+  10. **MEDIUM-5 (`igcse_edexcel_cold_war` p.5 note):** Transparently documented zero-TTS header-alignment mitigation in `IGCSE_OCR_FIX_SWEEP_LOG.md`.
+  11. **LOW-1 (CRLF churn):** Restored zero-diff `src/data/catch_the_ai_lesson_map.js`, `src/engine/workbook_page_map.js`, and `public/sitemap.xml` from `HEAD`.
+  12. **LOW-2 (`extra_videos` preservation):** Verified `build_database.cjs` preserves all `3` `extra_videos` on `public/data/ocr_persian_empire.json` and `public/data/ocr_cleopatra.json`.
