@@ -1109,7 +1109,25 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
   overflow: hidden;
   background: #FFFFFF;
 }
-.rot-box img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.rot-box.rot-has-meta { display: flex; flex-direction: column; }
+.rot-img-wrap { flex: 1 1 auto; min-height: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; background: #FFFFFF; }
+.rot-img-wrap img, .rot-box > img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.rot-key {
+  flex: 0 0 auto; display: grid; gap: 5px 12px;
+  background: #F8FAFC; border-top: 1.2px solid #CBD5E1;
+  padding: 5.5px 12px;
+}
+.rot-key-item { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.rot-key-sw { flex: 0 0 auto; display: flex; align-items: center; }
+.rot-key-tx { min-width: 0; line-height: 1.18; }
+.rot-key-tx b { display: block; font-size: 8.8px; font-weight: 800; color: #0F172A; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rot-key-tx span { display: block; font-size: 7.7px; color: #475569; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rot-take {
+  flex: 0 0 auto; background: #14233C; color: #F1F5F9;
+  padding: 5px 12px; font-size: 8.9px; line-height: 1.28;
+  border-top: 1.5px solid #C9932F;
+}
+.rot-take b { color: #F6CF78; font-weight: 800; letter-spacing: 0.03em; text-transform: uppercase; font-size: 8.2px; margin-right: 4px; }
 .rot-foot {
   position: absolute; bottom: 34px;
   display: flex; justify-content: space-between; align-items: center;
@@ -2228,7 +2246,7 @@ mark.hl-g { background: #DCFCE7; }
 
 /* ---- Inside Back Cover (engine hs-ibc + Weimar wng-ibc) ---- */
 .hs-ibc-inner, .wng-ibc-inner { gap: 12px !important; }
-.hs-ibc-rems, .wng-ibc-rems { flex: 1 1 auto; display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 0 !important; align-items: start; background: linear-gradient(125deg, #14233C 0%, #0D1B30 100%); border-left: 5px solid #E5B246; border-radius: 0 12px 12px 0; padding: 16px 16px; }
+.hs-ibc-rems, .wng-ibc-rems { flex: 0 0 auto; display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 0 !important; align-items: start; background: linear-gradient(125deg, #14233C 0%, #0D1B30 100%); border-left: 5px solid #E5B246; border-radius: 0 12px 12px 0; padding: 20px 18px; }
 .hs-ibc-rem, .wng-ibc-rem { background: transparent !important; border: none !important; border-left: 1px solid rgba(255,255,255,0.18) !important; border-radius: 0 !important; padding: 2px 14px !important; }
 .hs-ibc-rem:first-child, .wng-ibc-rem:first-child { border-left: none !important; padding-left: 2px !important; }
 .hs-ibc-rem b, .wng-ibc-rem b { color: #F6CF78 !important; font-size: 17px !important; line-height: 1.22; margin-bottom: 6px !important; }
@@ -2279,8 +2297,8 @@ body.theme-c .page[data-page="5"] .vh-qr span { font-size: 5.7px; letter-spacing
   overflow: hidden;
   flex: 0 0 auto;
 }
-.page.verso .pd-hero { padding: 48px 54px 34px 52px; }
-.page.recto .pd-hero { padding: 48px 52px 34px 54px; }
+.page.verso .pd-hero { padding: 52px 54px 38px 52px; }
+.page.recto .pd-hero { padding: 52px 52px 38px 54px; }
 .pd-hero-wm {
   position: absolute; right: 48px; top: 38px;
   font-family: 'Cinzel', serif; font-size: 128px; font-weight: 800;
@@ -2299,7 +2317,7 @@ body.theme-c .page[data-page="5"] .vh-qr span { font-size: 5.7px; letter-spacing
 .pd-stat-pill { background: rgba(255,255,255,0.11); border: 1px solid rgba(255,255,255,0.22); border-radius: 7px; padding: 5px 11px; font-size: 10px; font-weight: 700; color: #FFFFFF; }
 .pd-stat-pill b { color: #F6CF78; }
 
-.pd-body { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 22px; }
+.pd-body { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 26px; }
 .page.verso .pd-body { padding: 26px 54px 36px 52px; }
 .page.recto .pd-body { padding: 14px 52px 36px 54px; gap: 13px; }
 .pd-sec-hdr { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1.5px solid #CBD5E1; padding-bottom: 5px; margin-bottom: 10px; }
@@ -2310,7 +2328,7 @@ body.theme-c .page[data-page="5"] .vh-qr span { font-size: 5.7px; letter-spacing
 .pd-steps.cols-3 { grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .pd-step {
   background: #FAF8F4; border: 1.2px solid #D9D2C5; border-top: 3.5px solid var(--sc, var(--kt1));
-  border-radius: 8px; padding: 15px 12px 17px; display: flex; flex-direction: column; gap: 8px;
+  border-radius: 8px; padding: 18px 13px 20px; display: flex; flex-direction: column; gap: 9px;
 }
 .pd-step-top { display: flex; align-items: center; justify-content: space-between; }
 .pd-step-num { width: 22px; height: 22px; border-radius: 50%; background: var(--sc, var(--kt1)); color: #FFFFFF; font-size: 10.6px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; }
@@ -2318,16 +2336,16 @@ body.theme-c .page[data-page="5"] .vh-qr span { font-size: 5.7px; letter-spacing
 .pd-step h3 { font-size: 11px; font-weight: 800; color: var(--navy); line-height: 1.2; }
 .pd-step p { font-size: 10.2px; line-height: 1.4; color: #334155; }
 
-.pd-kt-grid { display: flex; flex-direction: column; gap: 10px; }
-.pd-kt-grid.dense-4 { gap: 8px; }
-.pd-kt-grid.dense-5 { gap: 6.5px; }
+.pd-kt-grid { display: flex; flex-direction: column; gap: 14px; }
+.pd-kt-grid.dense-4 { gap: 12px; }
+.pd-kt-grid.dense-5 { gap: 7px; }
 .pd-kt-card {
   display: grid; grid-template-columns: 94px 1fr auto; align-items: center; gap: 13px;
   background: var(--kw); border: 1.2px solid var(--kb); border-left: 5px solid var(--km);
-  border-radius: 8px; padding: 18px 15px;
+  border-radius: 8px; padding: 22px 16px;
 }
-.pd-kt-grid.dense-4 .pd-kt-card { padding: 10px 13px; }
-.pd-kt-grid.dense-5 .pd-kt-card { padding: 7.5px 12px; grid-template-columns: 82px 1fr auto; gap: 10px; }
+.pd-kt-grid.dense-4 .pd-kt-card { padding: 14px 15px; }
+.pd-kt-grid.dense-5 .pd-kt-card { padding: 8px 13px; grid-template-columns: 84px 1fr auto; gap: 10px; }
 .pd-kt-badge { background: var(--km); color: #FFFFFF; border-radius: 6px; padding: 5px 7px; text-align: center; }
 .pd-kt-badge b { display: block; font-size: 10.8px; letter-spacing: 0.05em; }
 .pd-kt-badge span { display: block; font-size: 8.2px; color: #FDE68A; font-weight: 700; margin-top: 1px; }
@@ -2358,11 +2376,11 @@ body.theme-c .page[data-page="5"] .vh-qr span { font-size: 5.7px; letter-spacing
 .tr-table { width: 100%; border-collapse: separate; border-spacing: 0; border: 1.2px solid #CBD5E1; border-radius: 8px; overflow: hidden; font-size: 10.1px; }
 .tr-table thead th { background: var(--navy); color: #FFFFFF; font-size: 8.2px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; padding: 7.5px 7px; text-align: left; border-bottom: 2px solid #C9932F; }
 .tr-table thead th.c { text-align: center; }
-.tr-table tbody tr td { padding: 13.4px 7px; border-bottom: 1px solid #E2E8F0; vertical-align: middle; }
-.tr-table.rows-16 tbody tr td { padding: 7.4px 7px; }
-.tr-table.rows-15 tbody tr td { padding: 8.6px 7px; }
-.tr-table.rows-quiz tbody tr td { padding: 12.2px 7px; }
-.tr-table.rows-exam tbody tr td { padding: 10.6px 7px; }
+.tr-table tbody tr td { padding: 14.5px 7px; border-bottom: 1px solid #E2E8F0; vertical-align: middle; }
+.tr-table.rows-16 tbody tr td { padding: 8.6px 7px; }
+.tr-table.rows-15 tbody tr td { padding: 9.8px 7px; }
+.tr-table.rows-quiz tbody tr td { padding: 13.4px 7px; }
+.tr-table.rows-exam tbody tr td { padding: 11.6px 7px; }
 .tr-table tbody tr:last-child td { border-bottom: none; }
 .tr-table tbody tr.kt-sep td { border-top: 2px solid #CBD5E1; }
 .tr-code { display: inline-block; min-width: 28px; text-align: center; font-size: 8.7px; font-weight: 800; color: #FFFFFF; border-radius: 4px; padding: 2px 5px; margin-right: 5px; }
@@ -2370,7 +2388,7 @@ body.theme-c .page[data-page="5"] .vh-qr span { font-size: 5.7px; letter-spacing
 .tr-pp { font-size: 9.2px; font-weight: 700; color: #475569; text-align: center; white-space: nowrap; }
 .tr-rag-cell { text-align: center; white-space: nowrap; }
 .tr-rag-c { display: inline-flex; align-items: center; justify-content: center; width: 17px; height: 17px; border-radius: 50%; font-size: 8px; font-weight: 800; margin: 0 1.5px; }
-.tr-date-line { display: inline-block; width: 36px; border-bottom: 1px dotted #94A3B8; margin-right: 5px; vertical-align: middle; height: 12px; }
+.tr-date-line { display: inline-block; width: 54px; border-bottom: 1px dotted #94A3B8; margin-right: 6px; vertical-align: middle; height: 12px; }
 .tr-score-line { display: inline-block; width: 22px; border-bottom: 1.15px solid #64748B; margin-right: 3px; vertical-align: middle; height: 12px; }
 .tr-chk { display: inline-block; width: 16px; height: 16px; border-radius: 4px; border: 1.4px solid #64748B; background: #FFFFFF; vertical-align: middle; }
 .tr-pill-blank { display: inline-block; width: 28px; border-bottom: 1.8px solid #FDE68A; margin-right: 4px; transform: translateY(-2px); }
@@ -2390,7 +2408,7 @@ body.theme-c .page[data-page="5"] .vh-qr span { font-size: 5.7px; letter-spacing
 .tr-gaps-hdr b { font-size: 9.4px; letter-spacing: 0.07em; text-transform: uppercase; }
 .tr-gaps-hdr span { font-size: 8.8px; color: #FDE68A; font-style: italic; font-family: 'Lora', serif; }
 .tr-gaps-body { padding: 11px 14px 14px; display: flex; flex-direction: column; gap: 12px; }
-.tr-gap-row { display: grid; grid-template-columns: 20px 1fr 84px; align-items: end; gap: 10px; height: 29px; }
+.tr-gap-row { display: grid; grid-template-columns: 20px 1fr 84px; align-items: end; gap: 10px; height: 34px; }
 .tr-gap-num { width: 19px; height: 19px; border-radius: 50%; background: #92400E; color: #FFFFFF; font-size: 9.4px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; }
 .tr-gap-line { border-bottom: 1.1px solid #94A3B8; height: 100%; }
 .tr-gap-pg { border: 1px solid #CBD5E1; background: #FFFFFF; border-radius: 4px; font-size: 8.2px; font-weight: 700; color: #64748B; padding: 3px 6px; }
@@ -2585,7 +2603,7 @@ function renderPage2CopyrightMethod() {
     `Part 3 — ${EXPECTED_QUIZ_QS} Quiz Questions & Exam Practice (Pages ${L.quizStart}–${L.orgEnd})`,
   ];
   const defaultBullets = [
-    [`<b>${EXAMINED_TOPICS.length}</b> colour topic pages + Key Terms`, 'Full-page maps beside the notes', 'QR codes for lessons &amp; source audio', 'Laws, treaties &amp; Who&rsquo;s Who portraits'],
+    [`<b>${EXAMINED_TOPICS.length}</b> colour topic pages + Key Terms`, 'Full-page maps beside the notes', 'QR codes for lessons &amp; quick story audio', 'Laws, treaties &amp; Who&rsquo;s Who portraits'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
     [`<b>${EXPECTED_QUIZ_QS}</b> quiz questions + Answer Key`, 'A full mock exam paper', 'Colour-annotated Grade 8–9 models', 'A fillable timeline to finish the course'],
   ];
@@ -3446,6 +3464,9 @@ async function renderAtlasMapPage(m, pgNo) {
   const isFacing = pgNo % 2 === 1 && backPg === pgNo - 1;
   if (m.rotatedFullPage) {
     const sideCls = sideClsOf(pgNo);
+    const hasLeg = Array.isArray(m.htmlLegend) && m.htmlLegend.length > 0;
+    const hasTake = Boolean(m.takeaway && m.rotatedShowMeta !== false && (hasLeg || m.rotatedShowMeta === true));
+    const hasMeta = hasLeg || hasTake;
     const { uri } = await loadImageUri(m.src, {
       maxWidth: 2200,
       maxHeight: 1500,
@@ -3453,10 +3474,18 @@ async function renderAtlasMapPage(m, pgNo) {
       pageNo: pgNo,
       role: `Atlas Map ${m.num}: ${m.title}`,
     });
+    const cols = hasLeg ? Math.min(4, m.htmlLegend.length <= 3 ? m.htmlLegend.length : (m.htmlLegend.length === 4 ? 4 : 3)) : 0;
+    const legHtml = hasLeg
+      ? `<div class="rot-key" style="grid-template-columns:repeat(${cols}, 1fr);">${m.htmlLegend.map(([sw, title, sub]) => `<div class="rot-key-item"><div class="rot-key-sw">${sw}</div><div class="rot-key-tx"><b>${esc(title)}</b><span>${esc(sub)}</span></div></div>`).join('')}</div>`
+      : '';
+    const takeHtml = hasTake ? `<div class="rot-take"><b>Exam Key Takeaway:</b> ${esc(m.takeaway)}</div>` : '';
+    const inner = hasMeta
+      ? `<div class="rot-img-wrap"><img src="${uri}" alt="${esc(m.title)}"></div>${legHtml}${takeHtml}`
+      : `<img src="${uri}" alt="${esc(m.title)}">`;
     return `
     <section class="page ${sideCls} rot-map-page" data-page="${pgNo}" data-kind="atlas-map" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
       ${edgeStripHtml()}
-      <div class="rot-stage"><div class="rot-box"><img src="${uri}" alt="${esc(m.title)}"></div></div>
+      <div class="rot-stage"><div class="rot-box${hasMeta ? ' rot-has-meta' : ''}">${inner}</div></div>
       <div class="rot-foot">
         <span><b>↻ Turn book 90° clockwise</b> to read full-page ${esc(m.shortLabel || m.title)} &nbsp;&middot;&nbsp; &larr; Notes: ${esc(backLbl)}</span>
         <span class="rf-pg">Page ${pgNo} of ${TOTAL_PAGES}</span>
@@ -3564,8 +3593,9 @@ function renderTreatiesPage(pgNo) {
   const c = runningChrome(pgNo, `<b>${esc(CFG.treatiesRunTitle || 'Key Treaties & Resolutions')}</b>`, esc(CFG.treatiesRunSub || '1917–1995 Reference'));
   const legend = CFG.p4Legend || ['KT 1 · 1945–63', 'KT 2 · 1964–73', 'KT 3 · 1974–95'];
   const usedKts = [...new Set(CFG.treaties.map((t) => t[4]))].sort((a, b) => a - b);
+  const ctxStyle = { main: '#475569', wash: '#F1F5F9', border: '#CBD5E1' };
   const cards = CFG.treaties.map(([a, d, what, res, ktNum]) => {
-    const k = P.kt[ktNum];
+    const k = ktNum === 0 ? ctxStyle : P.kt[ktNum];
     return `<div class="trx-card" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
       <div class="trx-top"><span class="trx-date">${esc(d)}</span><span class="trx-name">${esc(a)}</span></div>
       <div class="trx-row"><b>Decided</b><span>${esc(what)}</span></div>
@@ -3587,7 +3617,7 @@ function renderTreatiesPage(pgNo) {
     <div class="c-body-wrap">
       ${edgeStripHtml(P.navy)}
       <div class="c-inner trx-inner">
-        <div class="trx-legend">${usedKts.map((n) => `<span style="--c:var(--kt${n});"><i></i>${esc(legend[n - 1] || `KT ${n}`)}</span>`).join('')}</div>
+        <div class="trx-legend">${usedKts.map((n) => `<span style="--c:${n === 0 ? ctxStyle.main : `var(--kt${n})`};"><i></i>${esc(n === 0 ? 'Context · 1915–39' : (legend[n - 1] || `KT ${n}`))}</span>`).join('')}</div>
         <div class="trx-grid">${cards}</div>
         <div class="trx-hook">
           ${CFG.treatiesHook || '<b>EXAM MEMORY HOOK — DON&rsquo;T MIX THESE UP:</b> <b>UN Resolution 181 (1947)</b> = Partition plan (56% / 43%). &nbsp;&middot;&nbsp; <b>UN Resolution 194 (1948)</b> = Refugee return / compensation. &nbsp;&middot;&nbsp; <b>UN Resolution 242 (1967)</b> = &ldquo;Land for peace&rdquo; (omits &ldquo;the&rdquo;). &nbsp;&middot;&nbsp; <b>UN Resolution 338 (1973)</b> = Yom Kippur ceasefire &amp; implement 242.'}
@@ -3670,7 +3700,7 @@ function lensPromptFor(lens, topicId) {
   if (topicId && CFG.customLensPick?.[topicId]) return { colR: 'IMPACT → WHY IT MATTERED', pick: CFG.customLensPick[topicId] };
   if (lens === 'narrative') return { colR: 'LINK → WHAT IT LED TO', pick: 'Key turning point' };
   if (lens === 'consequence') return { colR: 'IMPACT → WHY IT MATTERED', pick: 'Biggest impact' };
-  return { colR: 'WHY IT MATTERED / DIFFERENCE MADE', pick: 'Biggest shift' };
+  return { colR: 'WHY IT MATTERED / DIFFERENCE MADE', pick: 'Main factor' };
 }
 
 function miniRecallSpreadSvg(accentHex, navyHex) {
@@ -3751,7 +3781,7 @@ function renderPart2DividerSpread() {
     const titleClean = String(k.title || `Key Topic ${n}`).replace(/^.*?[:·]\s*/, '').replace(/\s*\([^)]+\)\s*$/, '');
     const listTxt = group.map((t) => `${t.ktCode.replace(/^KT\s*/i, '')} ${t.title.replace(/\s*\([^)]+\)$/, '')}`).join(' · ');
     return `<div class="pd-kt-card" style="--km:${k.main};--kw:${k.wash};--kb:${k.border};">
-      <div class="pd-kt-badge"><b>${esc(badgeShort)}</b><span>${esc(yrs || 'Core Unit')}</span></div>
+      <div class="pd-kt-badge"><b>${esc(badgeShort)}</b><span>${esc(CFG.unitId === 'edexcel_medicine' ? (n === 5 ? '1914–18' : 'Core Unit') : (yrs || 'Core Unit'))}</span></div>
       <div class="pd-kt-info"><h3>${esc(titleClean)}</h3><p>${esc(listTxt)}</p></div>
       <div class="pd-kt-pg">pp. ${pgL}–${pgR}</div>
     </div>`;
@@ -3770,7 +3800,7 @@ function renderPart2DividerSpread() {
           <p class="pd-hero-sub">Close Part 1. Every spread pairs a complete 1-Minute Recall Key on the left with spacious 8.5 mm write-in lines on the right — turning reading into exam-ready memory.</p>
           <div class="pd-hero-stats">
             <div class="pd-stat-pill"><b>${topicCount}</b> Facing Spreads</div>
-            <div class="pd-stat-pill"><b>${topicCount}</b> Studio Audio QRs</div>
+            <div class="pd-stat-pill"><b>${topicCount}</b> Green-Pen Keys</div>
             <div class="pd-stat-pill"><b>8.5 mm</b> Ruled Lines</div>
           </div>
         </div>
@@ -3781,7 +3811,7 @@ function renderPart2DividerSpread() {
       <div>
         <div class="pd-sec-hdr"><h2>The 10-Minute Active Recall Loop</h2><span>Repeat once per topic, twice a week</span></div>
         <div class="pd-steps">
-          <div class="pd-step" style="--sc:${P.kt[1].main};"><div class="pd-step-top"><span class="pd-step-num">1</span><span class="pd-step-time">2 mins</span></div><h3>Scan &amp; Listen</h3><p>Scan the 1-Min Audio QR or read the Left-Hand Recall Key once to prime the three pillars.</p></div>
+          <div class="pd-step" style="--sc:${P.kt[1].main};"><div class="pd-step-top"><span class="pd-step-num">1</span><span class="pd-step-time">2 mins</span></div><h3>Read &amp; Prime</h3><p>Read the Left-Hand Recall Key once carefully to prime all three pillars &mdash; or play the Part 1 Quick Story QR first.</p></div>
           <div class="pd-step" style="--sc:${P.kt[2].main};"><div class="pd-step-top"><span class="pd-step-num">2</span><span class="pd-step-time">5 mins</span></div><h3>Cover &amp; Write</h3><p>Cover the left page completely. Write 3 exact dates, names, or links per pillar from memory.</p></div>
           <div class="pd-step" style="--sc:${P.kt[3].main};"><div class="pd-step-top"><span class="pd-step-num">3</span><span class="pd-step-time">2 mins</span></div><h3>Green-Pen Fix</h3><p>Uncover the Key. Tick what stuck and add every missing fact or date in a different colour pen.</p></div>
           <div class="pd-step" style="--sc:${P.navy};"><div class="pd-step-top"><span class="pd-step-num">4</span><span class="pd-step-time">1 min</span></div><h3>Log &amp; Re-Test</h3><p>Colour your R&middot;A&middot;G confidence strip and record it on the facing tracker. Re-test 3 days later.</p></div>
@@ -3793,7 +3823,7 @@ function renderPart2DividerSpread() {
       </div>
       <div class="pd-rule-band">
         <div class="pd-rule-tag">Top-Band<br/>Habit</div>
-        <p><b>Struggling to recall is the whole point.</b> Every time you pause, search your memory, and fix a gap in green pen, that exact date, law, or turning point sticks far better than re-highlighting Part 1. Keep Part 1 clean — do all your testing here.</p>
+        <p><b>Struggling to recall is the whole point.</b> Every time you pause, search your memory, and fix a gap in green pen, that exact date, ${CFG.unitId === 'gcse_cold_war' ? 'treaty' : 'law'}, or turning point sticks far better than re-highlighting Part 1. Keep Part 1 clean — do all your testing here.</p>
       </div>
       ${cL.ftr}
     </div>
@@ -3836,7 +3866,7 @@ function renderPart2DividerSpread() {
     trackerHtml = `<div class="tr-split-grid">${tbl(EXAMINED_TOPICS.slice(0, mid), 0)}${tbl(EXAMINED_TOPICS.slice(mid), mid)}</div>`;
   } else {
     trackerHtml = `<table class="tr-table${rowCls}">
-      <thead><tr><th style="width:46%;">Examined Topic</th><th class="c" style="width:11%;">Spread</th><th class="c" style="width:21%;">1st Try (Date &middot; R/A/G)</th><th class="c" style="width:13%;">3-Day Re-Test</th><th class="c" style="width:9%;">Locked</th></tr></thead>
+      <thead><tr><th style="width:42%;">Examined Topic</th><th class="c" style="width:11%;">Spread</th><th class="c" style="width:25%;">1st Try (Date &middot; R/A/G)</th><th class="c" style="width:13%;">3-Day Re-Test</th><th class="c" style="width:9%;">Locked</th></tr></thead>
       <tbody>${EXAMINED_TOPICS.map((t, i) => buildRow(t, i, false)).join('')}</tbody>
     </table>`;
   }
@@ -3849,7 +3879,7 @@ function renderPart2DividerSpread() {
       <div class="vh-main">
         <div class="vh-kt">Part 2 &middot; Spaced Practice &amp; Confidence Log</div>
         <h1>My ${topicCount}-Topic Active Recall Tracker</h1>
-        <div class="vh-q">Circle R, A, or G after each spread &mdash; aim for ${topicCount} Green locks before ${esc(PAPER_PRESET.label)}.</div>
+        <div class="vh-q">Colour R, A, or G after each spread &mdash; aim for ${topicCount} Green locks before ${esc(PAPER_PRESET.label)}.</div>
       </div>
       <div class="vh-hub">
         <div class="vh-num-pill"><b><em class="tr-pill-blank"></em>/${topicCount}</b><span>TOPICS LOCKED</span></div>
@@ -3861,7 +3891,7 @@ function renderPart2DividerSpread() {
         <div class="tr-legend">
           <span><b>How to score yourself:</b> Colour one circle after each timed attempt.</span>
           <div class="tr-rag-key">
-            <span><span class="tr-rag-dot tr-r">R</span>Under 4 facts</span>
+            <span><span class="tr-rag-dot tr-r">R</span>0–4 facts</span>
             <span><span class="tr-rag-dot tr-a">A</span>5–7 facts</span>
             <span><span class="tr-rag-dot tr-g">G</span>8–9+ exact facts</span>
           </div>
@@ -3870,7 +3900,7 @@ function renderPart2DividerSpread() {
         <div class="tr-gaps">
           <div class="tr-gaps-hdr">
             <b>My Top ${gapRows} Stubborn Gaps to Re-Test Before ${esc(PAPER_PRESET.label)}</b>
-            <span>Write any dates, laws, or names you keep mixing up</span>
+            <span>Write any dates, ${CFG.unitId === 'gcse_cold_war' ? 'treaties' : 'laws'}, or names you keep mixing up</span>
           </div>
           <div class="tr-gaps-body">${gapItems}</div>
         </div>
@@ -3982,19 +4012,32 @@ function renderPart3DividerSpread(quizSections4) {
 
   const mockIs2p = CFG.unitId === 'edexcel_medicine' || CFG.unitId === 'weimar_nazi_germany';
   const modelStartPg = mockIs2p ? L.examPracticePg + 2 : L.examPracticePg + 1;
-  const modelEndPg = CFG.unitId === 'eee' ? L.examEnd - 2 : (CFG.unitId === 'edexcel_medicine' ? L.examEnd : L.examEnd - 1);
-  const tailRow = CFG.unitId === 'edexcel_medicine'
-    ? ['Q2(b) Archive Bank &amp; 7 Factors', `p. ${L.postOrgStart}`, 'Memorise real archives for 4/4 marks']
-    : (CFG.unitId === 'eee'
-      ? ['Upgrade Clinic &amp; Bonus Stems', `pp. ${L.examEnd - 1}–${L.examEnd}`, 'Lift Grade 5 to 8–9 &amp; drill 6 stems']
-      : ['Examiner Upgrade Clinic', `p. ${L.examEnd}`, 'Turn Grade 5 answers into Grade 8–9']);
-  const examChecklist = [
-    ['Quick-Map &amp; Formulas', `p. ${L.examQuickMapPg}`, 'Read every command word &amp; trap'],
-    ['Timed Mock Exam Paper', mockIs2p ? `pp. ${L.examPracticePg}–${L.examPracticePg + 1}` : `p. ${L.examPracticePg}`, 'Write blind under exam clock timing'],
-    ['Grade 8–9 Annotated Models', `pp. ${modelStartPg}–${modelEndPg}`, 'Highlight where links earn top band'],
-    tailRow,
-    ['Fillable Timeline &amp; Exam Clock', `pp. ${L.orgStart}–${L.orgEnd}`, 'Complete links &amp; tick every Word Bank'],
-  ];
+  const modelEndPg = CFG.unitId === 'eee' ? L.examEnd - 2 : (CFG.unitId === 'edexcel_medicine' || CFG.unitId === 'weimar_nazi_germany' ? L.examEnd : L.examEnd - 1);
+  const examChecklist = CFG.unitId === 'edexcel_medicine'
+    ? [
+        ['Quick-Map &amp; Formulas', `p. ${L.examQuickMapPg}`, 'Read every command word &amp; trap'],
+        ['Timed Mock Exam Paper', `pp. ${L.examPracticePg}–${L.examPracticePg + 1}`, 'Write blind under exam clock timing'],
+        ['Grade 8–9 Annotated Models', `pp. ${modelStartPg}–${modelEndPg}`, 'Highlight where links earn top band'],
+        ['Fillable Timeline &amp; Exam Clock', `pp. ${L.orgStart}–${L.orgEnd}`, 'Complete links &amp; tick every Word Bank'],
+        ['Q2(b) Archive Bank &amp; 7 Factors', `p. ${L.postOrgStart}`, 'Memorise real archives for 4/4 marks'],
+      ]
+    : (CFG.unitId === 'weimar_nazi_germany'
+      ? [
+          ['Quick-Map &amp; Formulas', `p. ${L.examQuickMapPg}`, 'Read every command word &amp; trap'],
+          ['Timed Mock Exam Paper', `pp. ${L.examPracticePg}–${L.examPracticePg + 1}`, 'Write blind under exam clock timing'],
+          ['Grade 8–9 Models (Q1–Q3c)', `pp. ${modelStartPg}–${modelEndPg - 2}`, 'Highlight inference, cause &amp; utility'],
+          ['Q3(d) 16+4 SPaG Essay Model', `pp. ${modelEndPg - 1}–${modelEndPg}`, 'Both views, HOW tone &amp; verdict'],
+          ['Fillable Timeline &amp; Exam Clock', `pp. ${L.orgStart}–${L.orgEnd}`, 'Complete links &amp; tick every Word Bank'],
+        ]
+      : [
+          ['Quick-Map &amp; Formulas', `p. ${L.examQuickMapPg}`, 'Read every command word &amp; trap'],
+          ['Timed Mock Exam Paper', `p. ${L.examPracticePg}`, 'Write blind under exam clock timing'],
+          ['Grade 8–9 Annotated Models', `pp. ${modelStartPg}–${modelEndPg}`, 'Highlight where links earn top band'],
+          CFG.unitId === 'eee'
+            ? ['Upgrade Clinic &amp; Bonus Stems', `pp. ${L.examEnd - 1}–${L.examEnd}`, 'Lift Grade 5 to 8–9 &amp; drill 6 stems']
+            : ['Examiner Upgrade Clinic', `p. ${L.examEnd}`, 'Turn Grade 5 answers into Grade 8–9'],
+          ['Fillable Timeline &amp; Exam Clock', `pp. ${L.orgStart}–${L.orgEnd}`, 'Complete links &amp; tick every Word Bank'],
+        ]);
 
   const cR = runningChrome(rightPg, '<b>Part 3 · Quiz &amp; Exam Readiness Log</b>', 'Score &amp; Timing Tracker', p3Accent);
   const rightHtml = `
@@ -4254,7 +4297,7 @@ async function renderPart2FacingSpreads() {
           <div class="bl-ptitle">QUICK EXAM-LINK RECALL</div>
           <div class="bl-link-grid">
             <div>
-              <div class="bl-col-lbl">${esc(CFG.recallDatesLabelByTopic?.[t.id] || CFG.recallDatesLabel || '3 MUST-KNOW DATES / NAMES FROM THIS TOPIC')}</div>
+              <div class="bl-col-lbl">${esc(CFG.recallDatesLabelByTopic?.[t.id] || CFG.recallDatesLabel || '3 MUST-KNOW FIGURES & FACTS')}</div>
               <div class="bline"><span class="ln-n">1.</span></div>
               <div class="bline"><span class="ln-n">2.</span></div>
               <div class="bline"><span class="ln-n">3.</span></div>
@@ -4911,7 +4954,7 @@ function renderPage80BackGuide(assetCount) {
           <p><b>Free Audio &amp; Revision Hub:</b> historystep.co.uk/?unit=${esc(CFG.unitId)} (scan the QR code on <b>p. ${L.hubPg}</b>)</p>
           <p><b>Edition:</b> ${esc(CFG.editionId)} (First Full-Colour Edition, 2027) &middot; ${TOTAL_PAGES} pages &middot; 8.5 &times; 11 in (215.9 &times; 279.4 mm) Standard Colour, white paper, matte finish.</p>
           <p><b>Typography:</b> Set in <i>Lora</i> (headings &amp; editorial reading notes), <i>Inter</i> (tables, labels, and quiz keys), and <i>Cinzel</i> (display accents).</p>
-          <p style="margin-top:6px;">${CFG.p80Disclaimer || '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 2, Option P5 (1HI0/P5), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.'}</p>
+          <p style="margin-top:6px;">${CFG.p80Disclaimer || '<b>Board Disclaimer:</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 2, Option P5 (1HI0/P5), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.'}</p>
           <p style="margin-top:4px;">${typeof CFG.p80RightsNote === 'function' ? CFG.p80RightsNote(assetCount, L.provPg) : (CFG.p80RightsNote || `<b>Impartiality &amp; Rights:</b> Education Act 1996 ss.406–407 compliant. Zero AI-generated artwork; zero external raster maps; ${assetCount} verified archive assets listed on p.&nbsp;${L.provPg}.`)}</p>
         </div>
         ${c.ftr}
@@ -4973,7 +5016,7 @@ function renderPage80BackGuide(assetCount) {
           <p><b>Free Audio &amp; Revision Hub:</b> historystep.co.uk/?unit=${esc(CFG.unitId)} (scan the QR code on <b>p. ${L.hubPg}</b>)</p>
           <p><b>Edition:</b> ${esc(CFG.editionId)} (First Full-Colour Edition, 2027) &middot; ${TOTAL_PAGES} pages &middot; 8.5 &times; 11 in (215.9 &times; 279.4 mm) Standard Colour, white paper, matte finish.</p>
           <p><b>Typography:</b> Set in <i>Lora</i> (headings &amp; editorial reading notes), <i>Inter</i> (tables, labels, and quiz keys), and <i>Cinzel</i> (display accents).</p>
-          <p style="margin-top:6px;">${CFG.p80Disclaimer || '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 2, Option P5 (1HI0/P5), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.'}</p>
+          <p style="margin-top:6px;">${CFG.p80Disclaimer || '<b>Board Disclaimer:</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 2, Option P5 (1HI0/P5), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.'}</p>
           <p style="margin-top:4px;">${typeof CFG.p80RightsNote === 'function' ? CFG.p80RightsNote(assetCount, L.provPg) : (CFG.p80RightsNote || `<b>Impartiality &amp; Rights:</b> Education Act 1996 ss.406–407 compliant. Zero AI-generated artwork; zero external raster maps; ${assetCount} verified archive assets listed on p.&nbsp;${L.provPg}.`)}</p>
         </div>
         ${c.ftr}
@@ -5090,7 +5133,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
 .has-sub { font-weight: 800; letter-spacing: 0.08em; white-space: nowrap; }
 
 /* ZERO-JARGON BACK COVER */
-.bk-top { background: #112038; color: #fff; padding: ${BLEED_IN + 0.22}in 0.45in 0.18in 0.48in; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid ${P.goldBright}; }
+.bk-top { background: #112038; color: #fff; padding: ${BLEED_IN + 0.19}in 0.45in 0.15in 0.48in; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid ${P.goldBright}; }
 .bk-top b { font-family: 'Cinzel', serif; font-size: 13.5pt; letter-spacing: 0.13em; color: #FFFFFF; }
 .bk-top b em { font-style: normal; color: #F6CF78; }
 .bk-top > span { font-size: 7.7pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #E2E8F0; }

@@ -74,7 +74,7 @@
           ],
           "boostDetails": [
             {
-              "title": "Germany's $20 Billion Reparations Deal",
+              "title": "Germany's $20 Billion Reparations Plan",
               "detail": "At Yalta in February 1945, Roosevelt, Churchill, and Stalin agreed defeated Germany would pay $20 billion in reparations. Half of that sum was earmarked for Moscow to rebuild shattered Soviet factories and cities. Details were left for later talks.",
               "link": "Leaving exact figures unsettled allowed fierce arguments to erupt five months later at Potsdam."
             },
@@ -130,7 +130,7 @@
         "badge": "VERDICT • BIGGEST SHIFT",
         "winningNodeIndex": 2,
         "headline": "Potsdam & the Bomb Broke Trust",
-        "sub": "New leaders and atomic weapons erased Yalta's compromises",
+        "sub": "New leaders and atomic weapons erased Yalta’s compromises.",
         "introSpoken": "Verdict: Potsdam and the atomic bomb broke trust. Let's weigh all three.",
         "counter": "Deep ideological differences mattered most, ensuring cooperation ended once Hitler fell."
       }
@@ -380,7 +380,7 @@
         "badge": "VERDICT • TURNING POINT",
         "winningNodeIndex": 1,
         "headline": "NATO & Two Germanies Fixed the Split",
-        "sub": "Airlift sparked crisis — 1949 treaties made it permanent",
+        "sub": "Blockade sparked crisis — 1949 treaties made it permanent",
         "introSpoken": "Verdict: NATO and two German states fixed the split. Let's weigh all three.",
         "counter": "The 1948 Berlin Blockade triggered NATO and division, driving every step after."
       }

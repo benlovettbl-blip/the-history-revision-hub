@@ -2022,7 +2022,7 @@
           ],
           "boostDetails": [
             {
-              "title": "Röntgen, Glasgow & WWI Mobile Vans (1895–1918)",
+              "title": "Röntgen, Glasgow & WW1 Mobile Vans (1895–1918)",
               "detail": "Wilhelm Röntgen discovered X-rays in November 1895. Scottish doctor John Macintyre opened the world's first hospital X-ray room in Glasgow in 1896. During the First World War, six British Army mobile X-ray vans located bullets and splinters before surgery. Early glass tubes, however, overheated fast.",
               "link": "Shadow imaging ended blind metal probing inside shattered limbs and opened modern visual diagnosis."
             },
@@ -2171,7 +2171,7 @@
             "NHS free (5 Jul 1948)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, after the 1911 Act left family gaps, the 1942 Beveridge Report led to Bevan's free NHS and mass vaccinations on 5 July 1948.",
+          "spoken": "Second, after the 1911 Act left family gaps, the 1942 Beveridge Report led to Bevan's free NHS on 5 July 1948 and post-war mass vaccinations.",
           "judgementLine": "Dismantled fee barriers overnight",
           "judgementSpoken": "Most decisively, point two, the free NHS opened hospitals, doctors, and antibiotics to every citizen.",
           "boost": [
@@ -2192,7 +2192,7 @@
             },
             {
               "title": "Bevan, BMA Compromise & 5 July 1948",
-              "detail": "Over ninety per cent of doctors initially opposed Health Minister Aneurin Bevan's plans through the British Medical Association, fearing lost freedom. Bevan won them over with GP fees per patient and consultant private pay beds inside hospitals. This launched the free NHS and mass vaccinations on 5 July 1948.",
+              "detail": "Over ninety per cent of doctors initially opposed Health Minister Aneurin Bevan's plans through the British Medical Association, fearing lost freedom. Bevan won them over with GP fees per patient and consultant private pay beds inside hospitals. This launched the free NHS on 5 July 1948 and post-war mass vaccinations.",
               "link": "Pragmatic political compromise turned universal healthcare into a permanent pillar of British life."
             }
           ]
@@ -2264,13 +2264,13 @@
           "judgementLine": "Spotted mould — lacked chemistry skills",
           "judgementSpoken": "On point one, chance spotted penicillin, yet crude mould juice stalled Fleming for a decade.",
           "boost": [
-            "WWI carbolic acid flaw",
+            "WW1 carbolic acid flaw",
             "June 1929 published note",
             "Weak crude liquid only"
           ],
           "boostDetails": [
             {
-              "title": "WWI Wounds & Carbolic Acid Failure",
+              "title": "WW1 Wounds & Carbolic Acid Failure",
               "detail": "Treating wounded soldiers in the First World War taught Scottish doctor Alexander Fleming how badly harsh antiseptics failed inside deep cuts. Strong carbolic acid destroyed helpful white blood cells without reaching buried germs, convincing him a gentler agent was badly needed.",
               "link": "Wartime battlefield experience primed Fleming to recognise a selective germ-killer when he finally saw one."
             },
@@ -2296,7 +2296,7 @@
           ],
           "color": "#F59E0B",
           "spoken": "Second, from 1938 Oxford's Florey, Chain, and Heatley purified penicillin in milk churns, curing all four treated mice in 1940 before testing Albert Alexander in 1941.",
-          "judgementLine": "Chemistry proved penicillin cured humans",
+          "judgementLine": "Chemistry proved penicillin worked in humans",
           "judgementSpoken": "On point two, Oxford teamwork purified penicillin powder, yet wartime shortages halted human recovery.",
           "boost": [
             "Milk churns & bedpans",
@@ -2950,7 +2950,7 @@
             "Coast base hospitals"
           ],
           "color": "#FB7185",
-          "spoken": "Third, near railways, Casualty Clearing Stations ran three-way triage with RAMC surgeons, QAIMNS nurses, and FANY drivers before trains, barges, and ships reached coastal base hospitals.",
+          "spoken": "Third, near railways, Casualty Clearing Stations ran three-way triage with RAMC surgeons, QAIMNS nurses, and FANY drivers before trains and barges reached coastal base hospitals and hospital ships sailed for Britain.",
           "judgementLine": "Brought surgery closer to the front",
           "judgementSpoken": "On point three, moving surgery into railway clearing stations cut delays before lethal sepsis spread.",
           "boost": [

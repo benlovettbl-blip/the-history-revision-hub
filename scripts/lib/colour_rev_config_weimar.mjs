@@ -6,7 +6,7 @@
  * & Active Recall Book (v1 · Design C · Paper 3 Exam Masterclass Pilot):
  *
  *   Weimar and Nazi Germany, 1918–39 (`weimar_nazi_germany`)
- *   Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 3, Option 31 (1HI0/31), 2026+
+ *   Aligned to Pearson Edexcel GCSE (9–1) History Paper 3, Option 31 (1HI0/31), 2026+
  *   Includes June 2026 Issue 6 Erratum (Concordat & Reich Church placed inside KT 3.3).
  *
  * Tone: Strictly calm, solemn, academic throughout — ZERO playful jokes or stamps.
@@ -341,11 +341,11 @@ function wngCfHead(k, kicker, title, hook, pillNum, pillSub, qrHtml = '') {
   </header>`;
 }
 
-const wngCfFoot = (pgNo, leftTxt, accentHex) => `
+const wngCfFoot = (pgNo, leftTxt, accentHex, totalPages = 96) => `
     <footer class="run-foot" style="margin-top:auto;">
       <span>${leftTxt}</span>
       <span style="color:${accentHex};font-weight:700;">HistoryStep &middot; historystep.co.uk</span>
-      <span class="rf-pg">Page ${pgNo} of 92</span>
+      <span class="rf-pg">Page ${pgNo} of ${totalPages}</span>
     </footer>`;
 
 // =========================================================================
@@ -1600,7 +1600,7 @@ export const WEIMAR_COLOUR_CONFIG = {
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Cover: Crowds outside the Reichstag, Berlin (9 November 1918), U.S. National Archives NAID 31478581.',
   backCoverBenefits: [
-    '<b>1. Visual Revision Guide + 3 Giant Atlas Maps:</b> 16 full-colour topic pages with Open Lesson QRs, 6 Key Terms, Source Audio QRs, 3 full-page historical atlas maps, 4 Visual Focus pages, Election Data, Treaties, German Terms (updated to the current Edexcel specification) &amp; 16 portraits.',
+    '<b>1. Visual Revision Guide + 3 Giant Atlas Maps:</b> 16 full-colour topic pages with Open Lesson QRs, 6 Key Terms, Quick Story Audio QRs, 3 full-page historical atlas maps, 4 Visual Focus pages, Election Data, Treaties, German Terms (updated to the current Edexcel specification) &amp; 16 portraits.',
     '<b>2. 16 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, recall facts written or aloud using free British Studio Audio QRs, then fix gaps in green pen.',
     '<b>3. Paper 3 Exam Masterclass &amp; 7 Colour-Annotated Models:</b> Quick-Map with Q3(b) vs Q3(c) Bridge, full Paper 3 Mock Exam Paper (full sources &amp; questions), 7 full Grade 8–9 model answers (Q1, Q2a, Q2b, Q3a–d), 80 quiz Qs + Key &amp; 4-page Fillable Timeline.',
   ],
@@ -1611,14 +1611,14 @@ export const WEIMAR_COLOUR_CONFIG = {
 
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>16</b> colour topic pages (1918–1939)', '<b>3</b> full-page maps &amp; 4 focus pages', 'Lesson, <b>Quick Story</b> &amp; Source Audio QRs', 'Election Data (p. 29) &amp; 16 portraits (pp. 32–33)'],
+    ['<b>16</b> colour topic pages (1918–1939)', '<b>3</b> full-page maps &amp; 4 focus pages', 'Lesson, <b>Quick Story</b> &amp; Quick Story Audio QRs', 'Election Data (p. 29) &amp; 16 portraits (pp. 32–33)'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
     ['<b>80</b> quiz Qs + <b>Mark &amp; Fix</b> QRs', 'Paper 3 mock paper (pp. 81–82)', '<b>7</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 90–93)'],
   ],
   p2Steps: [
     [
       'Part 1 — 16 Visual Pages, 3 Giant Maps & Reference Dossier (Pages 6–33)',
-      'Study all <b>16 colour topic pages</b> (1918–1939) with uncropped archival photographs, balanced viewpoints, 6 Key Terms, Source Audio QRs, <b>3 rotated full-page GIS Atlas maps</b>, and <b>4 bespoke Visual Focus pages</b>. Finish with Election Data (p. 29), 14 Treaties &amp; Laws (p. 30), 14 German Terms + June 2026 Erratum (p. 31), and 16 portraits (pp. 32–33).',
+      'Study all <b>16 colour topic pages</b> (1918–1939) with uncropped archival photographs, balanced viewpoints, 6 Key Terms, Quick Story Audio QRs, <b>3 rotated full-page GIS Atlas maps</b>, and <b>4 bespoke Visual Focus pages</b>. Finish with Election Data (p. 29), 14 Treaties &amp; Laws (p. 30), 14 German Terms + June 2026 Erratum (p. 31), and 16 portraits (pp. 32–33).',
     ],
     [
       'Part 2 — 16 Facing Active Recall Spreads (Pages 36–67)',

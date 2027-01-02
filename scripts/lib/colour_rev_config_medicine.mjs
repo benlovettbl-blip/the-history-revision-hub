@@ -7,7 +7,7 @@
  *   Medicine in Britain, c1250–present & The British sector of the Western Front, 1914–18
  *   (`edexcel_medicine`)
  *   3 Exam-Gold Spatial Maps + 5 Bespoke Full-Colour Visual Synthesis Pages
- *   Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 1, Option 11 (1HI0/11), 2026+
+ *   Aligned to Pearson Edexcel GCSE (9–1) History Paper 1, Option 11 (1HI0/11), 2026+
  *
  * Strictly zero school identifiers, zero AI images, zero external raster maps,
  * zero statutory impartiality boilerplate (non-CME unit), zero off-spec clinical jargon.
@@ -187,7 +187,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
           <div style="width:8%;background:${P.kt[1].main};">Q3 · 6m</div>
           <div style="width:22%;background:${P.kt[3].main};">Q4 Explain Why · 18m</div>
           <div style="width:33%;background:${P.kt[4].main};">Q5 OR Q6 (+4 SPaG) · 27m</div>
-          <div style="width:6%;background:#B45309;">5m</div>
+          <div style="width:6%;background:#B45309;">Check 5m</div>
         </div>
 
         <div class="c-navy-bar" style="padding:8px 12px;">
@@ -283,7 +283,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
       <div class="vh-main">
         <div class="vh-kt">Full Paper 1 Mock Exam (Continued) &middot; Thematic Study, c1250–present</div>
         <h1>Mock Exam Paper: Section B</h1>
-        <div class="vh-q">Attempt Q3, Q4, and EITHER Q5 OR Q6 in your own exercise book (~55 mins; 80 mins / 52 marks full paper) &middot; Models pp. ${pQ3}–${pQ6b}.</div>
+        <div class="vh-q">Attempt Q3, Q4, and EITHER Q5 OR Q6 in your own exercise book (~55 mins; 80 mins / 52 marks) &middot; Models pp.&nbsp;${pQ3}–${pQ6b}.</div>
       </div>
       <div class="vh-hub">
         <div class="vh-num-pill" style="min-width:78px;"><b style="font-size:11.5px;letter-spacing:0.04em;">SECTION B</b><span>32+4 MARKS</span></div>
@@ -1328,7 +1328,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
           <div class="med-trap-row3">
             <div class="med-c-rail v5-key-card" style="--c:#991B1B;--bg:#FEF2F2;"><b>Trap 1 &middot; Fleas &amp; Rats</b><span>Medieval people <strong>NEVER</strong> knew fleas caused plague. Blame God, stars &amp; miasma!</span></div>
             <div class="med-c-rail v5-key-card" style="--c:#991B1B;--bg:#FEF2F2;"><b>Trap 2 &middot; 1349 Dung Ban</b><span>Edward III&rsquo;s 1349 order fought <strong>miasma</strong> (&ldquo;bad smells&rdquo;), <em>not</em> germ science.</span></div>
-            <div class="med-c-rail v5-key-card" style="--c:#991B1B;--bg:#FEF2F2;"><b>Trap 3 &middot; Care Not Cure</b><span>Only ~100 physicians served England; most villagers used <strong>wise women &amp; herbs</strong>.</span></div>
+            <div class="med-c-rail v5-key-card" style="--c:#991B1B;--bg:#FEF2F2;"><b>Trap 3 &middot; Few Physicians</b><span>Only ~100 physicians served England; most villagers used <strong>wise women &amp; herbs</strong>.</span></div>
           </div>
 
           <div class="med-navy-callout">
@@ -1962,7 +1962,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         { title: 'TERRAIN & TRENCHES', bullets: ['Ypres mud vs Arras chalk', 'Trench foot & fever (lice)', 'Shell shock (80,000+ cases)', 'Shrapnel (58%) & 3 gases'], foot: 'pp. 32–35 · Atlas p. 33' },
         { title: 'EVACUATION & KITS', bullets: ['RAMC, FANY & VAD nurses', 'RAP → ADS → CCS → Base', 'Brodie helmet & gas masks', 'Trains & smooth canal barges'], foot: 'pp. 36–37 · Focus p. 37' },
         { title: 'SURGICAL BREAKTHROUGHS', bullets: ['Debridement & Carrel–Dakin', 'Thomas splint (80% → 20%)', '6 mobile X-ray vans at CCS', 'Cambrai blood & Gillies grafts'], foot: 'pp. 38–39 · Q2b p. 129' },
-        { title: 'EXAMINER TIPS (Q1–Q2)', bullets: ['No antibiotics yet in 1914–18', 'Q2a: weigh content + NOP', 'Q2b: name real archive (WO 95)', '16 marks (~25 mins total)'], foot: 'pp. 40, 108 & 125' },
+        { title: 'EXAMINER TIPS (Q1–Q2)', bullets: ['No antibiotics yet in 1914–18', 'Q2a: weigh content + NOP', 'Q2b: name real archive (WO 95)', '16 marks (~25 mins total)'], foot: 'pp. 40, 112 & 129' },
       ],
     },
     factorsHeader: 'CHAIN TWO PAPER 1 FACTORS IN Q4 & Q5/Q6 ESSAYS (c1250–present)',
@@ -2127,7 +2127,7 @@ export const MEDICINE_COLOUR_CONFIG = {
   backCoverSub:
     'A clear, structured 132-page full-colour revision guide covering Medicine in Britain (c1250–present) and the Western Front (1914–18) — built so every topic is easy to understand, recall from memory, and master with colour-annotated Grade 8–9 Paper 1 models.',
   backCoverBenefits: [
-    '<b>1. Full-Colour Visual Guide &amp; Giant Atlas:</b> 27 illustrated topic pages with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, Source Audio QRs, 7 visual comparison guides, a rotated Western Front atlas &amp; 16 portraits.',
+    '<b>1. Full-Colour Visual Guide &amp; Giant Atlas:</b> 27 illustrated topic pages with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, Quick Story Audio QRs, 7 visual comparison guides, a rotated Western Front atlas &amp; 16 portraits.',
     '<b>2. 27 Facing Write-In Recall Spreads:</b> Cover the left-hand 1-minute summary, recall key facts on spacious 8.5&nbsp;mm lines (or aloud with free audio QRs), then green-pen gaps fast.',
     '<b>3. Paper 1 Exam Masterclass &amp; 7 Colour-Annotated Models:</b> Full Paper 1 Mock Exam Paper (with Western Front Sources A &amp; B), 7 Grade 8–9 models (Q1–Q6), 80 quiz Qs + Key, 5-page fillable timeline &amp; Q2(b) Archive Bank.',
   ],
@@ -2327,8 +2327,8 @@ export const MEDICINE_COLOUR_CONFIG = {
         .replace(/\.hub-mid \{[^}]+\}/, ".hub-mid { font-family: Georgia, serif; font-size: 16.5px; font-weight: 700; fill: #ffffff; }")
         .replace(/\.hub-sub \{[^}]+\}/, ".hub-sub { font-family: 'Inter', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #f1f5f9; }")
         .replace(/\.footer-line \{[^}]+\}/, ".footer-line { font-family: 'Inter', Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #1e293b; }")
-        .replace('<text x="364" y="547" text-anchor="middle" class="quad-sign">Excess: coughs, mucus</text>', '<text x="366" y="540" text-anchor="middle" class="quad-sign">Excess: coughs, mucus</text>')
-        .replace('<text x="556" y="547" text-anchor="middle" class="quad-sign">Excess: gloom, lethargy</text>', '<text x="554" y="540" text-anchor="middle" class="quad-sign">Excess: gloom, lethargy</text>');
+        .replace('<text x="364" y="547" text-anchor="middle" class="quad-sign" font-size="10.4">Excess: coughs</text>', '<text x="366" y="540" text-anchor="middle" class="quad-sign">Excess: coughs, mucus</text>')
+        .replace('<text x="556" y="547" text-anchor="middle" class="quad-sign" font-size="10.4">Excess: gloom</text>', '<text x="554" y="540" text-anchor="middle" class="quad-sign">Excess: gloom, lethargy</text>');
     }
     let out = svg
       .replace(/EDEXCEL GCSE HISTORY\s*(?:•|·)\s*PAPER 1\s*\([^)]+\):\s*/gi, 'HISTORYSTEP · ')
@@ -2786,14 +2786,14 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
   ],
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>20</b> thematic pages across 4 eras', '<b>7</b> Western Front pages + Ypres map (p. 33)', 'Lesson, <b>Quick Story</b> &amp; Source Audio QRs', 'Key Laws (p. 41) &amp; 16 portraits (pp. 42–43)'],
+    ['<b>20</b> thematic pages across 4 eras', '<b>7</b> Western Front pages + Ypres map (p. 33)', 'Lesson, <b>Quick Story</b> &amp; Quick Story Audio QRs', 'Key Laws (p. 41) &amp; 16 portraits (pp. 42–43)'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
     ['<b>80</b> quiz Qs + <b>Mark &amp; Fix</b> QRs', 'Paper 1 mock with Sources A &amp; B (pp. 113–114)', '<b>7</b> colour-annotated Grade 8–9 models', '5-page visual timeline (pp. 124–128)'],
   ],
   p2Steps: [
     [
       'Part 1 — 27 Visual Pages, 7 Visual Guides & Rotated Atlas (Pages 6–43)',
-      'Master all <b>20 Thematic pages</b> (Medieval, Renaissance, 18th–19th Century, Modern) and <b>7 Western Front pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> scrap-paper tasks, <b>Source Audio QRs on every visual</b>, a <b>90&deg;-rotated Western Front &amp; Ypres Atlas</b> (p. 33), <b>7 bespoke visual guides</b>, Key Laws (p. 41), and <b>16 portraits</b> (pp. 42–43).',
+      'Master all <b>20 Thematic pages</b> (Medieval, Renaissance, 18th–19th Century, Modern) and <b>7 Western Front pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> scrap-paper tasks, <b>Quick Story Audio QRs on every visual</b>, a <b>90&deg;-rotated Western Front &amp; Ypres Atlas</b> (p. 33), <b>7 bespoke visual guides</b>, Key Laws (p. 41), and <b>16 portraits</b> (pp. 42–43).',
     ],
     [
       'Part 2 — 27 Facing Active Recall Spreads (Pages 46–99)',
@@ -2811,7 +2811,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
     ['3. Real Archives in Q2b', 'Always name a specific existing record (e.g. <i>RAMC War Diaries</i>), never generic websites or vague “diaries”.'],
   ],
   p2ImprintBoard:
-    '<b>Independent Publication Notice (UK TMA 1994 s.11(2)(c)):</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 1 Thematic Study &amp; Historic Environment, Option 11 (1HI0/11), 2026+ revised specification (1 hr 20 mins, 52 marks total: 48 + 4 SPaG on Q5/Q6 only, Q1a+Q1b 2+2m). Independent study guide; not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.',
+    '<b>Independent Publication Notice (UK TMA 1994 s.11(2)(c)):</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 1 Thematic Study &amp; Historic Environment, Option 11 (1HI0/11), 2026+ revised specification (1 hr 20 mins, 52 marks total: 48 + 4 SPaG on Q5/Q6 only, Q1a+Q1b 2+2m). Independent study guide; not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.',
   p2ImprintImpartial: false,
   omitStatutoryImpartiality: true,
 
@@ -2829,10 +2829,10 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
     <tr class="meta-row"><td class="toc-code" style="--c:var(--kt5);">ARCH</td><td>Western Front Q2(b) Follow-Up Archive &amp; 7 Factors Cheat-Sheet</td><td class="toc-pg">p. 129</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt5);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
     <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 130) &middot; Free Audio Hub (p. 131) &middot; Command Words &amp; Details (p. 132)</td><td class="toc-pg">pp. 130–132</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`,
   quizScoreboard: [
-    ['Medieval & Renaissance (98–99)', 'var(--kt1)'],
-    ['18th–19th Century (100–101)', 'var(--kt3)'],
-    ['Modern Britain (102–103)', 'var(--kt4)'],
-    ['Western Front & Mixed (104–105)', 'var(--kt5)'],
+    ['Medieval & Renaissance (102–103)', 'var(--kt1)'],
+    ['18th–19th Century (104–105)', 'var(--kt3)'],
+    ['Modern Britain (106–107)', 'var(--kt4)'],
+    ['Western Front & Mixed (108–109)', 'var(--kt5)'],
   ],
 
   p4RunTitle: 'Master Timeline (c1250–present)',
@@ -4394,7 +4394,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         { num: 21, q: 'In what year did Louis Pasteur publish his Germ Theory?', a: '1861', keywords: ['1861'] },
         { num: 22, q: 'Which glass apparatus did Pasteur use to disprove spontaneous generation?', a: 'Swan-neck flasks', keywords: ['Swan-neck flasks'] },
         { num: 23, q: 'Which German scientist stained anthrax (1876) and TB (1882) on agar jelly?', a: 'Robert Koch', keywords: ['Robert Koch'] },
-        { num: 24, q: 'Which deadly waterborne microbe was identified in Germany in 1883?', a: 'Cholera', keywords: ['Cholera'] },
+        { num: 24, q: 'Which deadly waterborne microbe did Koch identify in 1883?', a: 'Cholera', keywords: ['Cholera'] },
         { num: 25, q: 'Which 1721 practice scratched live smallpox matter into healthy skin?', a: 'Variolation (introduced by Lady Mary Montagu)', keywords: ['Variolation', 'Montagu'] },
         { num: 26, q: 'Which mild cattle disease inspired Edward Jenner’s 1796 vaccine?', a: 'Cowpox', keywords: ['Cowpox'] },
         { num: 27, q: 'Give two reasons why Jenner’s vaccine faced fierce opposition after 1798.', a: 'No germ explanation yet, plus inoculators feared losing fees', keywords: ['No germ explanation', 'losing fees'] },
@@ -4719,7 +4719,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
   p80RightsNote: (assetCount, provPg) =>
     `<b>Archival Rights &amp; Provenance:</b> Zero AI-generated artwork; zero modern raster maps; ${assetCount} verified commercially cleared assets listed on p.&nbsp;${provPg}.`,
   p80Disclaimer:
-    '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 1, Option 11 (1HI0/11), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.',
+    '<b>Board Disclaimer:</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 1, Option 11 (1HI0/11), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.',
 
   // Hard-fail banned jargon & drift scanner (runs on ALL 128 rendered pages!)
   bannedExtra: [

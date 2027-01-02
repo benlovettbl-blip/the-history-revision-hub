@@ -154,7 +154,7 @@
             "King David blast (1946)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Britain rejected demands of Jews from displaced camps, tying down 100,000 British troops before underground attacks peaked in the 1946 King David Hotel blast.",
+          "spoken": "First, Britain rejected demands of Jews from displaced persons camps, tying down 100,000 British troops before underground attacks peaked in the 1946 King David Hotel blast.",
           "judgementLine": "Drove British officials behind barbed wire",
           "judgementSpoken": "On point one, the King David Hotel bombing killed ninety-one people and shattered British confidence.",
           "boost": [
@@ -973,11 +973,11 @@
           "chips": [
             "1M+ under occupation",
             "300k+ new refugees",
-            "Khartoum Three Noes"
+            "Khartoum Three Nos"
           ],
           "color": "#FB7185",
-          "spoken": "Third, over one million Palestinians faced military occupation and over 300,000 became new refugees, while Arab leaders vowed the Khartoum Three Noes.",
-          "ttsSpoken": "Third, over one million Palestinians faced military rule and hundreds of thousands became refugees, while Arab leaders vowed the Three Noes in Khar-toom.",
+          "spoken": "Third, over one million Palestinians faced military occupation and over 300,000 became new refugees, while Arab leaders vowed the Khartoum Three Nos.",
+          "ttsSpoken": "Third, over one million Palestinians faced military rule and hundreds of thousands became refugees, while Arab leaders vowed the Three Nos in Khar-toom.",
           "judgementLine": "Created core conflict issues still open",
           "judgementSpoken": "Most crucially, point three, new occupation and Arab defiance locked both sides deeper into stalemate.",
           "boost": [
@@ -988,7 +988,7 @@
           "boostDetails": [
             {
               "title": "Hardline Syria Boycotted the Khartoum Summit",
-              "detail": "After losing the Golan Heights, Syria’s hardline leadership in Damascus boycotted the late August 1967 Khartoum summit. Eight Arab heads of state still attended Sudan’s capital and passed the tough Three Noes resolution.",
+              "detail": "After losing the Golan Heights, Syria’s hardline leadership in Damascus boycotted the late August 1967 Khartoum summit. Eight Arab heads of state still attended Sudan’s capital and passed the tough Three Nos resolution.",
               "link": "This split showed military defeat hardened Arab anger instead of bringing Arab states together for peace."
             },
             {
@@ -1025,7 +1025,7 @@
       "nodes": [
         {
           "tag": "1967 ANNEXATION",
-          "headline": "East Jerusalem & Three Noes",
+          "headline": "East Jerusalem & Three Nos",
           "chips": [
             "East Jerusalem annexed",
             "UN called it invalid",
@@ -1034,7 +1034,7 @@
           "color": "#38BDF8",
           "spoken": "First, Israel annexed East Jerusalem, which the UN called invalid, while Arab leaders at Khartoum vowed no peace, no recognition, and no talks.",
           "judgementLine": "Closed diplomatic doors on both sides",
-          "judgementSpoken": "On point one, annexation and the Three Noes left almost no room to compromise.",
+          "judgementSpoken": "On point one, annexation and the Three Nos left almost no room to compromise.",
           "boost": [
             "Knesset law (June 1967)",
             "Unified Jerusalem claim",

@@ -1148,8 +1148,8 @@ export default {
         },
         {
           "stage": 2,
-          "question": "In return for the French Second Front, what major military pledge did Stalin make at Tehran?",
-          "q": "In return for the French Second Front, what major military pledge did Stalin make at Tehran?",
+          "question": "In return for a Second Front in France, what major military pledge did Stalin make at Tehran?",
+          "q": "In return for a Second Front in France, what major military pledge did Stalin make at Tehran?",
           "options": [
             "He vowed to fight Japan once Germany fell",
             "To disband the Red Army after victory in Berlin",

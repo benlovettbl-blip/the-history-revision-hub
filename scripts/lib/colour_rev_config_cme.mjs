@@ -630,14 +630,14 @@ export const CME_COLOUR_CONFIG = {
   previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 62, 63, 64, 65, 66, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90],
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>15</b> colour topic pages + Key Terms', '<b>7</b> full-page maps beside the notes', 'Lesson, <b>Quick Story</b> &amp; Source Audio QRs', '14 Treaties (p. 29) &amp; Who&rsquo;s Who (pp. 30–31)'],
+    ['<b>15</b> colour topic pages + Key Terms', '<b>7</b> full-page maps beside the notes', 'Lesson, <b>Quick Story</b> &amp; Quick Story Audio QRs', '14 Treaties (p. 29) &amp; Who&rsquo;s Who (pp. 30–31)'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
     ['<b>80</b> quiz Qs + <b>Mark &amp; Fix</b> QRs', 'Full Paper 2P mock paper (p. 77)', '<b>5</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 84–87)'],
   ],
   p2Steps: [
     [
       'Part 1 — Visual Pages, 7 Full Maps & Active Studio (Pages 6–31)',
-      'Skim the <b>1915–39 Background Context</b> (p. 6, not examined directly), then master all <b>15 examined colour topic pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> scrap-paper tasks, <b>Source Audio QRs on every visual</b>, and <b>7 full-page Atlas maps beside their notes</b>. Finish with 14 Treaties (p. 29) &amp; Who&rsquo;s Who (pp. 30–31).',
+      'Skim the <b>1915–39 Background Context</b> (p. 6, not examined directly), then master all <b>15 examined colour topic pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> scrap-paper tasks, <b>Quick Story Audio QRs on every visual</b>, and <b>7 full-page Atlas maps beside their notes</b>. Finish with 14 Treaties (p. 29) &amp; Who&rsquo;s Who (pp. 30–31).',
     ],
     [
       'Part 2 — 15 Facing Active Recall Spreads (Pages 34–63)',
@@ -649,7 +649,7 @@ export const CME_COLOUR_CONFIG = {
     ],
   ],
   backCoverBenefits: [
-    '<b>1. Visual Revision Guide + 7 Full-Page Maps:</b> 15 colour topic pages (+ 1915–39 context) with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, Source Audio QRs on every visual, 7 giant maps, 14 key treaties &amp; 16 portraits.',
+    '<b>1. Visual Revision Guide + 7 Full-Page Maps:</b> 15 colour topic pages (+ 1915–39 context) with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, Quick Story Audio QRs on every visual, 7 giant maps, 14 key treaties &amp; 16 portraits.',
     '<b>2. 15 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, write or say key facts aloud using free audio QR codes, then check and fix gaps immediately.',
     '<b>3. 80 Quiz Qs, Full Mock Paper &amp; 5 Colour Models:</b> Rapid non-MCQ retrieval questions with a compact 2-page Answer Key, a full Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8–9 model answers + Upgrade Clinic, and a 4-page fillable visual timeline.',
   ],
@@ -978,7 +978,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Education Act 1996 ss.406–407. Cover: Camp David Accords signing, White House (17 Sep 1978), U.S. National Archives NAID 181393.',
   backCoverBenefits: [
-    '<b>1. Visual Revision Guide + 7 Giant Atlas Maps:</b> 15 full-colour topic pages (+ 1915–39 context with Balfour Declaration), Open Lesson QRs, Source Audio QRs, 7 giant full-page maps placed right beside their notes, 14 treaties &amp; 16 portraits.',
+    '<b>1. Visual Revision Guide + 7 Giant Atlas Maps:</b> 15 full-colour topic pages (+ 1915–39 context with Balfour Declaration), Open Lesson QRs, Quick Story Audio QRs, 7 giant full-page maps placed right beside their notes, 14 treaties &amp; 16 portraits.',
     '<b>2. 15 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, recall facts written or aloud using free British Studio Audio QRs, then fix gaps in green pen.',
     '<b>3. Paper 2P Mock Exam &amp; 5 Colour-Annotated Models:</b> Quick-Map, full Paper 2P Mock Exam Paper, 5 full Grade 8–9 model answers (Q1a+b, Q2, all three Q3 options) + Upgrade Clinic, 80 short-answer quiz Qs + Key &amp; 4-page Fillable Timeline.',
   ],
@@ -1471,8 +1471,8 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
 
   // 14 Key Treaties, Resolutions & Agreements (p. 29)
   treaties: [
-    ['Balfour Declaration', '2 Nov 1917', 'UK backs a Jewish “national home” in Palestine', 'Clashed with McMahon pledges; root of tension', 1],
-    ['1939 White Paper', 'May 1939', 'Caps Jewish entry at 75,000 over five years', 'Angered Zionists & delayed Arab statehood', 1],
+    ['Balfour Declaration', '2 Nov 1917', 'UK backs a Jewish “national home” in Palestine', 'Clashed with McMahon pledges; root of tension', 0],
+    ['1939 White Paper', 'May 1939', 'Caps Jewish entry at 75,000 over five years', 'Angered Zionists & delayed Arab statehood', 0],
     ['UN Resolution 181', '29 Nov 1947', 'Partition: 56% Jewish, 43% Arab, international Jerusalem', 'Accepted by Jewish Agency; Arab rejection & war', 1],
     ['UN Resolution 194', 'Dec 1948', 'Refugees wishing peace may return or be compensated', 'Basis of Palestinian “Right of Return” claims', 1],
     ['1949 Armistices', 'Feb–Jul 1949', 'Ceasefire lines (“Green Line”) across 4 borders', 'Ended fighting; no permanent peace treaties', 1],
@@ -2097,7 +2097,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
       ],
       mapRef: { page: 17, label: 'Six-Day War Territory (June 1967)' },
       imgs: [
-        { src: 'images/cme_paratroopers_western_wall_1967.jpg', cap: 'Paratroopers at the **Western Wall, 7 Jun 1967**' },
+        { src: 'images/cme_paratroopers_western_wall_1967.jpg', cropBox: [0.06, 0.06, 0.88, 0.62], cap: 'Paratroopers at the **Western Wall, 7 Jun 1967**' },
       ],
     },
 
